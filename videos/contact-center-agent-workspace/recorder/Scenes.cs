@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using Microsoft.Playwright;
 
 namespace Recorder;
@@ -124,8 +125,15 @@ public static class Scenes
 
         await scene.StepAsync("sg-4", async () =>
         {
-            await scene.HighlightAsync(scene.Page.Locator("button").Filter(new() { HasTextString = "Sign out" }).First, "Sign out");
-            await scene.PauseAsync(2500);
+            var signOut = scene.Page.Locator("button").Filter(new() { HasTextRegex = new Regex(@"^\s*Sign Out\s*$", RegexOptions.IgnoreCase) }).First;
+            await scene.MoveToAsync(signOut);
+            await scene.HighlightAsync(signOut, "Sign Out");
+            await scene.PauseAsync(2000);
+            await scene.ClearHighlightsAsync();
+            var signOutAll = scene.Page.Locator("button").Filter(new() { HasTextString = "Sign Out of All" }).First;
+            await scene.MoveToAsync(signOutAll);
+            await scene.HighlightAsync(signOutAll, "Sign Out of All");
+            await scene.PauseAsync(1500);
         });
 
         await scene.ClearHighlightsAsync();
@@ -136,6 +144,8 @@ public static class Scenes
         await using var scene = await NewSceneAsync(browser, directory, durations);
 
         await scene.OpenAsync("/softphone");
+        await Tab(scene, "Work").ClickAsync();
+        await scene.PauseAsync(500);
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("prs-1", async () =>
@@ -149,6 +159,12 @@ public static class Scenes
         await scene.StepAsync("prs-2", async () =>
         {
             await scene.HighlightAsync(scene.Page.Locator(".dropdown-menu.show").First, "Available, reasons and Break");
+            await scene.PauseAsync(3500);
+            await scene.ClearHighlightsAsync();
+            await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.show .dropdown-item").Filter(new() { HasTextString = "Team meeting" }).First, pauseAfter: 1500);
+            await scene.ClickAsync(PresenceButton(scene), pauseAfter: 600);
+            await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.show .dropdown-item").Filter(new() { HasTextRegex = new Regex(@"^\s*Available\s*$", RegexOptions.IgnoreCase) }).First, pauseAfter: 1000);
+            await scene.ClickAsync(PresenceButton(scene), pauseAfter: 600);
         });
 
         await scene.ClearHighlightsAsync();
@@ -180,14 +196,14 @@ public static class Scenes
 
         await scene.StepAsync("wsp-2", async () =>
         {
-            await scene.HighlightAsync(scene.Page.Locator(".cc-panel").Filter(new() { HasTextString = "Signed in to" }).First, "Signed in to");
+            await scene.HighlightAsync(scene.Page.Locator(".cc-panel").Filter(new() { HasTextString = "Active interaction" }).First, "Active interaction");
         });
 
         await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("wsp-3", async () =>
         {
-            await scene.HighlightAsync(scene.Page.Locator(".cc-panel").Filter(new() { HasTextString = "Active interaction" }).First, "Active interaction");
+            await scene.HighlightAsync(scene.Page.Locator(".cc-panel").Filter(new() { HasTextString = "Signed in to" }).First, "Signed in to");
         });
 
         await scene.ClearHighlightsAsync();
@@ -225,7 +241,7 @@ public static class Scenes
         await scene.StepAsync("bar-3", async () =>
         {
             await scene.ClickAsync(scene.Page.Locator("button.cc-bar__collapse").First, pauseAfter: 500);
-            await scene.NavigateAsync("/Admin/contact-center/agent-states");
+            await scene.NavigateAsync("/Admin/contact-center/queues");
             await scene.PauseAsync(1500);
         });
     }
