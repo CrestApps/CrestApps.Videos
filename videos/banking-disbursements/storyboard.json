@@ -1,0 +1,249 @@
+{
+  "title": "Disbursements",
+  "output": "banking-disbursements",
+  "spoken": {
+    "ACH": "A.C.H."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Disbursements",
+      "subtitle": "Money sent out, in batches you release",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Disbursements records the money the business sends out and sends it in batches. This video records a payment by hand, batches it, releases the batch, and follows each payment through its statuses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why disbursements",
+      "subtitle": "One record of every payment sent",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "dwhy-1",
+              "text": "A business pays out in many ways: pay deposits, vendor payments, refunds. Without one record, nobody can say what was sent, what is waiting, and what came back."
+            },
+            {
+              "id": "dwhy-2",
+              "text": "Disbursements records each payment once. A feature that asks twice for the same payment gets the same record, so a retry never pays twice."
+            },
+            {
+              "id": "dwhy-3",
+              "text": "Payments leave in batches that a person releases, so there is a moment to look before money moves, and each payment is followed until it is paid, returned or cancelled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Payments, batches, and ways to send",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "dhow-1",
+              "text": "Banking, Disbursements lists every payment. Banking, Disbursement Batches lists the batches they are sent in."
+            },
+            {
+              "id": "dhow-2",
+              "text": "Each payment has a way to be sent. Paid outside the system records a wire or cash. Printed check, Bank file and Plaid Transfer appear when their features are on."
+            },
+            {
+              "id": "dhow-3",
+              "text": "A payment starts Pending, becomes Batched, then Submitted when its batch is released, and Settled when it is paid. Returned, Failed, Cancelled and Reversed close it another way."
+            },
+            {
+              "id": "dhow-4",
+              "text": "Features such as Payroll record their payments here on their own. The videos on pay runs and on printing checks show those."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Record a disbursement",
+      "subtitle": "A payment written by hand",
+      "short": "Record a payment",
+      "clips": [
+        {
+          "id": "03-record",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Open Banking, Disbursements and click Record a Disbursement. In the card Payment, Sent by is how the money goes. Choose Paid outside the system."
+            },
+            {
+              "id": "rec-2",
+              "text": "From is the business's bank account the money leaves from, needed for a bank file or a check. Enter the Amount, and a Memo that says what the payment is for."
+            },
+            {
+              "id": "rec-3",
+              "text": "In the card Payee, Bank account lists the verified accounts of payees, for a bank file. For a wire, leave it on None and type the Payee name."
+            },
+            {
+              "id": "rec-4",
+              "text": "Tick The payee is a business for a company, which a bank file pays with a corporate entry instead of a personal one. Click Record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The list of disbursements",
+      "subtitle": "Search, filter and cancel",
+      "clips": [
+        {
+          "id": "04-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "The payment is in the list as Pending, with its amount, its memo, and a badge for how it is sent. Payments recorded by a feature also carry a badge for what they pay."
+            },
+            {
+              "id": "list-2",
+              "text": "Search by payee or trace number, and filter with Method and Status. A row's Actions menu has Cancel while the payment is pending, and Show Its Batch once it is in a batch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Batch the payments",
+      "subtitle": "Tick, choose a date, choose how",
+      "short": "Send a batch",
+      "clips": [
+        {
+          "id": "05-batch",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bat-1",
+              "text": "To send payments, tick them. Only pending ones have a checkbox. Arrives is the date the money should reach the payees. Leave it empty to keep the payments' own date, such as a pay run's pay date."
+            },
+            {
+              "id": "bat-2",
+              "text": "Open the Actions menu of the selection and choose Batch to send by Paid outside the system. A batch holds payments sent the same way from one bank account. The others stay pending, and the page says why."
+            },
+            {
+              "id": "bat-3",
+              "text": "A message confirms the batch, with a link, Open Disbursement Batches. The payments read Batched."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Release the batch",
+      "subtitle": "The moment money moves",
+      "clips": [
+        {
+          "id": "06-release",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rel-1",
+              "text": "In Banking, Disbursement Batches, each row shows the bank account, how many disbursements it holds, the total and the arrival date. The list at the top filters by Open, Released, Settled and Cancelled."
+            },
+            {
+              "id": "rel-2",
+              "text": "In the row's Actions menu, Show Its Disbursements lists what is inside, and Cancel puts the payments back to pending. Choose Release and confirm."
+            },
+            {
+              "id": "rel-3",
+              "text": "Releasing hands the batch to its provider. Paid outside the system records the payments as paid at once, so the batch is Settled. A bank file or checks leave it Released until the bank pays."
+            },
+            {
+              "id": "rel-4",
+              "text": "Back in Banking, Disbursements, the payments of the batch read Settled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "When a release fails",
+      "subtitle": "Refused, or left being sent",
+      "clips": [
+        {
+          "id": "07-fail",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "fail-1",
+              "text": "If a provider refuses a batch, the page lists the reasons and the batch stays Open, so you can fix them and release it again."
+            },
+            {
+              "id": "fail-2",
+              "text": "If something breaks while a batch is being sent, its status reads Being sent: check with the provider. It is never sent again by itself."
+            },
+            {
+              "id": "fail-3",
+              "text": "Ask the provider or the bank what it received. Only then choose Reopen After Checking in the batch's menu, because the next release sends the batch again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who can do what",
+      "subtitle": "Two permissions, and who sees which payments",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dperm-1",
+              "text": "Open Access Control, Roles and edit a role. View disbursements opens the list. Manage disbursements adds recording, batching and cancelling, and the Disbursement Batches page."
+            },
+            {
+              "id": "dperm-2",
+              "text": "A feature can also limit its payments to the people who look after them, so pay deposits are seen only by those who run that payroll. Payments recorded by hand are seen by everyone who may view disbursements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Record each payment once, send it in a batch you release, and follow it until it is paid. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

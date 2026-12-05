@@ -1,0 +1,230 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.272
+Disbursements records the money the business sends out and sends it in batches.
+
+00:00:06.272 --> 00:00:11.173
+This video records a payment by hand, batches it, releases the batch, and
+
+00:00:11.173 --> 00:00:14.150
+follows each payment through its statuses.
+
+00:00:18.750 --> 00:00:21.340
+A business pays out in many ways:
+
+00:00:21.340 --> 00:00:24.329
+pay deposits, vendor payments, refunds.
+
+00:00:24.329 --> 00:00:30.440
+Without one record, nobody can say what was sent, what is waiting, and what came back.
+
+00:00:31.190 --> 00:00:34.022
+Disbursements records each payment once.
+
+00:00:34.022 --> 00:00:38.577
+A feature that asks twice for the same payment gets the same record,
+
+00:00:38.577 --> 00:00:40.670
+so a retry never pays twice.
+
+00:00:41.420 --> 00:00:45.563
+Payments leave in batches that a person releases, so there is a moment
+
+00:00:45.563 --> 00:00:49.597
+to look before money moves, and each payment is followed until it is
+
+00:00:49.597 --> 00:00:51.450
+paid, returned or cancelled.
+
+00:00:55.650 --> 00:00:58.757
+Banking, Disbursements lists every payment.
+
+00:00:58.757 --> 00:01:03.260
+Banking, Disbursement Batches lists the batches they are sent in.
+
+00:01:04.010 --> 00:01:06.543
+Each payment has a way to be sent.
+
+00:01:06.543 --> 00:01:09.900
+Paid outside the system records a wire or cash.
+
+00:01:09.900 --> 00:01:15.220
+Printed check, Bank file and Plaid Transfer appear when their features are on.
+
+00:01:15.970 --> 00:01:21.571
+A payment starts Pending, becomes Batched, then Submitted when its batch is released,
+
+00:01:21.571 --> 00:01:23.664
+and Settled when it is paid.
+
+00:01:23.664 --> 00:01:27.850
+Returned, Failed, Cancelled and Reversed close it another way.
+
+00:01:28.600 --> 00:01:32.479
+Features such as Payroll record their payments here on their own.
+
+00:01:32.479 --> 00:01:35.920
+The videos on pay runs and on printing checks show those.
+
+00:01:40.103 --> 00:01:44.409
+Open Banking, Disbursements and click Record a Disbursement.
+
+00:01:44.409 --> 00:01:48.128
+In the card Payment, Sent by is how the money goes.
+
+00:01:48.128 --> 00:01:50.543
+Choose Paid outside the system.
+
+00:01:55.975 --> 00:02:00.310
+From is the business's bank account the money leaves from, needed for a
+
+00:02:00.310 --> 00:02:01.830
+bank file or a check.
+
+00:02:01.830 --> 00:02:05.715
+Enter the Amount, and a Memo that says what the payment is for.
+
+00:02:06.168 --> 00:02:12.451
+In the card Payee, Bank account lists the verified accounts of payees, for a bank file.
+
+00:02:12.451 --> 00:02:16.438
+For a wire, leave it on None and type the Payee name.
+
+00:02:16.892 --> 00:02:20.747
+Tick The payee is a business for a company, which a bank file
+
+00:02:20.747 --> 00:02:24.199
+pays with a corporate entry instead of a personal one.
+
+00:02:24.199 --> 00:02:25.292
+Click Record.
+
+00:02:29.501 --> 00:02:33.781
+The payment is in the list as Pending, with its amount, its memo,
+
+00:02:33.781 --> 00:02:36.011
+and a badge for how it is sent.
+
+00:02:36.011 --> 00:02:40.471
+Payments recorded by a feature also carry a badge for what they pay.
+
+00:02:40.922 --> 00:02:45.485
+Search by payee or trace number, and filter with Method and Status.
+
+00:02:45.485 --> 00:02:50.236
+A row's Actions menu has Cancel while the payment is pending, and Show
+
+00:02:50.236 --> 00:02:52.612
+Its Batch once it is in a batch.
+
+00:02:56.843 --> 00:02:58.875
+To send payments, tick them.
+
+00:02:58.875 --> 00:03:01.265
+Only pending ones have a checkbox.
+
+00:03:01.265 --> 00:03:04.852
+Arrives is the date the money should reach the payees.
+
+00:03:04.852 --> 00:03:09.753
+Leave it empty to keep the payments' own date, such as a pay run's pay date.
+
+00:03:10.222 --> 00:03:14.587
+Open the Actions menu of the selection and choose Batch to send by
+
+00:03:14.587 --> 00:03:16.405
+Paid outside the system.
+
+00:03:16.405 --> 00:03:20.588
+A batch holds payments sent the same way from one bank account.
+
+00:03:20.588 --> 00:03:23.802
+The others stay pending, and the page says why.
+
+00:03:24.263 --> 00:03:29.408
+A message confirms the batch, with a link, Open Disbursement Batches.
+
+00:03:29.408 --> 00:03:31.603
+The payments read Batched.
+
+00:03:35.794 --> 00:03:42.046
+In Banking, Disbursement Batches, each row shows the bank account, how many disbursements
+
+00:03:42.046 --> 00:03:45.139
+it holds, the total and the arrival date.
+
+00:03:45.139 --> 00:03:50.074
+The list at the top filters by Open, Released, Settled and Cancelled.
+
+00:03:50.525 --> 00:03:55.536
+In the row's Actions menu, Show Its Disbursements lists what is inside, and
+
+00:03:55.536 --> 00:03:58.443
+Cancel puts the payments back to pending.
+
+00:03:58.443 --> 00:04:00.485
+Choose Release and confirm.
+
+00:04:00.993 --> 00:04:03.946
+Releasing hands the batch to its provider.
+
+00:04:03.946 --> 00:04:09.604
+Paid outside the system records the payments as paid at once, so the batch is Settled.
+
+00:04:09.604 --> 00:04:13.663
+A bank file or checks leave it Released until the bank pays.
+
+00:04:14.113 --> 00:04:18.893
+Back in Banking, Disbursements, the payments of the batch read Settled.
+
+00:04:23.093 --> 00:04:27.103
+If a provider refuses a batch, the page lists the reasons and the
+
+00:04:27.103 --> 00:04:30.773
+batch stays Open, so you can fix them and release it again.
+
+00:04:31.523 --> 00:04:36.607
+If something breaks while a batch is being sent, its status reads Being sent:
+
+00:04:36.607 --> 00:04:38.445
+check with the provider.
+
+00:04:38.445 --> 00:04:40.833
+It is never sent again by itself.
+
+00:04:41.583 --> 00:04:44.541
+Ask the provider or the bank what it received.
+
+00:04:44.541 --> 00:04:49.206
+Only then choose Reopen After Checking in the batch's menu, because the next
+
+00:04:49.206 --> 00:04:51.253
+release sends the batch again.
+
+00:04:55.453 --> 00:04:58.845
+Open Access Control, Roles and edit a role.
+
+00:04:58.845 --> 00:05:01.614
+View disbursements opens the list.
+
+00:05:01.614 --> 00:05:08.673
+Manage disbursements adds recording, batching and cancelling, and the Disbursement Batches page.
+
+00:05:14.242 --> 00:05:18.440
+A feature can also limit its payments to the people who look after
+
+00:05:18.440 --> 00:05:22.638
+them, so pay deposits are seen only by those who run that payroll.
+
+00:05:22.638 --> 00:05:27.302
+Payments recorded by hand are seen by everyone who may view disbursements.
+
+00:05:29.302 --> 00:05:33.784
+Record each payment once, send it in a batch you release, and follow
+
+00:05:33.784 --> 00:05:35.358
+it until it is paid.
+
+00:05:35.358 --> 00:05:36.932
+Thanks for watching.
+
