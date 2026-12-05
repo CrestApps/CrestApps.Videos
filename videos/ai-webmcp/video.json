@@ -1,0 +1,99 @@
+{
+  "title": "WebMCP: Let Browser AI Assistants Use Your Site's Tools | CrestApps for Orchard Core",
+  "description": "Some web browsers come with an AI assistant, and some people add one as an extension. On most sites it can only look at the page and guess. With the CrestApps WebMCP feature, a page tells the assistant which tools it offers: the AI tools you pick for the site, the tools of one content item, and page tools that read the page and fill in its forms. The assistant works as the person who is signed in, with that person's permissions, and a store can let its shoppers' assistants search products and fill their cart. The site's own AI chat can use the page you have open too.\n\nIn this video:\n• Why WebMCP, and how the settings cards, the content part, page tools and the profile option fit together\n• Choosing what browser assistants can use: the Availability and Exposed Tools cards\n• Letting shoppers' assistants use your store with storefront tools\n• Offering tools on one content item's page with the WebMCP tools part\n• The page tools: page info, content, links, opening a page and filling in a form\n• Letting the site's own chat use the page you have open\n• Who can use it: the two WebMCP permissions, and each tool's own\n• Tips for offering tools safely",
+  "hashtags": [
+    "OrchardCore",
+    "WebMCP",
+    "AI",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "WebMCP",
+    "AI agents",
+    "browser AI assistant",
+    "AI tools",
+    "Model Context Protocol",
+    "agentic commerce",
+    "AI chat",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why WebMCP"
+    },
+    {
+      "time": "0:50",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "Choose what assistants can use"
+    },
+    {
+      "time": "2:25",
+      "title": "Let shoppers' assistants use your store"
+    },
+    {
+      "time": "3:18",
+      "title": "Tools on one content item's page"
+    },
+    {
+      "time": "4:06",
+      "title": "Page tools"
+    },
+    {
+      "time": "4:45",
+      "title": "Let the site's chat use your page"
+    },
+    {
+      "time": "5:40",
+      "title": "Who can use it"
+    },
+    {
+      "time": "6:16",
+      "title": "Tips"
+    },
+    {
+      "time": "6:45",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "WebMCP (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/webmcp"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/mcp/webmcp"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.WebMcp"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/webmcp.md",
+    "src/CrestApps.Docs/docs/ai/mcp/webmcp.md"
+  ],
+  "length": "6:56"
+}
