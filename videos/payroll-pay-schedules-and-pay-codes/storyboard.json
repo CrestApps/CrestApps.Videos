@@ -1,0 +1,277 @@
+{
+  "title": "Pay Schedules and Pay Codes",
+  "output": "payroll-pay-schedules-and-pay-codes",
+  "spoken": {
+    "401(k)": "four oh one k",
+    "W-2": "W two"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Pay Schedules and Pay Codes",
+      "subtitle": "When people are paid, and for what",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A pay schedule says how often people are paid and when. A pay code says what a line of pay is for. This video shows every field of both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why pay setup",
+      "subtitle": "When people are paid, and for what",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every payroll starts with two questions: how often are people paid, and what is each amount on a pay statement for."
+            },
+            {
+              "id": "why-2",
+              "text": "Kept in a spreadsheet, pay dates drift onto weekends, and nobody remembers whether a bonus counts for overtime."
+            },
+            {
+              "id": "why-3",
+              "text": "Pay Setup keeps both answers in one place, for the time clock and for payroll: a pay schedule works out every period and its pay date, and a pay code carries the rules for one kind of pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two lists under Payroll, Management",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Pay Setup feature adds Payroll, Management, Pay Schedules and Payroll, Management, Pay Codes. Both need the permission Manage pay setup."
+            },
+            {
+              "id": "how-2",
+              "text": "A pay schedule has two cards: Schedule, for the periods, and Pay Date, for the day people are paid."
+            },
+            {
+              "id": "how-3",
+              "text": "A pay code has the card Pay Code. With Payroll on, people who manage payroll settings also get Calculation, Taxes, Limits and Rules. The usual codes, from regular hours to salary and bonus, are added for you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a pay schedule",
+      "subtitle": "Periods and the overtime week",
+      "short": "schedule",
+      "clips": [
+        {
+          "id": "03-schedule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sch-1",
+              "text": "Open Payroll, Management, Pay Schedules and click Add Pay Schedule. Enter a Name, then choose the Periods, from every week or every two weeks to twice a month, every month, every quarter or every year."
+            },
+            {
+              "id": "sch-2",
+              "text": "A period starts on is any day one of your periods starts. Weekly, two-week and four-week schedules count from it."
+            },
+            {
+              "id": "sch-3",
+              "text": "Second period starts on day is for twice a month. Overtime week starts on is the day the week begins when overtime is counted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The pay date",
+      "subtitle": "When people are paid",
+      "short": "pay-date",
+      "clips": [
+        {
+          "id": "04-paydate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pd-1",
+              "text": "On the Pay Date card, Paid chooses the rule. A number of days after the period ends uses the field Days after the period ends: here, five."
+            },
+            {
+              "id": "pd-2",
+              "text": "On fixed days of the month is for monthly and twice-a-month schedules. Fixed pay days takes the day of the month for each period, and zero means the last day."
+            },
+            {
+              "id": "pd-3",
+              "text": "On a day off says what happens when the pay date falls on a weekend: pay the business day before, the business day after, or keep the day."
+            },
+            {
+              "id": "pd-4",
+              "text": "Approve by is the number of days before the pay date by which a pay run must be approved."
+            },
+            {
+              "id": "pd-5",
+              "text": "A year with an extra pay date is for years with twenty-seven pay dates every two weeks: pay the usual salary each time, or divide the year's salary by that year's pay dates."
+            },
+            {
+              "id": "pd-6",
+              "text": "Leave In use ticked and click Save. Open the schedule again: Next periods lists the next four periods with their pay dates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Pay codes",
+      "subtitle": "What a line of pay is for",
+      "short": "pay-codes",
+      "clips": [
+        {
+          "id": "05-codes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "code-1",
+              "text": "Open Payroll, Management, Pay Codes. Each row shows the code, its name, its class, what it pays for, and an earning's multiplier. Click Add Pay Code."
+            },
+            {
+              "id": "code-2",
+              "text": "Enter a short Code and a Name. Class says how the amount behaves: Earning, Deduction, Employer contribution, Imputed income, which is taxed but not paid, Reimbursement, paid but not taxed, or Memo, only shown."
+            },
+            {
+              "id": "code-3",
+              "text": "Pays for is the kind of pay, from regular hours and overtime to salary, bonus, tips and a plan contribution."
+            },
+            {
+              "id": "code-4",
+              "text": "Multiplier is what the hourly rate is multiplied by, such as one point five for overtime. Premium an hour is paid on top of the hours, such as for a shift differential."
+            },
+            {
+              "id": "code-5",
+              "text": "Export code is the name an outside payroll system knows the code by. In use keeps it available to choose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Calculation and taxes",
+      "subtitle": "How payroll works a code out",
+      "short": "calculation",
+      "clips": [
+        {
+          "id": "06-calculation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "calc-1",
+              "text": "The Calculation card says how payroll works the amount out. Calculated as offers hours times the rate, an amount from a pay item or an input, a percent of earnings, or a percent of disposable earnings."
+            },
+            {
+              "id": "calc-2",
+              "text": "For a percent of earnings, Percent of picks the earnings it is taken of. With none chosen, it is a percent of every earning."
+            },
+            {
+              "id": "calc-3",
+              "text": "The Taxes card lists each tax with a Treatment. Left on Default, the class decides. This retirement deduction is Not taxed for Income tax, so it is taken before income tax and lowers those wages only."
+            },
+            {
+              "id": "calc-4",
+              "text": "Supplemental pay marks pay apart from regular wages, such as a bonus. Counts in the regular rate and Counts as hours worked say how the code affects overtime."
+            },
+            {
+              "id": "calc-5",
+              "text": "Recalculated by retro pay pays the difference on this code for past periods when a rate changes from a past day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Limits and rules",
+      "subtitle": "Caps, priority and proration",
+      "short": "limits",
+      "clips": [
+        {
+          "id": "07-limits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lim-1",
+              "text": "The Limits card caps the code. Per pay period and Ever take one amount each. Per year takes a first day and an amount, with a row for each change of the limit."
+            },
+            {
+              "id": "lim-2",
+              "text": "On the Rules card, Priority orders deductions: the smallest number is taken first, and when net pay is too small the largest numbers are cut first."
+            },
+            {
+              "id": "lim-3",
+              "text": "When pay is too small either drops what could not be taken, or owes it and takes it on the next pay. Part of a period prorates a fixed amount by working days or calendar days employed."
+            },
+            {
+              "id": "lim-4",
+              "text": "Tax form fields names the boxes of the tax forms the amounts are reported in, such as box twelve, code D of the W-2. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Turn off instead of delete",
+      "subtitle": "Records in use are kept",
+      "clips": [
+        {
+          "id": "08-inuse",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A schedule or a code that something uses can't be deleted. Choose Delete in the row's Actions menu and confirm: the page names what uses it, and tells you to turn it off instead."
+            },
+            {
+              "id": "use-2",
+              "text": "Edit it and clear In use. The row gets the badge Off, and everything already paid keeps it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Pay schedules set the periods and the pay dates, and pay codes carry the rules for every line of pay. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
