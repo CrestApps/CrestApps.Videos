@@ -1,0 +1,264 @@
+1
+00:00:01,000 --> 00:00:04,469
+A booking has moments your team wants to hear about:
+
+2
+00:00:04,469 --> 00:00:07,579
+it is made, paid, moved, canceled or refunded.
+
+3
+00:00:07,579 --> 00:00:12,542
+This video shows the booking events in the workflow editor, builds a workflow
+
+4
+00:00:12,542 --> 00:00:16,310
+that announces a paid booking, and runs it with an order.
+
+5
+00:00:20,910 --> 00:00:25,597
+A tour, a room or an appointment involves people who are not at the admin:
+
+6
+00:00:25,597 --> 00:00:28,350
+the guide, the front desk, and the buyer.
+
+7
+00:00:29,100 --> 00:00:32,194
+Each of them needs to hear about a different moment.
+
+8
+00:00:32,194 --> 00:00:36,089
+The guide when a booking is confirmed or canceled, the buyer when a
+
+9
+00:00:36,089 --> 00:00:39,130
+payment fails, and accounts when money is refunded.
+
+10
+00:00:39,880 --> 00:00:44,649
+Bookings adds each of those moments to Workflows as an event, so an
+
+11
+00:00:44,649 --> 00:00:47,850
+email, a text or any other task can follow.
+
+12
+00:00:52,050 --> 00:00:58,480
+With the Workflows feature on, the Commerce category of the workflow editor has ten booking events.
+
+13
+00:00:59,230 --> 00:01:02,315
+Seven follow the booking itself:
+
+14
+00:01:02,315 --> 00:01:08,810
+Created, Confirmed, Rescheduled, Canceled, Completed, No-Show and Expired.
+
+15
+00:01:09,560 --> 00:01:11,246
+Three follow the money:
+
+16
+00:01:11,246 --> 00:01:15,663
+Booking Payment Received, Booking Payment Failed and Booking Refunded.
+
+17
+00:01:15,663 --> 00:01:20,720
+Every event hands the workflow the booking, its product, its dates and the buyer.
+
+18
+00:01:24,947 --> 00:01:28,747
+Open Design, Workflows, and choose Create Workflow.
+
+19
+00:01:28,747 --> 00:01:31,480
+Name it Paid bookings, and save it.
+
+20
+00:01:31,480 --> 00:01:34,547
+The designer opens with an empty canvas.
+
+21
+00:01:44,570 --> 00:01:46,992
+The activities are listed on the left.
+
+22
+00:01:46,992 --> 00:01:51,504
+Open the Commerce category, and each booking event is listed with a sentence
+
+23
+00:01:51,504 --> 00:01:53,210
+that says what starts it.
+
+24
+00:01:53,678 --> 00:01:59,106
+Booking Created starts when a booking is made, whether it is held, requested or paid.
+
+25
+00:01:59,106 --> 00:02:04,118
+Booking Confirmed starts when it is confirmed, such as when its order is paid.
+
+26
+00:02:04,581 --> 00:02:09,329
+Booking Rescheduled starts when a booking moves to other dates, and Booking Canceled
+
+27
+00:02:09,329 --> 00:02:10,701
+when it is canceled.
+
+28
+00:02:11,942 --> 00:02:16,439
+Booking Expired starts when a booking's hold runs out because its order was
+
+29
+00:02:16,439 --> 00:02:17,716
+not paid in time.
+
+30
+00:02:17,716 --> 00:02:23,102
+Booking Completed and Booking No-Show start when your staff close a booking after its date.
+
+31
+00:02:27,307 --> 00:02:29,626
+Choose Booking Payment Received.
+
+32
+00:02:29,626 --> 00:02:33,286
+It starts when a payment toward a booking is received:
+
+33
+00:02:33,286 --> 00:02:37,190
+the order paid in full or by deposit, or the balance paid.
+
+34
+00:02:37,190 --> 00:02:42,497
+It has no settings of its own, and it becomes the event that starts the workflow.
+
+35
+00:02:42,948 --> 00:02:47,096
+Under the event, click its Done outcome, and choose Email Task.
+
+36
+00:02:47,096 --> 00:02:51,365
+The task is added and connected to the event, so it runs whenever
+
+37
+00:02:51,365 --> 00:02:52,808
+a booking is paid.
+
+38
+00:02:53,262 --> 00:02:57,131
+The email can name the product, the buyer, the date and the amount,
+
+39
+00:02:57,131 --> 00:02:59,251
+because the event hands them over.
+
+40
+00:02:59,251 --> 00:03:01,902
+The amount is the amount of the whole order.
+
+41
+00:03:05,241 --> 00:03:07,635
+Click Publish to save the workflow.
+
+42
+00:03:07,635 --> 00:03:12,131
+It only runs while Enabled is ticked, in the Workflow tab on the right.
+
+43
+00:03:16,315 --> 00:03:18,540
+To see it run, buy a booking.
+
+44
+00:03:18,540 --> 00:03:23,117
+On the store, a customer chooses a date for the Alpine Lakes Tour,
+
+45
+00:03:23,117 --> 00:03:26,486
+names the travelers, and pays by bank transfer.
+
+46
+00:03:26,486 --> 00:03:28,775
+The order waits for the money.
+
+47
+00:03:30,383 --> 00:03:35,997
+When the money arrives, staff open the order, choose Record payment, and mark it as paid.
+
+48
+00:03:35,997 --> 00:03:38,833
+That is the payment the event listens for.
+
+49
+00:03:49,574 --> 00:03:54,112
+Back under Design, Workflows, open the Instances of the workflow.
+
+50
+00:03:54,112 --> 00:03:57,564
+One run is listed for the booking that was paid.
+
+51
+00:04:01,799 --> 00:04:06,769
+An order with two bookings starts the workflow twice, once for each booking.
+
+52
+00:04:10,969 --> 00:04:15,358
+Booking Payment Failed starts when charging the rest of a booking to the
+
+53
+00:04:15,358 --> 00:04:17,552
+card kept from the deposit fails.
+
+54
+00:04:17,552 --> 00:04:18,959
+The event says why.
+
+55
+00:04:19,709 --> 00:04:22,397
+It also says whether the charge is tried again.
+
+56
+00:04:22,397 --> 00:04:25,490
+When it is not, the buyer pays from the pay link of the
+
+57
+00:04:25,490 --> 00:04:28,229
+invoice, so that is the moment to write to them.
+
+58
+00:04:28,979 --> 00:04:33,902
+Booking Refunded starts when money is refunded on an order with confirmed bookings,
+
+59
+00:04:33,902 --> 00:04:36,999
+including a refund your staff make from the order.
+
+60
+00:04:41,199 --> 00:04:46,169
+A tour operator texts the buyer the meeting point as soon as a booking is confirmed.
+
+61
+00:04:46,919 --> 00:04:50,866
+A guide gets an email when one of their bookings is canceled, or
+
+62
+00:04:50,866 --> 00:04:52,389
+moved to other dates.
+
+63
+00:04:53,139 --> 00:04:57,459
+The buyer gets an email with the pay link when the balance can't be charged.
+
+64
+00:04:58,209 --> 00:05:03,659
+The accounts team is told about every refund, with its amount and its reason.
+
+65
+00:05:05,659 --> 00:05:10,608
+Ten booking events, and a workflow for each moment that matters to your team.
+
+66
+00:05:10,608 --> 00:05:12,159
+Thanks for watching.
+

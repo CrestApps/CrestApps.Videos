@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:03.184 --> 00:00:05.409
+To see it run, buy a booking.
+
+00:00:05.409 --> 00:00:09.986
+On the store, a customer chooses a date for the Alpine Lakes Tour,
+
+00:00:09.986 --> 00:00:13.355
+names the travelers, and pays by bank transfer.
+
+00:00:13.355 --> 00:00:15.644
+The order waits for the money.
+
+00:00:17.252 --> 00:00:22.866
+When the money arrives, staff open the order, choose Record payment, and mark it as paid.
+
+00:00:22.866 --> 00:00:25.702
+That is the payment the event listens for.
+
+00:00:36.443 --> 00:00:40.981
+Back under Design, Workflows, open the Instances of the workflow.
+
+00:00:40.981 --> 00:00:44.433
+One run is listed for the booking that was paid.
+
+00:00:48.668 --> 00:00:53.638
+An order with two bookings starts the workflow twice, once for each booking.
+

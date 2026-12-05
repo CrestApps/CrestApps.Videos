@@ -1,0 +1,48 @@
+1
+00:00:03,206 --> 00:00:05,524
+Choose Booking Payment Received.
+
+2
+00:00:05,524 --> 00:00:09,184
+It starts when a payment toward a booking is received:
+
+3
+00:00:09,184 --> 00:00:13,088
+the order paid in full or by deposit, or the balance paid.
+
+4
+00:00:13,088 --> 00:00:18,396
+It has no settings of its own, and it becomes the event that starts the workflow.
+
+5
+00:00:18,846 --> 00:00:22,994
+Under the event, click its Done outcome, and choose Email Task.
+
+6
+00:00:22,994 --> 00:00:27,263
+The task is added and connected to the event, so it runs whenever
+
+7
+00:00:27,263 --> 00:00:28,706
+a booking is paid.
+
+8
+00:00:29,160 --> 00:00:33,029
+The email can name the product, the buyer, the date and the amount,
+
+9
+00:00:33,029 --> 00:00:35,150
+because the event hands them over.
+
+10
+00:00:35,150 --> 00:00:37,800
+The amount is the amount of the whole order.
+
+11
+00:00:41,139 --> 00:00:43,533
+Click Publish to save the workflow.
+
+12
+00:00:43,533 --> 00:00:48,029
+It only runs while Enabled is ticked, in the Workflow tab on the right.
+

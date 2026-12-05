@@ -1,0 +1,93 @@
+{
+  "title": "Bookings in Workflows: React to Bookings, Payments and Refunds | CrestApps for Orchard Core",
+  "description": "A tour, a room or an appointment involves people who are not at the admin: the guide, the front desk, the buyer. Each needs to hear about a different moment. CrestApps Bookings adds ten events to Orchard Core Workflows: seven that follow a booking (created, confirmed, rescheduled, canceled, completed, no-show, expired) and three that follow the money (payment received, payment failed, refunded), so an email, a text or any other task can follow.\n\nIn this video:\n• Why booking workflows\n• The ten booking events in the Commerce category\n• What starts each booking event\n• React to a payment with Booking Payment Received\n• Run it with a paid booking\n• Failed payments and refunds\n• Four workflows to start from",
+  "hashtags": [
+    "OrchardCore",
+    "Ecommerce",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "bookings",
+    "workflows",
+    "automation",
+    "booking payment",
+    "refund",
+    "deposit",
+    "tours",
+    "ecommerce",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Commerce and Store",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why booking workflows"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:21",
+      "title": "The booking events"
+    },
+    {
+      "time": "2:24",
+      "title": "React to a payment"
+    },
+    {
+      "time": "3:13",
+      "title": "Run it"
+    },
+    {
+      "time": "4:07",
+      "title": "Failed payments and refunds"
+    },
+    {
+      "time": "4:38",
+      "title": "Use cases"
+    },
+    {
+      "time": "5:04",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Bookings (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/bookings"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/bookings"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Bookings"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/bookings.md",
+    "src/CrestApps.Docs/docs/modules/bookings.md"
+  ],
+  "length": "5:13"
+}
