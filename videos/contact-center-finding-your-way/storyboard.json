@@ -1,0 +1,264 @@
+{
+  "title": "Finding your way",
+  "output": "contact-center-finding-your-way",
+  "spoken": {
+    "CRM": "C.R.M.",
+    "AI": "A.I.",
+    "DNC": "D.N.C."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Finding your way",
+      "subtitle": "The admin menu, from your work to the settings",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The admin is where you work every day. This video shows how to sign in, where each kind of work is in the menu, from your activities to the settings, and where to change your own details."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a tour",
+      "subtitle": "One menu for many jobs",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The admin holds a CRM, a contact center, messaging, reports and the site settings. On the first day, the hard part is knowing where to look."
+            },
+            {
+              "id": "why-2",
+              "text": "The menu on the left groups the screens by the job they do. It shows only what your roles allow, and what your site has turned on."
+            },
+            {
+              "id": "why-3",
+              "text": "So two people in the same company can see different menus. If an item in this video is missing for you, ask your administrator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The sections of the menu",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Interaction Center holds the daily work: your workspace, your activities, the contacts, the live dashboard and voicemail."
+            },
+            {
+              "id": "how-2",
+              "text": "Inside it, Management holds the screens where managers build the contact center, such as queues, campaigns and dispositions."
+            },
+            {
+              "id": "how-3",
+              "text": "Messaging holds the shared inbox for texts, and Reports holds every report, grouped by category."
+            },
+            {
+              "id": "how-4",
+              "text": "Settings and Tools are for administrators. The user menu at the top right holds your own profile and your password."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Sign in",
+      "subtitle": "The dashboard and the menu",
+      "short": "signin",
+      "clips": [
+        {
+          "id": "03-signin",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "signin-1",
+              "text": "Open the address your administrator gave you, which ends in admin. Enter your user name or email and your password, and sign in."
+            },
+            {
+              "id": "signin-2",
+              "text": "You land on the dashboard. The menu is on the left. Click a section, such as Interaction Center, to open it and see its screens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Where things are in the menu",
+      "subtitle": "Interaction Center, Management, Messaging and Reports",
+      "short": "menu",
+      "clips": [
+        {
+          "id": "04-interaction-center",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ic-1",
+              "text": "Open Interaction Center. My Workspace is the agent's live desk, with your presence, your queues and the call you are on. Activities is your own list of work to do."
+            },
+            {
+              "id": "ic-2",
+              "text": "Contacts lists every contact record. When your site uses the CRM, Leads, Accounts and Opportunities are here too."
+            },
+            {
+              "id": "ic-3",
+              "text": "Supervisors use Live Dashboard to watch queues and agents, Call Recordings to play calls back, and Shared Voicemail for messages left for a queue. My Voicemail Greeting is where you record your own greeting."
+            }
+          ]
+        },
+        {
+          "id": "04-management",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mgmt-1",
+              "text": "Management is inside Interaction Center. Managers build the contact center here. Manage Activities, Load Activities, Subject Flows, Dispositions, Campaigns and Cadences shape the work and the outreach."
+            },
+            {
+              "id": "mgmt-2",
+              "text": "Omnichannel Addresses, Inbound Entry Points, Queues, Queue Groups and Voice Media decide where calls and texts go, and what callers hear."
+            },
+            {
+              "id": "mgmt-3",
+              "text": "Agent Entitlements, Agent States and Extensions are about people, and Dialer Profiles sets how outbound campaigns dial. Each of these screens has its own video."
+            }
+          ]
+        },
+        {
+          "id": "04-messaging-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mr-1",
+              "text": "Messaging holds the text conversations. Inbox is the shared inbox, Broadcasts sends one message to many people, Templates holds the canned replies, and Routing Rules decides who gets each conversation."
+            },
+            {
+              "id": "mr-2",
+              "text": "Reports lists every report, grouped by category. Open a category, such as Agent Performance, and click a report to run it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The administrator's sections",
+      "subtitle": "Artificial Intelligence, Content, Settings and Tools",
+      "short": "admin",
+      "clips": [
+        {
+          "id": "05-admin",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "admin-1",
+              "text": "The other sections are mostly for administrators. Artificial Intelligence holds the AI profiles, the provider connections and deployments, the data sources and the tools."
+            },
+            {
+              "id": "admin-2",
+              "text": "Content holds the content items, such as pages, with Import and Export for contacts and other records. Skills and Business Hours are under Content too, because other parts of the site share them."
+            },
+            {
+              "id": "admin-3",
+              "text": "Access Control holds Users and Roles. Settings holds the site-wide settings, such as Contact Center, and Communication, which has the phone and text providers."
+            },
+            {
+              "id": "admin-4",
+              "text": "Tools holds Features, where an administrator turns parts of the product on and off. A screen appears in the menu only when its feature is on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Your own profile",
+      "subtitle": "The user menu at the top right",
+      "short": "profile",
+      "clips": [
+        {
+          "id": "06-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "profile-1",
+              "text": "Your own options are in the user menu at the top right. Profile holds your details, such as your first and last name and your time zone, when your site uses them."
+            },
+            {
+              "id": "profile-2",
+              "text": "Change Password asks for your current password first. Log off signs you out of the site."
+            },
+            {
+              "id": "profile-3",
+              "text": "Your extension, your queues and your roles are not on your profile. Your manager or your administrator sets them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who looks where",
+      "subtitle": "Four people, four parts of the menu",
+      "clips": [
+        {
+          "id": "07-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "An agent starts in My Workspace and Activities, and answers texts in the Messaging inbox."
+            },
+            {
+              "id": "use-2",
+              "text": "A supervisor keeps the Live Dashboard open, and checks Shared Voicemail and Reports."
+            },
+            {
+              "id": "use-3",
+              "text": "A manager builds campaigns, queues and activity loads under Management."
+            },
+            {
+              "id": "use-4",
+              "text": "An administrator turns features on under Tools, and connects the providers under Settings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The menu follows the work: Interaction Center for the daily work, Management to build it, Messaging, Reports, and Settings for the site. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
