@@ -1,0 +1,201 @@
+{
+  "title": "Payment issues",
+  "output": "payments-issues",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payment issues",
+      "subtitle": "Money operations that failed and must be finished by hand",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Sometimes a refund or a subscription change fails at the payment provider, and someone has to finish it by hand. This video shows the Payment Issues page: what lands there, how to read a row, and how to mark it resolved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why payment issues",
+      "subtitle": "A failure nobody sees is a customer waiting",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A store asks its payment provider to move money all day: charge, refund, cancel a subscription. Almost always, the provider does it."
+            },
+            {
+              "id": "why-2",
+              "text": "Now and then it refuses, or cannot be reached. If nobody notices, a customer waits for a refund, or keeps being billed for a plan they canceled."
+            },
+            {
+              "id": "why-3",
+              "text": "So every money operation that failed, and must be finished by hand, is kept in one list until someone marks it resolved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One list, a row for each issue",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The list is under Commerce, Payment Issues, next to Payments and Refunds. It needs the same permission, Manage payments and refunds."
+            },
+            {
+              "id": "how-2",
+              "text": "Three kinds have a title of their own: a refund that failed, a subscription the payment provider did not change, and a promotion code whose use was not recorded. Any other reads A payment operation failed."
+            },
+            {
+              "id": "how-3",
+              "text": "An issue has no page of its own. Everything is on its row: what to do, why it failed, the payment method, and the provider's reference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Read the list",
+      "subtitle": "What failed, what to do, and why",
+      "short": "list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "Open Commerce, Payment Issues. Open issues come first, each with a Needs attention badge. The text above the list says what the page is for."
+            },
+            {
+              "id": "lst-2",
+              "text": "The title of a row says what failed, here A refund failed, with the amount. Under it, the first line says what to do, and the red line says why it failed."
+            },
+            {
+              "id": "lst-3",
+              "text": "The badges show when it was recorded, the payment method, the provider's reference to search for in the provider's dashboard, and the checkout or subscription it belongs to."
+            },
+            {
+              "id": "lst-4",
+              "text": "Filter by status narrows the list to the Open or the Resolved issues."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Finish it and mark it resolved",
+      "subtitle": "At the provider first, then here",
+      "short": "resolve",
+      "clips": [
+        {
+          "id": "04-resolve",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "res-1",
+              "text": "The site cannot finish these for you. Open your payment provider's dashboard, find the payment by its reference, and issue the refund or cancel the subscription there."
+            },
+            {
+              "id": "res-2",
+              "text": "Back on the row, type What you did, such as refunded in the dashboard, and click Mark Resolved. You are asked to confirm, because it cannot be undone."
+            },
+            {
+              "id": "res-3",
+              "text": "The row now carries a Resolved badge, with your note, and a check mark with the time. Its tooltip says who resolved it. The row stays in the list as a record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The kinds of issue",
+      "subtitle": "What each one means, and what to do",
+      "clips": [
+        {
+          "id": "05-kind",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "kind-1",
+              "text": "A refund failed: the checkout could not complete an order and tried to give the money back, and the provider refused. The customer was charged, so refund them in the provider's dashboard."
+            },
+            {
+              "id": "kind-2",
+              "text": "The payment provider did not change a subscription: a cancel, a pause or a resume was refused. The customer may still be billed, so make the same change at the provider."
+            },
+            {
+              "id": "kind-3",
+              "text": "A promotion code's use was not recorded: the payment went through, but the count of the code is one short. Check the code's limit before it is used again."
+            },
+            {
+              "id": "kind-4",
+              "text": "A payment operation failed covers the rest, such as a saved card that could not be charged on its schedule, or customer credit that could not be kept. The line under the title says what to do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Good to know",
+      "subtitle": "Three habits",
+      "clips": [
+        {
+          "id": "06-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "Look at this list every day. An open issue is a customer who is waiting for money, or paying for something they canceled."
+            },
+            {
+              "id": "know-2",
+              "text": "Marking an issue resolved only records what you did. It moves no money, and it changes no subscription."
+            },
+            {
+              "id": "know-3",
+              "text": "The Payments and Refunds lists next to it show what did go through. They are covered in the Payments video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Every money operation that failed is on one list, until someone finishes it and says so. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
