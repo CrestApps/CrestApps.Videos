@@ -1,0 +1,210 @@
+{
+  "title": "Fleet: Book Vehicles and Equipment, and Keep Van Stock",
+  "output": "field-service-fleet-and-van-stock",
+  "spoken": {
+    "VIN": "V.I.N.",
+    "KPI": "K.P.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Fleet: Book Vehicles and Equipment, and Keep Van Stock",
+      "subtitle": "One booking at a time, and parts counted where they are",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "With the Fleet feature, the vans, equipment and tools your business owns can be booked, and a van can carry its own stock. This video makes a van bookable, gives it a driver and stock, and uses a part from it on a job."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why fleet",
+      "subtitle": "A lift can only be at one job",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A lift can only be at one job at a time, and a van carries the parts a technician reaches for first."
+            },
+            {
+              "id": "why-2",
+              "text": "If nobody tracks them, two crews plan on the same lift, and the filter the stock list puts in the warehouse left on a van last week."
+            },
+            {
+              "id": "why-3",
+              "text": "Fleet gives each bookable asset a calendar that refuses two bookings at once, and each van its own stock location, so the parts used on a job come off the van."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A Fleet card on your own assets",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Fleet adds a Fleet card to the editor of the assets the business owns, when their type is a Vehicle, Equipment or Tool."
+            },
+            {
+              "id": "how-2",
+              "text": "Book it for visits gives the asset an Equipment calendar. It carries stock gives it an Inventory location, when Inventory is on."
+            },
+            {
+              "id": "how-3",
+              "text": "On work orders, a line that names a stock item is a counted part, and using it asks where it was taken from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Book vehicles and equipment",
+      "subtitle": "A calendar that refuses two bookings",
+      "short": "book",
+      "clips": [
+        {
+          "id": "03-book",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "flt-1",
+              "text": "Open Assets, Assets, and edit a van. With Fleet on, the editor has a Fleet card, which starts with Book it for visits. Tick it."
+            },
+            {
+              "id": "flt-2",
+              "text": "Enter the Capacity, such as two seats and 800 kilograms, and the Fuel. The Plate and the VIN are in the Vehicle card, just above. Click Save."
+            },
+            {
+              "id": "flt-3",
+              "text": "The asset's page shows Bookable on its calendar, and the list shows Bookable. The van has its own Equipment calendar, named after it, which refuses two bookings at once."
+            },
+            {
+              "id": "flt-4",
+              "text": "Dispatch uses the same calendars. When a job needs equipment, assigning the visit books a free one, and the visit's page names it under Equipment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The default driver",
+      "subtitle": "Whose van it is",
+      "short": "driver",
+      "clips": [
+        {
+          "id": "04-driver",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "drv-1",
+              "text": "Edit the van again. Once its Fleet card has been saved, the card also has Drives it by default. Click Choose a driver and pick a staff member."
+            },
+            {
+              "id": "drv-2",
+              "text": "Click Save. On that person's Field page, this van and its stock come first when they record the parts they used."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Van stock",
+      "subtitle": "A stock location for each van",
+      "short": "van-stock",
+      "clips": [
+        {
+          "id": "05-van-stock",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stk-1",
+              "text": "In the Fleet card, tick It carries stock, and save. The van gets its own Inventory location, and its page shows Carries stock at its own location."
+            },
+            {
+              "id": "stk-2",
+              "text": "To load the van, open Commerce, Inventory, and open a part. Under Receive or adjust, choose the van, then Received and the Quantity, and click Record."
+            },
+            {
+              "id": "stk-3",
+              "text": "Move between locations takes units from the warehouse to the van instead: choose From, To and how many, and click Move. By location shows what each place has."
+            },
+            {
+              "id": "stk-4",
+              "text": "A van's location isn't among the Locations under Settings, Commerce, Inventory, and orders are never taken from it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Parts used on a job",
+      "subtitle": "Taken from the van, off the van's stock",
+      "short": "parts",
+      "clips": [
+        {
+          "id": "06-parts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prt-1",
+              "text": "With Inventory on, the lines of a work order type, and of a work order, have a Stock item column. Choose the stock item a part comes from. Not counted leaves the line as a plain charge."
+            },
+            {
+              "id": "prt-2",
+              "text": "On the work order's page, a counted part asks where it was Taken from. Choose the van, enter how many, and click Use. The units come off the van's stock."
+            },
+            {
+              "id": "prt-3",
+              "text": "If the van doesn't have that many available, the use is refused, and the message says so. Counted parts are used in whole units."
+            },
+            {
+              "id": "prt-4",
+              "text": "On the technician's Field page, From lists the stock locations, their own van first, with how many each has free."
+            },
+            {
+              "id": "prt-5",
+              "text": "And on the Field Service KPIs page, Parts Used by Stock Location adds up what each van or store gave, and how many work orders used it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Vans and equipment are booked once, and every part is counted where it really is. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
