@@ -1,0 +1,269 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.398
+Labor rules keep every schedule within limits such as the most hours a
+
+00:00:05.398 --> 00:00:07.597
+week or the rest between shifts.
+
+00:00:07.597 --> 00:00:11.763
+This video shows how to build a rule set, check a schedule against
+
+00:00:11.763 --> 00:00:15.640
+it, publish with an override, and approve predictability pay.
+
+00:00:20.240 --> 00:00:22.562
+A schedule has to follow limits:
+
+00:00:22.562 --> 00:00:27.634
+the most hours in a week, enough rest between shifts, a meal on a long shift.
+
+00:00:27.634 --> 00:00:32.340
+The limits differ from place to place, and from one worker to the next.
+
+00:00:33.090 --> 00:00:37.350
+Checked by hand, a broken limit shows up after the schedule is out,
+
+00:00:37.350 --> 00:00:41.610
+when fixing it means changing shifts people already planned around.
+
+00:00:42.360 --> 00:00:47.334
+Labor rules check every schedule before it is published, and every claim, trade
+
+00:00:47.334 --> 00:00:49.440
+and late change as it is made.
+
+00:00:50.190 --> 00:00:55.970
+Each rule warns, blocks the change, or needs an override with a reason that is recorded.
+
+00:00:55.970 --> 00:01:00.890
+A late change to a published shift records the premium the worker is owed.
+
+00:01:05.090 --> 00:01:08.249
+A rule set is a list of rules picked from a catalog.
+
+00:01:08.249 --> 00:01:12.116
+No rule sets come built in, because the law where your teams work
+
+00:01:12.116 --> 00:01:13.750
+decides what you set up.
+
+00:01:14.500 --> 00:01:19.603
+A rule set applies to teams and the teams under them, or to single workers.
+
+00:01:19.603 --> 00:01:24.770
+A worker follows the set assigned to them alone, or else the nearest team's.
+
+00:01:25.520 --> 00:01:31.675
+Rule sets are under Workforce, Labor Rules, and the overrides under Workforce, Rule Overrides.
+
+00:01:31.675 --> 00:01:35.430
+Predictability Pay is under Workforce, Time Management.
+
+00:01:36.180 --> 00:01:39.333
+The broken rules show where schedules are made:
+
+00:01:39.333 --> 00:01:43.140
+above the planner board, under Calendars, Shift Schedules.
+
+00:01:47.440 --> 00:01:51.412
+Open Workforce, Labor Rules and click Add Rule Set.
+
+00:01:51.412 --> 00:01:56.986
+Enter a Name, here Contoso hourly staff, and a Jurisdiction, a reminder of
+
+00:01:56.986 --> 00:01:59.355
+the place or law it follows.
+
+00:01:59.355 --> 00:02:02.560
+In use is ticked, so the set is checked.
+
+00:02:03.011 --> 00:02:07.201
+In the Applies To card, under Teams, choose Customer Support.
+
+00:02:07.201 --> 00:02:10.827
+The set applies to that team and the teams under it.
+
+00:02:10.827 --> 00:02:15.642
+Employment types limits the set to some workers, such as Part time, and
+
+00:02:15.642 --> 00:02:17.581
+stays empty for everyone.
+
+00:02:18.034 --> 00:02:22.269
+Workers adds people who follow this set on their own, before any set
+
+00:02:22.269 --> 00:02:24.444
+of their teams, such as a minor.
+
+00:02:28.633 --> 00:02:33.333
+Under Rules, choose Most hours a week in the list and click Add Rule.
+
+00:02:33.333 --> 00:02:37.908
+The rule appears with its number, 40 Hours, and how it is enforced.
+
+00:02:37.908 --> 00:02:41.543
+Warn shows the problem and lets the change go ahead.
+
+00:02:41.994 --> 00:02:46.995
+Add Rest between shifts with 10 Hours, and choose Block, which stops the change.
+
+00:02:46.995 --> 00:02:51.124
+Add Most hours a day with 10 Hours, and choose Needs an override:
+
+00:02:51.124 --> 00:02:53.974
+someone allowed can go ahead with a reason.
+
+00:02:54.425 --> 00:02:57.609
+The list has more rules about hours and days:
+
+00:02:57.609 --> 00:03:01.541
+Fewest hours a week, Most days in a row, Days off a week,
+
+00:03:01.541 --> 00:03:03.975
+Longest shift and Shortest shift.
+
+00:03:04.426 --> 00:03:10.066
+Others are Breaks and meals, Young workers, Skills and certificates, No work during
+
+00:03:10.066 --> 00:03:12.918
+time off, Schedule notice and Overtime.
+
+00:03:12.918 --> 00:03:16.086
+Each one says what it checks under its name.
+
+00:03:16.536 --> 00:03:18.416
+Add Predictability pay.
+
+00:03:18.416 --> 00:03:22.627
+It is marked Records only, because it never stops a change.
+
+00:03:22.627 --> 00:03:27.034
+Days of notice is 14, and the other fields set the premium for
+
+00:03:27.034 --> 00:03:29.885
+an added, a moved and a removed shift.
+
+00:03:29.885 --> 00:03:30.986
+Click Save.
+
+00:03:35.168 --> 00:03:39.465
+Open Calendars, Shift Schedules and click Plan on a draft.
+
+00:03:39.465 --> 00:03:45.306
+Above the board, a card lists what the draft breaks, as publishing would find it:
+
+00:03:45.306 --> 00:03:47.118
+3 labor rules broken.
+
+00:03:47.569 --> 00:03:49.220
+Each line has a badge.
+
+00:03:49.220 --> 00:03:52.580
+Blocks is on Priya Patel's rest between two shifts.
+
+00:03:52.580 --> 00:03:56.884
+While a rule that blocks is broken, the page has no Publish button,
+
+00:03:56.884 --> 00:03:58.829
+so the shift has to change.
+
+00:03:59.280 --> 00:04:03.577
+Click the shift, set its Hours to start at 8, and click Save.
+
+00:04:03.577 --> 00:04:05.181
+Two lines are left:
+
+00:04:05.181 --> 00:04:08.260
+a Warning, and one that Needs an override.
+
+00:04:08.710 --> 00:04:12.763
+Enter why it should go ahead, and click Publish With an Override.
+
+00:04:12.763 --> 00:04:17.216
+The schedule is published, and the messages say that one broken rule was
+
+00:04:17.216 --> 00:04:20.470
+overridden and that one warning stays on the board.
+
+00:04:20.920 --> 00:04:27.682
+Without the Override labor rules permission, the card says that someone allowed to override must publish.
+
+00:04:27.682 --> 00:04:33.470
+Open shift claims, trades and reassignments are checked too, and refused with the reason.
+
+00:04:37.663 --> 00:04:39.779
+Open Workforce, Rule Overrides.
+
+00:04:39.779 --> 00:04:42.638
+Every broken rule that went ahead is listed:
+
+00:04:42.638 --> 00:04:46.869
+the rule, the worker and what was broken, then the reason given, who
+
+00:04:46.869 --> 00:04:48.356
+allowed it and when.
+
+00:04:48.356 --> 00:04:51.443
+Schedule opens the schedule it was published in.
+
+00:04:55.628 --> 00:05:00.032
+Predictability pay is recorded when a published shift changes late.
+
+00:05:00.032 --> 00:05:03.531
+On the board, open Priya Patel's shift on Wednesday.
+
+00:05:03.531 --> 00:05:08.418
+The card On the published schedule changes what the worker sees right away.
+
+00:05:08.877 --> 00:05:12.612
+Enter a Reason, set New hours to start at 1 in the afternoon,
+
+00:05:12.612 --> 00:05:14.675
+and click Change the Hours Now.
+
+00:05:14.675 --> 00:05:19.247
+Tick The worker asked for it when it was their request, and nothing is owed.
+
+00:05:19.697 --> 00:05:23.483
+Open Workforce, Time Management, Predictability Pay.
+
+00:05:23.483 --> 00:05:28.248
+The change came inside the 14 days of notice, so there is an entry:
+
+00:05:28.248 --> 00:05:32.947
+Priya Patel, Shift moved, 1 hour, the notice given, and To decide.
+
+00:05:33.399 --> 00:05:37.583
+Click Approve to have it paid, or enter why it isn't owed, such
+
+00:05:37.583 --> 00:05:40.433
+as an emergency closure, and click Waive.
+
+00:05:40.433 --> 00:05:44.799
+The Status filter shows the Approved, Waived and Exported entries.
+
+00:05:48.999 --> 00:05:52.337
+A role gets labor rules through its permissions.
+
+00:05:52.337 --> 00:05:56.849
+Manage labor rules opens the rule sets and the Rule Overrides list.
+
+00:05:57.599 --> 00:06:03.289
+Override labor rules allows publishing with a reason when a rule needs an override.
+
+00:06:04.039 --> 00:06:09.333
+Approve predictability pay allows approving and waiving it for the teams you manage.
+
+00:06:09.333 --> 00:06:12.509
+Manage the whole workforce includes all of them.
+
+00:06:14.509 --> 00:06:19.000
+Put your limits in a rule set once, and every schedule, claim, trade
+
+00:06:19.000 --> 00:06:21.791
+and late change is checked against them.
+
+00:06:21.791 --> 00:06:23.369
+Thanks for watching.
+
