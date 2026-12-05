@@ -16,7 +16,7 @@
           "steps": [
             {
               "id": "intro",
-              "text": "Every recorded call is listed on one page, whatever kind of call it was. This video shows why recordings matter, who sees which calls, which calls are recorded, how to search them, and what the call page and its transcript show."
+              "text": "Every recorded call is listed on one page, whatever kind of call it was. This video shows who sees which calls, which calls are recorded, how to search them, and what the call page and its transcript show."
             }
           ]
         }
@@ -45,7 +45,7 @@
             },
             {
               "id": "why-4",
-              "text": "The Call recordings page lists every recorded call in one place, with search, playback, transcripts, and a way to erase a recording when you have to."
+              "text": "The Call Recordings page lists every recorded call in one place, with search, playback, transcripts, a link to share, and a way to erase a recording when you have to."
             }
           ]
         }
@@ -66,7 +66,7 @@
             },
             {
               "id": "who-2",
-              "text": "With Listen to anyone's call recordings, the page lists every recorded call, and you can search by agent too. The Supervisor role has it."
+              "text": "With Listen to anyone's call recordings, the page lists every recorded call, and you can search by agent too. The Supervisor role has it. That permission is also needed to make a share link."
             }
           ]
         }
@@ -104,7 +104,8 @@
     {
       "id": "04",
       "title": "Search the calls",
-      "subtitle": "Date, number, direction, type and agent",
+      "subtitle": "Number, date, direction, type and agent",
+      "short": "search",
       "clips": [
         {
           "id": "04-search",
@@ -112,19 +113,19 @@
           "steps": [
             {
               "id": "find-1",
-              "text": "Open Interaction Center, Call recordings. The page says that no recorded call matches until a recording has been saved. Calls are listed here once their recording exists."
+              "text": "Open Interaction Center, Call Recordings. The page says that no recorded call matches until a recording has been saved. Calls are listed here once their recording exists."
             },
             {
               "id": "find-2",
-              "text": "Started is the date range to search, such as Today, Last 7 days or a custom range, in your own time zone."
+              "text": "The search box at the top matches all or part of the customer's phone number. Type the digits and press Enter."
             },
             {
               "id": "find-3",
-              "text": "Phone number matches all or part of the customer's number."
+              "text": "The date picker reads Any date. Open it to choose a range, such as Today, Last 7 Days or a Custom Range, then click Filter."
             },
             {
               "id": "find-4",
-              "text": "Direction is Inbound or Outbound. Call type is Contact Center call, A.I. voice agent, or Soft phone keypad."
+              "text": "Direction is Inbound or Outbound. Call type is Contact Center call, A.I. voice agent, or Soft phone keypad. The list updates as soon as you pick one."
             },
             {
               "id": "find-5",
@@ -132,16 +133,15 @@
             },
             {
               "id": "find-6",
-              "text": "Click Filter to search, or Clear to start again. When calls match, each row shows the customer's number, the direction, the call type, when the call started, the agent and the length."
+              "text": "Clear starts again. When calls match, each row shows the customer's number, the direction, the call type, when the call started, the agent and the length, with Play and View."
             }
           ]
         }
-      ],
-      "short": "search"
+      ]
     },
     {
       "id": "05",
-      "title": "Play a call and read the transcript",
+      "title": "Play and share a call",
       "subtitle": "In the list, and on the call page",
       "clips": [
         {
@@ -158,15 +158,11 @@
             },
             {
               "id": "call-3",
-              "text": "Calls an A.I. voice agent talked on have a transcript. Calls between people are not transcribed."
+              "text": "Share Link, under the transcript, makes a link that plays this recording without signing in, for twenty-four hours. Use it to send a call to a customer or an auditor."
             },
             {
               "id": "call-4",
-              "text": "Each line shows the time into the recording, a copy button, a play button that plays from that line, the silence before the line, who said it, and what was said. Clicking the time also plays from that line."
-            },
-            {
-              "id": "call-5",
-              "text": "The times are close, not exact. For an A.I. call that was handed to an agent, the A.I.'s part happened before the agent's recording started, so those lines show dashes and have no play button."
+              "text": "Anyone who holds the link can play the recording until it expires, so send it with care. Each link is kept on the audit trail."
             }
           ]
         }
@@ -174,11 +170,36 @@
     },
     {
       "id": "06",
+      "title": "Read the transcript",
+      "subtitle": "Line by line, with the time",
+      "clips": [
+        {
+          "id": "06-transcript",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "line-1",
+              "text": "Calls an A.I. voice agent talked on have a transcript. Calls between people are not transcribed."
+            },
+            {
+              "id": "line-2",
+              "text": "Each line shows the time into the recording, a copy button, a play button that plays from that line, the silence before the line, who said it, and what was said. Clicking the time also plays from that line."
+            },
+            {
+              "id": "line-3",
+              "text": "The times are close, not exact. For an A.I. call that was handed to an agent, the A.I.'s part happened before the agent's recording started, so those lines show dashes and have no play button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
       "title": "Erase a recording",
       "subtitle": "When you have to",
       "clips": [
         {
-          "id": "06-erase",
+          "id": "07-erase",
           "kind": "slide",
           "steps": [
             {
@@ -187,23 +208,23 @@
             },
             {
               "id": "erase-2",
-              "text": "Type why the recording is being erased, for example because the customer asked for their data to be deleted, and click Erase."
+              "text": "Type why the recording is being erased, for example because the customer asked for their data to be deleted, and click Erase. The reason is kept on the audit trail."
             },
             {
               "id": "erase-3",
-              "text": "The recording is deleted for good and no longer listed. A recording under legal hold cannot be erased."
+              "text": "The recording is deleted for good and is taken off the list. A recording under legal hold cannot be erased."
             }
           ]
         }
       ]
     },
     {
-      "id": "07",
+      "id": "08",
       "title": "Use cases",
       "subtitle": "What the page is used for",
       "clips": [
         {
-          "id": "07-uses",
+          "id": "08-uses",
           "kind": "slide",
           "steps": [
             {
@@ -212,7 +233,7 @@
             },
             {
               "id": "use-2",
-              "text": "A manager handling a complaint searches by the customer's phone number, finds the call, and reads the moment in question."
+              "text": "A manager handling a complaint searches by the customer's phone number, finds the call, and shares it with the customer."
             },
             {
               "id": "use-3",
@@ -237,7 +258,7 @@
           "steps": [
             {
               "id": "outro",
-              "text": "Search the calls, play them back, read the transcript, and erase a recording only when you must. Thanks for watching."
+              "text": "Search the calls, play them back, read the transcript, share a call with care, and erase a recording only when you must. Thanks for watching."
             }
           ]
         }
