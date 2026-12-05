@@ -1,0 +1,239 @@
+{
+  "title": "Supervise Live AI Calls",
+  "output": "contact-center-live-ai-calls",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Supervise Live AI Calls",
+      "subtitle": "Follow, listen, guide the AI, or take the call",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "When an AI voice agent is on the phone, a supervisor can read the call, listen in, guide the AI, or take the call. This video shows the Live AI calls panel, what each action does, and how an assistant can watch with you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why supervise AI calls",
+      "subtitle": "Know while the customer is still on the line",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An AI voice agent can hold many calls at once, and nobody sits next to it. When a call goes wrong, you want to know while the customer is still on the line."
+            },
+            {
+              "id": "why-2",
+              "text": "The live dashboard lists every call the AI is on right now, so a supervisor can read along, listen, and step in."
+            },
+            {
+              "id": "why-3",
+              "text": "Stepping in can be light, such as a note to the AI, or complete: taking the call yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One panel, one row per call",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The panel is on the live dashboard, under Interaction Center, Live Dashboard, above the agent board."
+            },
+            {
+              "id": "how-2",
+              "text": "Each row is one call, with its actions. Follow opens the transcript, and Message the AI is under the transcript."
+            },
+            {
+              "id": "how-3",
+              "text": "Two permissions decide what a supervisor can do: one to watch and listen, and one to act on a call. An AI assistant with the Contact Center tools follows the same two."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Find the panel",
+      "subtitle": "Live AI calls on the live dashboard",
+      "short": "panel",
+      "clips": [
+        {
+          "id": "03-panel",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pan-1",
+              "text": "Open Interaction Center, Live Dashboard, and scroll to Live AI calls. The panel refreshes by itself every few seconds."
+            },
+            {
+              "id": "pan-2",
+              "text": "For each call it shows the Customer, the AI profile that is answering, the Direction, which says whether the customer called in or the AI called out, and the Duration."
+            },
+            {
+              "id": "pan-3",
+              "text": "When the AI is not on any call, the panel says so. A call leaves the list when it ends, or when a person takes it over."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Follow and listen",
+      "subtitle": "Read the call, or hear it",
+      "short": "follow",
+      "clips": [
+        {
+          "id": "04-follow",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "fol-1",
+              "text": "The actions appear on the row of a call in progress, so they are described here. Follow opens the call's transcript under the list. New lines appear as the customer and the AI speak, and Close hides it."
+            },
+            {
+              "id": "fol-2",
+              "text": "Listen rings your own soft phone with a listen-only line. You hear both sides, and neither the customer nor the AI hears you. Hang up on your soft phone to stop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Guide the AI",
+      "subtitle": "Message the AI",
+      "short": "message",
+      "clips": [
+        {
+          "id": "05-message",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "msg-1",
+              "text": "Under the transcript, type a note in the box and click Message the AI. For example: offer the ten percent retention discount."
+            },
+            {
+              "id": "msg-2",
+              "text": "The AI acts on the note at the next quiet moment, in its own words, and never tells the customer that it got one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Take over or end the call",
+      "subtitle": "When a person has to step in",
+      "short": "take-over",
+      "clips": [
+        {
+          "id": "06-takeover",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "tko-1",
+              "text": "Take over stops the AI and rings your soft phone. The AI finishes its sentence, the customer hears music or a ringing tone, and the call is yours once you answer."
+            },
+            {
+              "id": "tko-2",
+              "text": "You need to be a signed-in agent to take a call over. End call hangs up on the customer, and the call is concluded like any other AI call that ended."
+            },
+            {
+              "id": "tko-3",
+              "text": "On a site that runs on several servers, an administrator enables the Redis feature, so that a note, a takeover or an end reaches the server that holds the call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Ask an assistant",
+      "subtitle": "The live AI call tools on an AI profile",
+      "short": "assistant",
+      "clips": [
+        {
+          "id": "07-assistant",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ast-1",
+              "text": "An assistant can watch the calls with you. With the Orchard Core AI Agent feature on, edit an AI profile your supervisors use, open the Capabilities tab, and search the tools for live AI voice."
+            },
+            {
+              "id": "ast-2",
+              "text": "List Live AI Voice Calls and Get Live AI Voice Call Transcript let the assistant say which calls the AI is on, and read one back. Send Note to Live AI Voice Call passes your own words to the AI on the call."
+            },
+            {
+              "id": "ast-3",
+              "text": "Tick them and click Save. Then ask in a chat which calls the AI is on right now. The assistant answers from the same list as the panel."
+            },
+            {
+              "id": "ast-4",
+              "text": "The tools check the person who is chatting: listing and reading need the permission to monitor, and sending a note needs the permission to act on calls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who can do what",
+      "subtitle": "Two permissions on the supervisor's role",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "Open Access Control, Roles, and edit the role of your supervisors. Monitor the Contact Center in real time lets them see the panel, follow a call and listen."
+            },
+            {
+              "id": "who-2",
+              "text": "Take over, end, transfer and record live Contact Center calls, and set agents' state, covers Message the AI, Take over and End call. The Supervisor role has both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Watch the calls your AI is on, guide it with a note, take the call when a person is needed, or ask an assistant to keep watch. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
