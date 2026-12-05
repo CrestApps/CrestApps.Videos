@@ -165,8 +165,10 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Report Builder: Drag-and-Drop Reports Over Your Site's Data](videos/report-builder) | 8:14 | [https://youtu.be/AgLZfBnVKNE](https://youtu.be/AgLZfBnVKNE) | [CrestApps/CrestApps.OrchardCore#814](https://github.com/CrestApps/CrestApps.OrchardCore/pull/814) |
 | [Report Builder Administration: Permissions, Moving Reports and Large Data](videos/report-builder-administration) | 4:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Report Builder Dashboards: Queries, Containers and Click to Filter](videos/report-builder-dashboards) | 4:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Report Builder Data Sets and Joins: Match Data and Choose the Rows](videos/report-builder-data-sets-and-joins) | 4:37 | not uploaded | [CrestApps/CrestApps.OrchardCore#814](https://github.com/CrestApps/CrestApps.OrchardCore/pull/814) |
 | [Report Builder Formulas: Calculated Fields, Labels and Rates](videos/report-builder-formulas) | 3:41 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Report Groups and PDF Export in the Report Builder](videos/report-builder-groups-and-pdf) | 3:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Report Builder Visuals: Tables, Charts, Metrics and Pivot Tables](videos/report-builder-visuals) | 4:39 | [https://youtu.be/spjD98iW4rA](https://youtu.be/spjD98iW4rA) | [CrestApps/CrestApps.OrchardCore#814](https://github.com/CrestApps/CrestApps.OrchardCore/pull/814) |
 | [Report Builder Workflows: Email, Export and Share Reports Automatically](videos/report-builder-workflows) | 4:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Report Subscriptions: Email a Report Every Day, Week or Month](videos/report-subscriptions) | 5:50 | [https://youtu.be/sZD3-LrShi4](https://youtu.be/sZD3-LrShi4) | CrestApps/CrestApps.OrchardCore |
 | [Report Widgets: Put Reports on the Admin Dashboard](videos/reports-dashboard-widgets) | 4:29 | [https://youtu.be/0i5Iv4UKuZg](https://youtu.be/0i5Iv4UKuZg) | CrestApps/CrestApps.OrchardCore |
