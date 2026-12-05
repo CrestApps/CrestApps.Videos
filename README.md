@@ -23,6 +23,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Chat Interactions: Try Any Model and Set It Up as You Chat](videos/ai-chat-interactions) | 6:30 | [https://youtu.be/jkkWgJwaFEE](https://youtu.be/jkkWgJwaFEE) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat Widgets: An Assistant in the Admin and on Your Website](videos/ai-chat-widgets) | 5:40 | [https://youtu.be/21zqk72pLI8](https://youtu.be/21zqk72pLI8) | CrestApps/CrestApps.OrchardCore |
 | [AI Connections and Deployments: Connect Your Site to an AI Service](videos/ai-connections-deployments) | 5:56 | [https://youtu.be/X0tP_6Bdzs4](https://youtu.be/X0tP_6Bdzs4) | CrestApps/CrestApps.OrchardCore |
+| [AI Contact Memory, Signed Webhooks and Integrations](videos/ai-contact-memory-and-integrations) | 6:51 | [https://youtu.be/p5zziSBSpaY](https://youtu.be/p5zziSBSpaY) | CrestApps/CrestApps.OrchardCore |
 | [Route, Decline and Follow AI Conversations with Workflows](videos/ai-conversation-routing-and-events) | 6:22 | [https://youtu.be/771yNbhy2A8](https://youtu.be/771yNbhy2A8) | CrestApps/CrestApps.OrchardCore |
 | [AI Conversation Workflows: Look Up, Act and Guide Every Chat and Call](videos/ai-conversation-workflows) | 6:46 | [https://youtu.be/o-gvgt-1te0](https://youtu.be/o-gvgt-1te0) | CrestApps/CrestApps.OrchardCore |
 | [AI Data Extraction and Post-Session Processing: Learn From Every Chat](videos/ai-data-extraction-post-session) | 3:34 | [https://youtu.be/JiL7Sa_1x1I](https://youtu.be/JiL7Sa_1x1I) | CrestApps/CrestApps.OrchardCore |
