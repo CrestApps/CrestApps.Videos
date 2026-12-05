@@ -1,0 +1,295 @@
+{
+  "title": "WebMCP",
+  "output": "ai-webmcp",
+  "spoken": {
+    "WebMCP": "Web M.C.P.",
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "WebMCP",
+      "subtitle": "AI assistants in the browser, using the tools your site offers",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "WebMCP lets the AI assistant in a person's browser use tools your site offers on the page. This video shows how to choose those tools for staff, for shoppers and for one page, and how the site's own chat uses the page you have open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why WebMCP",
+      "subtitle": "An assistant that works with your site, not around it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some web browsers come with an AI assistant, or people add one. On most sites it can only look at the page."
+            },
+            {
+              "id": "why-2",
+              "text": "So it misses what your site has tools for, such as product search."
+            },
+            {
+              "id": "why-3",
+              "text": "With WebMCP, a page tells the assistant which tools it offers. It calls them as the signed-in person, with that person's permissions."
+            },
+            {
+              "id": "why-4",
+              "text": "You decide which tools are offered, and where. An assistant can never do more than the person using it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two settings cards, a content part, page tools and a profile option",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Under Settings, Artificial Intelligence, the Availability card decides where pages offer tools, and Exposed Tools picks the tools every page offers."
+            },
+            {
+              "id": "how-2",
+              "text": "The WebMCP tools part lets one content item, such as a product, offer extra tools on its own page."
+            },
+            {
+              "id": "how-3",
+              "text": "Page tools work on the page itself: they read it, follow its links, and fill in a form for you to review."
+            },
+            {
+              "id": "how-4",
+              "text": "On an AI profile, the Capabilities tab lets the site's own chat use the tools of the page you have open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Choose what assistants can use",
+      "subtitle": "Settings, Artificial Intelligence: Availability and Exposed Tools",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "With the WebMCP feature on, open Settings, Artificial Intelligence, and find the Availability card. Offer tools on admin pages is on at first, so staff get tools in the admin."
+            },
+            {
+              "id": "set-2",
+              "text": "Offer tools on front-end pages also offers them on the public pages, to signed-in people who have the permission. Add page tools is on at first."
+            },
+            {
+              "id": "set-3",
+              "text": "In the Exposed Tools card, under Tools, nothing is ticked at first, so nothing is offered. Tick the tools an assistant may use. Tool Instances, below, lists your tool instances the same way. Both show only what you are allowed to use yourself."
+            },
+            {
+              "id": "set-4",
+              "text": "Expose all tools offers every tool and every tool instance, and hides the lists. Leave it off, and offer only what you would let the person run themselves. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Let shoppers' assistants use your store",
+      "subtitle": "Storefront tools for visitors who are not signed in",
+      "short": "storefront",
+      "clips": [
+        {
+          "id": "04-storefront",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "shop-1",
+              "text": "Most shoppers are not signed in. On the Availability card, tick Offer storefront tools to visitors."
+            },
+            {
+              "id": "shop-2",
+              "text": "Then, under Exposed Tools, tick the store tools in the Commerce group: Search store products, Get store product, Add to store cart, Get store cart and Start store checkout. Click Save."
+            },
+            {
+              "id": "shop-3",
+              "text": "A shopper's assistant can then search your products, fill the shopper's own cart and start a checkout. It never pays: the shopper pays in your checkout."
+            },
+            {
+              "id": "shop-4",
+              "text": "Visitors get only the ticked tools that are safe for anyone, never the page tools, and never on admin pages. Turn on the Rate Limits feature, so no visitor can call the tools too often."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Tools on one content item's page",
+      "subtitle": "The WebMCP tools part",
+      "short": "content-item",
+      "clips": [
+        {
+          "id": "05-content-item",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "item-1",
+              "text": "Some tools only make sense on one page. Open Design, Content Definition, Content Types, edit Product, click Add Parts, tick WebMCP tools, and save."
+            },
+            {
+              "id": "item-2",
+              "text": "Then edit a product. The WebMCP tools section lists the tools you may use. Tick the ones this page should offer, here Add to store cart, and click Publish."
+            },
+            {
+              "id": "item-3",
+              "text": "On that product's page, signed-in people who have the permission and may view the item get those tools as well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Page tools",
+      "subtitle": "Read the page, follow its links, fill in its forms",
+      "short": "page-tools",
+      "clips": [
+        {
+          "id": "06-page-tools",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "page-1",
+              "text": "With Add page tools on, every page that offers tools also offers the page tools. Get page info and Read page content tell the assistant what the page is and what it shows."
+            },
+            {
+              "id": "page-2",
+              "text": "List page links lists the links in the page's menus, and Open page opens another page of this site. It cannot leave the site."
+            },
+            {
+              "id": "page-3",
+              "text": "List form fields lists a form's fields, never passwords or file uploads. Set form field fills in one field, but never saves: you check the change and click Save yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Let the site's chat use your page",
+      "subtitle": "Allow page tools on an AI profile",
+      "short": "chat",
+      "clips": [
+        {
+          "id": "07-chat",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chat-1",
+              "text": "The site's own chat can use the page too. Open Artificial Intelligence, Profiles, edit a chat profile, and open the Capabilities tab."
+            },
+            {
+              "id": "chat-2",
+              "text": "In the WebMCP card, tick Allow page tools. The chat can then use every tool of the page a message is sent from. Allow consequential page tools is about tools the page marks as having consequences, such as placing an order. Click Save."
+            },
+            {
+              "id": "chat-3",
+              "text": "Then edit a product, open the admin chat widget, and ask it to change a field. The assistant reads the form's fields and fills in the one you asked for."
+            },
+            {
+              "id": "chat-4",
+              "text": "Nothing is saved yet. Check the change, then click Publish yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who can use it",
+      "subtitle": "Two permissions, and each tool's own",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Use WebMCP tools in the browser lets the people in that role, and the site's chat for them, use the tools a page offers. Administrators have it at first."
+            },
+            {
+              "id": "perm-2",
+              "text": "Manage the WebMCP settings lets a role change the two settings cards. Each tool still needs its own permission: Access any AI tool, or the permission for that one tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Tips",
+      "subtitle": "Offer little, and check permissions first",
+      "clips": [
+        {
+          "id": "09-tips",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "tip-1",
+              "text": "Offer few tools, and prefer tools that only read."
+            },
+            {
+              "id": "tip-2",
+              "text": "If an assistant says a tool is not available, check that it is ticked under Exposed Tools and that the person's role allows it."
+            },
+            {
+              "id": "tip-3",
+              "text": "Allow page tools only on profiles used on pages whose scripts you trust."
+            },
+            {
+              "id": "tip-4",
+              "text": "Keep the page open until the answer arrives. WebMCP needs a secure address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose the tools, choose who gets them, and the assistant in the browser works with your site as the person using it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

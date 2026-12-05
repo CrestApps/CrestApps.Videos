@@ -1,0 +1,263 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.500
+WebMCP lets the AI assistant in a person's browser use tools your site
+
+00:00:05.500 --> 00:00:06.980
+offers on the page.
+
+00:00:06.980 --> 00:00:11.480
+This video shows how to choose those tools for staff, for shoppers and
+
+00:00:11.480 --> 00:00:15.980
+for one page, and how the site's own chat uses the page you have open.
+
+00:00:20.580 --> 00:00:24.942
+Some web browsers come with an AI assistant, or people add one.
+
+00:00:24.942 --> 00:00:28.040
+On most sites it can only look at the page.
+
+00:00:28.790 --> 00:00:32.650
+So it misses what your site has tools for, such as product search.
+
+00:00:33.400 --> 00:00:37.730
+With WebMCP, a page tells the assistant which tools it offers.
+
+00:00:37.730 --> 00:00:42.570
+It calls them as the signed-in person, with that person's permissions.
+
+00:00:43.320 --> 00:00:46.121
+You decide which tools are offered, and where.
+
+00:00:46.121 --> 00:00:49.460
+An assistant can never do more than the person using it.
+
+00:00:53.660 --> 00:00:59.967
+Under Settings, Artificial Intelligence, the Availability card decides where pages offer tools, and
+
+00:00:59.967 --> 00:01:03.210
+Exposed Tools picks the tools every page offers.
+
+00:01:03.960 --> 00:01:09.010
+The WebMCP tools part lets one content item, such as a product, offer
+
+00:01:09.010 --> 00:01:11.300
+extra tools on its own page.
+
+00:01:12.050 --> 00:01:14.376
+Page tools work on the page itself:
+
+00:01:14.376 --> 00:01:18.630
+they read it, follow its links, and fill in a form for you to review.
+
+00:01:19.380 --> 00:01:23.506
+On an AI profile, the Capabilities tab lets the site's own chat use
+
+00:01:23.506 --> 00:01:25.880
+the tools of the page you have open.
+
+00:01:30.113 --> 00:01:36.741
+With the WebMCP feature on, open Settings, Artificial Intelligence, and find the Availability card.
+
+00:01:36.741 --> 00:01:41.853
+Offer tools on admin pages is on at first, so staff get tools in the admin.
+
+00:01:46.163 --> 00:01:50.793
+Offer tools on front-end pages also offers them on the public pages, to
+
+00:01:50.793 --> 00:01:53.619
+signed-in people who have the permission.
+
+00:01:53.619 --> 00:01:55.783
+Add page tools is on at first.
+
+00:01:56.235 --> 00:02:01.671
+In the Exposed Tools card, under Tools, nothing is ticked at first, so nothing is offered.
+
+00:02:01.671 --> 00:02:04.050
+Tick the tools an assistant may use.
+
+00:02:04.050 --> 00:02:07.901
+Tool Instances, below, lists your tool instances the same way.
+
+00:02:07.901 --> 00:02:11.185
+Both show only what you are allowed to use yourself.
+
+00:02:12.191 --> 00:02:17.718
+Expose all tools offers every tool and every tool instance, and hides the lists.
+
+00:02:17.718 --> 00:02:22.859
+Leave it off, and offer only what you would let the person run themselves.
+
+00:02:22.859 --> 00:02:23.951
+Click Save.
+
+00:02:28.117 --> 00:02:30.463
+Most shoppers are not signed in.
+
+00:02:30.463 --> 00:02:34.907
+On the Availability card, tick Offer storefront tools to visitors.
+
+00:02:35.358 --> 00:02:40.093
+Then, under Exposed Tools, tick the store tools in the Commerce group:
+
+00:02:40.093 --> 00:02:45.138
+Search store products, Get store product, Add to store cart, Get store cart
+
+00:02:45.138 --> 00:02:47.069
+and Start store checkout.
+
+00:02:47.069 --> 00:02:48.128
+Click Save.
+
+00:02:55.675 --> 00:03:00.303
+A shopper's assistant can then search your products, fill the shopper's own cart
+
+00:03:00.303 --> 00:03:01.756
+and start a checkout.
+
+00:03:01.756 --> 00:03:02.833
+It never pays:
+
+00:03:02.833 --> 00:03:04.985
+the shopper pays in your checkout.
+
+00:03:05.436 --> 00:03:09.864
+Visitors get only the ticked tools that are safe for anyone, never the
+
+00:03:09.864 --> 00:03:12.369
+page tools, and never on admin pages.
+
+00:03:12.369 --> 00:03:17.146
+Turn on the Rate Limits feature, so no visitor can call the tools too often.
+
+00:03:21.446 --> 00:03:24.981
+Some tools only make sense on one page.
+
+00:03:24.981 --> 00:03:33.856
+Open Design, Content Definition, Content Types, edit Product, click Add Parts, tick WebMCP tools, and save.
+
+00:03:39.197 --> 00:03:40.751
+Then edit a product.
+
+00:03:40.751 --> 00:03:44.278
+The WebMCP tools section lists the tools you may use.
+
+00:03:44.278 --> 00:03:49.417
+Tick the ones this page should offer, here Add to store cart, and click Publish.
+
+00:03:59.161 --> 00:04:03.618
+On that product's page, signed-in people who have the permission and may view
+
+00:04:03.618 --> 00:04:05.711
+the item get those tools as well.
+
+00:04:09.911 --> 00:04:15.706
+With Add page tools on, every page that offers tools also offers the page tools.
+
+00:04:15.706 --> 00:04:20.692
+Get page info and Read page content tell the assistant what the page
+
+00:04:20.692 --> 00:04:22.511
+is and what it shows.
+
+00:04:23.261 --> 00:04:27.255
+List page links lists the links in the page's menus, and Open page
+
+00:04:27.255 --> 00:04:29.362
+opens another page of this site.
+
+00:04:29.362 --> 00:04:31.081
+It cannot leave the site.
+
+00:04:31.831 --> 00:04:37.166
+List form fields lists a form's fields, never passwords or file uploads.
+
+00:04:37.166 --> 00:04:41.064
+Set form field fills in one field, but never saves:
+
+00:04:41.064 --> 00:04:44.551
+you check the change and click Save yourself.
+
+00:04:48.754 --> 00:04:51.904
+The site's own chat can use the page too.
+
+00:04:51.904 --> 00:04:58.404
+Open Artificial Intelligence, Profiles, edit a chat profile, and open the Capabilities tab.
+
+00:05:02.792 --> 00:05:05.792
+In the WebMCP card, tick Allow page tools.
+
+00:05:05.792 --> 00:05:10.417
+The chat can then use every tool of the page a message is sent from.
+
+00:05:10.417 --> 00:05:16.042
+Allow consequential page tools is about tools the page marks as having consequences,
+
+00:05:16.042 --> 00:05:17.979
+such as placing an order.
+
+00:05:17.979 --> 00:05:19.042
+Click Save.
+
+00:05:19.494 --> 00:05:24.390
+Then edit a product, open the admin chat widget, and ask it to change a field.
+
+00:05:24.390 --> 00:05:28.994
+The assistant reads the form's fields and fills in the one you asked for.
+
+00:05:35.033 --> 00:05:36.639
+Nothing is saved yet.
+
+00:05:36.639 --> 00:05:39.733
+Check the change, then click Publish yourself.
+
+00:05:44.033 --> 00:05:47.124
+Open Access Control, Roles, and edit a role.
+
+00:05:47.124 --> 00:05:51.514
+Use WebMCP tools in the browser lets the people in that role, and
+
+00:05:51.514 --> 00:05:55.224
+the site's chat for them, use the tools a page offers.
+
+00:05:55.224 --> 00:05:57.573
+Administrators have it at first.
+
+00:06:03.250 --> 00:06:08.150
+Manage the WebMCP settings lets a role change the two settings cards.
+
+00:06:08.150 --> 00:06:11.220
+Each tool still needs its own permission:
+
+00:06:11.220 --> 00:06:15.270
+Access any AI tool, or the permission for that one tool.
+
+00:06:19.470 --> 00:06:23.410
+Offer few tools, and prefer tools that only read.
+
+00:06:24.160 --> 00:06:27.757
+If an assistant says a tool is not available, check that it is
+
+00:06:27.757 --> 00:06:31.460
+ticked under Exposed Tools and that the person's role allows it.
+
+00:06:32.210 --> 00:06:37.200
+Allow page tools only on profiles used on pages whose scripts you trust.
+
+00:06:37.950 --> 00:06:41.706
+Keep the page open until the answer arrives.
+
+00:06:41.706 --> 00:06:44.410
+WebMCP needs a secure address.
+
+00:06:46.410 --> 00:06:50.639
+Choose the tools, choose who gets them, and the assistant in the browser
+
+00:06:50.639 --> 00:06:53.350
+works with your site as the person using it.
+
+00:06:53.350 --> 00:06:54.760
+Thanks for watching.
+
