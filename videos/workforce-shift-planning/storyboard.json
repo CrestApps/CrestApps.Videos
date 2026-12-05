@@ -1,0 +1,273 @@
+{
+  "title": "Shift Planning",
+  "output": "workforce-shift-planning",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Shift Planning",
+      "subtitle": "Plan a team's schedule, check it, publish it",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Shift Planning builds a team's schedule. This video shows how to start a schedule, fill it by hand, from rotations and with Auto-Schedule, check it against coverage, publish it to the team's calendar, and change it afterwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why shift planning",
+      "subtitle": "Plan a team's schedule, check it, publish it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A schedule has to give each person fair hours, and give the team enough people at every hour of the day."
+            },
+            {
+              "id": "why-2",
+              "text": "On paper or in a spreadsheet, a gap shows up only when nobody arrives, and a late change reaches some people and not others."
+            },
+            {
+              "id": "why-3",
+              "text": "Shift Planning keeps each schedule as a draft on a planner board, where you see every person's week and where the team falls short."
+            },
+            {
+              "id": "why-4",
+              "text": "Publishing puts the shifts on the team's Workforce calendar, where people see them. Later changes are published one by one, and each is logged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Drafts, the planner board and publishing",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A schedule covers one team for one to twelve weeks. Schedules are under Calendars, Shift Schedules."
+            },
+            {
+              "id": "how-2",
+              "text": "You fill the draft by hand, from rotations or with Auto-Schedule, using your shift templates. Templates, rotations and coverage have a video of their own."
+            },
+            {
+              "id": "how-3",
+              "text": "The Coverage row under the board compares each day with the people the team needs."
+            },
+            {
+              "id": "how-4",
+              "text": "Publish puts the schedule on the team calendar. Shifts with nobody become open shifts that people can claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Start a Schedule",
+      "subtitle": "A team, a first day and a number of weeks",
+      "short": "start",
+      "clips": [
+        {
+          "id": "03-start",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "start-1",
+              "text": "Open Calendars, Shift Schedules and click Start a Schedule. Choose the Team, the First day and the number of Weeks. A Name is optional: left empty, the schedule is named after the team and its first day."
+            },
+            {
+              "id": "start-2",
+              "text": "Click Start, and the planner board opens. It shows one week at a time, with a row for each person on the team that week, then Open shifts, for shifts that have nobody yet."
+            },
+            {
+              "id": "start-3",
+              "text": "The badges at the top show the team, the dates and Draft. The Hours column adds up each person's week, less unpaid breaks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Fill the board",
+      "subtitle": "Rotations, single shifts and copies",
+      "short": "fill",
+      "clips": [
+        {
+          "id": "04-fill",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fill-1",
+              "text": "Apply Rotations adds the shifts of everyone who follows one of the team's rotations. A day that already has a shift is left alone, so you can apply rotations again after changing them."
+            },
+            {
+              "id": "fill-2",
+              "text": "To add one shift, point at a day in a person's row and click Add. Under Who And When, choose the Worker, the Day and a Template, then click Use Its Times to fill the Hours and the Breaks and activities."
+            },
+            {
+              "id": "fill-3",
+              "text": "Notes are shown to the worker on the calendar. Click Save, and the shift is on the board. For a shift with nobody, choose Nobody yet, and it goes in the Open shifts row."
+            },
+            {
+              "id": "fill-5",
+              "text": "Click any shift on the board to change it. Delete, at the bottom of the shift's page, removes it from the draft."
+            },
+            {
+              "id": "fill-4",
+              "text": "Copy brings in the shifts of another schedule of the same team, moved to this schedule's dates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Auto-Schedule",
+      "subtitle": "Let the planner fill the gaps",
+      "short": "auto-schedule",
+      "clips": [
+        {
+          "id": "05-auto",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "auto-1",
+              "text": "Auto-Schedule fills the gaps for you. It adds shifts from the team's templates where the team has fewer people than its coverage requirements ask for, and leaves the shifts already on the board."
+            },
+            {
+              "id": "auto-2",
+              "text": "It gives shifts only to active people on the team, inside their availability and their hour limits, one shift a day, and only templates whose skills they hold."
+            },
+            {
+              "id": "auto-3",
+              "text": "A message says how many shifts were added and how much of the coverage the schedule meets. You can change any shift it added, and run it again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Check coverage",
+      "subtitle": "Where the schedule falls short",
+      "short": "coverage",
+      "clips": [
+        {
+          "id": "06-coverage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cov-1",
+              "text": "The Coverage row under the board checks each day in half hours. Covered means every half hour has at least the target."
+            },
+            {
+              "id": "cov-2",
+              "text": "Under target means the minimum is met but not the target, and below the minimum means too few people. Each badge shows the worst half hour and its time. Meals and breaks that do not count toward staffing are left out."
+            },
+            {
+              "id": "cov-3",
+              "text": "To close a gap, change a shift. Moving one person's meal to another time keeps someone at work through both meals, and the day turns to Covered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Publish",
+      "subtitle": "Onto the team's Workforce calendar",
+      "short": "publish",
+      "clips": [
+        {
+          "id": "07-publish",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "Click Publish to put the schedule on the team's Workforce calendar. You need the Publish team schedules permission; Plan team schedules alone prepares the draft."
+            },
+            {
+              "id": "pub-2",
+              "text": "The message counts the shifts added, and the badge reads Published, with its version. Team Calendar opens the calendar, where each shift shows under the name of the person who works it."
+            },
+            {
+              "id": "pub-3",
+              "text": "Shifts with nobody stay off the calendar. They are offered under Calendars, Open Shifts until someone takes them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Change a published schedule",
+      "subtitle": "Publish Changes, change one shift, the change log",
+      "short": "changes",
+      "clips": [
+        {
+          "id": "08-changes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chg-1",
+              "text": "After the first publish, the button reads Publish Changes. Change the draft, publish again, and only the shifts you added, changed or deleted move."
+            },
+            {
+              "id": "chg-2",
+              "text": "To change one shift at once, open it from the board. Under On the published schedule, enter a Reason, then change its hours, give it to someone else, or take it off the schedule."
+            },
+            {
+              "id": "chg-3",
+              "text": "Change Log lists every shift added, moved, reassigned or removed after the first publish, with the version, who made the change and when."
+            },
+            {
+              "id": "chg-4",
+              "text": "Back in Calendars, Shift Schedules, Plan opens a schedule's board. A schedule that was never published can be deleted from its Actions menu. A published one cannot, and shows Change Log there instead."
+            },
+            {
+              "id": "chg-5",
+              "text": "A published schedule is the team's Workforce calendar. On Calendars, Manage Calendars, that calendar's Actions menu has Shift Schedules, which opens the list for its team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Draft the schedule, check the coverage, publish it, and every later change is on record. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

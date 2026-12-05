@@ -1,0 +1,296 @@
+{
+  "steps": [
+    {
+      "name": "settings",
+      "TimeZoneId": "America/Los_Angeles"
+    },
+    {
+      "name": "Users",
+      "Users": [
+        {
+          "UserName": "priya",
+          "Email": "priya.patel@example.com",
+          "Password": "Password1!",
+          "UserId": "4a1k9m2q7z5x8c3v6b0n1w4e2r",
+          "EmailConfirmed": true,
+          "IsEnabled": true,
+          "RoleNames": []
+        },
+        {
+          "UserName": "jamie",
+          "Email": "jamie.chen@example.com",
+          "Password": "Password1!",
+          "UserId": "5b2l0n3r8a6y9d4w7c1o2x5f3s",
+          "EmailConfirmed": true,
+          "IsEnabled": true,
+          "RoleNames": []
+        },
+        {
+          "UserName": "sofia",
+          "Email": "sofia.reyes@example.com",
+          "Password": "Password1!",
+          "UserId": "6c3m1o4s9b7z0e5x8d2p3y6g4t",
+          "EmailConfirmed": true,
+          "IsEnabled": true,
+          "RoleNames": []
+        }
+      ]
+    },
+    {
+      "name": "Skills",
+      "Skills": [
+        {
+          "name": "Spanish",
+          "category": "Languages"
+        },
+        {
+          "name": "Boiler servicing",
+          "category": "Heating"
+        }
+      ]
+    },
+    {
+      "name": "Teams",
+      "Teams": [
+        {
+          "name": "Contoso",
+          "kind": "Organization"
+        },
+        {
+          "name": "West Region",
+          "kind": "Region",
+          "parentName": "Contoso",
+          "timeZoneId": "America/Los_Angeles"
+        },
+        {
+          "name": "Seattle Depot",
+          "kind": "Site",
+          "parentName": "West Region"
+        },
+        {
+          "name": "Service Desk",
+          "kind": "Team",
+          "parentName": "Seattle Depot",
+          "description": "Phones, chat and bookings."
+        },
+        {
+          "name": "Install Crew A",
+          "kind": "Crew",
+          "parentName": "Seattle Depot",
+          "description": "Installs and repairs on site."
+        }
+      ]
+    },
+    {
+      "name": "Staff",
+      "Staff": [
+        {
+          "displayName": "Priya Patel",
+          "employeeNumber": "1001",
+          "jobTitle": "Operations manager",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "teams": [
+            {
+              "teamName": "Seattle Depot",
+              "role": "Manager"
+            }
+          ],
+          "userName": "priya"
+        },
+        {
+          "displayName": "Jamie Chen",
+          "employeeNumber": "1002",
+          "jobTitle": "Service agent",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "teams": [
+            {
+              "teamName": "Service Desk",
+              "role": "Member"
+            }
+          ],
+          "userName": "jamie"
+        },
+        {
+          "displayName": "Marcus Hill",
+          "employeeNumber": "1003",
+          "jobTitle": "Installer",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "teams": [
+            {
+              "teamName": "Install Crew A",
+              "role": "Lead"
+            }
+          ]
+        },
+        {
+          "displayName": "Sofia Reyes",
+          "employeeNumber": "1004",
+          "jobTitle": "Service agent",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "teams": [
+            {
+              "teamName": "Service Desk",
+              "role": "Member"
+            }
+          ],
+          "userName": "sofia"
+        },
+        {
+          "displayName": "Daniel Okafor",
+          "employeeNumber": "1005",
+          "jobTitle": "Service agent",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "teams": [
+            {
+              "teamName": "Service Desk",
+              "role": "Member"
+            }
+          ]
+        },
+        {
+          "displayName": "Elena Rossi",
+          "employeeNumber": "1006",
+          "jobTitle": "Installer",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "teams": [
+            {
+              "teamName": "Install Crew A",
+              "role": "Member"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Workforce",
+      "Workers": [
+        {
+          "displayName": "Priya Patel",
+          "employeeNumber": "1001",
+          "jobTitle": "Operations manager",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "userId": "4a1k9m2q7z5x8c3v6b0n1w4e2r",
+          "teamMemberships": [
+            {
+              "teamName": "Seattle Depot",
+              "role": "Manager"
+            }
+          ]
+        },
+        {
+          "displayName": "Jamie Chen",
+          "employeeNumber": "1002",
+          "jobTitle": "Service agent",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "userId": "5b2l0n3r8a6y9d4w7c1o2x5f3s",
+          "teamMemberships": [
+            {
+              "teamName": "Service Desk",
+              "role": "Member"
+            }
+          ],
+          "maxHoursPerWeek": 40,
+          "availability": [
+            {
+              "day": "Monday",
+              "start": "09:00:00",
+              "end": "17:00:00",
+              "preference": "Available"
+            },
+            {
+              "day": "Tuesday",
+              "start": "09:00:00",
+              "end": "17:00:00",
+              "preference": "Available"
+            },
+            {
+              "day": "Thursday",
+              "start": "09:00:00",
+              "end": "17:00:00",
+              "preference": "Available"
+            },
+            {
+              "day": "Friday",
+              "start": "09:00:00",
+              "end": "17:00:00",
+              "preference": "Available"
+            },
+            {
+              "day": "Wednesday",
+              "start": "09:00:00",
+              "end": "12:00:00",
+              "preference": "Preferred"
+            },
+            {
+              "day": "Wednesday",
+              "start": "12:00:00",
+              "end": "17:00:00",
+              "preference": "Available"
+            },
+            {
+              "day": "Saturday",
+              "start": "00:00:00",
+              "end": "23:59:00",
+              "preference": "Unavailable"
+            },
+            {
+              "day": "Sunday",
+              "start": "00:00:00",
+              "end": "23:59:00",
+              "preference": "Unavailable"
+            }
+          ]
+        },
+        {
+          "displayName": "Sofia Reyes",
+          "employeeNumber": "1004",
+          "jobTitle": "Service agent",
+          "employmentType": "FullTime",
+          "status": "Active",
+          "hireDate": "2024-12-05",
+          "userId": "6c3m1o4s9b7z0e5x8d2p3y6g4t",
+          "teamMemberships": [
+            {
+              "teamName": "Service Desk",
+              "role": "Member"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WorkforceShiftPlanning",
+      "Templates": [
+        {
+          "name": "Day",
+          "color": "#2b8a3e",
+          "start": "09:00:00",
+          "lengthMinutes": 480,
+          "segments": [
+            {
+              "activityName": "Meal",
+              "offsetMinutes": 240,
+              "lengthMinutes": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
