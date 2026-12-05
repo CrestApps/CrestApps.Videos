@@ -1,0 +1,73 @@
+{
+  "name": "Time Tracker seed",
+  "displayName": "Time Tracker seed",
+  "description": "The roles, the people and the first stages of the Time Tracker video (Contoso, fake data).",
+  "author": "CrestApps",
+  "website": "https://crestapps.com",
+  "version": "1.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "settings",
+      "TimeZoneId": "Europe/London"
+    },
+    {
+      "name": "Roles",
+      "Roles": [
+        {
+          "Name": "Time Manager",
+          "Description": "Edits anyone's time",
+          "Permissions": [
+            "AccessAdminPanel",
+            "ManageTimeEntries"
+          ]
+        },
+        {
+          "Name": "Time Tracker User",
+          "Description": "Tracks their own time",
+          "Permissions": [
+            "AccessAdminPanel",
+            "TrackOwnTime"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TimeTracker",
+      "Categories": [
+        {
+          "name": "Billable",
+          "code": "BILL",
+          "position": 2,
+          "factor": 1
+        },
+        {
+          "name": "Break",
+          "code": "BRK",
+          "position": 3,
+          "factor": 1
+        }
+      ],
+      "Stages": [
+        {
+          "name": "Lunch",
+          "code": "LUNCH",
+          "position": 2,
+          "selfService": true,
+          "categories": [
+            "Break"
+          ]
+        },
+        {
+          "name": "Training",
+          "code": "TRAIN",
+          "position": 3,
+          "selfService": true,
+          "categories": []
+        }
+      ]
+    }
+  ]
+}
