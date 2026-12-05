@@ -1,0 +1,239 @@
+{
+  "title": "Report Builder visuals",
+  "output": "report-builder-visuals",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Report Builder visuals",
+      "subtitle": "Tables, charts, metrics and pivot tables",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Visuals decide how people see the result of a report. This video goes through the four visuals of the Report Builder and every setting they have: tables with totals and subtotals, charts, metrics and pivot tables, and how to arrange them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why visuals",
+      "subtitle": "One result, read at a glance",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The result of a report is a set of rows. Read as a table, it answers one question at a time."
+            },
+            {
+              "id": "why-2",
+              "text": "A chart shows which is biggest, a few headline numbers show the totals, and a pivot table compares two things at once."
+            },
+            {
+              "id": "why-3",
+              "text": "Side by side, they turn one result into a page people can read at a glance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Visuals card",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Visuals card is on the Design tab of a report, on the right, under Properties. It lists what the report shows, in order."
+            },
+            {
+              "id": "how-2",
+              "text": "Four buttons add a visual: Table, Chart, Metrics and Pivot table. Each starts with your columns already picked, and opens its settings in the card."
+            },
+            {
+              "id": "how-3",
+              "text": "Every visual has a Title and a Width. Charts, metrics and totals add up the underlying rows again, so an average stays a true average."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Tables",
+      "subtitle": "Columns shown, totals and subtotals",
+      "short": "tables",
+      "clips": [
+        {
+          "id": "03-tables",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tab-1",
+              "text": "Without visuals, the report shows one table. Click Table to add one of your own, and give it a Title."
+            },
+            {
+              "id": "tab-2",
+              "text": "Columns shown picks the columns of this table. Leave all unticked to show every column that is not hidden."
+            },
+            {
+              "id": "tab-3",
+              "text": "Show totals adds a grand total at the bottom. Show subtotals keeps rows together by their first dimensions, and adds a subtotal after each group."
+            },
+            {
+              "id": "tab-4",
+              "text": "Here that is a subtotal for each agent within a campaign, then for each campaign. The first column is the outer group, so order the columns the way you want them grouped."
+            },
+            {
+              "id": "tab-5",
+              "text": "Let viewers sort by clicking a column header gives each header a sort button on the report page. The Preview keeps plain headers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Charts",
+      "subtitle": "Type, categories, values and series",
+      "short": "charts",
+      "clips": [
+        {
+          "id": "04-charts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chart-1",
+              "text": "Click Chart. Chart type offers Bar, Horizontal bar, Line, Area, Pie and Doughnut."
+            },
+            {
+              "id": "chart-2",
+              "text": "Categories is the dimension along the axis, or the slices of a pie. Values are the measures to draw."
+            },
+            {
+              "id": "chart-3",
+              "text": "Split into series by draws one series for each value of another dimension, using the first value. Stack series puts them on top of each other, and Show legend names the colors."
+            },
+            {
+              "id": "chart-4",
+              "text": "You can also drag a field from the Data pane onto Categories, Values or Split into series by. The builder adds the column for you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Metrics and pivot tables",
+      "subtitle": "Headline numbers and a cross-tab",
+      "short": "metrics-and-pivots",
+      "clips": [
+        {
+          "id": "05-metrics",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "met-1",
+              "text": "Metrics show headline numbers: the total of each value column over the whole report. Tick the Values to show."
+            },
+            {
+              "id": "piv-1",
+              "text": "A Pivot table is a cross-tab. Rows are the dimensions down the side, Columns across is the dimension spread along the top, and Values fill the cells."
+            },
+            {
+              "id": "piv-2",
+              "text": "Show totals adds a total for each row and each column."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Arrange the page",
+      "subtitle": "Width, order and the result",
+      "short": "arrange",
+      "clips": [
+        {
+          "id": "06-arrange",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "room-1",
+              "text": "To give the Preview room while you arrange, collapse the Data pane, the Columns and filters section or the Properties pane. The builder remembers your choice, and Refresh runs the preview again."
+            },
+            {
+              "id": "arr-1",
+              "text": "Width places visuals: Quarter, Third, Half, Two thirds or Full. Visuals that fit on one line sit side by side."
+            },
+            {
+              "id": "arr-2",
+              "text": "The arrow moves a visual up in the list, and the cross removes it. Click a visual in the list to change it again."
+            },
+            {
+              "id": "arr-3",
+              "text": "Publish, and run the report: metrics across the top, the chart beside the pivot table, and the table with its subtotals below."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where they fit",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "07-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Which is biggest: a bar chart, or a horizontal bar chart when the names are long."
+            },
+            {
+              "id": "use-2",
+              "text": "How a total is made up: a bar chart split into series, and stacked."
+            },
+            {
+              "id": "use-3",
+              "text": "A one-page summary: metrics at Full, two charts at Half, and a table at Full."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tables, charts, metrics and pivot tables show the same result four ways. Pick the ones that answer the question, and size them to fit one page. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

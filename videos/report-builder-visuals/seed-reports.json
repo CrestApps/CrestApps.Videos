@@ -1,0 +1,34 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "DefaultOwnerUserName": "admin",
+      "Reports": [
+        {
+          "itemId": "rb-visuals-team-activity",
+          "displayText": "Team activity",
+          "description": "How many activities each agent handles for each campaign, and how they end.",
+          "group": "Operations",
+          "isPublished": true,
+          "query": {
+            "dataSets": [
+              { "alias": "Activities", "source": "Omnichannel", "dataSet": "Activities", "displayName": "Activities" }
+            ],
+            "filters": [
+              { "id": "created", "field": "Activities.CreatedUtc", "stage": "Rows", "operator": "InLastDays", "values": [ "90" ], "exposed": true, "label": "Created", "control": "RelativeDate" },
+              { "id": "assigned", "field": "Activities.AssignedToUsername", "stage": "Rows", "operator": "IsNotEmpty", "exposed": false, "label": "Assigned to" }
+            ],
+            "columns": [
+              { "id": "campaign", "field": "Activities.Campaign" },
+              { "id": "agent", "field": "Activities.AssignedToUsername" },
+              { "id": "status", "field": "Activities.Status" },
+              { "id": "n", "field": "$count", "label": "Activities" },
+              { "id": "att", "field": "Activities.Attempts", "aggregate": "Average", "label": "Avg. attempts", "format": "0.0" }
+            ],
+            "sorts": [ { "columnId": "campaign" }, { "columnId": "agent" }, { "columnId": "status" } ]
+          }
+        }
+      ]
+    }
+  ]
+}

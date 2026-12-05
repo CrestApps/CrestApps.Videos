@@ -1,0 +1,197 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.591
+Visuals decide how people see the result of a report.
+
+00:00:04.591 --> 00:00:10.495
+This video goes through the four visuals of the Report Builder and every setting they have:
+
+00:00:10.495 --> 00:00:16.460
+tables with totals and subtotals, charts, metrics and pivot tables, and how to arrange them.
+
+00:00:21.060 --> 00:00:24.137
+The result of a report is a set of rows.
+
+00:00:24.137 --> 00:00:27.950
+Read as a table, it answers one question at a time.
+
+00:00:28.700 --> 00:00:33.368
+A chart shows which is biggest, a few headline numbers show the totals,
+
+00:00:33.368 --> 00:00:36.520
+and a pivot table compares two things at once.
+
+00:00:37.270 --> 00:00:42.570
+Side by side, they turn one result into a page people can read at a glance.
+
+00:00:46.770 --> 00:00:52.024
+The Visuals card is on the Design tab of a report, on the right, under Properties.
+
+00:00:52.024 --> 00:00:54.830
+It lists what the report shows, in order.
+
+00:00:55.580 --> 00:00:57.563
+Four buttons add a visual:
+
+00:00:57.563 --> 00:01:00.289
+Table, Chart, Metrics and Pivot table.
+
+00:01:00.289 --> 00:01:05.680
+Each starts with your columns already picked, and opens its settings in the card.
+
+00:01:06.430 --> 00:01:09.348
+Every visual has a Title and a Width.
+
+00:01:09.348 --> 00:01:14.778
+Charts, metrics and totals add up the underlying rows again, so an average
+
+00:01:14.778 --> 00:01:16.610
+stays a true average.
+
+00:01:20.793 --> 00:01:24.007
+Without visuals, the report shows one table.
+
+00:01:24.007 --> 00:01:27.993
+Click Table to add one of your own, and give it a Title.
+
+00:01:28.445 --> 00:01:31.654
+Columns shown picks the columns of this table.
+
+00:01:31.654 --> 00:01:35.665
+Leave all unticked to show every column that is not hidden.
+
+00:01:37.549 --> 00:01:40.907
+Show totals adds a grand total at the bottom.
+
+00:01:40.907 --> 00:01:47.819
+Show subtotals keeps rows together by their first dimensions, and adds a subtotal after each group.
+
+00:01:48.270 --> 00:01:53.097
+Here that is a subtotal for each agent within a campaign, then for each campaign.
+
+00:01:53.097 --> 00:01:57.036
+The first column is the outer group, so order the columns the way
+
+00:01:57.036 --> 00:01:58.590
+you want them grouped.
+
+00:01:59.043 --> 00:02:03.253
+Let viewers sort by clicking a column header gives each header a sort
+
+00:02:03.253 --> 00:02:05.050
+button on the report page.
+
+00:02:05.050 --> 00:02:07.183
+The Preview keeps plain headers.
+
+00:02:11.372 --> 00:02:12.808
+Click Chart.
+
+00:02:12.808 --> 00:02:18.712
+Chart type offers Bar, Horizontal bar, Line, Area, Pie and Doughnut.
+
+00:02:23.798 --> 00:02:28.737
+Categories is the dimension along the axis, or the slices of a pie.
+
+00:02:28.737 --> 00:02:31.308
+Values are the measures to draw.
+
+00:02:31.758 --> 00:02:36.687
+Split into series by draws one series for each value of another dimension,
+
+00:02:36.687 --> 00:02:38.413
+using the first value.
+
+00:02:38.413 --> 00:02:43.588
+Stack series puts them on top of each other, and Show legend names the colors.
+
+00:02:44.039 --> 00:02:48.418
+You can also drag a field from the Data pane onto Categories, Values
+
+00:02:48.418 --> 00:02:50.194
+or Split into series by.
+
+00:02:50.194 --> 00:02:52.679
+The builder adds the column for you.
+
+00:02:56.868 --> 00:02:59.100
+Metrics show headline numbers:
+
+00:02:59.100 --> 00:03:02.758
+the total of each value column over the whole report.
+
+00:03:02.758 --> 00:03:04.618
+Tick the Values to show.
+
+00:03:05.069 --> 00:03:07.145
+A Pivot table is a cross-tab.
+
+00:03:07.145 --> 00:03:12.070
+Rows are the dimensions down the side, Columns across is the dimension spread
+
+00:03:12.070 --> 00:03:14.859
+along the top, and Values fill the cells.
+
+00:03:15.309 --> 00:03:19.409
+Show totals adds a total for each row and each column.
+
+00:03:23.587 --> 00:03:27.980
+To give the Preview room while you arrange, collapse the Data pane, the
+
+00:03:27.980 --> 00:03:31.232
+Columns and filters section or the Properties pane.
+
+00:03:31.232 --> 00:03:35.567
+The builder remembers your choice, and Refresh runs the preview again.
+
+00:03:36.018 --> 00:03:38.023
+Width places visuals:
+
+00:03:38.023 --> 00:03:41.515
+Quarter, Third, Half, Two thirds or Full.
+
+00:03:41.515 --> 00:03:45.378
+Visuals that fit on one line sit side by side.
+
+00:03:45.829 --> 00:03:49.882
+The arrow moves a visual up in the list, and the cross removes it.
+
+00:03:49.882 --> 00:03:52.809
+Click a visual in the list to change it again.
+
+00:03:53.261 --> 00:03:55.203
+Publish, and run the report:
+
+00:03:55.203 --> 00:03:59.600
+metrics across the top, the chart beside the pivot table, and the table
+
+00:03:59.600 --> 00:04:01.371
+with its subtotals below.
+
+00:04:05.571 --> 00:04:07.076
+Which is biggest:
+
+00:04:07.076 --> 00:04:11.591
+a bar chart, or a horizontal bar chart when the names are long.
+
+00:04:12.341 --> 00:04:14.356
+How a total is made up:
+
+00:04:14.356 --> 00:04:17.761
+a bar chart split into series, and stacked.
+
+00:04:18.511 --> 00:04:20.249
+A one-page summary:
+
+00:04:20.249 --> 00:04:24.631
+metrics at Full, two charts at Half, and a table at Full.
+
+00:04:26.631 --> 00:04:31.653
+Tables, charts, metrics and pivot tables show the same result four ways.
+
+00:04:31.653 --> 00:04:36.547
+Pick the ones that answer the question, and size them to fit one page.
+
+00:04:36.547 --> 00:04:38.221
+Thanks for watching.
+
