@@ -1,0 +1,48 @@
+1
+00:00:03,189 --> 00:00:08,209
+Send Signed Webhook, under HTTP, posts what happened to another system.
+
+2
+00:00:08,209 --> 00:00:14,859
+This workflow starts with AI Conversation Evaluated, with Only conversations that failed ticked,
+
+3
+00:00:14,859 --> 00:00:16,749
+to tell a quality tool.
+
+4
+00:00:19,519 --> 00:00:23,475
+Enter the URL to post to, and an Event name that the receiver
+
+5
+00:00:23,475 --> 00:00:25,778
+uses to tell your webhooks apart.
+
+6
+00:00:25,778 --> 00:00:27,372
+Body is what is sent:
+
+7
+00:00:27,372 --> 00:00:31,329
+left as it is, it sends everything the workflow started with.
+
+8
+00:00:31,781 --> 00:00:36,719
+Signing secret is a long random text that you also give to the receiver.
+
+9
+00:00:36,719 --> 00:00:39,822
+It is kept encrypted and never shown again.
+
+10
+00:00:39,822 --> 00:00:44,571
+Attempts is how many times to try when the receiver is busy or fails.
+
+11
+00:00:45,021 --> 00:00:46,155
+Click Save.
+
+12
+00:00:46,155 --> 00:00:52,291
+The task goes on by Delivered or Failed, so connect Failed to something a person sees.
+

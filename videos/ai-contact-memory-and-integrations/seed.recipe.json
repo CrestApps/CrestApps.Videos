@@ -1,0 +1,89 @@
+{
+  "name": "ai-contact-memory-and-integrations-seed",
+  "displayName": "Contact memory and integrations demo",
+  "description": "One AI profile and two workflows for the Contact Memory and Integrations video.",
+  "author": "",
+  "website": "",
+  "version": "1.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "settings",
+      "DefaultAIDeploymentSettings": {
+        "DefaultChatDeploymentName": "gpt-4.1-mini",
+        "DefaultUtilityDeploymentName": "gpt-4.1-mini"
+      }
+    },
+    {
+      "name": "AIProfile",
+      "Profiles": [
+        {
+          "ItemId": "4contoso0support0profile0",
+          "Source": "Azure",
+          "Name": "contoso-support",
+          "DisplayText": "Contoso support",
+          "WelcomeMessage": "Hello, how can I help you today?",
+          "Type": "Chat",
+          "TitleType": "InitialPrompt",
+          "Properties": {
+            "AIProfileMetadata": {
+              "SystemMessage": "You are the support assistant of Contoso, a bicycle shop. Be friendly and keep answers short."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "WorkflowType",
+      "data": [
+        {
+          "WorkflowTypeId": "4remember0resolved00000000",
+          "Name": "Remember resolved conversations",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4remember0closed00000000",
+              "Name": "AIChatSessionClosedEvent",
+              "X": 80,
+              "Y": 90,
+              "IsStart": true,
+              "Properties": {
+                "ProfileId": ""
+              }
+            }
+          ],
+          "Transitions": []
+        },
+        {
+          "WorkflowTypeId": "4tell0the0quality0tool0000",
+          "Name": "Tell the quality tool",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4tell0evaluated000000000",
+              "Name": "AIConversationEvaluatedEvent",
+              "X": 80,
+              "Y": 90,
+              "IsStart": true,
+              "Properties": {
+                "ProfileId": "4contoso0support0profile0",
+                "OnlyFailures": true
+              }
+            }
+          ],
+          "Transitions": []
+        }
+      ]
+    }
+  ]
+}

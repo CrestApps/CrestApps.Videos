@@ -1,0 +1,292 @@
+{
+  "title": "Contact Memory and Integrations",
+  "output": "ai-contact-memory-and-integrations",
+  "spoken": {
+    "CRMs": "C.R.M.s",
+    "CRM": "C.R.M.",
+    "Data Processing & Metrics": "Data Processing and Metrics"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Memory and Integrations",
+      "subtitle": "An AI that remembers, and tells your other systems",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An AI assistant that forgets every customer makes them start over, and a conversation no other system hears about helps no one. This video shows contact memory, signed webhooks and webhook subscriptions, and how workflows connect an AI conversation to a calendar or a CRM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why contact memory",
+      "subtitle": "Remember the customer, and tell the systems that need to know",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A customer who texted last week about a refund calls today. Without memory, the AI greets them as a stranger and asks everything again."
+            },
+            {
+              "id": "why-2",
+              "text": "Contact memory keeps a short note on each contact: preferences, facts that are still true, and anything still open. Every AI profile and every channel shares it."
+            },
+            {
+              "id": "why-3",
+              "text": "And when a conversation ends, is scored, or raises an alert, a webhook tells your other systems, signed so they can trust it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The note, the profile, workflows and webhooks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The note lives on the contact. Each AI profile decides whether it reads the note, writes it, or both."
+            },
+            {
+              "id": "how-2",
+              "text": "Two workflow tasks do the same work by rule: Update Contact Memory rewrites a note, and Send Signed Webhook posts to another system."
+            },
+            {
+              "id": "how-3",
+              "text": "Webhook subscriptions, under Settings, Webhooks, send AI events to an address without a workflow."
+            },
+            {
+              "id": "how-4",
+              "text": "Calendars and CRMs connect through workflows that the AI starts as tools, or that run before and after a conversation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn on contact memory",
+      "subtitle": "Two options on each AI profile",
+      "short": "profile",
+      "clips": [
+        {
+          "id": "03-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mem-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile that talks to your customers. Open the Data Processing & Metrics tab, and find the Contact Memory card."
+            },
+            {
+              "id": "mem-2",
+              "text": "Tick Use contact memory. When a call or a text is with a known contact, the AI starts with what it remembers about them."
+            },
+            {
+              "id": "mem-3",
+              "text": "Tick Save to contact memory. When a conversation with a known contact ends, the note is rewritten: resolved matters are dropped, and what is still open is kept. Click Save."
+            },
+            {
+              "id": "mem-4",
+              "text": "A call's note is rewritten as soon as the call ends, and a text conversation's once it has been idle for the profile's session inactivity timeout. A website chat with an anonymous visitor has no contact, so it has no memory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "See and correct a note",
+      "subtitle": "What the AI remembers, on the contact",
+      "short": "note",
+      "clips": [
+        {
+          "id": "04-contact",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "note-1",
+              "text": "Open Interaction Center, Contacts, and edit a contact. What the AI remembers shows the note. Here, Jamie Chen prefers text messages and is waiting for a refund."
+            },
+            {
+              "id": "note-2",
+              "text": "The note is yours to correct. Edit it, or empty it to make the AI forget, and click Publish."
+            },
+            {
+              "id": "note-3",
+              "text": "To build a note from conversations that happened before memory was on, tick Rebuild from past conversations and save. It runs after the save, so reload the contact a moment later."
+            },
+            {
+              "id": "note-4",
+              "text": "A lead has the same note. When the lead is converted, its note moves to the contact it became."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Choose what is remembered",
+      "subtitle": "Memory instructions in the AI settings",
+      "short": "instructions",
+      "clips": [
+        {
+          "id": "05-instructions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ins-1",
+              "text": "What goes into a note follows built-in instructions. To change them, open Settings, Artificial Intelligence, and find the Contact Memory card."
+            },
+            {
+              "id": "ins-2",
+              "text": "Write your own Memory instructions, for example to keep only open orders, or to write the note in another language. Leave the box empty to go back to the built-in ones, and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Update memory from a workflow",
+      "subtitle": "Remember only the conversations you choose",
+      "short": "workflow",
+      "clips": [
+        {
+          "id": "06-task",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "When only some conversations should be remembered, use a workflow. Open Design, Workflows, and edit a workflow that starts with AI Chat Session Closed."
+            },
+            {
+              "id": "task-2",
+              "text": "Click Add Task, and add Update Contact Memory, under AI Conversations. Conversation is already set to the conversation that just closed, and Contact can stay empty for the contact the call or text was with."
+            },
+            {
+              "id": "task-3",
+              "text": "Click Save. The task has two outcomes, Updated and Nothing to remember, and it works whatever the profile's own setting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Send a signed webhook",
+      "subtitle": "A workflow task another system can trust",
+      "short": "signed-webhook",
+      "clips": [
+        {
+          "id": "07-signed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sign-1",
+              "text": "Send Signed Webhook, under HTTP, posts what happened to another system. This workflow starts with AI Conversation Evaluated, with Only conversations that failed ticked, to tell a quality tool."
+            },
+            {
+              "id": "sign-2",
+              "text": "Enter the URL to post to, and an Event name that the receiver uses to tell your webhooks apart. Body is what is sent: left as it is, it sends everything the workflow started with."
+            },
+            {
+              "id": "sign-3",
+              "text": "Signing secret is a long random text that you also give to the receiver. It is kept encrypted and never shown again. Attempts is how many times to try when the receiver is busy or fails."
+            },
+            {
+              "id": "sign-4",
+              "text": "Click Save. The task goes on by Delivered or Failed, so connect Failed to something a person sees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Webhook subscriptions",
+      "subtitle": "AI events, sent without a workflow",
+      "short": "subscriptions",
+      "clips": [
+        {
+          "id": "08-subscriptions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "For events that need no rule, skip the workflow. With the AI Webhooks feature on, open Settings, Webhooks, and click Add Webhook."
+            },
+            {
+              "id": "sub-2",
+              "text": "Enter a Name and the receiver's URL. In the Events card, under AI, tick the events to send, such as AI conversation ended and AI conversation scored, and click Save."
+            },
+            {
+              "id": "sub-3",
+              "text": "The webhook's page opens with its Signing secret, to copy into the receiver. Deliveries lists what was sent, and Send a Test Event checks the receiver. The AI webhooks video covers every event and the deliveries in detail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Calendars and CRMs",
+      "subtitle": "Connected with workflows",
+      "clips": [
+        {
+          "id": "09-integrations",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "int-1",
+              "text": "A booking service connects through two workflows that the AI starts as tools: one finds free times on a date, and one books the time the customer chose."
+            },
+            {
+              "id": "int-2",
+              "text": "A CRM works the same way. A workflow that runs as the conversation starts looks the caller up, and hands what it finds to the AI."
+            },
+            {
+              "id": "int-3",
+              "text": "After the conversation, another workflow logs the summary in the CRM, and a tool lets the AI update a record while it talks."
+            },
+            {
+              "id": "int-4",
+              "text": "Each of these is a workflow with an HTTP Request task, so it works with any service that other systems can call. The conversation workflows video builds them step by step."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Let each profile read and write contact memory, correct a note on the contact, and let workflows and webhooks carry what happened to your other systems. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
