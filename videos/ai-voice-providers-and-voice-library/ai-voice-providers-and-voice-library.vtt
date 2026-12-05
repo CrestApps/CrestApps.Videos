@@ -1,0 +1,206 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.246
+The voice of an assistant can come from a provider that specializes in speech.
+
+00:00:06.246 --> 00:00:11.367
+This video shows how to add an ElevenLabs or Cartesia speech deployment with
+
+00:00:11.367 --> 00:00:16.550
+its API key, and how to search, sample and clone voices in the Voice Library.
+
+00:00:21.150 --> 00:00:24.596
+A spoken assistant is judged by its voice.
+
+00:00:24.596 --> 00:00:31.130
+Providers that specialize in speech offer many voices, in many languages and accents.
+
+00:00:31.880 --> 00:00:38.612
+ElevenLabs and Cartesia each bring a library of voices, voice cloning, and speech recognition.
+
+00:00:38.612 --> 00:00:42.180
+Cartesia voices can also speak with an emotion.
+
+00:00:42.930 --> 00:00:46.555
+Each one is a feature you turn on, and a speech deployment you
+
+00:00:46.555 --> 00:00:49.220
+add in the admin with the account's API key.
+
+00:00:53.420 --> 00:00:58.157
+Turn on the ElevenLabs or the Cartesia feature under Tools, Features.
+
+00:00:58.157 --> 00:01:01.820
+Each adds its provider to the Add Deployment window.
+
+00:01:02.570 --> 00:01:06.091
+A deployment holds the model name and the API key.
+
+00:01:06.091 --> 00:01:09.235
+These providers need no separate connection:
+
+00:01:09.235 --> 00:01:12.190
+the key is kept on the deployment itself.
+
+00:01:12.940 --> 00:01:19.193
+The Voice Library, under Artificial Intelligence, searches the voices of a text-to-speech deployment,
+
+00:01:19.193 --> 00:01:21.940
+and gives you the id to use on a profile.
+
+00:01:26.126 --> 00:01:29.824
+Open Tools, Features, and search for ElevenLabs.
+
+00:01:29.824 --> 00:01:36.740
+The feature brings ElevenLabs voices, with a voice library and cloning, and speech recognition.
+
+00:01:36.740 --> 00:01:37.836
+Enable it.
+
+00:01:41.728 --> 00:01:47.405
+Cartesia is a feature of its own, with the same parts, and emotion for its voices.
+
+00:01:47.405 --> 00:01:50.438
+Enable the ones you have an account with.
+
+00:01:54.600 --> 00:01:59.563
+Open Artificial Intelligence, Deployments, and click Add Deployment.
+
+00:01:59.563 --> 00:02:02.648
+ElevenLabs and Cartesia are in the list.
+
+00:02:02.648 --> 00:02:04.660
+Click Add on ElevenLabs.
+
+00:02:05.111 --> 00:02:09.760
+On the General card, enter the Model name exactly as the provider names
+
+00:02:09.760 --> 00:02:11.631
+it, and a Technical name.
+
+00:02:11.631 --> 00:02:16.581
+On the Model Capabilities card, tick Text to speech for a model that speaks.
+
+00:02:17.033 --> 00:02:20.596
+On the Connection card, paste the account's API key.
+
+00:02:20.596 --> 00:02:23.668
+It is stored securely and never shown again.
+
+00:02:23.668 --> 00:02:29.013
+When you edit the deployment later, leave the field blank to keep the stored key.
+
+00:02:29.513 --> 00:02:33.529
+Endpoint stays empty for the provider's default address.
+
+00:02:33.529 --> 00:02:36.508
+Fill it in only for a regional endpoint.
+
+00:02:36.508 --> 00:02:37.933
+Then click Save.
+
+00:02:38.385 --> 00:02:43.279
+A Cartesia deployment has the same two fields, Endpoint and API key.
+
+00:02:43.279 --> 00:02:47.645
+A model that transcribes speech gets Speech to text instead.
+
+00:02:51.837 --> 00:02:58.146
+Open Artificial Intelligence, Voice Library, and choose a text-to-speech deployment at the top.
+
+00:02:58.146 --> 00:03:01.644
+A provider without a library shows a note instead:
+
+00:03:01.644 --> 00:03:05.017
+its voices are in the voice picker of a profile.
+
+00:03:05.468 --> 00:03:10.713
+With an ElevenLabs or Cartesia deployment, type in Search voices, add a Language
+
+00:03:10.713 --> 00:03:12.908
+if you like, and click Search.
+
+00:03:17.988 --> 00:03:22.084
+This site has no account with either provider, so the list stays empty,
+
+00:03:22.084 --> 00:03:25.648
+and a message says that the provider did not list its voices.
+
+00:03:29.848 --> 00:03:34.429
+With an account, each voice is listed with its name, its id and
+
+00:03:34.429 --> 00:03:37.748
+its language, and a player to hear a sample.
+
+00:03:38.498 --> 00:03:41.021
+Copy Id copies the id of a voice.
+
+00:03:41.021 --> 00:03:45.033
+Paste it as the voice of a profile or a persona, and the
+
+00:03:45.033 --> 00:03:47.038
+assistant speaks with it.
+
+00:03:47.788 --> 00:03:52.778
+More Voices loads the next page of a long list, for the same search.
+
+00:03:56.969 --> 00:04:01.367
+Where the provider clones voices, the page has a Clone a voice card.
+
+00:04:01.367 --> 00:04:05.349
+Give the voice a Name and a Language, and choose a Recording.
+
+00:04:05.800 --> 00:04:09.895
+Use a clear recording of one speaker, a minute or more, that you
+
+00:04:09.895 --> 00:04:11.533
+have the right to use.
+
+00:04:11.533 --> 00:04:13.580
+The provider keeps the voice.
+
+00:04:14.031 --> 00:04:16.917
+Clone sends the recording to the provider.
+
+00:04:16.917 --> 00:04:20.885
+When it is done, a message gives the id of the cloned voice,
+
+00:04:20.885 --> 00:04:23.771
+ready to choose on a profile or a persona.
+
+00:04:27.971 --> 00:04:32.173
+The Voice Library is for the people who manage the AI deployments.
+
+00:04:32.173 --> 00:04:36.901
+Others choose a voice on a profile, from the voices that are offered there.
+
+00:04:37.651 --> 00:04:42.470
+The provider bills for the characters it speaks and the audio it transcribes.
+
+00:04:42.470 --> 00:04:46.361
+A price on the deployment puts that cost in the usage report.
+
+00:04:47.111 --> 00:04:50.197
+Only clone a voice with the speaker's permission.
+
+00:04:50.197 --> 00:04:54.911
+A cloned voice is kept by the provider, with the other voices of your account.
+
+00:04:55.661 --> 00:04:59.868
+An assistant that has the AI Models Agent can search the voices of
+
+00:04:59.868 --> 00:05:03.667
+a deployment in a chat, and delete a voice at the provider.
+
+00:05:03.667 --> 00:05:07.641
+It asks you first, because a deleted voice cannot be restored.
+
+00:05:09.641 --> 00:05:13.569
+Turn on the provider, add a deployment with its key, and pick a
+
+00:05:13.569 --> 00:05:15.221
+voice from the library.
+
+00:05:15.221 --> 00:05:16.701
+Thanks for watching.
+
