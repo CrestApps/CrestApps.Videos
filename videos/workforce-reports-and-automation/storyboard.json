@@ -1,0 +1,257 @@
+{
+  "title": "Workforce Reports and Automation",
+  "output": "workforce-reports-and-automation",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Workforce Reports and Automation",
+      "subtitle": "Put what Workforce records to work",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Workforce records teams, shifts, punches, timesheets and time off. This video shows the setup checklist and the sample, reports over those records, workflows that start from Workforce events, tools for an AI assistant, and moving settings to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why reports and automation",
+      "subtitle": "Put what Workforce records to work",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Workforce records a lot: who is on which team, every published shift and every change to it, punches, timesheets and time off."
+            },
+            {
+              "id": "why-2",
+              "text": "Left in their own screens, those records answer one question at a time. Nobody sees the exceptions of every team side by side, or hears about a no-show before the next morning."
+            },
+            {
+              "id": "why-3",
+              "text": "Reports, workflows and an AI assistant put the records to work: a report you design, an action that starts when something happens, an answer in a chat."
+            },
+            {
+              "id": "why-4",
+              "text": "A checklist, a sample and deployment plans help you set Workforce up, try it, and copy the setup to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One addition to each feature you already use",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each part is an addition to a feature you may already use. The Report Builder gets a Workforce data source, under Reports."
+            },
+            {
+              "id": "how-2",
+              "text": "Workflows get a Workforce group of events, under Design, Workflows."
+            },
+            {
+              "id": "how-3",
+              "text": "AI profiles get a Workforce category of tools, under Artificial Intelligence, Profiles."
+            },
+            {
+              "id": "how-4",
+              "text": "Recipes and deployment plans are under Tools. Each part appears only when its feature is on, and covers only the Workforce features you use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Get started and the sample",
+      "subtitle": "A checklist, and data to try it with",
+      "short": "get-started",
+      "clips": [
+        {
+          "id": "03-start",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "start-1",
+              "text": "The Get Started With Workforce page lists the setup in order: build the team tree, add workers, plan shifts, set up time off, choose labor rules, turn on the time clock, and open My Work."
+            },
+            {
+              "id": "start-2",
+              "text": "Each step shows what is there, such as how many teams, and has a button to its page. A step is marked Done once it is set up, and Feature off when its feature is not on."
+            },
+            {
+              "id": "start-3",
+              "text": "To try Workforce with sample data, open Tools, Recipes, find Workforce sample, and click Run. It turns on the Workforce features and adds a clinic with two teams, six workers, shift templates, time off, a rule set and a time clock."
+            },
+            {
+              "id": "start-4",
+              "text": "Back on the checklist, the steps the sample covers are marked Done. Its rule set is an example: check the rules and the numbers that apply where your teams work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Reports",
+      "subtitle": "The Workforce data source of the Report Builder",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "04-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "Workforce reports are reports you design. With the Report Builder on, open Reports, Report Builder, click New Report, and on the Design tab add a data set."
+            },
+            {
+              "id": "rep-2",
+              "text": "Under Workforce, the list has Workers, Schedule changes, Punches, Timesheet lines, Attendance exceptions, Time-off requests and Predictability pay, each when its Workforce feature is on."
+            },
+            {
+              "id": "rep-3",
+              "text": "Pick Workers, and drag Main team and Employment onto Columns. Add Number of rows, and the preview counts the workers of each team by kind of employment."
+            },
+            {
+              "id": "rep-4",
+              "text": "Every row names its worker and team. A reader sees only the teams they manage, or every team with the Manage the whole workforce permission, and each data set asks for the permission of its screens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Workflows",
+      "subtitle": "Start a workflow from a Workforce event",
+      "short": "workflows",
+      "clips": [
+        {
+          "id": "05-workflows",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "With Workflows on, open Design, Workflows, create a workflow, and click Add Event. The Workforce group has events such as Time Off Requested, Schedule Published, Punched In, Timesheet Submitted and Shift Assigned."
+            },
+            {
+              "id": "wf-1b",
+              "text": "The group also has Time Off Approved, Declined and Canceled, Time Off Waitlist Promoted, Punched Out, Timesheet Approved, Shift Changed, Shift Removed, Open Shift Posted and Attendance Points Threshold Reached."
+            },
+            {
+              "id": "wf-2",
+              "text": "Add Attendance Exception Raised. It starts when a late start, missed punch, no-show or other attendance exception is raised. Under Teams, choose Customer Support to start only for that team, or choose none for every team."
+            },
+            {
+              "id": "wf-3",
+              "text": "Workforce adds events, and the tasks are the ones Workflows already has. Add a task that emails the manager, and connect the event's outcome, Done, to it."
+            },
+            {
+              "id": "wf-4",
+              "text": "The workflow receives the worker, the team and what happened, so the message can say who it is about. From then on, every no-show in Customer Support reaches the manager as it is raised."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The AI assistant",
+      "subtitle": "Workforce tools for an AI profile",
+      "short": "ai",
+      "clips": [
+        {
+          "id": "06-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "With the AI Agent feature on, open Artificial Intelligence, Profiles, edit a profile and open its Capabilities tab. The Agents section lists ready-made Workforce agents, such as My Work Agent. Under Tools, the Workforce category lists every single tool."
+            },
+            {
+              "id": "ai-2",
+              "text": "Tools for everyone include Who is working, My schedule, My time-off balance and Request time off. Others act for a manager, such as Find cover, Decide time-off request and Prepare timesheets. Tick the ones this assistant needs and click Save."
+            }
+          ]
+        },
+        {
+          "id": "06-ask",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ask-1",
+              "text": "In a chat, a manager asks who is working at the front desk right now, or who can cover a shift on Tuesday. Find cover lists colleagues and changes nothing."
+            },
+            {
+              "id": "ask-2",
+              "text": "A worker asks when they work next week, or to book Friday off as vacation. Each tool runs as the person chatting, with their permissions and teams, and the request follows the same approvals as one made in My Work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move settings between sites",
+      "subtitle": "Two steps for a deployment plan",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "07-deployment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy your setup to another site, open Tools, Deployments, Plans, add a plan, and click Add Step. Under Workforce there are two steps."
+            },
+            {
+              "id": "dep-2",
+              "text": "Workforce settings exports the shift planning, time-off, time clock and labor rule settings of the features that are on. Teams, activities and types are written by name, so they match the teams of the site you import into."
+            },
+            {
+              "id": "dep-3",
+              "text": "Workforce teams and workers exports the activity codes and every team. Tick Include the workers to bring the people too. Sensitive details, such as the date of birth, are left out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "What Workforce records becomes a report, a workflow or an answer in a chat, and the setup travels from one site to the next. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

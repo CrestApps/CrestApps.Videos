@@ -1,0 +1,260 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.565
+Workforce records teams, shifts, punches, timesheets and time off.
+
+00:00:05.565 --> 00:00:11.018
+This video shows the setup checklist and the sample, reports over those records,
+
+00:00:11.018 --> 00:00:16.534
+workflows that start from Workforce events, tools for an AI assistant, and moving
+
+00:00:16.534 --> 00:00:18.500
+settings to another site.
+
+00:00:23.100 --> 00:00:25.103
+Workforce records a lot:
+
+00:00:25.103 --> 00:00:29.976
+who is on which team, every published shift and every change to it,
+
+00:00:29.976 --> 00:00:32.580
+punches, timesheets and time off.
+
+00:00:33.330 --> 00:00:38.191
+Left in their own screens, those records answer one question at a time.
+
+00:00:38.191 --> 00:00:42.925
+Nobody sees the exceptions of every team side by side, or hears about
+
+00:00:42.925 --> 00:00:45.450
+a no-show before the next morning.
+
+00:00:46.200 --> 00:00:50.566
+Reports, workflows and an AI assistant put the records to work:
+
+00:00:50.566 --> 00:00:56.450
+a report you design, an action that starts when something happens, an answer in a chat.
+
+00:00:57.200 --> 00:01:01.647
+A checklist, a sample and deployment plans help you set Workforce up, try
+
+00:01:01.647 --> 00:01:04.180
+it, and copy the setup to another site.
+
+00:01:08.380 --> 00:01:12.273
+Each part is an addition to a feature you may already use.
+
+00:01:12.273 --> 00:01:16.470
+The Report Builder gets a Workforce data source, under Reports.
+
+00:01:17.220 --> 00:01:22.090
+Workflows get a Workforce group of events, under Design, Workflows.
+
+00:01:22.840 --> 00:01:28.740
+AI profiles get a Workforce category of tools, under Artificial Intelligence, Profiles.
+
+00:01:29.490 --> 00:01:32.730
+Recipes and deployment plans are under Tools.
+
+00:01:32.730 --> 00:01:37.304
+Each part appears only when its feature is on, and covers only the
+
+00:01:37.304 --> 00:01:39.400
+Workforce features you use.
+
+00:01:43.603 --> 00:01:47.665
+The Get Started With Workforce page lists the setup in order:
+
+00:01:47.665 --> 00:01:52.274
+build the team tree, add workers, plan shifts, set up time off, choose
+
+00:01:52.274 --> 00:01:55.913
+labor rules, turn on the time clock, and open My Work.
+
+00:01:56.365 --> 00:02:00.033
+Each step shows what is there, such as how many teams, and has
+
+00:02:00.033 --> 00:02:01.490
+a button to its page.
+
+00:02:01.490 --> 00:02:04.834
+A step is marked Done once it is set up, and Feature off
+
+00:02:04.834 --> 00:02:06.615
+when its feature is not on.
+
+00:02:07.065 --> 00:02:13.586
+To try Workforce with sample data, open Tools, Recipes, find Workforce sample, and click Run.
+
+00:02:13.586 --> 00:02:18.460
+It turns on the Workforce features and adds a clinic with two teams,
+
+00:02:18.460 --> 00:02:23.335
+six workers, shift templates, time off, a rule set and a time clock.
+
+00:02:23.939 --> 00:02:28.105
+Back on the checklist, the steps the sample covers are marked Done.
+
+00:02:28.105 --> 00:02:29.988
+Its rule set is an example:
+
+00:02:29.988 --> 00:02:34.039
+check the rules and the numbers that apply where your teams work.
+
+00:02:38.242 --> 00:02:41.111
+Workforce reports are reports you design.
+
+00:02:41.111 --> 00:02:46.301
+With the Report Builder on, open Reports, Report Builder, click New Report, and
+
+00:02:46.301 --> 00:02:48.682
+on the Design tab add a data set.
+
+00:02:49.133 --> 00:02:56.289
+Under Workforce, the list has Workers, Schedule changes, Punches, Timesheet lines, Attendance exceptions,
+
+00:02:56.289 --> 00:03:01.833
+Time-off requests and Predictability pay, each when its Workforce feature is on.
+
+00:03:02.284 --> 00:03:06.248
+Pick Workers, and drag Main team and Employment onto Columns.
+
+00:03:06.248 --> 00:03:10.567
+Add Number of rows, and the preview counts the workers of each team
+
+00:03:10.567 --> 00:03:12.224
+by kind of employment.
+
+00:03:12.674 --> 00:03:15.175
+Every row names its worker and team.
+
+00:03:15.175 --> 00:03:19.342
+A reader sees only the teams they manage, or every team with the
+
+00:03:19.342 --> 00:03:25.414
+Manage the whole workforce permission, and each data set asks for the permission of its screens.
+
+00:03:29.616 --> 00:03:35.407
+With Workflows on, open Design, Workflows, create a workflow, and click Add Event.
+
+00:03:35.407 --> 00:03:41.461
+The Workforce group has events such as Time Off Requested, Schedule Published, Punched
+
+00:03:41.461 --> 00:03:44.686
+In, Timesheet Submitted and Shift Assigned.
+
+00:03:45.137 --> 00:03:50.909
+The group also has Time Off Approved, Declined and Canceled, Time Off Waitlist
+
+00:03:50.909 --> 00:03:57.780
+Promoted, Punched Out, Timesheet Approved, Shift Changed, Shift Removed, Open Shift Posted and
+
+00:03:57.780 --> 00:04:00.667
+Attendance Points Threshold Reached.
+
+00:04:01.117 --> 00:04:03.569
+Add Attendance Exception Raised.
+
+00:04:03.569 --> 00:04:09.830
+It starts when a late start, missed punch, no-show or other attendance exception is raised.
+
+00:04:09.830 --> 00:04:15.059
+Under Teams, choose Customer Support to start only for that team, or choose
+
+00:04:15.059 --> 00:04:16.737
+none for every team.
+
+00:04:17.188 --> 00:04:22.643
+Workforce adds events, and the tasks are the ones Workflows already has.
+
+00:04:22.643 --> 00:04:28.728
+Add a task that emails the manager, and connect the event's outcome, Done, to it.
+
+00:04:29.179 --> 00:04:34.050
+The workflow receives the worker, the team and what happened, so the message
+
+00:04:34.050 --> 00:04:35.832
+can say who it is about.
+
+00:04:35.832 --> 00:04:41.179
+From then on, every no-show in Customer Support reaches the manager as it is raised.
+
+00:04:45.368 --> 00:04:51.218
+With the AI Agent feature on, open Artificial Intelligence, Profiles, edit a profile
+
+00:04:51.218 --> 00:04:53.558
+and open its Capabilities tab.
+
+00:04:53.558 --> 00:04:58.888
+The Agents section lists ready-made Workforce agents, such as My Work Agent.
+
+00:04:58.888 --> 00:05:03.178
+Under Tools, the Workforce category lists every single tool.
+
+00:05:03.628 --> 00:05:10.047
+Tools for everyone include Who is working, My schedule, My time-off balance and Request time off.
+
+00:05:10.047 --> 00:05:16.217
+Others act for a manager, such as Find cover, Decide time-off request and Prepare timesheets.
+
+00:05:16.217 --> 00:05:19.708
+Tick the ones this assistant needs and click Save.
+
+00:05:21.308 --> 00:05:25.331
+In a chat, a manager asks who is working at the front desk
+
+00:05:25.331 --> 00:05:28.663
+right now, or who can cover a shift on Tuesday.
+
+00:05:28.663 --> 00:05:32.058
+Find cover lists colleagues and changes nothing.
+
+00:05:32.808 --> 00:05:37.667
+A worker asks when they work next week, or to book Friday off as vacation.
+
+00:05:37.667 --> 00:05:42.647
+Each tool runs as the person chatting, with their permissions and teams, and
+
+00:05:42.647 --> 00:05:46.778
+the request follows the same approvals as one made in My Work.
+
+00:05:50.983 --> 00:05:55.921
+To copy your setup to another site, open Tools, Deployments, Plans, add a
+
+00:05:55.921 --> 00:05:57.858
+plan, and click Add Step.
+
+00:05:57.858 --> 00:06:00.483
+Under Workforce there are two steps.
+
+00:06:05.952 --> 00:06:11.612
+Workforce settings exports the shift planning, time-off, time clock and labor rule settings
+
+00:06:11.612 --> 00:06:13.596
+of the features that are on.
+
+00:06:13.596 --> 00:06:18.148
+Teams, activities and types are written by name, so they match the teams
+
+00:06:18.148 --> 00:06:20.132
+of the site you import into.
+
+00:06:20.582 --> 00:06:25.449
+Workforce teams and workers exports the activity codes and every team.
+
+00:06:25.449 --> 00:06:28.970
+Tick Include the workers to bring the people too.
+
+00:06:28.970 --> 00:06:33.132
+Sensitive details, such as the date of birth, are left out.
+
+00:06:35.132 --> 00:06:39.637
+What Workforce records becomes a report, a workflow or an answer in a
+
+00:06:39.637 --> 00:06:43.241
+chat, and the setup travels from one site to the next.
+
+00:06:43.241 --> 00:06:44.802
+Thanks for watching.
+
