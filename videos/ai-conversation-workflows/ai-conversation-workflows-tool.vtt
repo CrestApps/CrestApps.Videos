@@ -1,0 +1,62 @@
+WEBVTT
+
+00:00:03.222 --> 00:00:06.614
+A tool workflow starts with the AI Tool Called event.
+
+00:00:06.614 --> 00:00:10.352
+Add the steps that do the work, and end with Set Output for
+
+00:00:10.352 --> 00:00:14.262
+each value the assistant should get back, here the free times.
+
+00:00:18.023 --> 00:00:24.211
+Open Artificial Intelligence, Tool Instances, click Add Tool Instance, and click Add on Workflow.
+
+00:00:24.211 --> 00:00:28.417
+Enter a Name, and a Description that says what the tool does and
+
+00:00:28.417 --> 00:00:29.679
+when to use it.
+
+00:00:29.679 --> 00:00:32.683
+The assistant decides from that description.
+
+00:00:33.138 --> 00:00:34.583
+Choose the Workflow.
+
+00:00:34.583 --> 00:00:38.361
+Time limit on calls is how long the assistant waits on a phone
+
+00:00:38.361 --> 00:00:41.973
+call before it tells the caller it could not get an answer.
+
+00:00:41.973 --> 00:00:43.918
+Leave it empty for 8 seconds.
+
+00:00:44.371 --> 00:00:49.544
+In the Parameters card, click Add Parameter for each thing the workflow needs,
+
+00:00:49.544 --> 00:00:50.837
+such as a date.
+
+00:00:50.837 --> 00:00:53.116
+Filled by says who supplies it:
+
+00:00:53.116 --> 00:00:58.721
+AI model provides, Fixed value, or From context, such as the customer's phone number.
+
+00:00:59.171 --> 00:01:00.226
+Click Save.
+
+00:01:00.226 --> 00:01:04.816
+Then edit the AI profile, and on the Capabilities tab, tick the tool
+
+00:01:04.816 --> 00:01:07.111
+under Tool Instances, and save.
+
+00:01:10.407 --> 00:01:13.227
+In a chat, ask for a free time on a date.
+
+00:01:13.227 --> 00:01:18.207
+The assistant runs the workflow, and answers from what the workflow returned.
+

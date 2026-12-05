@@ -1,0 +1,72 @@
+1
+00:00:03,202 --> 00:00:07,005
+Open Design, Workflows, and click Create Workflow.
+
+2
+00:00:07,005 --> 00:00:12,574
+Name it, here Greet known customers, and click Create and open the designer.
+
+3
+00:00:12,574 --> 00:00:19,162
+Under AI Conversations in the activity list, drag AI Conversation Starting onto the canvas.
+
+4
+00:00:19,612 --> 00:00:24,917
+Channel limits the workflow to Phone calls, Text messages, Chat or Email, and
+
+5
+00:00:24,917 --> 00:00:27,601
+Profile limits it to one AI profile.
+
+6
+00:00:27,601 --> 00:00:33,672
+Leave them on Any channel and Any profile to run for every conversation, and click Apply.
+
+7
+00:00:34,124 --> 00:00:39,257
+Drag Set Conversation Variables onto the canvas and connect it to the event.
+
+8
+00:00:39,257 --> 00:00:41,761
+Write one name and value per line.
+
+9
+00:00:41,761 --> 00:00:43,951
+Here the values are typed in.
+
+10
+00:00:43,951 --> 00:00:48,834
+In a real workflow they come from a lookup step placed before this task.
+
+11
+00:00:49,285 --> 00:00:54,489
+Use AI Profile answers with a different profile, such as a VIP assistant.
+
+12
+00:00:54,489 --> 00:00:58,770
+Decline Conversation stops a call or text before it starts.
+
+13
+00:00:58,770 --> 00:01:01,405
+A website chat cannot be declined.
+
+14
+00:01:01,859 --> 00:01:04,609
+The conversation waits for this workflow:
+
+15
+00:01:04,609 --> 00:01:08,414
+up to 3 seconds when the customer reached out, and up to 30
+
+16
+00:01:08,414 --> 00:01:10,930
+seconds for a call or text you start.
+
+17
+00:01:10,930 --> 00:01:14,559
+After that it starts anyway, so keep the workflow quick.
+
+18
+00:01:14,559 --> 00:01:16,549
+Click Publish to turn it on.
+

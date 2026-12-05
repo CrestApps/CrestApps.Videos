@@ -1,0 +1,40 @@
+1
+00:00:03,188 --> 00:00:08,499
+The AI Conversation Turn event starts a workflow after each turn, while the
+
+2
+00:00:08,499 --> 00:00:10,925
+conversation is still going on.
+
+3
+00:00:10,925 --> 00:00:15,908
+Turns chooses Both sides, What the customer says, or What the AI says.
+
+4
+00:00:16,359 --> 00:00:21,727
+Use it to notify a supervisor when a customer mentions cancelling, for example.
+
+5
+00:00:21,727 --> 00:00:25,516
+These workflows run between turns, so keep them short:
+
+6
+00:00:25,516 --> 00:00:27,979
+a slow one delays the next reply.
+
+7
+00:00:28,430 --> 00:00:33,497
+After a conversation, the AI chat session events take over, as the AI
+
+8
+00:00:33,497 --> 00:00:35,591
+in Workflows video shows.
+
+9
+00:00:35,591 --> 00:00:40,792
+For calls and texts, the Contact Center Event adds AI call answered, AI
+
+10
+00:00:40,792 --> 00:00:44,170
+conversation ended and AI handoff requested.
+

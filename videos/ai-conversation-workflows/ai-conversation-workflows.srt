@@ -1,0 +1,376 @@
+1
+00:00:01,000 --> 00:00:06,028
+A website chat, a text thread and a phone call are all AI conversations.
+
+2
+00:00:06,028 --> 00:00:11,507
+This video shows how a workflow prepares a conversation before it starts, works
+
+3
+00:00:11,507 --> 00:00:16,212
+as a tool the assistant calls, guides it stage by stage, and reacts
+
+4
+00:00:16,212 --> 00:00:17,630
+to what is said.
+
+5
+00:00:22,230 --> 00:00:25,236
+An AI assistant knows what its instructions say.
+
+6
+00:00:25,236 --> 00:00:29,133
+It does not know who is calling, what they ordered, or what your
+
+7
+00:00:29,133 --> 00:00:30,970
+booking system shows today.
+
+8
+00:00:31,720 --> 00:00:34,004
+Workflows fill that gap without code.
+
+9
+00:00:34,004 --> 00:00:38,040
+A workflow can look the customer up before the first message, and hand
+
+10
+00:00:38,040 --> 00:00:40,430
+the assistant the facts it should know.
+
+11
+00:00:41,180 --> 00:00:45,860
+During the conversation the assistant can run one of your workflows as a
+
+12
+00:00:45,860 --> 00:00:51,140
+tool, and other workflows react to each turn and to the way the conversation ends.
+
+13
+00:00:55,340 --> 00:00:58,381
+Everything is built in Design, Workflows.
+
+14
+00:00:58,381 --> 00:01:05,110
+In the workflow editor, the events and tasks for conversations are grouped under AI Conversations.
+
+15
+00:01:05,860 --> 00:01:11,260
+Conversation variables are named values kept with each conversation, such as a first
+
+16
+00:01:11,260 --> 00:01:13,060
+name or a customer tier.
+
+17
+00:01:13,060 --> 00:01:17,380
+A workflow sets them, and the profile's instructions can use them.
+
+18
+00:01:18,130 --> 00:01:23,565
+A Workflow tool instance, under Artificial Intelligence, Tool Instances, gives one of your
+
+19
+00:01:23,565 --> 00:01:26,000
+workflows to the assistant as a tool.
+
+20
+00:01:26,750 --> 00:01:30,031
+A conversation flow is a workflow made of stages.
+
+21
+00:01:30,031 --> 00:01:34,267
+You choose it on the AI profile, and the assistant follows it one
+
+22
+00:01:34,267 --> 00:01:35,580
+stage at a time.
+
+23
+00:01:39,782 --> 00:01:43,585
+Open Design, Workflows, and click Create Workflow.
+
+24
+00:01:43,585 --> 00:01:49,154
+Name it, here Greet known customers, and click Create and open the designer.
+
+25
+00:01:49,154 --> 00:01:55,742
+Under AI Conversations in the activity list, drag AI Conversation Starting onto the canvas.
+
+26
+00:01:56,192 --> 00:02:01,497
+Channel limits the workflow to Phone calls, Text messages, Chat or Email, and
+
+27
+00:02:01,497 --> 00:02:04,181
+Profile limits it to one AI profile.
+
+28
+00:02:04,181 --> 00:02:10,252
+Leave them on Any channel and Any profile to run for every conversation, and click Apply.
+
+29
+00:02:10,704 --> 00:02:15,837
+Drag Set Conversation Variables onto the canvas and connect it to the event.
+
+30
+00:02:15,837 --> 00:02:18,341
+Write one name and value per line.
+
+31
+00:02:18,341 --> 00:02:20,531
+Here the values are typed in.
+
+32
+00:02:20,531 --> 00:02:25,414
+In a real workflow they come from a lookup step placed before this task.
+
+33
+00:02:25,865 --> 00:02:31,069
+Use AI Profile answers with a different profile, such as a VIP assistant.
+
+34
+00:02:31,069 --> 00:02:35,350
+Decline Conversation stops a call or text before it starts.
+
+35
+00:02:35,350 --> 00:02:37,985
+A website chat cannot be declined.
+
+36
+00:02:38,439 --> 00:02:41,189
+The conversation waits for this workflow:
+
+37
+00:02:41,189 --> 00:02:44,994
+up to 3 seconds when the customer reached out, and up to 30
+
+38
+00:02:44,994 --> 00:02:47,510
+seconds for a call or text you start.
+
+39
+00:02:47,510 --> 00:02:51,139
+After that it starts anyway, so keep the workflow quick.
+
+40
+00:02:51,139 --> 00:02:53,129
+Click Publish to turn it on.
+
+41
+00:02:57,335 --> 00:03:01,521
+Open Artificial Intelligence, Profiles, and edit the profile.
+
+42
+00:03:01,521 --> 00:03:06,832
+In System instructions, write the word Variables, a dot and the variable's name
+
+43
+00:03:06,832 --> 00:03:11,205
+between double braces, and the assistant sees the value instead.
+
+44
+00:03:11,657 --> 00:03:13,694
+Start a chat with the profile.
+
+45
+00:03:13,694 --> 00:03:18,618
+The workflow runs first, so the assistant already knows the customer's first name
+
+46
+00:03:18,618 --> 00:03:21,277
+and tier, and words its answer with them.
+
+47
+00:03:25,499 --> 00:03:28,892
+A tool workflow starts with the AI Tool Called event.
+
+48
+00:03:28,892 --> 00:03:32,629
+Add the steps that do the work, and end with Set Output for
+
+49
+00:03:32,629 --> 00:03:36,539
+each value the assistant should get back, here the free times.
+
+50
+00:03:40,300 --> 00:03:46,488
+Open Artificial Intelligence, Tool Instances, click Add Tool Instance, and click Add on Workflow.
+
+51
+00:03:46,488 --> 00:03:50,694
+Enter a Name, and a Description that says what the tool does and
+
+52
+00:03:50,694 --> 00:03:51,956
+when to use it.
+
+53
+00:03:51,956 --> 00:03:54,960
+The assistant decides from that description.
+
+54
+00:03:55,415 --> 00:03:56,860
+Choose the Workflow.
+
+55
+00:03:56,860 --> 00:04:00,638
+Time limit on calls is how long the assistant waits on a phone
+
+56
+00:04:00,638 --> 00:04:04,250
+call before it tells the caller it could not get an answer.
+
+57
+00:04:04,250 --> 00:04:06,195
+Leave it empty for 8 seconds.
+
+58
+00:04:06,648 --> 00:04:11,821
+In the Parameters card, click Add Parameter for each thing the workflow needs,
+
+59
+00:04:11,821 --> 00:04:13,115
+such as a date.
+
+60
+00:04:13,115 --> 00:04:15,393
+Filled by says who supplies it:
+
+61
+00:04:15,393 --> 00:04:20,998
+AI model provides, Fixed value, or From context, such as the customer's phone number.
+
+62
+00:04:21,448 --> 00:04:22,503
+Click Save.
+
+63
+00:04:22,503 --> 00:04:27,093
+Then edit the AI profile, and on the Capabilities tab, tick the tool
+
+64
+00:04:27,093 --> 00:04:29,388
+under Tool Instances, and save.
+
+65
+00:04:32,684 --> 00:04:35,504
+In a chat, ask for a free time on a date.
+
+66
+00:04:35,504 --> 00:04:40,484
+The assistant runs the workflow, and answers from what the workflow returned.
+
+67
+00:04:44,673 --> 00:04:50,140
+Open a workflow, here Booking flow, that starts with the AI Conversation Flow
+
+68
+00:04:50,140 --> 00:04:55,213
+Started event, then drag an AI Conversation Stage task onto the canvas.
+
+69
+00:04:55,664 --> 00:05:00,772
+Give the stage a Stage name, here Verify identity, and Instructions that apply
+
+70
+00:05:00,772 --> 00:05:03,874
+only while the conversation is in this stage.
+
+71
+00:05:04,329 --> 00:05:09,565
+In the Ways Out card, Ways out lists how the stage can end, one per line:
+
+72
+00:05:09,565 --> 00:05:13,608
+a name, a colon, and when the assistant should take it.
+
+73
+00:05:13,608 --> 00:05:15,729
+Here, Verified and Failed.
+
+74
+00:05:15,729 --> 00:05:19,639
+Click Apply, and each becomes an outcome of the task.
+
+75
+00:05:20,091 --> 00:05:25,031
+Connect each outcome to the next stage, or to another task first, such
+
+76
+00:05:25,031 --> 00:05:27,566
+as a condition or a text message.
+
+77
+00:05:27,566 --> 00:05:31,531
+The flow ends when the workflow reaches no other stage.
+
+78
+00:05:31,531 --> 00:05:32,831
+Click Publish.
+
+79
+00:05:33,282 --> 00:05:37,742
+To use the flow, edit the AI profile, and in the Conversation Flow
+
+80
+00:05:37,742 --> 00:05:39,601
+card, choose it in Flow.
+
+81
+00:05:39,601 --> 00:05:46,292
+Flexible gives the assistant every stage's instructions at once, for customers who jump between tasks.
+
+82
+00:05:50,479 --> 00:05:55,790
+The AI Conversation Turn event starts a workflow after each turn, while the
+
+83
+00:05:55,790 --> 00:05:58,216
+conversation is still going on.
+
+84
+00:05:58,216 --> 00:06:03,199
+Turns chooses Both sides, What the customer says, or What the AI says.
+
+85
+00:06:03,651 --> 00:06:09,019
+Use it to notify a supervisor when a customer mentions cancelling, for example.
+
+86
+00:06:09,019 --> 00:06:12,808
+These workflows run between turns, so keep them short:
+
+87
+00:06:12,808 --> 00:06:15,271
+a slow one delays the next reply.
+
+88
+00:06:15,722 --> 00:06:20,788
+After a conversation, the AI chat session events take over, as the AI
+
+89
+00:06:20,788 --> 00:06:22,882
+in Workflows video shows.
+
+90
+00:06:22,882 --> 00:06:28,084
+For calls and texts, the Contact Center Event adds AI call answered, AI
+
+91
+00:06:28,084 --> 00:06:31,462
+conversation ended and AI handoff requested.
+
+92
+00:06:33,462 --> 00:06:38,860
+Prepare the conversation, give the assistant your workflows as tools, guide it in
+
+93
+00:06:38,860 --> 00:06:43,079
+stages, and react to every turn, all from the workflow editor.
+
+94
+00:06:43,079 --> 00:06:44,692
+Thanks for watching.
+

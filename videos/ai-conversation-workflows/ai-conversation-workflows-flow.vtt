@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:03.189 --> 00:00:08.656
+Open a workflow, here Booking flow, that starts with the AI Conversation Flow
+
+00:00:08.656 --> 00:00:13.729
+Started event, then drag an AI Conversation Stage task onto the canvas.
+
+00:00:14.180 --> 00:00:19.288
+Give the stage a Stage name, here Verify identity, and Instructions that apply
+
+00:00:19.288 --> 00:00:22.390
+only while the conversation is in this stage.
+
+00:00:22.845 --> 00:00:28.081
+In the Ways Out card, Ways out lists how the stage can end, one per line:
+
+00:00:28.081 --> 00:00:32.124
+a name, a colon, and when the assistant should take it.
+
+00:00:32.124 --> 00:00:34.244
+Here, Verified and Failed.
+
+00:00:34.244 --> 00:00:38.155
+Click Apply, and each becomes an outcome of the task.
+
+00:00:38.607 --> 00:00:43.547
+Connect each outcome to the next stage, or to another task first, such
+
+00:00:43.547 --> 00:00:46.082
+as a condition or a text message.
+
+00:00:46.082 --> 00:00:50.047
+The flow ends when the workflow reaches no other stage.
+
+00:00:50.047 --> 00:00:51.347
+Click Publish.
+
+00:00:51.798 --> 00:00:56.258
+To use the flow, edit the AI profile, and in the Conversation Flow
+
+00:00:56.258 --> 00:00:58.117
+card, choose it in Flow.
+
+00:00:58.117 --> 00:01:04.808
+Flexible gives the assistant every stage's instructions at once, for customers who jump between tasks.
+

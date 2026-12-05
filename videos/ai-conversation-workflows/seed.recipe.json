@@ -1,0 +1,90 @@
+{
+  "name": "conv-wf-seed",
+  "displayName": "Seed for ai-conversation-workflows",
+  "description": "",
+  "author": "",
+  "website": "",
+  "version": "1.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "settings",
+      "DefaultAIDeploymentSettings": {
+        "DefaultChatDeploymentName": "gpt-4.1-mini",
+        "DefaultUtilityDeploymentName": "gpt-4.1-mini"
+      }
+    },
+    {
+      "name": "AIProfile",
+      "Profiles": [
+        {
+          "Source": "Azure",
+          "Name": "contoso-assistant",
+          "DisplayText": "Contoso assistant",
+          "WelcomeMessage": "Hello, how can I help you today?",
+          "Type": "Chat",
+          "TitleType": "InitialPrompt",
+          "Properties": {
+            "AIProfileMetadata": {
+              "SystemMessage": "You are the assistant of Contoso, a clinic. You help customers book, move and cancel appointments. Keep answers short. Never invent appointment times: use your tools."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "WorkflowType",
+      "data": [
+        {
+          "WorkflowTypeId": "4find0appointment0times000",
+          "Name": "Find appointment times",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            { "ActivityId": "4find0tool0called0000000", "Name": "AIToolCalledEvent", "X": 80, "Y": 90, "IsStart": true, "Properties": {} },
+            { "ActivityId": "4find0set0output00000000", "Name": "SetOutputTask", "X": 330, "Y": 90, "IsStart": false,
+              "Properties": { "OutputName": "slots", "Value": { "Expression": "'9:30 AM, 11:00 AM and 2:15 PM'" } } }
+          ],
+          "Transitions": [
+            { "Id": 1, "SourceActivityId": "4find0tool0called0000000", "SourceOutcomeName": "Done", "DestinationActivityId": "4find0set0output00000000" }
+          ]
+        },
+        {
+          "WorkflowTypeId": "4booking0flow00000000000",
+          "Name": "Booking flow",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            { "ActivityId": "4booking0started00000000", "Name": "AIConversationFlowStartedEvent", "X": 80, "Y": 90, "IsStart": true, "Properties": {} },
+            { "ActivityId": "4booking0stage000000000", "Name": "AIConversationStageTask", "X": 330, "Y": 260, "IsStart": false,
+              "Properties": {
+                "StageName": "Book appointment",
+                "Instructions": "Offer the free times from your tool and book the one the customer picks.",
+                "WaysOut": "Booked: the customer confirmed a time\nAgent: the customer asks for a person"
+              } }
+          ],
+          "Transitions": []
+        },
+        {
+          "WorkflowTypeId": "4watch0cancellations0000",
+          "Name": "Watch for cancellations",
+          "IsEnabled": false,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [],
+          "Transitions": []
+        }
+      ]
+    }
+  ]
+}
