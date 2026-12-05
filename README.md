@@ -176,6 +176,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Report Builder Filters: Conditions, Result Filters and Viewer Controls](videos/report-builder-filters) | 5:01 | [https://youtu.be/GEuXPujOY1Q](https://youtu.be/GEuXPujOY1Q) | [CrestApps/CrestApps.OrchardCore#814](https://github.com/CrestApps/CrestApps.OrchardCore/pull/814) |
 | [Report Builder Formulas: Calculated Fields, Labels and Rates](videos/report-builder-formulas) | 3:41 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Report Groups and PDF Export in the Report Builder](videos/report-builder-groups-and-pdf) | 3:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Report Builder Viewer Filters: Calendar Periods, Choice Lists, Exclude](videos/report-builder-viewer-filters) | 4:53 | [https://youtu.be/1AVAUhF7Wqc](https://youtu.be/1AVAUhF7Wqc) | [CrestApps/CrestApps.OrchardCore#1389](https://github.com/CrestApps/CrestApps.OrchardCore/pull/1389) |
 | [Report Builder Visuals: Tables, Charts, Metrics and Pivot Tables](videos/report-builder-visuals) | 4:39 | [https://youtu.be/spjD98iW4rA](https://youtu.be/spjD98iW4rA) | [CrestApps/CrestApps.OrchardCore#814](https://github.com/CrestApps/CrestApps.OrchardCore/pull/814) |
 | [Report Builder Workflows: Email, Export and Share Reports Automatically](videos/report-builder-workflows) | 4:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Report Subscriptions: Email a Report Every Day, Week or Month](videos/report-subscriptions) | 5:50 | [https://youtu.be/sZD3-LrShi4](https://youtu.be/sZD3-LrShi4) | CrestApps/CrestApps.OrchardCore |
@@ -195,6 +196,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Site Administration Walkthroughs: Fields, Roles, Users and Imports](videos/site-administration-walkthroughs) | 5:14 | [https://youtu.be/f1en3LF024s](https://youtu.be/f1en3LF024s) | CrestApps/CrestApps.OrchardCore |
 | [Wizards, Recipes and Shared Resources: Guided Steps and Quick Setups](videos/site-wizard-recipes) | 5:50 | [https://youtu.be/zUdxT1apl6o](https://youtu.be/zUdxT1apl6o) | CrestApps/CrestApps.OrchardCore |
 | [Staff: One Record for Everyone Who Works for You](videos/staff) | 6:39 | [https://youtu.be/HFnSidq5vIE](https://youtu.be/HFnSidq5vIE) | CrestApps/CrestApps.OrchardCore |
+| [Staff: Leave, Leavers, Pay Rates and Badge PINs](videos/staff-employment-pay-and-badges) | 5:00 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Store Credit, Loyalty Points and Referrals](videos/store-credit-loyalty-referrals) | 5:40 | [https://youtu.be/Fj5tPfvyvt4](https://youtu.be/Fj5tPfvyvt4) | CrestApps/CrestApps.OrchardCore |
 | [Stripe: Cards, Apple Pay, Google Pay, Saved Cards and Disputes](videos/stripe-wallets-cards-disputes) | 4:37 | [https://youtu.be/Risxpz0rhnI](https://youtu.be/Risxpz0rhnI) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions and Memberships: Plans, Sign-up and Agreements](videos/subscriptions) | 5:23 | [https://youtu.be/et7VwbG0KWk](https://youtu.be/et7VwbG0KWk) | CrestApps/CrestApps.OrchardCore |
