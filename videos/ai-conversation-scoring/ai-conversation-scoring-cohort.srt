@@ -1,0 +1,80 @@
+1
+00:00:03,258 --> 00:00:07,101
+Open Artificial Intelligence, QA, and click Add Cohort.
+
+2
+00:00:07,101 --> 00:00:08,424
+Give it a Name.
+
+3
+00:00:08,424 --> 00:00:10,692
+Score conversations is ticked:
+
+4
+00:00:10,692 --> 00:00:15,038
+clear it later to pause the cohort without losing its settings.
+
+5
+00:00:15,489 --> 00:00:20,683
+Under Sampling, AI profiles chooses whose conversations are sampled.
+
+6
+00:00:20,683 --> 00:00:24,753
+Sample is the share that is scored, here 20 percent.
+
+7
+00:00:24,753 --> 00:00:29,174
+A conversation is in or out of the sample for good, so it
+
+8
+00:00:29,174 --> 00:00:31,139
+is never scored twice.
+
+9
+00:00:31,591 --> 00:00:36,784
+Under Scoring, Success criteria are your own conditions, one per line.
+
+10
+00:00:36,784 --> 00:00:44,097
+The judge also scores resolution, sentiment, tool failures, transfers and tone on every conversation.
+
+11
+00:00:44,097 --> 00:00:47,651
+Passing score is the lowest score that passes.
+
+12
+00:00:48,102 --> 00:00:53,071
+Check answers against the knowledge base searches the profile's knowledge for what the
+
+13
+00:00:53,071 --> 00:00:57,392
+customer asked, and flags any fact the AI stated that it does not support.
+
+14
+00:00:57,883 --> 00:01:00,720
+Judge model chooses the model that scores.
+
+15
+00:01:00,720 --> 00:01:01,725
+Click Save.
+
+16
+00:01:01,725 --> 00:01:06,157
+The cohort shows a Scoring badge, and every ten minutes it scores the
+
+17
+00:01:06,157 --> 00:01:08,343
+conversations that have closed.
+
+18
+00:01:08,794 --> 00:01:14,071
+On the list, a cohort shows Scoring or Paused, its sample, its profiles,
+
+19
+00:01:14,071 --> 00:01:17,521
+and Knowledge check when answers are checked.
+
+20
+00:01:17,521 --> 00:01:22,934
+Delete, in its actions menu, removes the cohort and keeps its evaluations.
+

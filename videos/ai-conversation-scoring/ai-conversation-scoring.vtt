@@ -1,0 +1,272 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.628
+Once an AI assistant is live, you need to know how its conversations go.
+
+00:00:05.628 --> 00:00:10.137
+This video shows how to score a sample of real conversations, read the
+
+00:00:10.137 --> 00:00:13.460
+QA dashboard, and get alerted when a number slips.
+
+00:00:18.060 --> 00:00:22.908
+An assistant answers far more conversations than anyone can read.
+
+00:00:22.908 --> 00:00:25.980
+Problems hide in the ones nobody opens.
+
+00:00:26.730 --> 00:00:29.934
+Thumbs up and thumbs down tell you little.
+
+00:00:29.934 --> 00:00:34.940
+Most customers never rate, and a rating does not say what went wrong.
+
+00:00:35.690 --> 00:00:40.728
+A judge model reads a finished conversation with the profile's instructions.
+
+00:00:40.728 --> 00:00:44.599
+It gives a score out of 100, each of your criteria met or
+
+00:00:44.599 --> 00:00:46.750
+not, and the issues it found.
+
+00:00:47.500 --> 00:00:51.642
+The scores feed a dashboard and alert rules, so a drop in quality
+
+00:00:51.642 --> 00:00:53.450
+reaches you the same day.
+
+00:00:57.650 --> 00:01:03.356
+With the AI Quality feature on, Artificial Intelligence, QA holds the QA cohorts.
+
+00:01:03.356 --> 00:01:08.930
+A cohort scores a share of the closed conversations of the profiles you choose.
+
+00:01:09.680 --> 00:01:14.479
+The AI QA Dashboard is a report, so it needs the Reports feature.
+
+00:01:14.479 --> 00:01:16.980
+It opens from the cohorts list.
+
+00:01:17.730 --> 00:01:23.299
+Artificial Intelligence, Alert Rules holds rules that each watch one metric and tell
+
+00:01:23.299 --> 00:01:25.650
+you when it crosses a threshold.
+
+00:01:26.400 --> 00:01:32.018
+In workflows, the tasks under AI Conversations score, measure and analyze as steps
+
+00:01:32.018 --> 00:01:33.678
+of your own process.
+
+00:01:33.678 --> 00:01:38.210
+Scoring calls a model, so the site needs a working AI deployment.
+
+00:01:42.468 --> 00:01:46.311
+Open Artificial Intelligence, QA, and click Add Cohort.
+
+00:01:46.311 --> 00:01:47.634
+Give it a Name.
+
+00:01:47.634 --> 00:01:49.902
+Score conversations is ticked:
+
+00:01:49.902 --> 00:01:54.248
+clear it later to pause the cohort without losing its settings.
+
+00:01:54.699 --> 00:01:59.893
+Under Sampling, AI profiles chooses whose conversations are sampled.
+
+00:01:59.893 --> 00:02:03.963
+Sample is the share that is scored, here 20 percent.
+
+00:02:03.963 --> 00:02:08.384
+A conversation is in or out of the sample for good, so it
+
+00:02:08.384 --> 00:02:10.349
+is never scored twice.
+
+00:02:10.801 --> 00:02:15.994
+Under Scoring, Success criteria are your own conditions, one per line.
+
+00:02:15.994 --> 00:02:23.307
+The judge also scores resolution, sentiment, tool failures, transfers and tone on every conversation.
+
+00:02:23.307 --> 00:02:26.861
+Passing score is the lowest score that passes.
+
+00:02:27.312 --> 00:02:32.281
+Check answers against the knowledge base searches the profile's knowledge for what the
+
+00:02:32.281 --> 00:02:36.602
+customer asked, and flags any fact the AI stated that it does not support.
+
+00:02:37.093 --> 00:02:39.930
+Judge model chooses the model that scores.
+
+00:02:39.930 --> 00:02:40.935
+Click Save.
+
+00:02:40.935 --> 00:02:45.367
+The cohort shows a Scoring badge, and every ten minutes it scores the
+
+00:02:45.367 --> 00:02:47.553
+conversations that have closed.
+
+00:02:48.004 --> 00:02:53.281
+On the list, a cohort shows Scoring or Paused, its sample, its profiles,
+
+00:02:53.281 --> 00:02:56.731
+and Knowledge check when answers are checked.
+
+00:02:56.731 --> 00:03:02.144
+Delete, in its actions menu, removes the cohort and keeps its evaluations.
+
+00:03:06.344 --> 00:03:12.446
+Click QA Dashboard above the list, or Dashboard on a cohort to see only that cohort.
+
+00:03:12.446 --> 00:03:15.294
+The report opens on the last 7 days.
+
+00:03:15.744 --> 00:03:21.105
+Summary shows how many conversations were Scored, the Average score, and the share
+
+00:03:21.105 --> 00:03:23.299
+that Passed and were Resolved.
+
+00:03:23.299 --> 00:03:28.294
+Scored by day shows the trend, and By day lists the same numbers in a table.
+
+00:03:28.746 --> 00:03:32.993
+Issues found counts the problems by kind, such as a failed tool or
+
+00:03:32.993 --> 00:03:35.765
+an answer the knowledge does not support.
+
+00:03:35.765 --> 00:03:39.716
+Sentiment at the end shows how customers felt when they left.
+
+00:03:40.168 --> 00:03:45.388
+Top questions lists the most frequent opening questions, with the share resolved.
+
+00:03:45.388 --> 00:03:48.868
+Lowest scores lists the conversations to read first:
+
+00:03:48.868 --> 00:03:50.848
+click a Session to open it.
+
+00:03:51.299 --> 00:03:56.762
+The QA cohort filter switches between one cohort and Every scored conversation.
+
+00:03:56.762 --> 00:04:02.289
+For your own tables, the Report Builder has a Conversation evaluations data set.
+
+00:04:06.488 --> 00:04:11.094
+Open Artificial Intelligence, Alert Rules, and click Add Alert Rule.
+
+00:04:11.094 --> 00:04:14.518
+Give it a Name, and leave Check this rule ticked.
+
+00:04:14.518 --> 00:04:20.868
+Under Condition, choose the Metric to watch, here the share of scored conversations that failed.
+
+00:04:21.318 --> 00:04:26.591
+AI profile limits the rule to one profile, or stays on Every profile.
+
+00:04:26.591 --> 00:04:30.668
+Alert when the value compares it with the Threshold:
+
+00:04:30.668 --> 00:04:35.378
+above it, below it, or a rise or fall from the window before.
+
+00:04:35.835 --> 00:04:38.914
+Window is how far back the rule measures.
+
+00:04:38.914 --> 00:04:44.091
+Minimum samples is the fewest a window needs, so two bad conversations in
+
+00:04:44.091 --> 00:04:46.319
+a quiet hour raise no alarm.
+
+00:04:46.319 --> 00:04:49.465
+Check every sets how often the rule looks.
+
+00:04:49.915 --> 00:04:56.508
+Under Notifications, Email takes the addresses to tell when the rule triggers and when it resolves.
+
+00:04:56.508 --> 00:04:57.575
+Click Save.
+
+00:05:00.965 --> 00:05:06.218
+The list shows each rule as OK, Alerting or Paused, with its latest value.
+
+00:05:06.218 --> 00:05:10.880
+A rule tells you once when it triggers and once when it resolves,
+
+00:05:10.880 --> 00:05:12.521
+not at every check.
+
+00:05:12.521 --> 00:05:14.885
+Delete is in its actions menu.
+
+00:05:19.084 --> 00:05:22.168
+A workflow does the same with more control.
+
+00:05:22.168 --> 00:05:27.078
+This one starts with AI Chat Session Closed, and Split Traffic sends one
+
+00:05:27.078 --> 00:05:29.784
+conversation in five on to be scored.
+
+00:05:37.511 --> 00:05:44.233
+Evaluate AI Conversation takes the Criteria, the Passing score and a Label, such as Weekly QA.
+
+00:05:44.233 --> 00:05:48.670
+Conversation is already set to the conversation that closed.
+
+00:05:48.670 --> 00:05:52.367
+The task ends on Passed, Failed or Not evaluated:
+
+00:05:52.367 --> 00:05:56.131
+connect Failed to a notification for a supervisor.
+
+00:05:59.036 --> 00:06:04.454
+The AI Conversation Evaluated event starts a workflow after every score, for one
+
+00:06:04.454 --> 00:06:06.280
+Profile or Any profile.
+
+00:06:06.280 --> 00:06:10.816
+Tick Only conversations that failed to react to the failures only.
+
+00:06:15.713 --> 00:06:20.239
+Watching a metric from a workflow, and reacting to an alert rule, are
+
+00:06:20.239 --> 00:06:22.653
+in the AI quality workflows video.
+
+00:06:26.846 --> 00:06:31.532
+After you add a post-session task or a conversion goal to a profile,
+
+00:06:31.532 --> 00:06:34.254
+older conversations lack its results.
+
+00:06:34.254 --> 00:06:41.916
+The Rerun AI Conversation Analysis task analyzes a finished conversation again with the profile's current settings.
+
+00:06:42.367 --> 00:06:45.505
+Conversation takes the session to analyze.
+
+00:06:45.505 --> 00:06:49.887
+The task ends on Done, Nothing to analyze or Not found, and a
+
+00:06:49.887 --> 00:06:53.287
+For Each loop runs it over a list of sessions.
+
+00:06:55.287 --> 00:07:01.073
+Score a sample, watch the dashboard, and let alert rules tell you when quality slips.
+
+00:07:01.073 --> 00:07:02.727
+Thanks for watching.
+

@@ -1,0 +1,94 @@
+{
+  "title": "AI Conversation Scoring: QA Cohorts, a Dashboard and Alert Rules | CrestApps for Orchard Core",
+  "description": "An AI assistant answers far more conversations than anyone can read, and a thumbs down does not say what went wrong. With the CrestApps AI Quality feature, a QA cohort scores a share of the real conversations of the AI profiles you choose: a judge model reads each finished conversation and gives a score out of 100, your criteria met or not, and the issues it found. The AI QA Dashboard shows the scores, the issues and the conversations to read first, and alert rules tell you when a metric crosses a threshold. The same steps are available as workflow tasks.\n\nIn this video:\n• Why score conversations, and how cohorts, the dashboard, alert rules and workflow tasks fit together\n• Adding a QA cohort: the profiles, the sample, success criteria and the knowledge check\n• The QA dashboard: scores by day, issues, sentiment, top questions and the lowest scores\n• Alert rules: the metric, the threshold, the window and who is told\n• Scoring in a workflow: Split Traffic, Evaluate AI Conversation and the AI Conversation Evaluated event\n• Analyzing a finished conversation again",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI",
+    "AI quality",
+    "conversation scoring",
+    "QA",
+    "AI evaluation",
+    "AI monitoring",
+    "alert rules",
+    "hallucination detection",
+    "workflows",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why score conversations"
+    },
+    {
+      "time": "0:54",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:39",
+      "title": "Add a QA cohort"
+    },
+    {
+      "time": "3:03",
+      "title": "The QA dashboard"
+    },
+    {
+      "time": "4:03",
+      "title": "Alert rules"
+    },
+    {
+      "time": "5:15",
+      "title": "Scoring in a workflow"
+    },
+    {
+      "time": "6:23",
+      "title": "Analyze a conversation again"
+    },
+    {
+      "time": "6:54",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Test and Monitor AI Conversations (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/conversation-quality"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/conversation-quality"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Quality"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/conversation-quality.md",
+    "src/CrestApps.Docs/docs/ai/conversation-quality.md"
+  ],
+  "length": "7:04"
+}
