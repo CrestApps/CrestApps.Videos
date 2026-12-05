@@ -1,0 +1,28 @@
+1
+00:00:03,189 --> 00:00:05,411
+Open Tools, Background Tasks.
+
+2
+00:00:05,411 --> 00:00:08,713
+Agent checkout expiry runs every five minutes.
+
+3
+00:00:08,713 --> 00:00:13,918
+It expires the agent checkouts that were not completed in time, and releases
+
+4
+00:00:13,918 --> 00:00:15,569
+the stock they held.
+
+5
+00:00:16,840 --> 00:00:22,348
+Signing key rotation replaces the store's signing key when it is ninety days old.
+
+6
+00:00:22,348 --> 00:00:25,956
+The keys themselves are kept in the site's secrets.
+
+7
+00:00:25,956 --> 00:00:30,450
+Agent product feeds push sends the daily feed to agent platforms.
+

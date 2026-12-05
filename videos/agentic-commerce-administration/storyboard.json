@@ -1,0 +1,277 @@
+{
+  "title": "Agentic commerce for administrators",
+  "output": "agentic-commerce-administration",
+  "spoken": {
+    "UCP": "U.C.P.",
+    "ACP": "A.C.P.",
+    "AP2": "A.P. two",
+    "A2A": "A to A",
+    "MCP": "M.C.P.",
+    "API": "A.P.I.",
+    "ID": "I.D.",
+    "OAuth": "O.Auth",
+    "OpenID": "Open I.D.",
+    "ChatGPT": "Chat G.P.T."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Agentic commerce for administrators",
+      "subtitle": "Features, permissions, recipes and deployment",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Selling through AI agents is a family of features, with its own permissions, recipes and background tasks. This video is for the administrator: what to turn on, who may change what, how account linking is set up, and how to move platforms to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why it needs an administrator",
+      "subtitle": "What the store owner cannot do alone",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A store owner adds agent platforms and gives them keys. But a protocol only works once its feature is on, and that is the administrator's part."
+            },
+            {
+              "id": "why-2",
+              "text": "A platform's key lets its agents place orders in your store. So who may add platforms, and who may change how agents pay, has to be decided on purpose."
+            },
+            {
+              "id": "why-3",
+              "text": "And a test site and a live site have to stay apart, with test payments on one and never on the other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Features, permissions, recipes and tasks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The features are under Tools, Features, in the Commerce category. Agentic Commerce is the base, and every protocol, feed and extra builds on it."
+            },
+            {
+              "id": "how-2",
+              "text": "Three permissions guard the screens: one for the platforms, one for the settings, and one for the agent feeds."
+            },
+            {
+              "id": "how-3",
+              "text": "Two recipes turn on a working setup, a deployment step moves platforms between sites, and background tasks do the housekeeping."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The features",
+      "subtitle": "What each one adds",
+      "short": "features",
+      "clips": [
+        {
+          "id": "03-features",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "Open Tools, Features. Agentic Commerce adds the platforms under Commerce, AI Agents, the settings, and the one checkout every agent uses. It needs the store profile, checkout, orders, products, webhooks and secrets."
+            },
+            {
+              "id": "feat-2",
+              "text": "Universal Commerce Protocol is for agents such as Google AI Mode and Gemini. Agentic Commerce Protocol is for ChatGPT. Turn on the one each of your platforms uses."
+            },
+            {
+              "id": "feat-3",
+              "text": "UCP Catalog and Cart lets agents search your catalog and build a cart. UCP Account Linking lets a buyer link their store account to an agent, and needs the OpenID server."
+            },
+            {
+              "id": "feat-4",
+              "text": "UCP over MCP, UCP over A2A and ACP over MCP serve agents that reach your store in those ways. Agent Product Feeds publishes your products for agents. Agent Payments Protocol (Preview) adds mandates to UCP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The recipes",
+      "subtitle": "A working setup in one click",
+      "short": "recipes",
+      "clips": [
+        {
+          "id": "04-recipes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Open Tools, Recipes, and search for agentic. Agentic commerce: sample turns on both protocols, the agent feeds and Test payments, and adds a Test agent platform in test mode. Run it on a test site."
+            },
+            {
+              "id": "rec-2",
+              "text": "Test payments confirms a payment without moving money, so it is only active on a development site unless your host's configuration allows it elsewhere. Keep it off your live site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Permissions",
+      "subtitle": "Who may change what",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "05-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Manage AI agent platforms opens Commerce, AI Agents: adding platforms, their keys and their secrets."
+            },
+            {
+              "id": "perm-2",
+              "text": "Manage agentic commerce settings opens Settings, Commerce, Agentic Commerce. Manage agent product feeds opens Settings, Commerce, Agent Feeds. The Administrator and Store manager roles have all three."
+            },
+            {
+              "id": "perm-3",
+              "text": "Agents themselves need no role and no user. A platform signs in with its own key, and its agents buy through the same checkout, with the same rules, as any buyer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Set up account linking",
+      "subtitle": "So an agent can check out as the buyer",
+      "short": "linking",
+      "clips": [
+        {
+          "id": "06-linking",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "link-1",
+              "text": "For account linking, run the recipe Agentic commerce: UCP account linking. It turns on the OpenID server, token validation and UCP Account Linking, and adds the scopes agents ask buyers for: checking out as them, and reading their orders."
+            },
+            {
+              "id": "link-2",
+              "text": "Then add an OpenID Connect application for each platform, with the authorization code flow, under Access Control, OpenID Connect, Applications."
+            },
+            {
+              "id": "link-3",
+              "text": "Give the application's client ID to the store owner, who enters it in the platform's OAuth client ID. A buyer then approves the link on your site's sign-in page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Background tasks",
+      "subtitle": "The housekeeping the store does by itself",
+      "short": "tasks",
+      "clips": [
+        {
+          "id": "07-tasks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "Open Tools, Background Tasks. Agent checkout expiry runs every five minutes. It expires the agent checkouts that were not completed in time, and releases the stock they held."
+            },
+            {
+              "id": "task-2",
+              "text": "Signing key rotation replaces the store's signing key when it is ninety days old. The keys themselves are kept in the site's secrets. Agent product feeds push sends the daily feed to agent platforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Move platforms to another site",
+      "subtitle": "The deployment step, without credentials",
+      "short": "deploy",
+      "clips": [
+        {
+          "id": "08-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy platforms to another site, open Tools, Deployments, Plans, and add the AI agent platforms step to a plan. It exports every platform, without its credentials."
+            },
+            {
+              "id": "dep-2",
+              "text": "API keys and signing secrets are never exported. On the other site, open each imported platform and give it a new key and a new secret."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Follow agent sales",
+      "subtitle": "The Sales Summary widget, and tools for your own AI assistant",
+      "clips": [
+        {
+          "id": "09-dashboard",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dash-1",
+              "text": "To follow what agents sell, add a Sales Summary widget to the admin dashboard, and under Orders counted choose Orders placed by AI agents. The widget then counts only the orders of the AI agents channel."
+            }
+          ]
+        },
+        {
+          "id": "09-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tool-1",
+              "text": "An AI assistant for your staff can answer questions about agents too. On an AI profile's Capabilities tab, the Agentic Commerce category has List Agent Checkouts, Get Agent Feed Status and Push Agent Feeds. The AI tools have their own videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Turn on the protocols your platforms use, give the right roles the right permissions, and keep test payments on test sites. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
