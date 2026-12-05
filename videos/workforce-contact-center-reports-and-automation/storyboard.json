@@ -1,0 +1,230 @@
+{
+  "title": "Contact Center Workforce: Reports and Automation",
+  "output": "workforce-contact-center-reports-and-automation",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Center Workforce: Reports and Automation",
+      "subtitle": "Reports, alerts, the AI assistant and deployment",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Adherence and forecasting record a lot about a contact center's day. This video shows how to report on it, start a workflow when an agent is out of adherence, give an AI assistant its tools, and move the setup to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why reports and automation",
+      "subtitle": "Use what adherence and forecasting record",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The real-time board shows this minute, and a worker's day shows one person. Neither shows a team's adherence over a month, or how close last week came to its forecast."
+            },
+            {
+              "id": "why-2",
+              "text": "And a supervisor who is away from the board doesn't see an agent who has been out of adherence for ten minutes."
+            },
+            {
+              "id": "why-3",
+              "text": "Report data sets, a workflow event and tools for an AI assistant put those records to work, without anyone watching a screen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An addition to four features you may use",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Report Builder's Workforce data source gets Adherence days and Adherence segments from Workforce Adherence, and Forecast intervals from Workforce Forecasting."
+            },
+            {
+              "id": "how-2",
+              "text": "Workflows get the Agent Out Of Adherence event, in the Workforce group."
+            },
+            {
+              "id": "how-3",
+              "text": "AI profiles get tools in the Workforce category, among them Who's out of adherence and Forecast summary."
+            },
+            {
+              "id": "how-4",
+              "text": "Deployment plans get steps for the adherence rule sets, the forecasting setup and the Contact Center time stages. Each of these builders has a video of its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Report on adherence and forecasts",
+      "subtitle": "Three data sets in the Report Builder",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "03-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "Open Reports, Report Builder, click New Report, and add a data set. Under Workforce, pick Adherence days: one row for each worker and day."
+            },
+            {
+              "id": "rep-2",
+              "text": "Its fields include the Worker, the Team, the Day, Adherence percent and Conformance percent, and the scheduled and worked hours. Put Team and Day on the report with the average adherence to see a trend."
+            },
+            {
+              "id": "rep-3",
+              "text": "Adherence segments has a row for each stretch of a day: the Scheduled activity, the Agent state, whether it was In adherence or an Exception, and its Minutes. Use it to see which activity slips most."
+            },
+            {
+              "id": "rep-4",
+              "text": "Forecast intervals has a row for each forecast and quarter hour: the Planning group, the Status, the Contacts, and the Agents needed. Filter on Status equals Active to report on the forecast in use."
+            },
+            {
+              "id": "rep-5",
+              "text": "Readers see the rows of the teams they manage, so the same report serves every supervisor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Alert on an agent out of adherence",
+      "subtitle": "The Agent Out Of Adherence workflow event",
+      "short": "workflow",
+      "clips": [
+        {
+          "id": "04-workflow",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "Open Design, Workflows, and create a workflow. In its Activities list, open the Events tab, and in the Workforce group add Agent Out Of Adherence."
+            },
+            {
+              "id": "wf-2",
+              "text": "It starts when an agent has been out of adherence for longer than their rule allows, which is the Alert after of the team's adherence rule set. It starts once for each lapse."
+            },
+            {
+              "id": "wf-3",
+              "text": "Under Teams, choose the teams the workflow is for, or none for every team. A parent team doesn't include its sub-teams here."
+            },
+            {
+              "id": "wf-4",
+              "text": "Connect the event to a task that notifies or emails the team lead. The workflow receives the worker and the team, so the message can name the agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Tools for an AI assistant",
+      "subtitle": "Who's out of adherence and Forecast summary",
+      "short": "ai",
+      "clips": [
+        {
+          "id": "05-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "Open Artificial Intelligence, Profiles, edit a profile and open its Capabilities tab. In the Agents and Tools card, the Workforce category includes Who's out of adherence and Forecast summary."
+            },
+            {
+              "id": "ai-2",
+              "text": "Who's out of adherence lists the agents out of adherence at that moment, in the teams the person asking manages. Forecast summary sums up the active forecast of a planning group for a day. Tick them and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ask the assistant",
+      "subtitle": "Questions it can answer",
+      "clips": [
+        {
+          "id": "06-ask",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ask-1",
+              "text": "A supervisor asks who is out of adherence, and gets each agent's team, scheduled activity, state and minutes out."
+            },
+            {
+              "id": "ask-2",
+              "text": "A planner asks what the forecast is for Support voice tomorrow, and gets the contacts expected, the handle time and the busiest part of the day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move the setup",
+      "subtitle": "Three deployment plan steps",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "07-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy the setup to another site, open Tools, Deployments, Plans, open a plan and click Add Step. In the Workforce category, Forecasting setup exports every planning group, forecast event and capacity plan."
+            },
+            {
+              "id": "dep-2",
+              "text": "Adherence rule sets exports every adherence rule set, with the teams it applies to and its rules. Teams are matched by name on the site you import into, so bring the teams first."
+            },
+            {
+              "id": "dep-3",
+              "text": "With the Contact Center Time Tracker feature on, a third step, Contact Center time stages, exports the Time Tracker stage of each agent state and break reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The adherence days and the forecast become reports, an alert reaches the team lead as it happens, and the setup travels with a deployment plan. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
