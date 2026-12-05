@@ -1,0 +1,272 @@
+{
+  "title": "Speaking Style, Guardrails and Privacy",
+  "output": "ai-speaking-style-guardrails-privacy",
+  "spoken": {
+    "Data Processing & Metrics": "Data Processing and Metrics"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Speaking Style, Guardrails and Privacy",
+      "subtitle": "How the AI talks, what it refuses, and what is kept",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Three sets of options on each AI profile shape how the AI talks, what it refuses to discuss, and what is kept of its conversations. This video shows speaking styles, guardrails and privacy, and how to add styles and topics of your own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why styles, guardrails and privacy",
+      "subtitle": "Sound right, stay on safe ground, keep only what you need",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An assistant that talks to customers has to sound right, stay away from topics it must not discuss, and keep no more of each conversation than you want kept."
+            },
+            {
+              "id": "why-2",
+              "text": "Writing all of that into every profile's instructions is slow, and every author words it differently."
+            },
+            {
+              "id": "why-3",
+              "text": "So each AI profile has three sets of options: speaking styles that you tick, guardrails that refuse topics, and privacy choices for what is stored."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three cards and two lists",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Speaking styles are short, tested sections added to the end of the AI's instructions. They are in the Speaking Style card of the profile's Content tab."
+            },
+            {
+              "id": "how-2",
+              "text": "Guardrails are in the Guardrails card of the same tab. The utility model checks each message against the topics you tick, on top of Prompt Security."
+            },
+            {
+              "id": "how-3",
+              "text": "The Privacy card is on the Data Processing & Metrics tab: what to keep of each conversation, and for how long."
+            },
+            {
+              "id": "how-4",
+              "text": "Your own styles and topics are kept under Artificial Intelligence, in Speaking Styles and Guardrail Topics, and every profile can use them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Choose speaking styles",
+      "subtitle": "Tested sections you tick on a profile",
+      "short": "styles",
+      "clips": [
+        {
+          "id": "03-styles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sty-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit a profile. On the Content tab, the Speaking Style card lists the styles, each with a line that says what it does."
+            },
+            {
+              "id": "sty-2",
+              "text": "AI Disclosure makes the assistant say it is an AI when asked. Scope Limits keeps it on what its instructions cover, and High Empathy acknowledges how an upset customer feels before solving the problem."
+            },
+            {
+              "id": "sty-3",
+              "text": "Echo Verification, NATO Spelling, Speech Normalization and Filler Words are written for phone calls: reading details back, spelling letters, and saying numbers and dates the way people say them. Fuzzy Name Matching treats names that sound alike as possible matches."
+            },
+            {
+              "id": "sty-4",
+              "text": "Tick the ones you want and click Save. Each adds its section after the persona and the instructions, on every channel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add your own speaking style",
+      "subtitle": "Your tone of voice, on every profile",
+      "short": "own-style",
+      "clips": [
+        {
+          "id": "04-own-style",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "own-1",
+              "text": "For your brand's tone of voice, open Artificial Intelligence, Speaking Styles, which needs the Manage AI profile templates permission. The page lists every style, the ones the site comes with included, to edit or delete. Click Add Speaking Style."
+            },
+            {
+              "id": "own-2",
+              "text": "Enter a Title and a Description: the profile editor shows them beside the checkbox. Technical name cannot be changed later. Category is already set to Speaking style, and Listable can stay unticked: it is for the prompt template picker."
+            },
+            {
+              "id": "own-3",
+              "text": "Write the section in System prompt, the way you want the AI to read it, and click Save. The style appears in the Speaking Style card of every profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Refuse topics with guardrails",
+      "subtitle": "What to check, and what the AI says instead",
+      "short": "guardrails",
+      "clips": [
+        {
+          "id": "05-guardrails",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "grd-1",
+              "text": "On the profile's Content tab, the Guardrails card comes after Prompt Security. Tick Check what the customer says, Check the AI's replies, or both."
+            },
+            {
+              "id": "grd-2",
+              "text": "Under Topics to refuse, tick the topics, such as Self-harm, Illegal activity, and Medical, legal or financial advice."
+            },
+            {
+              "id": "grd-3",
+              "text": "Other topics to refuse describes topics of this profile alone, in a sentence or two, such as competitors' prices."
+            },
+            {
+              "id": "grd-4",
+              "text": "Placeholder reply is what the AI says instead. Left empty, it uses the default shown in the box. Click Save."
+            },
+            {
+              "id": "grd-5",
+              "text": "Each check is one more request to the utility model, which judges what a message asks for, not single words. A refused message never reaches the model or the profile's tools, and a refused reply is replaced before it is sent or spoken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "See a guardrail refuse",
+      "subtitle": "A test in the chat",
+      "clips": [
+        {
+          "id": "06-try",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "try-1",
+              "text": "To test it, open a chat with the profile and ask about a refused topic, here a competitor's prices. The assistant answers with the placeholder reply instead."
+            },
+            {
+              "id": "try-2",
+              "text": "An ordinary question still gets its answer. If the utility model cannot be reached, the conversation goes on unchecked, so the customer is never left without a reply."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Your own topics, and reacting",
+      "subtitle": "Guardrail Topics and a workflow event",
+      "short": "topics",
+      "clips": [
+        {
+          "id": "07-topics",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "top-1",
+              "text": "When several profiles must refuse the same thing, add a topic. Open Artificial Intelligence, Guardrail Topics, and click Add Guardrail Topic."
+            },
+            {
+              "id": "top-2",
+              "text": "Give it a Title, such as Competitors, and describe in System prompt what is not allowed, in a sentence or two. Click Save, and the topic appears in the Guardrails card of every profile."
+            },
+            {
+              "id": "top-3",
+              "text": "To act when a guardrail refuses a message, start a workflow with the AI Guardrail Triggered event, for one profile or Any profile. It can notify a supervisor, or hand the conversation to a person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Privacy",
+      "subtitle": "What is kept, and for how long",
+      "short": "privacy",
+      "clips": [
+        {
+          "id": "08-privacy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prv-1",
+              "text": "On the Data Processing & Metrics tab, in the Privacy card, What to keep has three choices. Everything keeps the full transcript, the summaries, the extracted fields and the evaluations."
+            },
+            {
+              "id": "prv-2",
+              "text": "Everything except personal details replaces names, addresses, phone numbers, email addresses, and card and account numbers with placeholders. Times, outcomes and scores only deletes the transcript and clears those texts."
+            },
+            {
+              "id": "prv-3",
+              "text": "The choice applies about fifteen minutes after a conversation ends, once its workflows and analysis have read it, and only to conversations that end after you choose it."
+            },
+            {
+              "id": "prv-4",
+              "text": "Names to keep lists names that are not the customer's personal details, such as the assistant's name and the business's, so they stay in the transcript."
+            },
+            {
+              "id": "prv-5",
+              "text": "Delete conversations after removes a conversation after that many days without activity. Leave it empty to keep conversations, and click Save."
+            },
+            {
+              "id": "prv-6",
+              "text": "With personal details removed, the recordings of AI phone calls are bleeped too. Contact memory is kept apart, so turn off Save to contact memory if it should not hold personal details either."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the styles that fit, refuse the topics that do not belong, and keep only what you need of each conversation. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
