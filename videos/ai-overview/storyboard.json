@@ -1,0 +1,257 @@
+{
+  "title": "AI at a glance",
+  "output": "ai-overview",
+  "spoken": {
+    "AI": "A.I.",
+    "MCP": "M.C.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI at a glance",
+      "subtitle": "A tour of the Artificial Intelligence menu",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The AI features let you build assistants that answer questions, chat with your visitors and work from your own documents. This video is a tour of the screens where you set them up, in the order you use them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a tour",
+      "subtitle": "Many screens, one chain",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The Artificial Intelligence menu has many screens, and each one has its own video. Without the big picture, it is hard to know where to start."
+            },
+            {
+              "id": "why-2",
+              "text": "Every assistant rests on the same short chain. Once you know the chain, each screen has an obvious place."
+            },
+            {
+              "id": "why-3",
+              "text": "Most people only ever chat with an assistant. The setup screens are for the few people who build them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Connection, deployment, profile, chat",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A provider connection is the account that links your site to an AI service. A deployment is one model of that service that the site may use."
+            },
+            {
+              "id": "how-2",
+              "text": "A profile is an assistant: a model, plus your instructions. People talk to a profile in a chat."
+            },
+            {
+              "id": "how-3",
+              "text": "Knowledge and tools are optional extras. Data sources let a profile answer from your content, and tools let it take action."
+            },
+            {
+              "id": "how-4",
+              "text": "The site-wide choices, such as the default models, are under Settings, Artificial Intelligence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Connections and deployments",
+      "subtitle": "The AI service and its models",
+      "short": "connections",
+      "clips": [
+        {
+          "id": "03-connections",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "conn-1",
+              "text": "Open Artificial Intelligence, Provider Connections. Each row is an account at an AI service. Add Connection lists the providers your site can use."
+            },
+            {
+              "id": "conn-2",
+              "text": "Open Deployments. Each row is one model, with the connection it is used through. A site usually has one model for chatting, and one embedding model for searching documents."
+            },
+            {
+              "id": "conn-3",
+              "text": "Add Deployment adds another model. Nothing else works until the site has one connection and one chat deployment, so this is where setup starts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Profiles",
+      "subtitle": "Your assistants",
+      "short": "profiles",
+      "clips": [
+        {
+          "id": "04-profiles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prof-1",
+              "text": "Open Artificial Intelligence, Profiles. Each row is an assistant or a task, with its name and its type."
+            },
+            {
+              "id": "prof-2",
+              "text": "Click Add Profile. The New AI Profile window offers ready-made starting points, and Blank profile, which opens the full editor with nothing filled in."
+            },
+            {
+              "id": "prof-3",
+              "text": "Close the window. Templates and Personas, in the same menu, hold the reusable parts: starting points for profiles, pieces of instructions, and characters with a name and a tone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Chat",
+      "subtitle": "Talk to a profile, or to a model",
+      "short": "chat",
+      "clips": [
+        {
+          "id": "05-chat",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chat-1",
+              "text": "To talk to a profile, open its Actions menu and click New Chat. Type a question and press Enter. The answer follows the instructions of the profile."
+            },
+            {
+              "id": "chat-2",
+              "text": "Chat Interactions is a different kind of chat. Click New Chat, and you talk to a model directly, with the settings in a panel beside the conversation. No profile is needed."
+            },
+            {
+              "id": "chat-3",
+              "text": "A profile can also open from any admin page, or sit on your website for visitors, as a chat widget."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Knowledge and tools",
+      "subtitle": "Answers from your content, and actions",
+      "short": "knowledge",
+      "clips": [
+        {
+          "id": "06-knowledge",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "Open Data Sources. A data source is a body of knowledge, such as the articles of your site, that a profile searches before it answers. Add Data Source creates one."
+            },
+            {
+              "id": "know-2",
+              "text": "Open Tool Instances. A tool lets an assistant do something, such as call your order system. Add Tool Instance sets one up."
+            },
+            {
+              "id": "know-3",
+              "text": "Under Model Context Protocol, MCP Hosts connects your assistants to the tools of other systems. You give a profile its knowledge and its tools in the profile editor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Site settings",
+      "subtitle": "Settings, Artificial Intelligence",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "07-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Artificial Intelligence. The page is a stack of cards, and each card belongs to one feature."
+            },
+            {
+              "id": "set-2",
+              "text": "The Default Deployments card matters most. The Default chat deployment is the model a profile uses when it does not choose its own."
+            },
+            {
+              "id": "set-3",
+              "text": "A card, like a menu item, appears only when its feature is on. An administrator turns features on under Tools, Features."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Where to go next",
+      "subtitle": "One video for each step",
+      "clips": [
+        {
+          "id": "08-next",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "next-1",
+              "text": "To connect your site to an AI service, watch the video on connections and deployments."
+            },
+            {
+              "id": "next-2",
+              "text": "To build an assistant, watch the video on profiles, personas and templates, then the one on chat."
+            },
+            {
+              "id": "next-3",
+              "text": "To make it answer from your own documents and pages, watch the videos on knowledge and data sources."
+            },
+            {
+              "id": "next-4",
+              "text": "To let it take action, watch the videos on tools, agents and the Model Context Protocol."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A connection, a deployment, a profile and a chat: that is the chain. Knowledge, tools and settings build on it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

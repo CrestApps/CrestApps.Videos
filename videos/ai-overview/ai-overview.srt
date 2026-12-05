@@ -1,0 +1,280 @@
+1
+00:00:01,000 --> 00:00:05,395
+The AI features let you build assistants that answer questions, chat with your
+
+2
+00:00:05,395 --> 00:00:07,907
+visitors and work from your own documents.
+
+3
+00:00:07,907 --> 00:00:11,256
+This video is a tour of the screens where you set them up,
+
+4
+00:00:11,256 --> 00:00:12,930
+in the order you use them.
+
+5
+00:00:17,530 --> 00:00:22,902
+The Artificial Intelligence menu has many screens, and each one has its own video.
+
+6
+00:00:22,902 --> 00:00:26,870
+Without the big picture, it is hard to know where to start.
+
+7
+00:00:27,620 --> 00:00:30,964
+Every assistant rests on the same short chain.
+
+8
+00:00:30,964 --> 00:00:35,080
+Once you know the chain, each screen has an obvious place.
+
+9
+00:00:35,830 --> 00:00:38,484
+Most people only ever chat with an assistant.
+
+10
+00:00:38,484 --> 00:00:41,710
+The setup screens are for the few people who build them.
+
+11
+00:00:45,910 --> 00:00:50,673
+A provider connection is the account that links your site to an AI service.
+
+12
+00:00:50,673 --> 00:00:54,790
+A deployment is one model of that service that the site may use.
+
+13
+00:00:55,540 --> 00:00:57,621
+A profile is an assistant:
+
+14
+00:00:57,621 --> 00:01:00,093
+a model, plus your instructions.
+
+15
+00:01:00,093 --> 00:01:02,760
+People talk to a profile in a chat.
+
+16
+00:01:03,510 --> 00:01:06,541
+Knowledge and tools are optional extras.
+
+17
+00:01:06,541 --> 00:01:12,340
+Data sources let a profile answer from your content, and tools let it take action.
+
+18
+00:01:13,090 --> 00:01:19,230
+The site-wide choices, such as the default models, are under Settings, Artificial Intelligence.
+
+19
+00:01:23,433 --> 00:01:27,021
+Open Artificial Intelligence, Provider Connections.
+
+20
+00:01:27,021 --> 00:01:29,918
+Each row is an account at an AI service.
+
+21
+00:01:29,918 --> 00:01:33,633
+Add Connection lists the providers your site can use.
+
+22
+00:01:34,083 --> 00:01:35,475
+Open Deployments.
+
+23
+00:01:35,475 --> 00:01:39,591
+Each row is one model, with the connection it is used through.
+
+24
+00:01:39,591 --> 00:01:45,463
+A site usually has one model for chatting, and one embedding model for searching documents.
+
+25
+00:01:45,913 --> 00:01:48,225
+Add Deployment adds another model.
+
+26
+00:01:48,225 --> 00:01:53,023
+Nothing else works until the site has one connection and one chat deployment,
+
+27
+00:01:53,023 --> 00:01:55,103
+so this is where setup starts.
+
+28
+00:01:59,311 --> 00:02:02,398
+Open Artificial Intelligence, Profiles.
+
+29
+00:02:02,398 --> 00:02:07,131
+Each row is an assistant or a task, with its name and its type.
+
+30
+00:02:07,583 --> 00:02:09,050
+Click Add Profile.
+
+31
+00:02:09,050 --> 00:02:14,614
+The New AI Profile window offers ready-made starting points, and Blank profile, which
+
+32
+00:02:14,614 --> 00:02:17,733
+opens the full editor with nothing filled in.
+
+33
+00:02:18,190 --> 00:02:19,683
+Close the window.
+
+34
+00:02:19,683 --> 00:02:24,357
+Templates and Personas, in the same menu, hold the reusable parts:
+
+35
+00:02:24,357 --> 00:02:30,720
+starting points for profiles, pieces of instructions, and characters with a name and a tone.
+
+36
+00:02:34,924 --> 00:02:39,245
+To talk to a profile, open its Actions menu and click New Chat.
+
+37
+00:02:39,245 --> 00:02:41,625
+Type a question and press Enter.
+
+38
+00:02:41,625 --> 00:02:45,194
+The answer follows the instructions of the profile.
+
+39
+00:02:50,045 --> 00:02:53,052
+Chat Interactions is a different kind of chat.
+
+40
+00:02:53,052 --> 00:02:57,273
+Click New Chat, and you talk to a model directly, with the settings
+
+41
+00:02:57,273 --> 00:02:59,644
+in a panel beside the conversation.
+
+42
+00:02:59,644 --> 00:03:01,205
+No profile is needed.
+
+43
+00:03:01,656 --> 00:03:05,657
+A profile can also open from any admin page, or sit on your
+
+44
+00:03:05,657 --> 00:03:08,426
+website for visitors, as a chat widget.
+
+45
+00:03:12,629 --> 00:03:14,069
+Open Data Sources.
+
+46
+00:03:14,069 --> 00:03:18,089
+A data source is a body of knowledge, such as the articles of
+
+47
+00:03:18,089 --> 00:03:21,629
+your site, that a profile searches before it answers.
+
+48
+00:03:21,629 --> 00:03:23,669
+Add Data Source creates one.
+
+49
+00:03:24,120 --> 00:03:25,703
+Open Tool Instances.
+
+50
+00:03:25,703 --> 00:03:30,329
+A tool lets an assistant do something, such as call your order system.
+
+51
+00:03:30,329 --> 00:03:32,520
+Add Tool Instance sets one up.
+
+52
+00:03:32,971 --> 00:03:39,610
+Under Model Context Protocol, MCP Hosts connects your assistants to the tools of other systems.
+
+53
+00:03:39,610 --> 00:03:44,541
+You give a profile its knowledge and its tools in the profile editor.
+
+54
+00:03:48,737 --> 00:03:51,627
+Open Settings, Artificial Intelligence.
+
+55
+00:03:51,627 --> 00:03:56,317
+The page is a stack of cards, and each card belongs to one feature.
+
+56
+00:03:59,662 --> 00:04:02,271
+The Default Deployments card matters most.
+
+57
+00:04:02,271 --> 00:04:06,293
+The Default chat deployment is the model a profile uses when it does
+
+58
+00:04:06,293 --> 00:04:07,652
+not choose its own.
+
+59
+00:04:08,105 --> 00:04:12,813
+A card, like a menu item, appears only when its feature is on.
+
+60
+00:04:12,813 --> 00:04:17,175
+An administrator turns features on under Tools, Features.
+
+61
+00:04:21,375 --> 00:04:27,135
+To connect your site to an AI service, watch the video on connections and deployments.
+
+62
+00:04:27,885 --> 00:04:33,156
+To build an assistant, watch the video on profiles, personas and templates, then
+
+63
+00:04:33,156 --> 00:04:34,505
+the one on chat.
+
+64
+00:04:35,255 --> 00:04:39,633
+To make it answer from your own documents and pages, watch the videos
+
+65
+00:04:39,633 --> 00:04:41,735
+on knowledge and data sources.
+
+66
+00:04:42,485 --> 00:04:48,825
+To let it take action, watch the videos on tools, agents and the Model Context Protocol.
+
+67
+00:04:50,825 --> 00:04:54,405
+A connection, a deployment, a profile and a chat:
+
+68
+00:04:54,405 --> 00:04:55,968
+that is the chain.
+
+69
+00:04:55,968 --> 00:04:59,092
+Knowledge, tools and settings build on it.
+
+70
+00:04:59,092 --> 00:05:00,785
+Thanks for watching.
+
