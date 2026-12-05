@@ -1,0 +1,288 @@
+1
+00:00:01,000 --> 00:00:06,848
+Filters decide which data a report shows, and which choices the people who run it get.
+
+2
+00:00:06,848 --> 00:00:12,378
+This video covers conditions and values, date filters, filters on the result, and
+
+3
+00:00:12,378 --> 00:00:15,810
+the controls viewers use, in the Report Builder.
+
+4
+00:00:20,410 --> 00:00:24,358
+A report over everything is slow to run and hard to read.
+
+5
+00:00:24,358 --> 00:00:27,491
+Most questions are about a part of the data:
+
+6
+00:00:27,491 --> 00:00:30,750
+this month, one campaign, the open activities.
+
+7
+00:00:31,500 --> 00:00:34,343
+Some of those limits are yours to set once.
+
+8
+00:00:34,343 --> 00:00:38,229
+Others belong to the reader, who wants to pick a period or an
+
+9
+00:00:38,229 --> 00:00:40,550
+agent without opening the builder.
+
+10
+00:00:41,300 --> 00:00:42,948
+A filter does both:
+
+11
+00:00:42,948 --> 00:00:47,760
+it narrows the data, and it can show above the report as a control.
+
+12
+00:00:51,960 --> 00:00:56,541
+Filters sit on the Filters shelf, on the Design tab of a report.
+
+13
+00:00:56,541 --> 00:01:00,140
+Click one, and its settings are under Properties.
+
+14
+00:01:00,890 --> 00:01:04,925
+A filter on a field narrows the rows before they are grouped.
+
+15
+00:01:04,925 --> 00:01:09,442
+A filter on a result column narrows the finished rows, such as agents
+
+16
+00:01:09,442 --> 00:01:11,550
+with at least ten activities.
+
+17
+00:01:12,300 --> 00:01:13,719
+Filters combine:
+
+18
+00:01:13,719 --> 00:01:16,363
+a row must match every one of them.
+
+19
+00:01:16,363 --> 00:01:21,200
+A filter viewers cannot change always applies, and they never see it.
+
+20
+00:01:25,390 --> 00:01:29,411
+Drag a field onto Filters, or click the filter icon next to it
+
+21
+00:01:29,411 --> 00:01:30,771
+in the Data pane.
+
+22
+00:01:30,771 --> 00:01:32,250
+Here it is Channel.
+
+23
+00:01:32,702 --> 00:01:35,751
+Condition says how the value is compared.
+
+24
+00:01:35,751 --> 00:01:36,724
+For text:
+
+25
+00:01:36,724 --> 00:01:42,756
+is, is not, is one of, contains, starts with, ends with, is empty, and their opposites.
+
+26
+00:01:42,756 --> 00:01:44,702
+Pick is, and type Phone.
+
+27
+00:01:45,152 --> 00:01:48,291
+For is one of, enter one value per line.
+
+28
+00:01:48,291 --> 00:01:52,522
+Text is compared without regard to upper and lower case.
+
+29
+00:01:52,972 --> 00:01:58,000
+A column's menu has Filter on this field, which adds the same kind of filter.
+
+30
+00:01:58,000 --> 00:02:00,362
+The cross on a filter removes it.
+
+31
+00:02:04,563 --> 00:02:09,549
+A report starts with a filter on its main date, as a recent period.
+
+32
+00:02:09,549 --> 00:02:15,422
+Its Default period offers days, weeks, months, quarters and years, from Today to
+
+33
+00:02:15,422 --> 00:02:17,403
+Last year, or All time.
+
+34
+00:02:17,854 --> 00:02:20,682
+A date field has conditions of its own.
+
+35
+00:02:20,682 --> 00:02:25,144
+Is between takes a From and a To, and either side can stay empty.
+
+36
+00:02:25,144 --> 00:02:28,224
+A date without a time covers the whole day.
+
+37
+00:02:28,674 --> 00:02:33,012
+Is in the last number of days counts back from today, and today
+
+38
+00:02:33,012 --> 00:02:34,459
+is the first day.
+
+39
+00:02:34,459 --> 00:02:38,734
+Numbers compare the same way, with is at least and is at most.
+
+40
+00:02:42,916 --> 00:02:46,613
+Drag a measure, such as Number of rows, onto Filters.
+
+41
+00:02:46,613 --> 00:02:48,932
+It is added as a result filter:
+
+42
+00:02:48,932 --> 00:02:54,196
+Applies to reads Result, after grouping, and Column names the column compared.
+
+43
+00:02:54,647 --> 00:02:57,274
+Its condition starts on is at least.
+
+44
+00:02:57,274 --> 00:03:02,277
+Type 10, and the report keeps only the groups with ten activities or more.
+
+45
+00:03:06,455 --> 00:03:08,933
+Tick Let viewers change this filter.
+
+46
+00:03:08,933 --> 00:03:13,654
+The filter shows above the report, the values you set become its defaults,
+
+47
+00:03:13,654 --> 00:03:15,955
+and its pill gets a Viewer badge.
+
+48
+00:03:16,411 --> 00:03:21,516
+Filter label is the name viewers see, and Control is how they choose.
+
+49
+00:03:21,516 --> 00:03:22,537
+For text:
+
+50
+00:03:22,537 --> 00:03:27,369
+Automatic, Text box, Drop-down list or List with several choices.
+
+51
+00:03:27,369 --> 00:03:32,611
+A list takes its Choices from the data, unless you pick another source.
+
+52
+00:03:33,061 --> 00:03:38,247
+A date offers Recent period and Date range, a number offers Number range,
+
+53
+00:03:38,247 --> 00:03:41,201
+and a yes or no field offers Yes or no.
+
+54
+00:03:46,107 --> 00:03:49,122
+Some controls set the condition for you:
+
+55
+00:03:49,122 --> 00:03:54,234
+a list with several choices uses is one of, and a range uses is between.
+
+56
+00:03:54,234 --> 00:03:58,297
+The Preview shows the controls; click Apply to try them.
+
+57
+00:04:02,450 --> 00:04:04,516
+Publish, and run the report.
+
+58
+00:04:04,516 --> 00:04:08,951
+The filters viewers can change are above it, each with its control.
+
+59
+00:04:08,951 --> 00:04:11,260
+Pick the values, and click Show.
+
+60
+00:04:11,712 --> 00:04:15,492
+The filters they cannot change still apply, out of sight.
+
+61
+00:04:15,492 --> 00:04:19,872
+And when nothing matches, the table is empty and its total is zero.
+
+62
+00:04:20,322 --> 00:04:24,078
+Reset Filters goes back to the report's default filters.
+
+63
+00:04:24,078 --> 00:04:28,622
+A report set to wait for its viewers has Run Report in place of Show.
+
+64
+00:04:32,822 --> 00:04:35,335
+A report for one period at a time:
+
+65
+00:04:35,335 --> 00:04:39,042
+the main date as a recent period that viewers change.
+
+66
+00:04:39,792 --> 00:04:42,415
+A report for one agent at a time:
+
+67
+00:04:42,415 --> 00:04:44,972
+Assigned to as a drop-down list.
+
+68
+00:04:45,722 --> 00:04:47,207
+Only what matters:
+
+69
+00:04:47,207 --> 00:04:50,302
+a result filter that hides the small groups.
+
+70
+00:04:52,302 --> 00:04:56,838
+Filter the rows, filter the result, and hand the reader the controls that
+
+71
+00:04:56,838 --> 00:04:58,389
+are theirs to change.
+
+72
+00:04:58,389 --> 00:04:59,882
+Thanks for watching.
+
