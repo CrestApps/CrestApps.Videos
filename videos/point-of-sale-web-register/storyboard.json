@@ -1,0 +1,276 @@
+{
+  "title": "Point of sale: the web register",
+  "output": "point-of-sale-web-register",
+  "spoken": {
+    "SKU": "S.K.U.",
+    "×": "times"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The web register",
+      "subtitle": "A cash register in your browser",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The web register is a cash register in your browser. This video follows a shift at the counter: opening the register, ringing up amounts by department and items by SKU, taking cash and cards, and closing the shift with its count."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a web register",
+      "subtitle": "Ring up by amount, in the same store",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A small store rings up most sales by amount: ten dollars of candy, a coffee, a lottery ticket. Looking up an item for each of them would slow the line."
+            },
+            {
+              "id": "why-2",
+              "text": "A separate cash register keeps those sales apart from your online store, its taxes and its reports."
+            },
+            {
+              "id": "why-3",
+              "text": "The web register is a page of your admin. It rings up amounts by department and items by SKU, and every sale is an order of your store, taxed as it should be."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Registers, shifts, departments and tickets",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A register is a till at one of your stores. A shift is one person's time at it, from the cash put in the drawer to the count at the end."
+            },
+            {
+              "id": "how-2",
+              "text": "A department is what an amount is rung up in when there is no item to track, such as Candy. Each one has a key on the register."
+            },
+            {
+              "id": "how-3",
+              "text": "A ticket is the sale being rung up. Total and Pay adds the tax, and takes cash, a card, or both."
+            },
+            {
+              "id": "how-4",
+              "text": "The web register is under Commerce, Point of Sale, Web Register. Staff need the Sell at a register permission, and access to the admin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Open the register and a shift",
+      "subtitle": "Pick a register, count the float",
+      "short": "open",
+      "clips": [
+        {
+          "id": "03-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Open Commerce, Point of Sale, Web Register. If you may sell at more than one register, pick yours. Each card says whether the register is open, and by whom."
+            },
+            {
+              "id": "open-2",
+              "text": "With no open shift, the register asks for the Opening float: the cash you put in the drawer to give change from. Enter it, and click Open Shift."
+            },
+            {
+              "id": "open-3",
+              "text": "The register appears. The Ticket is on the left, and the keypad and the department keys are on the right. The badge at the top counts the shift's sales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ring up by department",
+      "subtitle": "Key in the amount, press the department",
+      "short": "departments",
+      "clips": [
+        {
+          "id": "04-department",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "Key in the amount, cents first, on the keypad or your keyboard: one, zero, zero, zero is ten dollars. Then press a department, here Candy. The line is on the ticket."
+            },
+            {
+              "id": "dep-2",
+              "text": "A key with a preset amount rings it up alone. Press Coffee with nothing keyed in, and it adds its price."
+            },
+            {
+              "id": "dep-3",
+              "text": "To ring up several, key in how many, press the times key, then the amount and the department. Three, times, one fifty, Candy is three at a dollar fifty."
+            },
+            {
+              "id": "dep-4",
+              "text": "A department can have a least and a most amount. Key in a thousand dollars for Candy by mistake, and the register refuses it and tells you to check the amount."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ring up an item",
+      "subtitle": "Scan a barcode or enter a SKU",
+      "short": "items",
+      "clips": [
+        {
+          "id": "05-item",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "item-1",
+              "text": "To sell a product, scan its barcode, or type its SKU in the box and press Enter. The product joins the ticket at its price, and its stock comes off the register's store."
+            },
+            {
+              "id": "item-2",
+              "text": "Click a line, then Void Line, to take it off the ticket. Void Ticket clears the whole ticket, to start again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Take the payment",
+      "subtitle": "Cash, a card, or both",
+      "short": "pay",
+      "clips": [
+        {
+          "id": "06-pay",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Click Total and Pay. The Take payment window shows the Subtotal, the Tax your store worked out, the Total, and what is Due."
+            },
+            {
+              "id": "pay-2",
+              "text": "For cash, enter the Cash handed over, or click one of the quick amounts, and click Take Cash. The register shows the change to hand back."
+            },
+            {
+              "id": "pay-3",
+              "text": "For a card, charge it on your counter terminal first. Then click Card Paid, with the terminal's Approval code if you like. Cash and a card can share a sale: after the first, the window shows what is still due."
+            },
+            {
+              "id": "pay-4",
+              "text": "Print Receipt opens the receipt, ready to print. New Sale clears the register for the next customer. Before anything is paid, Back to the Ticket voids the sale, so you can change it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Cash in or out, and the shift report",
+      "subtitle": "The drawer during the day",
+      "short": "cash",
+      "clips": [
+        {
+          "id": "07-cash",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cash-1",
+              "text": "Cash that moves outside a sale is recorded with Cash In or Out. Choose Put In or Take Out, enter the Amount and a Reason, such as a cash drop to the safe, and click Record."
+            },
+            {
+              "id": "cash-2",
+              "text": "Shift Report shows how the shift is going: the sales and the tax, how they were paid, what the drawer should hold, and what each department rang up. You can print it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Close the shift",
+      "subtitle": "Count the drawer",
+      "short": "close",
+      "clips": [
+        {
+          "id": "08-close",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "close-1",
+              "text": "At the end of the shift, click Close Shift. Count the cash in the drawer, float included, and enter it under Cash counted. Add a Note if the count is off, such as why it is short."
+            },
+            {
+              "id": "close-2",
+              "text": "Click Close Shift. The closing report shows what was counted against what the drawer should hold, and the difference. Print it, and click Done. The register is ready for the next shift."
+            },
+            {
+              "id": "close-3",
+              "text": "The web register does not name a customer, take discount codes or gift cards, use Stripe readers, or take returns. A till app does those."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "What the manager sees",
+      "subtitle": "The shift and its sales in the admin",
+      "short": "manager",
+      "clips": [
+        {
+          "id": "09-manager",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mgr-1",
+              "text": "A manager finds the shift under Commerce, Point of Sale, Shifts, with its sales, its cash drawer, the tax collected, and what each department rang up."
+            },
+            {
+              "id": "mgr-2",
+              "text": "Every sale is an order under Commerce, Orders, with a badge that names its register. An amount rung up in a department is a line of the order, under the department's name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Open a shift, ring up by department or by item, take the payment and count the drawer, all in the browser and all in the same store. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
