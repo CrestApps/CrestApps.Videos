@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:03.187 --> 00:00:07.628
+Some UCP platforms can show your checkout inside their own page, so the
+
+00:00:07.628 --> 00:00:10.339
+buyer finishes without leaving the agent.
+
+00:00:10.339 --> 00:00:14.607
+Ask the platform for the addresses of the pages that show checkouts.
+
+00:00:15.059 --> 00:00:21.179
+Open the platform, and enter them under Embedding origins, one per line, as
+
+00:00:21.179 --> 00:00:23.974
+https and a host, with no path.
+
+00:00:23.974 --> 00:00:25.259
+Click Save.
+
+00:00:25.709 --> 00:00:32.104
+Then, under Settings, Commerce, Agentic Commerce, tick Allow embedded checkout, and save.
+
+00:00:32.104 --> 00:00:37.759
+Your checkout shows inside the platform's page only when your site uses https.
+

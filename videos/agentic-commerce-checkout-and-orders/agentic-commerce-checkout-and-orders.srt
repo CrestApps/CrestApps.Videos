@@ -1,0 +1,336 @@
+1
+00:00:01,000 --> 00:00:05,689
+Once an agent platform may buy from your store, you decide how its
+
+2
+00:00:05,689 --> 00:00:07,707
+agents check out and pay.
+
+3
+00:00:07,707 --> 00:00:13,894
+This video shows the Agentic Commerce settings, orders from AI agents, embedded checkout,
+
+4
+00:00:13,894 --> 00:00:17,150
+linked accounts, and how to stop a platform.
+
+5
+00:00:21,750 --> 00:00:26,420
+An agent's checkout holds your stock while the buyer makes up their mind.
+
+6
+00:00:26,420 --> 00:00:31,090
+You decide for how long, and how many checkouts a platform may keep open.
+
+7
+00:00:31,840 --> 00:00:34,090
+Agents pay with tokens, not cards.
+
+8
+00:00:34,090 --> 00:00:38,197
+Your store has to know which tokens to offer, and what happens when
+
+9
+00:00:38,197 --> 00:00:41,010
+the buyer's bank wants to approve a payment.
+
+10
+00:00:41,760 --> 00:00:45,840
+And once the order is placed, it has to be an order like any other.
+
+11
+00:00:50,040 --> 00:00:54,271
+Settings, Commerce, Agentic Commerce has three cards:
+
+12
+00:00:54,271 --> 00:00:58,860
+Agent Checkouts, How Agents Pay, and 3-D Secure by Agents.
+
+13
+00:00:58,860 --> 00:01:01,370
+They apply to every platform.
+
+14
+00:01:02,120 --> 00:01:07,507
+A platform's own page, under Commerce, AI Agents, holds what is particular to it:
+
+15
+00:01:07,507 --> 00:01:12,027
+how its agents may pay, where its pages may show your checkout, and
+
+16
+00:01:12,027 --> 00:01:14,070
+whether its agents may buy.
+
+17
+00:01:14,820 --> 00:01:19,620
+Agent orders are under Commerce, Orders, with every other order.
+
+18
+00:01:23,824 --> 00:01:27,111
+Open Settings, Commerce, Agentic Commerce.
+
+19
+00:01:27,111 --> 00:01:32,590
+Checkout lifetime is how many hours an agent's checkout holds its items in
+
+20
+00:01:32,590 --> 00:01:35,604
+stock before it expires, from 1 to 72.
+
+21
+00:01:36,059 --> 00:01:41,164
+Open checkouts per platform is the most checkouts one platform may keep open
+
+22
+00:01:41,164 --> 00:01:44,339
+at once, so no agent can hold all your stock.
+
+23
+00:01:44,789 --> 00:01:48,870
+Let UCP platforms the store doesn't know buy lets a platform that is
+
+24
+00:01:48,870 --> 00:01:52,455
+not in your list buy, when it signs its requests with a key
+
+25
+00:01:52,455 --> 00:01:54,496
+from its own published profile.
+
+26
+00:01:54,496 --> 00:01:57,749
+Leave it off to sell only to the platforms you added.
+
+27
+00:02:01,940 --> 00:02:07,833
+Under How Agents Pay, Stripe business profile is your Stripe business profile ID.
+
+28
+00:02:07,833 --> 00:02:11,898
+Google's agents give your store payment tokens for it.
+
+29
+00:02:11,898 --> 00:02:15,760
+ChatGPT's agents pay with Stripe tokens without it.
+
+30
+00:02:16,210 --> 00:02:22,385
+Offer Google Pay to UCP agents lets Google's agents pay with Google Pay, charged through Stripe.
+
+31
+00:02:22,385 --> 00:02:27,107
+Enter your Google Pay merchant ID and Google Pay merchant name, and keep
+
+32
+00:02:27,107 --> 00:02:31,950
+Use Google Pay's test environment ticked until Stripe uses your live keys.
+
+33
+00:02:32,401 --> 00:02:36,471
+Some banks ask the buyer to approve a payment with 3-D Secure.
+
+34
+00:02:36,471 --> 00:02:40,661
+Normally the agent then gives the buyer a link to your checkout.
+
+35
+00:02:41,112 --> 00:02:46,090
+Under 3-D Secure by Agents, tick Let agents run 3-D Secure, and enter
+
+36
+00:02:46,090 --> 00:02:53,589
+the Acquirer BIN, Acquirer country, Acquirer merchant ID and Merchant name your payment provider gives you.
+
+37
+00:02:53,589 --> 00:02:56,377
+3-D Secure requestor ID is optional.
+
+38
+00:02:56,377 --> 00:02:59,762
+An agent that can run it then does so itself.
+
+39
+00:03:00,213 --> 00:03:05,227
+On a platform's own page, Payment handlers limits the ways its agents may
+
+40
+00:03:05,227 --> 00:03:06,751
+pay, one per line.
+
+41
+00:03:06,751 --> 00:03:10,433
+Leave it empty to allow every way your store offers.
+
+42
+00:03:14,636 --> 00:03:19,587
+Open Commerce, Orders, and choose AI agents in the channel filter.
+
+43
+00:03:19,587 --> 00:03:22,613
+An agent's order is an ordinary order:
+
+44
+00:03:22,613 --> 00:03:26,396
+you fulfill, ship, cancel and refund it as usual.
+
+45
+00:03:28,803 --> 00:03:34,076
+While the agent's checkout is open, the order is held as a draft, with its stock.
+
+46
+00:03:34,076 --> 00:03:37,410
+It is paid when the agent completes the checkout.
+
+47
+00:03:37,410 --> 00:03:41,713
+A checkout that is canceled, or that expires, releases the stock.
+
+48
+00:03:42,164 --> 00:03:46,966
+When the order is paid, canceled or refunded, or its shipment ships or
+
+49
+00:03:46,966 --> 00:03:50,125
+is delivered, your store tells the platform.
+
+50
+00:03:50,125 --> 00:03:55,244
+If the platform does not answer, the store tries again for nearly two days.
+
+51
+00:03:55,695 --> 00:03:59,596
+When only the buyer can finish, such as approving a payment with their
+
+52
+00:03:59,596 --> 00:04:01,649
+bank, the agent gives them a link.
+
+53
+00:04:01,649 --> 00:04:05,755
+It opens your own checkout in their browser, with the items already in it.
+
+54
+00:04:09,942 --> 00:04:14,383
+Some UCP platforms can show your checkout inside their own page, so the
+
+55
+00:04:14,383 --> 00:04:17,094
+buyer finishes without leaving the agent.
+
+56
+00:04:17,094 --> 00:04:21,362
+Ask the platform for the addresses of the pages that show checkouts.
+
+57
+00:04:21,814 --> 00:04:27,934
+Open the platform, and enter them under Embedding origins, one per line, as
+
+58
+00:04:27,934 --> 00:04:30,729
+https and a host, with no path.
+
+59
+00:04:30,729 --> 00:04:32,014
+Click Save.
+
+60
+00:04:32,464 --> 00:04:38,859
+Then, under Settings, Commerce, Agentic Commerce, tick Allow embedded checkout, and save.
+
+61
+00:04:38,859 --> 00:04:44,514
+Your checkout shows inside the platform's page only when your site uses https.
+
+62
+00:04:48,695 --> 00:04:52,286
+A buyer can link their account on your store to an agent.
+
+63
+00:04:52,286 --> 00:04:57,645
+The agent then checks out as them, with their saved addresses, and can see their orders.
+
+64
+00:04:58,095 --> 00:05:05,693
+Your administrator turns on UCP Account Linking and adds an OpenID Connect application for the platform.
+
+65
+00:05:05,693 --> 00:05:10,873
+Enter that application's client ID in the platform's OAuth client ID.
+
+66
+00:05:10,873 --> 00:05:15,155
+The buyer approves the link on your site's sign-in page.
+
+67
+00:05:19,341 --> 00:05:23,533
+To pause a platform, untick Its agents may buy, and save.
+
+68
+00:05:23,533 --> 00:05:30,521
+Its agents cannot start, change or complete checkouts, and the list shows the platform as Disabled.
+
+69
+00:05:30,971 --> 00:05:35,540
+To remove a platform, click Delete on the list, and confirm.
+
+70
+00:05:35,540 --> 00:05:39,971
+Its agents cannot buy any more, and its key stops working.
+
+71
+00:05:44,171 --> 00:05:47,277
+The platform says your store refused its key.
+
+72
+00:05:47,277 --> 00:05:51,296
+Check that it has the latest key, that Its agents may buy is
+
+73
+00:05:51,296 --> 00:05:55,071
+ticked, and that its address is in Allowed IP addresses.
+
+74
+00:05:55,821 --> 00:05:57,470
+An agent cannot pay.
+
+75
+00:05:57,470 --> 00:06:04,129
+Check that Stripe is connected and, for Google's agents, that Stripe business profile is filled in.
+
+76
+00:06:04,129 --> 00:06:08,061
+A platform in Test mode pays only with test credentials.
+
+77
+00:06:08,811 --> 00:06:11,611
+The platform gets no order updates.
+
+78
+00:06:11,611 --> 00:06:17,551
+For an ACP platform, fill in Order updates address, and give it a signing secret.
+
+79
+00:06:18,301 --> 00:06:20,782
+A product is not offered to agents.
+
+80
+00:06:20,782 --> 00:06:24,655
+Check Show to AI agents and Let AI agents check out on the
+
+81
+00:06:24,655 --> 00:06:27,681
+product, and in the product feed's settings.
+
+82
+00:06:29,681 --> 00:06:33,886
+Set once how agents check out and pay, and their orders arrive in
+
+83
+00:06:33,886 --> 00:06:36,491
+the same screens as every other order.
+
+84
+00:06:36,491 --> 00:06:38,031
+Thanks for watching.
+
