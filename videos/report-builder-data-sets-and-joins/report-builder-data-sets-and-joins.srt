@@ -1,0 +1,276 @@
+1
+00:00:01,000 --> 00:00:04,561
+A report can read several data sets at once, as long as it
+
+2
+00:00:04,561 --> 00:00:06,730
+knows which rows belong together.
+
+3
+00:00:06,730 --> 00:00:10,625
+This video shows how to add data sets in the Report Builder, how
+
+4
+00:00:10,625 --> 00:00:14,130
+they are joined, and how to choose the rows a join keeps.
+
+5
+00:00:18,730 --> 00:00:21,556
+Data lives in separate data sets:
+
+6
+00:00:21,556 --> 00:00:26,120
+activities in one, users in another, contacts in a third.
+
+7
+00:00:26,870 --> 00:00:29,244
+A question often needs two of them:
+
+8
+00:00:29,244 --> 00:00:33,703
+the activities of each agent with the agent's email, or of each contact
+
+9
+00:00:33,703 --> 00:00:35,440
+with the contact's name.
+
+10
+00:00:36,190 --> 00:00:40,113
+A join matches the rows of two data sets on a column they
+
+11
+00:00:40,113 --> 00:00:42,480
+share, so one report reads both.
+
+12
+00:00:46,680 --> 00:00:50,561
+Add data set, at the top of the Data pane of a report,
+
+13
+00:00:50,561 --> 00:00:53,860
+opens the list of every data set you may use.
+
+14
+00:00:54,610 --> 00:00:58,199
+Data sets that your site already links are joined for you.
+
+15
+00:00:58,199 --> 00:01:02,910
+For the others, the builder suggests the columns to match, and you check them.
+
+16
+00:01:03,660 --> 00:01:05,783
+Joins show in three places:
+
+17
+00:01:05,783 --> 00:01:11,700
+the Joins row of the Design tab, Properties, and the Data model tab, which draws them.
+
+18
+00:01:15,887 --> 00:01:17,428
+Click Add data set.
+
+19
+00:01:17,428 --> 00:01:21,620
+The list on the left shows All, then each data source with its
+
+20
+00:01:21,620 --> 00:01:23,223
+number of data sets.
+
+21
+00:01:23,223 --> 00:01:26,737
+Filter finds a data set by its name or description.
+
+22
+00:01:27,188 --> 00:01:28,618
+Add Activities.
+
+23
+00:01:28,618 --> 00:01:32,978
+In the Data pane it is a card marked Base, with its fields
+
+24
+00:01:32,978 --> 00:01:35,771
+in groups and a sign for each type:
+
+25
+00:01:35,771 --> 00:01:39,858
+a hash for numbers, Date for dates, T/F for yes or no.
+
+26
+00:01:40,310 --> 00:01:42,249
+Open Add data set again.
+
+27
+00:01:42,249 --> 00:01:43,994
+It starts on Related:
+
+28
+00:01:43,994 --> 00:01:47,096
+the data sets linked to the ones you have.
+
+29
+00:01:47,096 --> 00:01:49,810
+Add Users, and it is joined for you.
+
+30
+00:01:50,263 --> 00:01:54,927
+A data set you already have says Added, and its button reads Add again.
+
+31
+00:01:54,927 --> 00:01:58,683
+The cross on a card removes the data set, with its join.
+
+32
+00:01:59,135 --> 00:02:03,622
+Search fields, at the top of the pane, finds a field across every
+
+33
+00:02:03,622 --> 00:02:07,035
+data set, and the arrow on a card folds it away.
+
+34
+00:02:11,220 --> 00:02:13,735
+Now add Contact, from Content items.
+
+35
+00:02:13,735 --> 00:02:18,287
+Nothing links it to activities for you, so the builder suggests a pair
+
+36
+00:02:18,287 --> 00:02:22,000
+of matching columns and opens the join under Properties.
+
+37
+00:02:22,452 --> 00:02:26,912
+Under Matching columns, the pair must read Contact ID on the side of
+
+38
+00:02:26,912 --> 00:02:30,951
+the data sets before, and Content item id on the joined side.
+
+39
+00:02:30,951 --> 00:02:33,542
+Pick another column when it does not.
+
+40
+00:02:33,993 --> 00:02:36,484
+The Joins row lists every join.
+
+41
+00:02:36,484 --> 00:02:40,996
+Click one, or the link icon on a data set's card, to open it.
+
+42
+00:02:40,996 --> 00:02:44,363
+A red join still needs its matching columns.
+
+43
+00:02:44,814 --> 00:02:51,104
+Add matching columns adds another pair, and rows match only when every pair is equal.
+
+44
+00:02:55,296 --> 00:02:58,860
+The Data model tab shows each data set as a card.
+
+45
+00:02:58,860 --> 00:03:02,554
+Key columns are marked with a key and listed first.
+
+46
+00:03:02,554 --> 00:03:05,276
+Drag a card by its title to move it.
+
+47
+00:03:05,727 --> 00:03:08,380
+A line connects the columns of a join.
+
+48
+00:03:08,380 --> 00:03:11,997
+To add a pair here, drag a column of one card onto the
+
+49
+00:03:11,997 --> 00:03:13,987
+matching column of another.
+
+50
+00:03:14,438 --> 00:03:18,428
+Click a line or its badge, and the join opens on the right,
+
+51
+00:03:18,428 --> 00:03:21,498
+with its Join type and its matching columns.
+
+52
+00:03:25,698 --> 00:03:29,153
+Join type names each join and the rows it keeps.
+
+53
+00:03:29,153 --> 00:03:33,118
+Inner join keeps only the rows that match on both sides.
+
+54
+00:03:33,571 --> 00:03:38,695
+Left join keeps all the rows before, with the matching rows of this data set.
+
+55
+00:03:38,695 --> 00:03:41,966
+Right join keeps all the rows of this data set.
+
+56
+00:03:41,966 --> 00:03:44,991
+Full join keeps everything from both sides.
+
+57
+00:03:45,443 --> 00:03:48,542
+Before means the data sets added earlier.
+
+58
+00:03:48,542 --> 00:03:53,223
+And a row with an empty value in a matching column never matches.
+
+59
+00:03:53,675 --> 00:03:57,908
+A join repeats a row for each match, so count with Count distinct
+
+60
+00:03:57,908 --> 00:03:59,935
+when a total looks too high.
+
+61
+00:04:04,135 --> 00:04:07,311
+Activities with the agent's email address:
+
+62
+00:04:07,311 --> 00:04:10,155
+Activities and Users, joined for you.
+
+63
+00:04:10,905 --> 00:04:14,011
+Every agent, even without activities:
+
+64
+00:04:14,011 --> 00:04:17,765
+Users first, then Activities with a left join.
+
+65
+00:04:18,515 --> 00:04:21,133
+Who created and who completed:
+
+66
+00:04:21,133 --> 00:04:25,495
+Users added twice, each copy joined on its own column.
+
+67
+00:04:27,495 --> 00:04:31,319
+Add the data sets, let the builder join what it can, check the
+
+68
+00:04:31,319 --> 00:04:34,074
+rest yourself, and choose the rows to keep.
+
+69
+00:04:34,074 --> 00:04:35,535
+Thanks for watching.
+

@@ -1,0 +1,97 @@
+{
+  "title": "Report Builder Data Sets and Joins: Match Data and Choose the Rows | CrestApps for Orchard Core",
+  "description": "Data lives in separate data sets, and a question often needs two of them. In the CrestApps Report Builder, a report reads several data sets at once: the ones your site already links are joined for you, the builder suggests the matching columns for the others, and the join type decides which rows are kept.\n\nIn this video:\n• Why joins, and where data sets and joins are\n• Add data sets: the Add Data Set window, Related, and the Data pane\n• Check a join: Matching columns and the Joins row\n• The Data model tab: cards, key columns and lines\n• Which rows to keep: Inner, Left, Right and Full joins\n• Where they fit",
+  "hashtags": [
+    "OrchardCore",
+    "Reports",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "report builder",
+    "reports",
+    "joins",
+    "inner join",
+    "left join",
+    "data model",
+    "data sets",
+    "relationships",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why joins"
+    },
+    {
+      "time": "0:43",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:12",
+      "title": "Add data sets"
+    },
+    {
+      "time": "2:08",
+      "title": "Check a join"
+    },
+    {
+      "time": "2:52",
+      "title": "The Data model tab"
+    },
+    {
+      "time": "3:22",
+      "title": "Which rows to keep"
+    },
+    {
+      "time": "4:01",
+      "title": "Where they fit"
+    },
+    {
+      "time": "4:26",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: join data sets",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/report-builder/joins"
+    },
+    {
+      "label": "User manual: build a report",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/report-builder/build-a-report"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/report-builder"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "pullRequest": 814,
+    "feature": "CrestApps.OrchardCore.Reports.Builder"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/report-builder/joins.md",
+    "src/CrestApps.Docs/docs/user-manual/report-builder/build-a-report.md"
+  ],
+  "length": "4:37"
+}
