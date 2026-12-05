@@ -1,0 +1,93 @@
+{
+  "title": "AI Conversation Testing: Profile Versions and Simulated Customers | CrestApps for Orchard Core",
+  "description": "A change to an AI profile can fix one conversation and break another, and trying it by hand means typing the same questions after every edit. CrestApps keeps every save of an AI profile as a version you can compare and restore, and the AI Quality feature keeps test cases: a customer played by a model, the conditions a good conversation meets, and a judge that scores the result. In a workflow, Split Traffic sends part of your live conversations to one version of a profile so you can compare it with the profile as it is.\n\nIn this video:\n• Why test AI conversations, and how versions, tests and workflow tasks fit together\n• Profile versions: the list, Compare, Only differences and Restore\n• Adding a test case: the simulated customer, variables, mocked tools and success criteria\n• Running tests and reading a run: the pass rate, the verdict and the conversation\n• Making a test from a real conversation\n• Comparing two versions on live traffic with Split Traffic and Use AI Profile",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI",
+    "AI testing",
+    "AI profiles",
+    "simulated customers",
+    "AI evaluation",
+    "A/B testing",
+    "prompt versions",
+    "AI quality",
+    "workflows",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why test AI conversations"
+    },
+    {
+      "time": "0:56",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:42",
+      "title": "Profile versions"
+    },
+    {
+      "time": "2:37",
+      "title": "Add a test case"
+    },
+    {
+      "time": "3:55",
+      "title": "Run tests and read the results"
+    },
+    {
+      "time": "5:06",
+      "title": "A test from a real conversation"
+    },
+    {
+      "time": "5:35",
+      "title": "Compare on live traffic"
+    },
+    {
+      "time": "6:37",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Test and Monitor AI Conversations (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/conversation-quality"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/conversation-quality"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Quality"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/conversation-quality.md",
+    "src/CrestApps.Docs/docs/ai/conversation-quality.md"
+  ],
+  "length": "6:49"
+}

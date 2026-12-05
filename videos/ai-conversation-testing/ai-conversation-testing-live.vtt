@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:03.201 --> 00:00:09.801
+To try a version on real customers, create a workflow that starts with AI Conversation Starting.
+
+00:00:09.801 --> 00:00:12.131
+It runs before the AI answers.
+
+00:00:15.155 --> 00:00:16.770
+Add Split Traffic.
+
+00:00:16.770 --> 00:00:22.691
+In Outcomes, write one name and weight per line, here Current 50 and Candidate 50.
+
+00:00:22.691 --> 00:00:27.805
+Keep the same outcome for keeps a returning customer on the same side.
+
+00:00:28.295 --> 00:00:30.970
+Connect Candidate to Use AI Profile.
+
+00:00:30.970 --> 00:00:35.811
+Choose the Profile, and enter a Version number from its Versions page.
+
+00:00:35.811 --> 00:00:39.505
+The other outcome answers with the profile as it is.
+
+00:00:39.505 --> 00:00:44.665
+The task ends on Done, or on Not starting when no conversation is starting.
+
+00:00:45.118 --> 00:00:49.775
+The first conversation on that version makes a copy of the profile, with
+
+00:00:49.775 --> 00:00:52.760
+a Version 3 copy badge in the profiles list.
+
+00:00:52.760 --> 00:00:54.372
+Leave the copy alone:
+
+00:00:54.372 --> 00:00:59.327
+its conversations report as version 3 of the original, so reports compare the
+
+00:00:59.327 --> 00:01:01.058
+two by Profile version.
+
