@@ -1,0 +1,247 @@
+{
+  "title": "Report Builder cross-tabs and colors",
+  "output": "report-builder-cross-tabs-and-colors",
+  "spoken": {
+    "PDF": "P.D.F.",
+    "SMS": "S.M.S."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Report Builder cross-tabs and colors",
+      "subtitle": "The Rows shelf, quick menus and column colors",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A long list of totals is hard to compare. The Report Builder lays the same numbers out as a cross-tab, and colors the cells that matter. This video covers the Rows shelf, the menus of columns and fields, quick formulas, and column colors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why cross-tabs and colors",
+      "subtitle": "Numbers you can compare at a glance",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A report that groups by two things, such as agent and disposition, gives one row for every pair: a long list where nothing lines up."
+            },
+            {
+              "id": "why-2",
+              "text": "A cross-tab puts one of them down the side and the other across the top, so every number has a row and a column."
+            },
+            {
+              "id": "why-3",
+              "text": "Colors then point at what matters: a shade for large and small numbers, or a rule for the values you choose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three shelves, two menus and the Colors settings",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Design tab of a report has three shelves. Dimensions on Rows head the rows, dimensions on Columns spread across the top, and measures fill the cells."
+            },
+            {
+              "id": "how-2",
+              "text": "Each column on a shelf has a menu, and so does each field in the Data pane. They hold the common changes."
+            },
+            {
+              "id": "how-3",
+              "text": "A column's colors are under Properties, on the right: the header, the cells, a color scale and color rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Lay out a cross-tab",
+      "subtitle": "Rows down the side, columns across the top",
+      "short": "cross-tab",
+      "clips": [
+        {
+          "id": "03-crosstab",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ct-1",
+              "text": "This report counts completed activities by agent and disposition. With both on Columns, it is a plain list: one row for each pair."
+            },
+            {
+              "id": "ct-2",
+              "text": "Drag Assigned to from Columns onto the Rows shelf. The agents head the rows, the dispositions spread across the top, and the counts fill the cells."
+            },
+            {
+              "id": "ct-3",
+              "text": "The table ends with a Total column and a Total row, so each agent and each disposition has its total."
+            },
+            {
+              "id": "ct-4",
+              "text": "A shelf holds several dimensions. Drag Channel onto Rows, and each agent has a row for each channel. The cross on a column takes it off again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Column and field menus",
+      "subtitle": "The common changes, one click away",
+      "short": "menus",
+      "clips": [
+        {
+          "id": "04-menus",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "menu-1",
+              "text": "Click the arrow on a column, or right-click it. The menu makes it a Dimension or a Measure, picks a Transform, sorts by it, or filters on it."
+            },
+            {
+              "id": "menu-2",
+              "text": "Move to Rows and Move to Columns change its shelf, like Shelf under Properties. Format and colors opens its Properties, Link sets where its cells lead, and Hide from tables keeps it for grouping without showing it."
+            },
+            {
+              "id": "menu-3",
+              "text": "A field in the Data pane has a menu too: right-click it, or click its three dots. Add to Columns, Add to Rows or Add to filters puts it on a shelf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Quick formulas",
+      "subtitle": "A calculated field without typing the formula",
+      "short": "quick-formulas",
+      "clips": [
+        {
+          "id": "05-formulas",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "qf-1",
+              "text": "The field's menu also has New calculated field, with the formulas that suit its type. On Minutes to complete, a number, pick Average."
+            },
+            {
+              "id": "qf-2",
+              "text": "The formula window opens with the formula written and the label filled. In the window, the f button next to a field inserts the same formulas, and Search functions finds a function. Click Check, then Apply."
+            },
+            {
+              "id": "qf-3",
+              "text": "Drag the calculated field onto Columns. With two measures, each disposition gets one column for each measure."
+            },
+            {
+              "id": "qf-4",
+              "text": "To list the measures one under the other instead, move every measure to Rows."
+            },
+            {
+              "id": "qf-5",
+              "text": "The pencil next to a calculated field opens its formula again, and Delete, in that window, removes the field."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Column colors",
+      "subtitle": "Header and cells, a color scale, and color rules",
+      "short": "colors",
+      "clips": [
+        {
+          "id": "06-colors",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "color-1",
+              "text": "Click the Number of rows column. Under Properties, Colors starts with Header text, Header fill, Cell text and Cell fill. Click a box to pick a color, a Custom color, or None."
+            },
+            {
+              "id": "color-2",
+              "text": "Color scale shades each number, from a low color at the smallest value to a high color at the largest. Pick White to blue, and the cross-tab reads like a heat map."
+            },
+            {
+              "id": "color-3",
+              "text": "Color rules color the cells that meet a condition. Add red, orange, green adds three rules: red below a value, orange between two values, and green from the second value."
+            },
+            {
+              "id": "color-4",
+              "text": "Type the values in the rules: here, 3 and 8. Rules win over the scale, so each cell takes the color of its band."
+            },
+            {
+              "id": "color-5",
+              "text": "Add rule adds a rule of your own. The first rule a value meets wins, and the arrow moves a rule up. Each rule fills the cell or colors the text."
+            },
+            {
+              "id": "color-6",
+              "text": "Publish, and run the report. Totals keep their own style, and the colors stay when the report is exported to Excel or PDF."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where they fit",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "07-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Outcomes by agent: who closes activities with which disposition, in one grid."
+            },
+            {
+              "id": "use-2",
+              "text": "Sales by region and month: regions down the side, months across the top, and a color scale for the strongest cells."
+            },
+            {
+              "id": "use-3",
+              "text": "A scorecard: a rule turns the low scores red, so the problems stand out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Rows and Columns lay the numbers out, the menus keep the common changes one click away, and colors point at what matters. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

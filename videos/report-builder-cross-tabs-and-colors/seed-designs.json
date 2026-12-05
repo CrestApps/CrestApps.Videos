@@ -1,0 +1,70 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "Reports": [
+        {
+          "displayText": "Outcomes by agent",
+          "description": "Completed activities by agent and disposition.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "Activities",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "Activities.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [ "90" ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              },
+              {
+                "id": "status",
+                "field": "Activities.Status",
+                "stage": "Rows",
+                "operator": "Equals",
+                "values": [ "Completed" ],
+                "exposed": false,
+                "label": "Status"
+              }
+            ],
+            "columns": [
+              {
+                "id": "agent",
+                "field": "Activities.AssignedToUsername",
+                "label": "Assigned to"
+              },
+              {
+                "id": "disposition",
+                "field": "Activities.Disposition",
+                "label": "Disposition"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "label": "Number of rows"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "agent"
+              }
+            ]
+          },
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "outcomes-by-agent",
+          "group": "Operations"
+        }
+      ]
+    }
+  ]
+}
