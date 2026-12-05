@@ -1,0 +1,273 @@
+{
+  "title": "Accounts",
+  "output": "accounts",
+  "spoken": {
+    "CRM": "C.R.M."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Accounts",
+      "subtitle": "One record for every business you work with",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An account is a business or household you work with, kept once for sales, the store and field service. This video shows how to find and create accounts, put contacts in them, read an account's page, and set its members, locations and team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why accounts",
+      "subtitle": "One business, kept once",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A business you work with shows up in many places. Sales talks to its people, the store takes its orders, and technicians visit its sites."
+            },
+            {
+              "id": "why-2",
+              "text": "When each of those keeps its own copy of the business, the copies drift apart, and nobody sees the whole relationship."
+            },
+            {
+              "id": "why-3",
+              "text": "An account is the business or household, kept once. Its contacts belong to it, and so can its deals, orders, equipment and work orders, so one page shows everything it holds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The list, the page and the editor",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Accounts are in the admin menu under Accounts. On a site with the CRM, they are under Interaction Center, Accounts."
+            },
+            {
+              "id": "how-2",
+              "text": "An account's page has a section for each thing it holds, such as Contacts, Opportunities, Notes, Orders and Service. You see the sections of the features your site uses."
+            },
+            {
+              "id": "how-3",
+              "text": "The account's editor holds its name, the Members who sign in for it, the Locations it has, and the Account team, your own staff who look after it."
+            },
+            {
+              "id": "how-4",
+              "text": "Account Members, Account Locations, Account Team and Account E-mail Domains are separate features, so a site turns on only the ones it needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Find and create an account",
+      "subtitle": "The accounts list",
+      "short": "create",
+      "clips": [
+        {
+          "id": "03-find",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "find-1",
+              "text": "Open Interaction Center, Accounts. Each row is an account. Type a name in the search box and press Enter to find one."
+            },
+            {
+              "id": "find-2",
+              "text": "To add one, click New Account. Type the account's name in Title, such as Wingtip Toys, and click Publish."
+            },
+            {
+              "id": "find-3",
+              "text": "The account is on the list. On its row, Edit opens its editor, and List Items opens its page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Put a contact in an account",
+      "subtitle": "The Account field",
+      "short": "contact",
+      "clips": [
+        {
+          "id": "04-contact",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "contact-1",
+              "text": "A contact joins an account on its own editor. Open Interaction Center, Contacts, and edit Priya Patel."
+            },
+            {
+              "id": "contact-2",
+              "text": "In the Account field, click Select an account, search for Fabrikam Supply, and pick it. Then click Publish."
+            },
+            {
+              "id": "contact-3",
+              "text": "The contact's row shows the account as a badge. To move a contact, pick another account. To take it out of every account, clear the field."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The account's page",
+      "subtitle": "Everything the account holds",
+      "short": "page",
+      "clips": [
+        {
+          "id": "05-page",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "page-1",
+              "text": "Open the page of Fabrikam Supply. Its sections are listed down the left, and the one you click shows on the right. Overview shows its members, its locations and its account team."
+            },
+            {
+              "id": "page-2",
+              "text": "Contacts lists its contacts with their email and phone, and New Contact adds one that is already in the account. Opportunities lists its deals, open ones first, with their stage, amount and close date."
+            },
+            {
+              "id": "page-3",
+              "text": "Leads shows the leads that became its contacts. Activities counts the calls, messages and tasks that are scheduled and completed. Notes is the account's timeline, where your team writes notes about it."
+            },
+            {
+              "id": "page-4",
+              "text": "Orders lists the orders placed for the account. When it buys as a business, Business buying shows its payment terms and what it owes. With Invoicing on, Invoices lists the invoices billed to it."
+            },
+            {
+              "id": "page-5",
+              "text": "With the help desk, Tickets lists its tickets. With field service, Service shows its work orders, assets and service agreements. All records lists everything the account holds."
+            },
+            {
+              "id": "page-6",
+              "text": "Edit Account, New and List Activities stay at the top of every section. The address in your browser names the section, so you can bookmark it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The people who sign in for an account",
+      "subtitle": "Members and their roles",
+      "short": "members",
+      "clips": [
+        {
+          "id": "06-members",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mem-1",
+              "text": "Members are the users who sign in for the account. Click Edit Account and open the Members tab."
+            },
+            {
+              "id": "mem-2",
+              "text": "Enter the User name or email of each person. They need a user account first. Then choose a Role. A Member acts for the account in what they do themselves. An Admin also manages it for the others, such as approving their orders."
+            },
+            {
+              "id": "mem-3",
+              "text": "Click Publish. A user is a member of one account only, and a member whose email is the email of one of the account's contacts is linked to that contact. Clear a row to remove a member."
+            },
+            {
+              "id": "dom-1",
+              "text": "With Account E-mail Domains on, the editor has an E-mail domains box. Enter one domain per line, such as contoso.com. A request from an address on one of them is filed under this account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Locations and the account team",
+      "subtitle": "The places it has, where it is billed, and who looks after it",
+      "short": "locations",
+      "clips": [
+        {
+          "id": "07-locations",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "loc-1",
+              "text": "Open the Locations tab for the places the account has. Give a location a Name, such as Warehouse, and choose the Country first, because the rest of the address form follows it."
+            },
+            {
+              "id": "loc-2",
+              "text": "Fill in the address, and tick Billing location on the one place invoices are addressed to. Without one, the first location is used. Click Publish. Leaving a location blank removes it."
+            },
+            {
+              "id": "team-1",
+              "text": "With Account Team on, the editor has an Account team card. Owner is the account manager or sales rep who answers for the account. Team is the other staff who work with it."
+            },
+            {
+              "id": "team-2",
+              "text": "Both are picked from your staff. After you publish, the Overview section shows them, with links to their staff pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Import, move and delete",
+      "subtitle": "Spreadsheets, other sites, and removing an account",
+      "short": "move",
+      "clips": [
+        {
+          "id": "08-move",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "imp-1",
+              "text": "When you import contacts from a spreadsheet, under Content, Import, a column named Account puts each contact in the account with that name. A name that matches no account, or more than one, leaves the contact outside any account."
+            },
+            {
+              "id": "move-1",
+              "text": "To copy accounts to another site, open Tools, Deployments, Plans, and add the Accounts step to a plan. Leave Also export the records the accounts hold ticked to bring their contacts and opportunities too. Importing the file again updates the accounts."
+            },
+            {
+              "id": "del-1",
+              "text": "To delete an account, use Actions, Delete on its row, and confirm. Its contacts and other records are kept, outside any account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep each business once, as an account, and everything it holds is on one page for sales, the store and service. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
