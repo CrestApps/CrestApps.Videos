@@ -1,0 +1,245 @@
+{
+  "title": "Bookings in workflows",
+  "output": "bookings-workflows",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Bookings in workflows",
+      "subtitle": "Tell the right people when a booking is made, paid, canceled or refunded",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A booking has moments your team wants to hear about: it is made, paid, moved, canceled or refunded. This video shows the booking events in the workflow editor, builds a workflow that announces a paid booking, and runs it with an order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why booking workflows",
+      "subtitle": "The people who are not at the admin",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A tour, a room or an appointment involves people who are not at the admin: the guide, the front desk, and the buyer."
+            },
+            {
+              "id": "why-2",
+              "text": "Each of them needs to hear about a different moment. The guide when a booking is confirmed or canceled, the buyer when a payment fails, and accounts when money is refunded."
+            },
+            {
+              "id": "why-3",
+              "text": "Bookings adds each of those moments to Workflows as an event, so an email, a text or any other task can follow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Ten events in the Commerce category",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Workflows feature on, the Commerce category of the workflow editor has ten booking events."
+            },
+            {
+              "id": "how-2",
+              "text": "Seven follow the booking itself: Created, Confirmed, Rescheduled, Canceled, Completed, No-Show and Expired."
+            },
+            {
+              "id": "how-3",
+              "text": "Three follow the money: Booking Payment Received, Booking Payment Failed and Booking Refunded. Every event hands the workflow the booking, its product, its dates and the buyer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The booking events",
+      "subtitle": "What starts each one",
+      "short": "events",
+      "clips": [
+        {
+          "id": "03-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "evt-1",
+              "text": "Open Design, Workflows, and choose Create Workflow. Name it Paid bookings, and save it. The designer opens with an empty canvas."
+            },
+            {
+              "id": "evt-2",
+              "text": "The activities are listed on the left. Open the Commerce category, and each booking event is listed with a sentence that says what starts it."
+            },
+            {
+              "id": "evt-3",
+              "text": "Booking Created starts when a booking is made, whether it is held, requested or paid. Booking Confirmed starts when it is confirmed, such as when its order is paid."
+            },
+            {
+              "id": "evt-3b",
+              "text": "Booking Rescheduled starts when a booking moves to other dates, and Booking Canceled when it is canceled."
+            },
+            {
+              "id": "evt-4",
+              "text": "Booking Expired starts when a booking's hold runs out because its order was not paid in time. Booking Completed and Booking No-Show start when your staff close a booking after its date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "React to a payment",
+      "subtitle": "Booking Payment Received",
+      "short": "payment",
+      "clips": [
+        {
+          "id": "04-payment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Choose Booking Payment Received. It starts when a payment toward a booking is received: the order paid in full or by deposit, or the balance paid. It has no settings of its own, and it becomes the event that starts the workflow."
+            },
+            {
+              "id": "pay-2",
+              "text": "Under the event, click its Done outcome, and choose Email Task. The task is added and connected to the event, so it runs whenever a booking is paid."
+            },
+            {
+              "id": "pay-3",
+              "text": "The email can name the product, the buyer, the date and the amount, because the event hands them over. The amount is the amount of the whole order."
+            },
+            {
+              "id": "pay-4",
+              "text": "Click Publish to save the workflow. It only runs while Enabled is ticked, in the Workflow tab on the right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Run it",
+      "subtitle": "A paid booking starts the workflow",
+      "short": "run",
+      "clips": [
+        {
+          "id": "05-buy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "To see it run, buy a booking. On the store, a customer chooses a date for the Alpine Lakes Tour, names the travelers, and pays by bank transfer. The order waits for the money."
+            }
+          ]
+        },
+        {
+          "id": "05-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-2",
+              "text": "When the money arrives, staff open the order, choose Record payment, and mark it as paid. That is the payment the event listens for."
+            },
+            {
+              "id": "run-2b",
+              "text": "Back under Design, Workflows, open the Instances of the workflow. One run is listed for the booking that was paid."
+            },
+            {
+              "id": "run-3",
+              "text": "An order with two bookings starts the workflow twice, once for each booking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Failed payments and refunds",
+      "subtitle": "The other two money events",
+      "clips": [
+        {
+          "id": "06-money",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "money-1",
+              "text": "Booking Payment Failed starts when charging the rest of a booking to the card kept from the deposit fails. The event says why."
+            },
+            {
+              "id": "money-2",
+              "text": "It also says whether the charge is tried again. When it is not, the buyer pays from the pay link of the invoice, so that is the moment to write to them."
+            },
+            {
+              "id": "money-3",
+              "text": "Booking Refunded starts when money is refunded on an order with confirmed bookings, including a refund your staff make from the order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Use cases",
+      "subtitle": "Four workflows to start from",
+      "clips": [
+        {
+          "id": "07-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A tour operator texts the buyer the meeting point as soon as a booking is confirmed."
+            },
+            {
+              "id": "use-2",
+              "text": "A guide gets an email when one of their bookings is canceled, or moved to other dates."
+            },
+            {
+              "id": "use-3",
+              "text": "The buyer gets an email with the pay link when the balance can't be charged."
+            },
+            {
+              "id": "use-4",
+              "text": "The accounts team is told about every refund, with its amount and its reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Ten booking events, and a workflow for each moment that matters to your team. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
