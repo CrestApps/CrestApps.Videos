@@ -224,6 +224,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Telnyx Settings: Connect, Noise Suppression and Answering Machine Detection](videos/telephony-telnyx-settings) | 3:35 | [https://youtu.be/519b6PC2mnI](https://youtu.be/519b6PC2mnI) | CrestApps/CrestApps.OrchardCore |
 | [Tenant Hierarchy: Parent Tenants That Create and Open Their Own Sites](videos/tenant-hierarchy) | 8:53 | [https://youtu.be/eL-gcGqRWxw](https://youtu.be/eL-gcGqRWxw) | [CrestApps/CrestApps.OrchardCore#818](https://github.com/CrestApps/CrestApps.OrchardCore/pull/818) |
 | [Tenant Hierarchy Operations: Filter, Fix and Manage Client Sites](videos/tenant-hierarchy-operations) | 4:44 | [https://youtu.be/LodfOgtrUcA](https://youtu.be/LodfOgtrUcA) | CrestApps/CrestApps.OrchardCore |
+| [Time Tracker: Clock In, Switch Stage and Report Hours by Category](videos/time-tracker) | 6:32 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Time Zones: Friendly Names Instead of Hundreds of Technical Ones](videos/time-zones) | 4:13 | [https://youtu.be/c6G6YLfq-Po](https://youtu.be/c6G6YLfq-Po) | CrestApps/CrestApps.OrchardCore |
 | [Use case: Let the AI Answer Your Customers](videos/use-case-ai-answers-customers) | 4:50 | [https://youtu.be/VGCOV9dY_o8](https://youtu.be/VGCOV9dY_o8) | CrestApps/CrestApps.OrchardCore |
 | [Use case: Follow Up Automatically](videos/use-case-automatic-follow-ups) | 4:45 | [https://youtu.be/V-SnzurggXc](https://youtu.be/V-SnzurggXc) | CrestApps/CrestApps.OrchardCore |
@@ -236,6 +237,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [The CrestApps Wizard: Settings, Resuming, Access and Workflow Events](videos/wizard) | 4:04 | [https://youtu.be/KSx8kzxY204](https://youtu.be/KSx8kzxY204) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Attendance: Late Starts, No-Shows and Attendance Points](videos/workforce-attendance) | 4:27 | [https://youtu.be/JQ3a3b5cgjU](https://youtu.be/JQ3a3b5cgjU) | CrestApps/CrestApps.OrchardCore |
 | [Open Shifts and Shift Trades: Fill Gaps and Swap Shifts](videos/workforce-open-shifts-and-trades) | 5:30 | [https://youtu.be/dr_u8mtM4II](https://youtu.be/dr_u8mtM4II) | CrestApps/CrestApps.OrchardCore |
+| [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
 | [Shift Planning: Plan, Auto-Schedule and Publish a Team's Shifts](videos/workforce-shift-planning) | 6:35 | [https://youtu.be/l8DCIftz-00](https://youtu.be/l8DCIftz-00) | CrestApps/CrestApps.OrchardCore |
 | [Shift Templates, Rotations and Coverage: Building Blocks of a Schedule](videos/workforce-shift-templates-and-coverage) | 5:13 | [https://youtu.be/_fb2kSbonx0](https://youtu.be/_fb2kSbonx0) | CrestApps/CrestApps.OrchardCore |
 | [Skills and Certifications: Who Can Do What, and Until When](videos/workforce-skills-and-certifications) | 6:18 | [https://youtu.be/BLeuSLqD1eY](https://youtu.be/BLeuSLqD1eY) | CrestApps/CrestApps.OrchardCore |
