@@ -1,0 +1,243 @@
+{
+  "title": "AI deployment pricing and estimated cost",
+  "output": "ai-deployment-pricing-and-cost",
+  "spoken": {
+    "AI": "A.I.",
+    "USD": "U.S. dollars"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI deployment pricing and estimated cost",
+      "subtitle": "Enter each model's prices, and see what your AI costs",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The usage report counts tokens, minutes and characters. With prices on your deployments, it also shows what they cost. This video shows how to enter a model's prices, where the estimated cost appears, and how automated phone calls are priced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why prices on a deployment",
+      "subtitle": "From units to money",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Your AI provider bills in tokens, minutes of audio, characters and images. A usage report in those units still leaves you with a calculator."
+            },
+            {
+              "id": "why-2",
+              "text": "Each model has its own prices, and they change. A cost worked out from one price list for the whole site is wrong for most models."
+            },
+            {
+              "id": "why-3",
+              "text": "So each deployment carries its own prices, and the reports multiply every request by the prices of the deployment that answered it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A Pricing card, a report column and a Costs tab",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Prices are on the Pricing card of a deployment, under Artificial Intelligence, Deployments. You add one price for each unit the provider bills."
+            },
+            {
+              "id": "how-2",
+              "text": "The AI Usage Analytics report, under Reports, Billing and Usage, then shows an estimated cost for each row, and a total for each currency."
+            },
+            {
+              "id": "how-3",
+              "text": "For automated phone calls, the Costs tab under Settings, Communication, Telephony adds what your carrier charges for a minute of a call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Set a model's prices",
+      "subtitle": "The Pricing card of a deployment",
+      "short": "pricing",
+      "clips": [
+        {
+          "id": "03-pricing",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prc-1",
+              "text": "Open Artificial Intelligence, Deployments, and edit a chat deployment. Find the Pricing card. It starts with No prices, and usage of the deployment is then reported without a cost."
+            },
+            {
+              "id": "prc-2",
+              "text": "Type the Currency your prices are in, such as USD. Then choose Add Price, and pick what the price is for: Input tokens."
+            },
+            {
+              "id": "prc-3",
+              "text": "Type the price, and choose the quantity it is for, such as one million tokens. Add Output tokens the same way."
+            },
+            {
+              "id": "prc-4",
+              "text": "Add a price for each unit your provider bills. Cached input tokens usually cost less, and a price of their own takes them out of the input tokens."
+            },
+            {
+              "id": "prc-5",
+              "text": "The trash button removes a price. When the prices are right, choose Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Prices for other units",
+      "subtitle": "Audio, characters, requests and long requests",
+      "short": "units",
+      "clips": [
+        {
+          "id": "04-units",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "unt-1",
+              "text": "The Add Price list covers every kind of model. A model that transcribes speech gets Audio duration, per minute or per hour, and a model that speaks gets Characters."
+            },
+            {
+              "id": "unt-2",
+              "text": "A model that is billed for each request gets a Requests price next to its token prices. Other reported count prices anything else, by the name the usage report shows for it."
+            },
+            {
+              "id": "unt-2b",
+              "text": "Cache write tokens, audio and image tokens, Images, Web searches and Web fetches each have a price of their own in the same list."
+            },
+            {
+              "id": "unt-3",
+              "text": "The sliders button opens two more options. Only above makes a price apply to long requests, with more input tokens than you enter. Round up to bills each request in steps, such as fifteen seconds of audio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Read the estimated cost",
+      "subtitle": "The AI Usage Analytics report",
+      "short": "report",
+      "clips": [
+        {
+          "id": "05-report",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rpt-1",
+              "text": "Open Reports, Billing and Usage, AI Usage Analytics. Choose a Date range, and click Show. Above Metered usage, Estimated cost shows a total for each currency."
+            },
+            {
+              "id": "rpt-2",
+              "text": "Each row of Metered usage ends with Est. cost. A dash means the deployment of that row has no prices. Audio usage and Chat completions have the same column."
+            },
+            {
+              "id": "rpt-2b",
+              "text": "Next to the tokens, Metered usage also counts Cache writes, and Other usage for anything else the provider reports, such as web searches."
+            },
+            {
+              "id": "rpt-3",
+              "text": "Group the chat completions by AI profile, and the column shows which assistant costs the most."
+            },
+            {
+              "id": "rpt-4",
+              "text": "In the Report Builder, the AI completion usage data set has Estimated cost and Cost currency, for cost reports of your own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Phone calls",
+      "subtitle": "The carrier's price per minute",
+      "short": "carrier",
+      "clips": [
+        {
+          "id": "06-carrier",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "car-1",
+              "text": "Open Settings, Communication, Telephony, and choose the Costs tab. On the Pricing card, enter the Currency, and what your carrier charges for a Phone call, per minute. Then choose Save."
+            },
+            {
+              "id": "car-2",
+              "text": "The estimated cost of an automated call is then the call's minutes at this price, plus the AI's usage at the prices of its deployment. The AI voice usage report shows it for each call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "An estimate, not an invoice",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "The cost is an estimate, from the list prices you typed. Compare it with your provider's invoice, and correct the prices when they change."
+            },
+            {
+              "id": "know-2",
+              "text": "The usage report prices every request with the prices a deployment has today. The cost of a phone call is different: it is fixed when the call ends."
+            },
+            {
+              "id": "know-3",
+              "text": "Keep the carrier's price and the deployment's prices in one currency. Amounts in different currencies are never added together."
+            },
+            {
+              "id": "know-4",
+              "text": "An assistant that has the AI Models Agent can enter prices for you: ask it in a chat to set a deployment's prices, and it fills in the same Pricing card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Enter each model's prices once, and every usage report shows what your AI costs. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
