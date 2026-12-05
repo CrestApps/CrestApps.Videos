@@ -1,29 +1,47 @@
 WEBVTT
 
-00:00:03.255 --> 00:00:07.776
+00:00:03.203 --> 00:00:07.570
 The agent board has one card per agent, with presence, a status badge,
 
-00:00:07.776 --> 00:00:12.060
+00:00:07.570 --> 00:00:11.706
 the active interactions, and the queues the agent is signed in to.
 
-00:00:12.060 --> 00:00:14.915
+00:00:11.706 --> 00:00:14.463
 Here the one agent is Available, and idle.
 
-00:00:15.402 --> 00:00:20.124
+00:00:14.962 --> 00:00:19.455
 Filter by Agent name, by Signed-in queue, and by Status:
 
-00:00:20.124 --> 00:00:24.313
+00:00:19.455 --> 00:00:23.441
 Available, Busy, On a call, Not ready or Offline.
 
-00:00:24.313 --> 00:00:26.978
+00:00:23.441 --> 00:00:28.732
+A Signed-in campaign filter joins them when the site has campaigns.
+
+00:00:28.732 --> 00:00:31.268
 Busy groups everyone at work:
 
-00:00:26.978 --> 00:00:29.872
+00:00:31.268 --> 00:00:34.022
 Reserved, On a call and Wrap-up.
 
-00:00:30.327 --> 00:00:32.928
+00:00:34.500 --> 00:00:37.146
 The header counts the agents that match.
 
-00:00:32.928 --> 00:00:36.037
+00:00:37.146 --> 00:00:40.310
 The browser remembers your filters for next time.
+
+00:00:41.910 --> 00:00:47.180
+An agent who is reserved, on a call or wrapping up also shows Open activity.
+
+00:00:47.180 --> 00:00:51.680
+It opens the activity they are working on, on its Complete page.
+
+00:00:52.430 --> 00:00:57.170
+When an agent is stuck on dialer work, pick a disposition and save it for them.
+
+00:00:57.170 --> 00:01:01.297
+Their work ends, the dialer can give them the next activity, and you
+
+00:01:01.297 --> 00:01:02.970
+return to the dashboard.
 
