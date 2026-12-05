@@ -1,0 +1,60 @@
+1
+00:00:03,200 --> 00:00:07,341
+Agentic Commerce Protocol is the feature for ChatGPT.
+
+2
+00:00:07,341 --> 00:00:10,990
+On a platform, tick Agentic Commerce Protocol.
+
+3
+00:00:10,990 --> 00:00:15,200
+An ACP platform signs in with the API key you give it.
+
+4
+00:00:15,651 --> 00:00:18,964
+Some ACP platforms also sign each request.
+
+5
+00:00:18,964 --> 00:00:24,691
+In the ACP Request Signatures card, paste the Platform's public key, and tick
+
+6
+00:00:24,691 --> 00:00:29,591
+Require signed requests to refuse any request that is not signed.
+
+7
+00:00:30,042 --> 00:00:32,298
+Algorithm has a single choice.
+
+8
+00:00:32,298 --> 00:00:36,872
+Allowed clock skew is how many seconds the time on a signed request
+
+9
+00:00:36,872 --> 00:00:39,441
+may differ from your store's clock.
+
+10
+00:00:39,441 --> 00:00:41,822
+Leave it empty for five minutes.
+
+11
+00:00:42,272 --> 00:00:47,395
+For updates about its orders, an ACP platform needs an Order updates address
+
+12
+00:00:47,395 --> 00:00:51,892
+and a Signing secret, both in the Payments and Order Updates card.
+
+13
+00:00:52,343 --> 00:00:57,366
+ACP new order event and ACP changed order event rename those updates, for
+
+14
+00:00:57,366 --> 00:01:00,036
+a platform that expects other names.
+
+15
+00:01:00,036 --> 00:01:02,133
+Leave them empty otherwise.
+

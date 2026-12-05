@@ -1,0 +1,100 @@
+{
+  "produced": "2026-12-05",
+  "title": "Agentic Commerce Protocols Explained: UCP, ACP and AP2 Mandates | CrestApps for Orchard Core",
+  "description": "AI agents talk to stores in shared languages called protocols. A store owner never reads or writes them, but has to know which ones to turn on. This video explains, in plain words, the three protocols a CrestApps store speaks: the Universal Commerce Protocol (UCP) that Google's agents use, the Agentic Commerce Protocol (ACP) that ChatGPT uses, and the Agent Payments Protocol (AP2, a preview) with its mandates, the buyer's signed approval of one exact purchase. For each one it shows what you switch on and what you see in the admin.\n\nIn this video:\n• Why protocols, and the three protocols at a glance\n• The Universal Commerce Protocol (UCP): its features, and the UCP profile of a platform\n• The Agentic Commerce Protocol (ACP): API keys, request signatures and order updates\n• The Agent Payments Protocol (AP2): what a mandate is, and the preview feature\n• Agents that talk to other agents: A2A and MCP\n• Product feeds for agents, and your own AI assistant\n• Which features to turn on",
+  "hashtags": [
+    "OrchardCore",
+    "AgenticCommerce",
+    "AIAgents",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "agentic commerce",
+    "Universal Commerce Protocol",
+    "UCP",
+    "Agentic Commerce Protocol",
+    "ACP",
+    "Agent Payments Protocol",
+    "AP2",
+    "AP2 mandates",
+    "A2A",
+    "MCP",
+    "AI agents",
+    "AI shopping",
+    "ecommerce"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Commerce and Store",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why protocols"
+    },
+    {
+      "time": "0:47",
+      "title": "The three protocols"
+    },
+    {
+      "time": "1:28",
+      "title": "The Universal Commerce Protocol"
+    },
+    {
+      "time": "2:25",
+      "title": "The Agentic Commerce Protocol"
+    },
+    {
+      "time": "3:28",
+      "title": "The Agent Payments Protocol"
+    },
+    {
+      "time": "4:21",
+      "title": "Agents that talk to other agents"
+    },
+    {
+      "time": "5:03",
+      "title": "Product feeds and your own AI assistant"
+    },
+    {
+      "time": "5:59",
+      "title": "Which to turn on"
+    },
+    {
+      "time": "6:28",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Sell through AI agents (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/ai-agents"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/agentic-commerce"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AgenticCommerce"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/ai-agents.md",
+    "src/CrestApps.Docs/docs/modules/agentic-commerce.md"
+  ],
+  "length": "6:40"
+}

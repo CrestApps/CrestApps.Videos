@@ -1,0 +1,288 @@
+{
+  "title": "Agentic commerce protocols: UCP, ACP and AP2",
+  "output": "agentic-commerce-protocols",
+  "spoken": {
+    "UCP": "U.C.P.",
+    "ACP": "A.C.P.",
+    "AP2": "A.P. two",
+    "A2A": "A to A",
+    "MCP": "M.C.P.",
+    "SFTP": "S.F.T.P.",
+    "API": "A.P.I.",
+    "APIs": "A.P.I.s",
+    "OpenAI": "Open A.I.",
+    "ChatGPT": "Chat G.P.T."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Agentic commerce protocols",
+      "subtitle": "UCP, ACP and AP2 in plain words",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "AI agents talk to stores in shared languages, called protocols. This video explains, in plain words, the three protocols your store speaks, what each one is for, and what you switch on or see for it in the admin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why protocols",
+      "subtitle": "One language instead of one arrangement per company",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every company that runs AI agents could ask stores to talk to it in its own way. A store would then need special work for each one."
+            },
+            {
+              "id": "why-2",
+              "text": "A protocol is a shared language. Any store and any agent that speak it can do business, without a special arrangement."
+            },
+            {
+              "id": "why-3",
+              "text": "Your store speaks the protocols for you. You never read or write them. You turn on the ones your platforms use, and tick them on each platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "The three protocols",
+      "subtitle": "What each one is for",
+      "clips": [
+        {
+          "id": "02-three",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "three-1",
+              "text": "The Universal Commerce Protocol, UCP, is the one Google's agents use, such as Google AI Mode and Gemini. It covers finding your store, the checkout, and the order."
+            },
+            {
+              "id": "three-2",
+              "text": "The Agentic Commerce Protocol, ACP, is the one ChatGPT uses. It covers the checkout, the payment with a token, and updates about the order."
+            },
+            {
+              "id": "three-3",
+              "text": "The Agent Payments Protocol, AP2, adds proof to a UCP checkout that the buyer approved exactly this purchase. That proof is called a mandate. In your store, AP2 is a preview."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The Universal Commerce Protocol",
+      "subtitle": "UCP, for Google's agents",
+      "short": "ucp",
+      "clips": [
+        {
+          "id": "03-ucp",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ucp-1",
+              "text": "Each protocol is a feature. Open Tools, Features, and search for Commerce Protocol. Universal Commerce Protocol is the one for Google's agents."
+            },
+            {
+              "id": "ucp-2",
+              "text": "Its companions add to it. UCP Catalog and Cart lets agents search your products and build a cart. UCP Account Linking lets a buyer link their store account to an agent."
+            },
+            {
+              "id": "ucp-3",
+              "text": "On a platform, under Commerce, AI Agents, tick Universal Commerce Protocol. UCP profile is the address of the platform's profile, which the platform gives you. Your store checks the platform's signed requests with the keys in it."
+            },
+            {
+              "id": "ucp-4",
+              "text": "Your store publishes a profile of its own, which tells agents what it offers and how they may pay. It signs its order updates with its own keys, which it makes and replaces by itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Agentic Commerce Protocol",
+      "subtitle": "ACP, for ChatGPT",
+      "short": "acp",
+      "clips": [
+        {
+          "id": "04-acp",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acp-1",
+              "text": "Agentic Commerce Protocol is the feature for ChatGPT. On a platform, tick Agentic Commerce Protocol. An ACP platform signs in with the API key you give it."
+            },
+            {
+              "id": "acp-2",
+              "text": "Some ACP platforms also sign each request. In the ACP Request Signatures card, paste the Platform's public key, and tick Require signed requests to refuse any request that is not signed."
+            },
+            {
+              "id": "acp-3",
+              "text": "Algorithm has a single choice. Allowed clock skew is how many seconds the time on a signed request may differ from your store's clock. Leave it empty for five minutes."
+            },
+            {
+              "id": "acp-4",
+              "text": "For updates about its orders, an ACP platform needs an Order updates address and a Signing secret, both in the Payments and Order Updates card."
+            },
+            {
+              "id": "acp-5",
+              "text": "ACP new order event and ACP changed order event rename those updates, for a platform that expects other names. Leave them empty otherwise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The Agent Payments Protocol",
+      "subtitle": "AP2 and its mandates, a preview",
+      "short": "ap2",
+      "clips": [
+        {
+          "id": "05-ap2",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ap2-1",
+              "text": "With AP2, your store signs every checkout it gives the agent, so the items and the total cannot be changed on the way."
+            },
+            {
+              "id": "ap2-2",
+              "text": "The agent can then complete the checkout only with a mandate: the buyer's signed approval of that exact checkout, with the same items, the same quantities and the same total."
+            },
+            {
+              "id": "ap2-3",
+              "text": "Your store keeps the mandate, and a receipt it signs, with the checkout. If a payment is ever disputed, that is the evidence that the buyer approved it."
+            }
+          ]
+        },
+        {
+          "id": "05-ap2-feature",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ap2-4",
+              "text": "AP2 is one feature, Agent Payments Protocol (Preview), under Tools, Features. It works with UCP platforms only, and has no settings of its own. A preview can still change, so turn it on when a platform asks for mandates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Agents that talk to other agents",
+      "subtitle": "A2A and MCP",
+      "clips": [
+        {
+          "id": "06-a2a",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "a2a-1",
+              "text": "Some platforms send their agent to talk to an agent of your store, instead of calling your store directly. They use the Agent to Agent standard, A2A."
+            },
+            {
+              "id": "a2a-2",
+              "text": "The UCP over A2A feature gives your store such an agent. It needs no AI features, and it buys with the same checkout, prices and rules as every other agent."
+            },
+            {
+              "id": "a2a-3",
+              "text": "Other agents use the Model Context Protocol, MCP. The features UCP over MCP and ACP over MCP serve them. Nothing changes on the platform: it signs in with the same key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Product feeds and your own AI assistant",
+      "subtitle": "How agents find your products",
+      "short": "feeds",
+      "clips": [
+        {
+          "id": "07-feeds",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feed-1",
+              "text": "Agents also read your products from feeds. Open Settings, Commerce, Agent Feeds. The OpenAI Product Feed card shows the feed's addresses for ChatGPT, how many products are in it, and why any are left out."
+            },
+            {
+              "id": "feed-2",
+              "text": "Daily SFTP Push sends the whole feed every day to the server OpenAI gives approved stores. ACP Feed APIs pushes your products to platforms that host a feed, once a day and whenever a product changes."
+            }
+          ]
+        },
+        {
+          "id": "07-assistant",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "own-1",
+              "text": "Your own AI assistant can sell too. With the AI features on, your administrator picks the store tools on an AI profile, such as Search store products, Add to store cart and Start store checkout."
+            },
+            {
+              "id": "own-2",
+              "text": "The assistant finds products for a visitor, fills the visitor's own cart, and gives them a link to your checkout. It never pays for them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Which to turn on",
+      "subtitle": "Three simple rules",
+      "clips": [
+        {
+          "id": "08-pick",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "pick-1",
+              "text": "To sell through Google's agents, turn on Universal Commerce Protocol, with UCP Catalog and Cart."
+            },
+            {
+              "id": "pick-2",
+              "text": "To sell through ChatGPT, turn on Agentic Commerce Protocol, with Agent Product Feeds."
+            },
+            {
+              "id": "pick-3",
+              "text": "Turn on the Agent Payments Protocol preview, account linking, A2A or MCP only when a platform asks for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Three protocols, one checkout. Your store speaks to each agent in its own language, and you only choose which ones to turn on. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
