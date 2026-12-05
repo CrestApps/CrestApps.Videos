@@ -1,0 +1,244 @@
+{
+  "title": "Sell through AI agents: setup",
+  "output": "agentic-commerce-setup",
+  "spoken": {
+    "UCP": "U.C.P.",
+    "ACP": "A.C.P.",
+    "API": "A.P.I.",
+    "IP": "I.P.",
+    "url": "U.R.L.",
+    "OpenAI": "Open A.I.",
+    "ChatGPT": "Chat G.P.T."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Sell through AI agents",
+      "subtitle": "Set up your store for agent platforms",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "AI assistants such as Gemini and ChatGPT can shop for their users. This video explains how an AI agent buys from your store, what to prepare, and how to add an agent platform, give it its key, and test it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why sell through AI agents",
+      "subtitle": "Be where the buyer asks",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Many buyers ask an AI assistant to find and buy things for them, instead of visiting each store themselves."
+            },
+            {
+              "id": "why-2",
+              "text": "If the assistant cannot buy from your store, the sale goes to a store where it can."
+            },
+            {
+              "id": "why-3",
+              "text": "With Agentic Commerce, agents buy from your store with your own prices, tax, shipping, discounts and stock, and every purchase is an ordinary order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How an agent buys",
+      "subtitle": "From the buyer's question to a paid order",
+      "clips": [
+        {
+          "id": "02-buy",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "buy-1",
+              "text": "The agent finds your products, in your product feeds or by searching your store."
+            },
+            {
+              "id": "buy-2",
+              "text": "It starts a checkout with the items, the buyer's email and the address to ship to. Your store works out the prices, the tax and the shipping, and holds the stock."
+            },
+            {
+              "id": "buy-3",
+              "text": "The buyer approves the purchase with the agent, and the agent pays with a payment token from the buyer's saved card. The card number never reaches your store."
+            },
+            {
+              "id": "buy-4",
+              "text": "Your store charges the token through your payment provider, and the order is paid. When it ships or is refunded, your store tells the platform, so the agent can tell the buyer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "How it is organized",
+      "subtitle": "Platforms, protocols and settings",
+      "clips": [
+        {
+          "id": "03-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The business that runs the agents is an agent platform, such as Google or OpenAI. You choose which platforms may buy, under Commerce, AI Agents, and give each one its own key."
+            },
+            {
+              "id": "how-2",
+              "text": "Agents speak a protocol. Google's agents use the Universal Commerce Protocol, UCP. ChatGPT uses the Agentic Commerce Protocol, ACP. Your administrator turns on the feature of each protocol you sell through."
+            },
+            {
+              "id": "how-3",
+              "text": "Settings, Commerce, Agentic Commerce says how agents check out and pay, for every platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Before you start",
+      "subtitle": "What platforms ask for",
+      "short": "before",
+      "clips": [
+        {
+          "id": "04-before",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pre-1",
+              "text": "Platforms ask for a few things first. Open Settings, General, and set Base url to your store's public address, so links to your store work outside it."
+            },
+            {
+              "id": "pre-2",
+              "text": "Open Settings, Commerce, Store. Under Website and Policies, enter the address of your Terms of service and your Privacy policy. Google and OpenAI ask for both. Agents show these links to the buyer with every checkout."
+            },
+            {
+              "id": "pre-3",
+              "text": "Connect your payment provider, because agents pay through Stripe. Then open Settings, Commerce, Product Feeds, and tick Show products to AI agents and Let AI agents check products out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Add an agent platform",
+      "subtitle": "Commerce, AI Agents",
+      "short": "platform",
+      "clips": [
+        {
+          "id": "05-platform",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "plat-1",
+              "text": "Open Commerce, AI Agents, and click Add Platform. Enter a Name, the business whose agents buy from your store, and any Notes you want to keep."
+            },
+            {
+              "id": "plat-2",
+              "text": "Under Protocols, tick the protocols its agents use: Universal Commerce Protocol, Agentic Commerce Protocol, or both. You need at least one."
+            },
+            {
+              "id": "plat-3",
+              "text": "Its agents may buy is ticked. Untick it later to stop the platform at once. Tick Test mode while the platform checks your store: its agents may then pay only with test credentials, which are never charged."
+            },
+            {
+              "id": "plat-4",
+              "text": "Under How It Signs In, Allowed IP addresses limits where its requests may come from, with one address or range per line. Leave it empty to allow any address. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The API key and the signing secret",
+      "subtitle": "Shown once, so copy them",
+      "short": "keys",
+      "clips": [
+        {
+          "id": "06-keys",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "key-1",
+              "text": "A platform needs a key before its agents can sign in. Open the platform again. Under How It Signs In, click New API Key."
+            },
+            {
+              "id": "key-2",
+              "text": "A message shows the key, once. Copy it, and give it to the platform in a safe way. Afterwards the page shows only its last four characters. A new key replaces the old one at once."
+            },
+            {
+              "id": "key-3",
+              "text": "Under Payments and Order Updates, Order updates address is where your store sends updates about the platform's orders. A UCP platform gives it in its profile, so you fill it in for an ACP platform. Click Save."
+            },
+            {
+              "id": "key-4",
+              "text": "Then, for an ACP platform, click New Secret. A message shows the signing secret, once. The platform checks with it that order updates really come from your store."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Test a platform",
+      "subtitle": "Test mode and test credentials",
+      "short": "test",
+      "clips": [
+        {
+          "id": "07-test",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "test-1",
+              "text": "Platforms check a store before they send it real buyers. The list shows a Test mode tag on a platform in test mode. Test credentials need the Test payments feature, which your administrator turns on, usually on a test site only."
+            },
+            {
+              "id": "test-2",
+              "text": "The platform's agent then runs a purchase with a test credential. One succeeds, one is declined, and one makes the buyer's bank ask for approval. Nothing is charged."
+            },
+            {
+              "id": "test-3",
+              "text": "A purchase that succeeds is an order under Commerce, Orders. Choose AI agents in the channel filter to see only the orders agents placed."
+            },
+            {
+              "id": "test-4",
+              "text": "When the platform has finished checking your store, open it, untick Test mode, and click Save. Its agents then pay for real."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Prepare your store, add each agent platform, give it its key and test it, and AI agents can buy from you on your own terms. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
