@@ -1,0 +1,284 @@
+1
+00:00:01,000 --> 00:00:05,353
+What the site knows about its people can do more than sit in a list.
+
+2
+00:00:05,353 --> 00:00:10,354
+This video shows the Staff and Skills reports, their workflow events, the tools
+
+3
+00:00:10,354 --> 00:00:15,060
+for an AI assistant, and the deployment steps for staff, teams and skills.
+
+4
+00:00:19,660 --> 00:00:23,795
+Once people, teams and skills are on record, the questions start:
+
+5
+00:00:23,795 --> 00:00:28,920
+how many people joined this year, who left, whose certificate runs out next month.
+
+6
+00:00:29,670 --> 00:00:32,928
+And each event calls for something to happen:
+
+7
+00:00:32,928 --> 00:00:39,700
+a welcome when someone starts, accounts closed when they leave, a reminder before a licence expires.
+
+8
+00:00:40,450 --> 00:00:44,170
+Staff and Skills add to features you may already use:
+
+9
+00:00:44,170 --> 00:00:49,467
+data sets for the Report Builder, events for Workflows, tools for AI profiles,
+
+10
+00:00:49,467 --> 00:00:51,800
+and steps for deployment plans.
+
+11
+00:00:56,000 --> 00:00:59,004
+Each part appears only when its feature is on.
+
+12
+00:00:59,004 --> 00:01:03,105
+The Report Builder gets a Staff and a Skills data source, and the
+
+13
+00:01:03,105 --> 00:01:05,820
+Reports menu gets a Skill holders report.
+
+14
+00:01:06,570 --> 00:01:12,640
+Workflows get a Staff group and a Skills group of activities, under Design, Workflows.
+
+15
+00:01:13,390 --> 00:01:19,233
+AI profiles get a Staff category of tools, and deployment plans get three steps:
+
+16
+00:01:19,233 --> 00:01:22,630
+Staff, Teams, and Skills and certifications.
+
+17
+00:01:26,840 --> 00:01:32,098
+With the Report Builder on, open Reports, Report Builder, click New Report, and
+
+18
+00:01:32,098 --> 00:01:34,511
+on the Design tab add a data set.
+
+19
+00:01:34,511 --> 00:01:36,490
+Under Staff there are two.
+
+20
+00:01:37,818 --> 00:01:42,844
+Staff members has one row per person, with fields such as Job title,
+
+21
+00:01:42,844 --> 00:01:46,987
+Main team, Manager, Employment, Status, Hired and Left.
+
+22
+00:01:46,987 --> 00:01:53,438
+Drag Main team and Employment onto Columns, add Number of rows, and you have a headcount.
+
+23
+00:01:57,918 --> 00:02:02,545
+Staff history has one row per change to someone's employment:
+
+24
+00:02:02,545 --> 00:02:05,168
+what changed, from, to and when.
+
+25
+00:02:05,168 --> 00:02:10,278
+It answers who joined, who left and who changed manager in a period.
+
+26
+00:02:13,327 --> 00:02:16,925
+The Skills data source has two data sets as well.
+
+27
+00:02:16,925 --> 00:02:23,270
+Certifications has one row per certification type, and Certificates one row per certificate
+
+28
+00:02:23,270 --> 00:02:27,587
+a person holds, with its number, dates, status and renewals.
+
+29
+00:02:31,206 --> 00:02:33,287
+There is a ready report too.
+
+30
+00:02:33,287 --> 00:02:36,102
+Open Reports, Operations, Skill holders.
+
+31
+00:02:36,102 --> 00:02:40,938
+It counts the people who hold each skill today, with their average level,
+
+32
+00:02:40,938 --> 00:02:43,753
+then lists each person, skill and level.
+
+33
+00:02:43,753 --> 00:02:47,426
+The Category filter narrows it to one group of skills.
+
+34
+00:02:51,609 --> 00:02:56,246
+With Workflows on, open Design, Workflows and create a workflow.
+
+35
+00:02:56,246 --> 00:03:00,419
+In its Activities list, the Staff group has three events.
+
+36
+00:03:08,436 --> 00:03:12,467
+Staff Member Hired starts when a person starts working:
+
+37
+00:03:12,467 --> 00:03:15,441
+hired, rehired or back from suspension.
+
+38
+00:03:15,441 --> 00:03:21,586
+Staff Member Left starts when a person leaves, at once or after their last working day.
+
+39
+00:03:24,045 --> 00:03:28,374
+Staff Manager Changed starts when a person gets another manager.
+
+40
+00:03:28,374 --> 00:03:33,446
+Each event hands the workflow the person, their job title, manager, team and
+
+41
+00:03:33,446 --> 00:03:36,785
+status, so a task can write to the right people.
+
+42
+00:03:41,017 --> 00:03:45,182
+The Skills group has events for certificates and for skills.
+
+43
+00:03:45,182 --> 00:03:50,860
+Certificate Expiring starts when a certificate reaches one of its reminder days, and
+
+44
+00:03:50,860 --> 00:03:54,457
+Certificate Expired when it passes its expiry date.
+
+45
+00:03:58,048 --> 00:04:00,588
+Both have a Certification types box.
+
+46
+00:04:00,588 --> 00:04:06,453
+Choose the types that should start the workflow, or leave it empty for every certification.
+
+47
+00:04:06,453 --> 00:04:12,258
+Certificate Issued, Certificate Renewed and Certificate Revoked have the same box, for the
+
+48
+00:04:12,258 --> 00:04:14,798
+certificates the site issues itself.
+
+49
+00:04:23,552 --> 00:04:27,932
+Skills Changed starts when the skills a person holds change, and tells the
+
+50
+00:04:27,932 --> 00:04:31,162
+workflow which skills changed and which were removed.
+
+51
+00:04:35,516 --> 00:04:39,628
+Among the tasks, Assign Skill gives a person a skill.
+
+52
+00:04:39,628 --> 00:04:44,298
+Held by and the id say who, Skill takes the skill's name, and
+
+53
+00:04:44,298 --> 00:04:49,386
+Proficiency takes a level from 1 to 5, or 0 to take the skill away.
+
+54
+00:04:53,570 --> 00:04:59,609
+With the Orchard Core AI Agent feature on, open Artificial Intelligence, Profiles, edit
+
+55
+00:04:59,609 --> 00:05:02,597
+a profile and open its Capabilities tab.
+
+56
+00:05:02,597 --> 00:05:07,727
+Under Agents and Tools, the Skills, Staff and Teams groups hold the tools
+
+57
+00:05:07,727 --> 00:05:09,480
+an assistant can use.
+
+58
+00:05:12,632 --> 00:05:17,023
+Find staff finds people by name, job title, team or capability.
+
+59
+00:05:17,023 --> 00:05:21,796
+Reporting line gives who a person reports to and who reports to them.
+
+60
+00:05:21,796 --> 00:05:25,932
+Both answer only people who have the View staff permission.
+
+61
+00:05:26,382 --> 00:05:30,666
+The other tools read and change records, such as Save Staff Member.
+
+62
+00:05:30,666 --> 00:05:35,242
+Each one asks for the permission of its admin page, whoever is chatting.
+
+63
+00:05:39,443 --> 00:05:44,831
+To copy your people setup to another site, open Tools, Deployments, Plans, add
+
+64
+00:05:44,831 --> 00:05:46,883
+a plan and click Add Step.
+
+65
+00:05:52,170 --> 00:05:56,724
+Teams exports the team tree, each team with its parent by name.
+
+66
+00:05:56,724 --> 00:06:02,861
+Staff exports every staff member, with their teams by name and their user by user name.
+
+67
+00:06:02,861 --> 00:06:08,470
+Tick Include sensitive data only if the other site must have the date of birth.
+
+68
+00:06:14,014 --> 00:06:18,841
+Skills and certifications exports the skills and the certification types.
+
+69
+00:06:18,841 --> 00:06:25,194
+Tick Include the skills people hold, and Include the certificates people hold, to bring those too.
+
+70
+00:06:27,194 --> 00:06:33,832
+Reports, workflows, an assistant and deployment plans all read the same staff, teams and skills.
+
+71
+00:06:33,832 --> 00:06:35,524
+Thanks for watching.
+
