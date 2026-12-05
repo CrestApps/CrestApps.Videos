@@ -1,0 +1,252 @@
+1
+00:00:01,000 --> 00:00:04,443
+A report is more useful when its readers can act on it.
+
+2
+00:00:04,443 --> 00:00:07,830
+This video shows three settings of the Report Builder:
+
+3
+00:00:07,830 --> 00:00:12,515
+columns whose cells are links, tables that viewers sort by clicking a header,
+
+4
+00:00:12,515 --> 00:00:15,620
+and reports that wait until the viewer runs them.
+
+5
+00:00:20,220 --> 00:00:25,602
+A table shows a name or an email address, and the next step is somewhere else:
+
+6
+00:00:25,602 --> 00:00:28,550
+open the record, or write to the person.
+
+7
+00:00:29,300 --> 00:00:33,377
+Each reader also wants the rows in another order, and nobody wants to
+
+8
+00:00:33,377 --> 00:00:35,660
+ask the builder for a second report.
+
+9
+00:00:36,410 --> 00:00:40,322
+And a report over a lot of data should not read everything before
+
+10
+00:00:40,322 --> 00:00:42,360
+the viewer has picked a filter.
+
+11
+00:00:46,560 --> 00:00:48,934
+A link is a setting of a column:
+
+12
+00:00:48,934 --> 00:00:52,870
+Link, at the bottom of its Properties, on the Design tab.
+
+13
+00:00:53,620 --> 00:00:57,510
+Header sorting is a setting of a Table, in the Visuals card.
+
+14
+00:00:58,260 --> 00:01:03,314
+Waiting for the viewer is a setting of the whole report, on the Settings tab.
+
+15
+00:01:03,314 --> 00:01:05,750
+All three show on the report page.
+
+16
+00:01:09,941 --> 00:01:14,441
+This report lists agents with their email address and their activities.
+
+17
+00:01:14,441 --> 00:01:18,241
+Click the Email column, and scroll Properties down to Link.
+
+18
+00:01:18,692 --> 00:01:22,749
+Cells link to offers the web address in the cell, an email to
+
+19
+00:01:22,749 --> 00:01:26,624
+the address in the cell, a call to the number in the cell,
+
+20
+00:01:26,624 --> 00:01:28,440
+or an address you write.
+
+21
+00:01:28,440 --> 00:01:29,712
+Pick the email.
+
+22
+00:01:30,162 --> 00:01:34,360
+The Preview shows each address as a link that starts an email.
+
+23
+00:01:34,360 --> 00:01:38,372
+The column's menu has Link too, checked once a link is set.
+
+24
+00:01:42,579 --> 00:01:46,583
+To open a page for each row, click the Agent column and pick
+
+25
+00:01:46,583 --> 00:01:48,099
+An address I write.
+
+26
+00:01:48,550 --> 00:01:52,256
+In Address, a placeholder stands for the cell's value.
+
+27
+00:01:52,256 --> 00:01:57,260
+Each button under the box adds the value of another column of the same row.
+
+28
+00:01:57,720 --> 00:02:03,287
+Here the address is the user's page in the admin, followed by the User id column.
+
+29
+00:02:03,287 --> 00:02:07,510
+That column is hidden from tables, and still feeds the link.
+
+30
+00:02:07,961 --> 00:02:11,970
+Link text changes what the link shows, and Open in a new tab
+
+31
+00:02:11,970 --> 00:02:13,671
+keeps the report open.
+
+32
+00:02:14,122 --> 00:02:19,891
+Only addresses on the site, web addresses, and email and phone links become links.
+
+33
+00:02:19,891 --> 00:02:24,152
+Anything else stays plain text, and exports write the text.
+
+34
+00:02:28,334 --> 00:02:31,886
+A report shows its rows in the order you set under Sort.
+
+35
+00:02:31,886 --> 00:02:36,011
+To let viewers choose their own, add a Table visual, and check Let
+
+36
+00:02:36,011 --> 00:02:38,704
+viewers sort by clicking a column header.
+
+37
+00:02:39,155 --> 00:02:41,435
+The Preview keeps plain headers.
+
+38
+00:02:41,435 --> 00:02:43,475
+Publish, and run the report:
+
+39
+00:02:43,475 --> 00:02:45,635
+each header has a sort button.
+
+40
+00:02:46,087 --> 00:02:51,196
+Click once for smallest to largest, again for largest to smallest, and a
+
+41
+00:02:51,196 --> 00:02:54,078
+third time for the report's own order.
+
+42
+00:02:54,078 --> 00:02:55,977
+Only the table reloads.
+
+43
+00:02:56,429 --> 00:03:02,305
+The sort stays when viewers change a filter and click Show, and an export follows it.
+
+44
+00:03:02,305 --> 00:03:04,759
+Cross-tabs keep their own order.
+
+45
+00:03:08,954 --> 00:03:12,258
+A report reads its data as soon as it opens.
+
+46
+00:03:12,258 --> 00:03:17,214
+On the Settings tab, Wait for viewers to run the report changes that.
+
+47
+00:03:17,666 --> 00:03:19,257
+Publish, and run it.
+
+48
+00:03:19,257 --> 00:03:24,886
+The report opens with its filters only, and their lists of choices are already filled.
+
+49
+00:03:25,338 --> 00:03:28,653
+Viewers pick their filters and click Run Report.
+
+50
+00:03:28,653 --> 00:03:31,478
+Only then does the report read its data.
+
+51
+00:03:31,928 --> 00:03:37,278
+Reset Filters goes back to the filters the report opens with, and waits again.
+
+52
+00:03:37,728 --> 00:03:41,790
+Use it for a report over a lot of data, or when everyone
+
+53
+00:03:41,790 --> 00:03:44,017
+should choose filters first.
+
+54
+00:03:44,017 --> 00:03:49,388
+Exports, workflows, share links and dashboard widgets always run the report.
+
+55
+00:03:53,588 --> 00:03:54,886
+A contact list:
+
+56
+00:03:54,886 --> 00:03:59,518
+the email column starts an email, and the phone column starts a call.
+
+57
+00:04:00,268 --> 00:04:01,584
+A work list:
+
+58
+00:04:01,584 --> 00:04:05,018
+each name opens its record, in a new tab.
+
+59
+00:04:05,768 --> 00:04:07,623
+A yearly detail report:
+
+60
+00:04:07,623 --> 00:04:11,908
+it waits for a period, and its viewers sort it their own way.
+
+61
+00:04:13,908 --> 00:04:18,157
+Links take readers to the next step, header sorting gives them their own
+
+62
+00:04:18,157 --> 00:04:21,752
+order, and run on request reads the data only when they ask.
+
+63
+00:04:21,752 --> 00:04:23,168
+Thanks for watching.
+
