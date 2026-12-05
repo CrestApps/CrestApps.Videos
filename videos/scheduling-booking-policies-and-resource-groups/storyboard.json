@@ -1,0 +1,256 @@
+{
+  "title": "Scheduling: resource groups and booking rules",
+  "output": "scheduling-booking-policies-and-resource-groups",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Scheduling: resource groups and booking rules",
+      "subtitle": "A person and a room for every appointment, and fair rules for customers",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An appointment often needs more than one thing, such as a therapist and a room, and customers who book online need a few rules. This video shows resource groups, shares of the work, weekly and per-customer limits, and the notice to cancel or move."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why groups and booking rules",
+      "subtitle": "One of each, and fair online booking",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A physiotherapy session needs one therapist and one treatment room. Any therapist will do, and any room, but one of each must be free at the same time."
+            },
+            {
+              "id": "why-2",
+              "text": "Customers who book online also need limits. One person should not hold five sessions at once, or cancel ten minutes before the start."
+            },
+            {
+              "id": "why-3",
+              "text": "An appointment type handles both. Resource groups say what each appointment needs, and booking rules say what customers may do themselves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Who card and the Booking Rules card",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Appointment types are under Calendars, Appointment Types. In the editor, the Who card holds the groups. Each group has a Name, its Resources, and a Pick rule."
+            },
+            {
+              "id": "how-2",
+              "text": "A time is offered only when every group has someone or something free. Each appointment then takes one resource from each group, or all of them when the group says so."
+            },
+            {
+              "id": "how-3",
+              "text": "The Booking Rules card holds the limits. Some shape the open times for everyone, and three of them apply only to customers who book themselves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add resource groups",
+      "subtitle": "Staff in one group, rooms in another",
+      "short": "groups",
+      "clips": [
+        {
+          "id": "03-groups",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "grp-1",
+              "text": "Open Calendars, Appointment Types, and choose Edit next to Physiotherapy session. Under Who, Group 1 holds the staff. Type Staff as its Name, and choose Omar Hassan and Lena Ortiz in Resources."
+            },
+            {
+              "id": "grp-2",
+              "text": "Pick decides who gets each appointment. Any free resource takes the first one that is free. Share out, round robin, gives it to the one with the fewest recent appointments."
+            },
+            {
+              "id": "grp-3",
+              "text": "Choose Add a Group, and Group 2 appears. Name it Room, and choose Treatment room 1 and Treatment room 2. Leave Pick on Any free resource."
+            },
+            {
+              "id": "grp-4",
+              "text": "All resources together is the third choice of Pick. It books every resource of that group at once, such as a doctor and a nurse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Share the work",
+      "subtitle": "Share of appointments",
+      "short": "shares",
+      "clips": [
+        {
+          "id": "04-shares",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "shr-1",
+              "text": "Set the Pick of the Staff group to Share out, round robin. A Share of appointments row appears, with a number for each resource you chose. Every resource starts at one."
+            },
+            {
+              "id": "shr-2",
+              "text": "Set Omar Hassan to two. He then takes about twice as many appointments as Lena Ortiz. Use a smaller share for a part-time colleague, or for someone in training. Choose Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Book with groups",
+      "subtitle": "A time needs every group",
+      "short": "book",
+      "clips": [
+        {
+          "id": "05-book",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bok-1",
+              "text": "Now book one. Choose Book next to Physiotherapy session, pick a Day, and choose Show Times. A time appears only when a therapist and a room are both free."
+            },
+            {
+              "id": "bok-2",
+              "text": "Pick a time, enter the customer's Name and Email, and choose Book. On the appointment's page, With lists what it took: one therapist and one room."
+            },
+            {
+              "id": "bok-3",
+              "text": "Both are busy for that time, so the next booking at the same time gets the other therapist and the other room. Once every therapist or every room is taken, the time is not offered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Limits per week and per customer",
+      "subtitle": "Booking Rules",
+      "short": "limits",
+      "clips": [
+        {
+          "id": "06-limits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lim-1",
+              "text": "Back in the editor, find Booking Rules. Next to Most per resource per day is Most per resource per week. A week runs Monday to Sunday in the resource's time zone, and zero means no limit."
+            },
+            {
+              "id": "lim-2",
+              "text": "Most upcoming per customer is how many upcoming appointments of this type one customer can book themselves. Set it to one, so each customer holds one session at a time."
+            },
+            {
+              "id": "lim-3",
+              "text": "Customers are recognized by their account, their email or their phone number. Staff can always book more for them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Notice to cancel or move",
+      "subtitle": "What customers can still do themselves",
+      "short": "notice",
+      "clips": [
+        {
+          "id": "07-notice",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "not-1",
+              "text": "Customers can cancel up to, and Customers can move up to, are in minutes before the start. Enter 1440 in both for a day's notice, and choose Save. Zero allows it any time before the start."
+            },
+            {
+              "id": "not-2",
+              "text": "Now the customer's side. On the Your Appointment page of a session that starts in three days, Cancel My Appointment and the choice of another time are both there."
+            },
+            {
+              "id": "not-3",
+              "text": "For a session that starts in two hours, the page says it is too close to the start to cancel online, and too close to move online, and asks the customer to contact you."
+            },
+            {
+              "id": "not-4",
+              "text": "A customer who already holds a session, and books another on the booking page, is told they already have the most that can be booked online."
+            },
+            {
+              "id": "not-5",
+              "text": "Your staff are not held by these rules. On the appointment's page in the admin, Cancel Appointment and Move work at any time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Good to know",
+      "subtitle": "Who each rule applies to",
+      "clips": [
+        {
+          "id": "08-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "The limits per day and per week shape the open times for everyone, staff included. They count the appointments of this type for each resource."
+            },
+            {
+              "id": "know-2",
+              "text": "The three customer rules apply on the booking page, on the manage link, and to an AI assistant that books for customers."
+            },
+            {
+              "id": "know-3",
+              "text": "Most appointment types need one group. A type with a single group and no name works as one list of resources with one Pick rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Groups say what every appointment needs, shares spread the work, and the booking rules keep online booking fair. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

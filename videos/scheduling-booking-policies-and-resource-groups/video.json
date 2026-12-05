@@ -1,0 +1,95 @@
+{
+  "title": "Scheduling: Resource Groups and Booking Rules for Online Booking | CrestApps for Orchard Core",
+  "description": "An appointment often needs more than one thing: a therapist and a room, a doctor and a nurse. And customers who book online need limits. An appointment type in CrestApps Scheduling handles both: resource groups say what every appointment needs, with a share of the work for each person, and booking rules limit how many appointments a resource takes in a week, how many a customer can hold, and how late a customer can cancel or move one online.\n\nIn this video:\n• Why groups and booking rules\n• How the Who card and the Booking Rules card are organized\n• Add resource groups: staff in one group, rooms in another\n• Share the work with Share of appointments\n• Book an appointment that needs every group\n• Limits per week and per customer\n• Notice to cancel or move, and what the customer sees\n• Who each rule applies to",
+  "hashtags": [
+    "OrchardCore",
+    "Scheduling",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "scheduling",
+    "appointments",
+    "online booking",
+    "resource groups",
+    "round robin",
+    "booking rules",
+    "cancellation notice",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why groups and booking rules"
+    },
+    {
+      "time": "0:53",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:29",
+      "title": "Add resource groups"
+    },
+    {
+      "time": "2:21",
+      "title": "Share the work"
+    },
+    {
+      "time": "2:49",
+      "title": "Book with groups"
+    },
+    {
+      "time": "3:30",
+      "title": "Limits per week and per customer"
+    },
+    {
+      "time": "4:08",
+      "title": "Notice to cancel or move"
+    },
+    {
+      "time": "5:10",
+      "title": "Good to know"
+    },
+    {
+      "time": "5:41",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Scheduling (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/calendars/scheduling"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/scheduling"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Scheduling"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/calendars/scheduling.md",
+    "src/CrestApps.Docs/docs/modules/scheduling.md"
+  ],
+  "length": "5:52"
+}
