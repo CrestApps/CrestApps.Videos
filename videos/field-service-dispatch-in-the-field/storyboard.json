@@ -1,0 +1,261 @@
+{
+  "title": "Dispatch: Keep Customers Informed and Visits on Track",
+  "output": "field-service-dispatch-in-the-field",
+  "spoken": {
+    "KPIs": "K.P.I.s"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Dispatch: Keep Customers Informed and Visits on Track",
+      "subtitle": "Notices, visits at risk, statuses, KPIs and settings",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Once a visit is scheduled, the day starts moving. This video shows what customers are told, how visits at risk stand out, how a visit moves along to completed, the field service KPIs, and the dispatch settings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why follow the day",
+      "subtitle": "A schedule is only a plan",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A schedule is only a plan. During the day a job runs long, a technician is stuck in traffic, and a customer waits at home without knowing when anyone will arrive."
+            },
+            {
+              "id": "why-2",
+              "text": "If the dispatcher hears about it from an angry phone call, it is already too late to fix."
+            },
+            {
+              "id": "why-3",
+              "text": "Dispatch tells the customer at each step, flags the visits that are slipping while there is still time, and keeps the history of every visit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Notices, statuses, the board, reports and settings",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Customers get a text or an email when a visit is scheduled, the day before, when the technician is on the way, and when it is done or canceled."
+            },
+            {
+              "id": "how-2",
+              "text": "A visit moves through statuses: Scheduled, Dispatched, En route, On site, then Completed or Incomplete. The technician moves it from their phone, or the dispatcher from the visit's page."
+            },
+            {
+              "id": "how-3",
+              "text": "The board marks the visits at risk. Reports, Field Service, KPIs measures how the days went, and Settings, Dispatch holds the rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "What customers get",
+      "subtitle": "Notices and a tracking link",
+      "short": "customers",
+      "clips": [
+        {
+          "id": "03-customers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cust-1",
+              "text": "Open Settings, Dispatch, and scroll to Customer Notices. Tick Tell customers about their visit. A notice goes by text when the work order's contact has a phone, else by email, so SMS or Email must be on."
+            },
+            {
+              "id": "cust-2",
+              "text": "Send a link to follow the technician adds a tracking link. Reminder hour is when reminders go out, the day before. Below are the five texts, with words in braces that are filled in, such as the date and the arrival window."
+            },
+            {
+              "id": "cust-3",
+              "text": "From then on, the visit's page lists what the customer was told, under Told the Customer, with the time and whether it went by text or email."
+            },
+            {
+              "id": "cust-4",
+              "text": "Open the tracking page shows what the customer sees: the day, the arrival window, the technician's first name and, once on the way, when they are expected. The link stops working when the visit is over."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Visits at risk",
+      "subtitle": "See the slipping visit while there is time",
+      "short": "at-risk",
+      "clips": [
+        {
+          "id": "04-at-risk",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "risk-1",
+              "text": "A visit not started, or running over, by the minutes in the settings is marked at risk. So is one whose technician will arrive after the window, or is on time off."
+            },
+            {
+              "id": "risk-1b",
+              "text": "On the board, a visit at risk is underlined in red, and its tooltip gives the reason."
+            },
+            {
+              "id": "risk-2",
+              "text": "The visit's page shows the same reason in a red badge at the top, so you can call the customer or move the visit before the window is missed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The visits list",
+      "subtitle": "Every visit, and work orders without one",
+      "short": "visits",
+      "clips": [
+        {
+          "id": "05-visits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "Field Service, Visits lists every visit. It starts on Still to do. Search by visit, work order or summary, and filter by status, technician and day. A red badge marks a visit past its work order's resolution target."
+            },
+            {
+              "id": "lst-2",
+              "text": "When open work orders have no visit, such as those made before Dispatch was on, a note says how many, and Make Their Visits gives each one an unscheduled visit."
+            },
+            {
+              "id": "lst-3",
+              "text": "On a work order whose visits are all over, the Visits panel has Add a Visit, for one more trip."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Move a visit along",
+      "subtitle": "From dispatched to completed",
+      "short": "move",
+      "clips": [
+        {
+          "id": "06-move",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "move-1",
+              "text": "On the visit's page, under Move It Along, choose what happened in the To list, such as Dispatched, En route or On site, and click Move. En route and On site also start the work order."
+            },
+            {
+              "id": "move-2",
+              "text": "From On site, a visit can be Paused, Completed or Incomplete. An incomplete visit needs a note saying why, and gets a return visit for what is left, linked with See the return visit."
+            },
+            {
+              "id": "move-3",
+              "text": "Canceling needs a note too. At the top, Unschedule takes a visit off its technicians, and Pin keeps it where it is, so it isn't moved by mistake."
+            },
+            {
+              "id": "move-4",
+              "text": "At the bottom, History lists every change with the time, who made it and the note, next to the work order's other visits. The Map card shows where the job is."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "KPIs",
+      "subtitle": "How field service went",
+      "short": "kpis",
+      "clips": [
+        {
+          "id": "07-kpis",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "kpi-1",
+              "text": "Open Reports, Field Service, KPIs. Each tile is one measure over the days chosen at the top: First-time fix, On-time arrival, Jobs per technician a day, Return visits, and Travel against time on site."
+            },
+            {
+              "id": "kpi-2",
+              "text": "Then Answered in time and Resolved in time against the service levels, Time to repair, Revenue per work order, and Repeat work on the same asset. Repeat within sets how many days count as a repeat. Click Show."
+            },
+            {
+              "id": "kpi-3",
+              "text": "When parts were taken from stock, Parts Used by Stock Location lists what each van or store gave. For your own charts, the Report Builder has a Field Service data source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Settings",
+      "subtitle": "The rules of dispatch",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "08-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Settings, Dispatch has three cards. Visits sets whether each new work order gets an unscheduled visit, the Arrival window, the Buffer between visits, how many days to Look ahead, and which staff are dispatched."
+            },
+            {
+              "id": "set-2",
+              "text": "Time zone is for the times on the board and in the notices, and At risk after is how late a visit is before it is flagged."
+            },
+            {
+              "id": "set-3",
+              "text": "Choosing Technicians decides whether only a territory's technicians are offered, and how much each thing counts in the ranking, from zero to ten: Short trip, Soonest start, Skill level, Preferred technician and Even workload."
+            },
+            {
+              "id": "set-4",
+              "text": "Optimizer time is how long Optimize the Day looks for a better day. Customer Notices is the third card. Click Save at the bottom."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Customers know when to expect you, slipping visits stand out early, and the numbers show how the days went. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
