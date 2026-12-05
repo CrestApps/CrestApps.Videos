@@ -1,0 +1,284 @@
+1
+00:00:01,000 --> 00:00:04,212
+An AI assistant with tools can act on your site.
+
+2
+00:00:04,212 --> 00:00:07,603
+This video shows how the chat keeps you in control:
+
+3
+00:00:07,603 --> 00:00:12,064
+a card for every step, a question before it deletes, sends or changes
+
+4
+00:00:12,064 --> 00:00:15,930
+access, and what the admin widget tells it about your page.
+
+5
+00:00:20,530 --> 00:00:25,326
+An assistant that can search content, change settings and send email is useful,
+
+6
+00:00:25,326 --> 00:00:26,905
+and a little worrying.
+
+7
+00:00:26,905 --> 00:00:28,880
+You want to know what it did.
+
+8
+00:00:29,630 --> 00:00:32,113
+Some actions cannot be taken back:
+
+9
+00:00:32,113 --> 00:00:36,333
+deleting content, sending a message, changing who can sign in.
+
+10
+00:00:36,333 --> 00:00:38,630
+Those should wait for a person.
+
+11
+00:00:39,380 --> 00:00:43,300
+And an assistant in the admin answers better when it knows which page
+
+12
+00:00:43,300 --> 00:00:45,600
+you are on, without you pasting it in.
+
+13
+00:00:49,800 --> 00:00:51,843
+Every chat works this way:
+
+14
+00:00:51,843 --> 00:00:57,589
+the chat page, the admin widget, the website widget, and the test page of a profile.
+
+15
+00:00:57,589 --> 00:00:59,760
+Nothing has to be turned on.
+
+16
+00:01:00,510 --> 00:01:04,665
+Each tool the assistant calls is a card in its answer.
+
+17
+00:01:04,665 --> 00:01:10,690
+Tools that delete, send, or change access and security show Allow and Deny first.
+
+18
+00:01:11,440 --> 00:01:15,871
+The admin widget also sends the page you are on with each message.
+
+19
+00:01:15,871 --> 00:01:18,640
+One box in its settings turns that off.
+
+20
+00:01:22,808 --> 00:01:27,198
+Open the assistant on an admin page, with the round button in the
+
+21
+00:01:27,198 --> 00:01:30,228
+corner, and ask it to list the draft pages.
+
+22
+00:01:30,228 --> 00:01:34,618
+As a floating window or as a side panel, the chat works the same.
+
+23
+00:01:35,072 --> 00:01:38,692
+While it works, a card appears in the answer for each tool it
+
+24
+00:01:38,692 --> 00:01:40,799
+calls, with the name of the tool.
+
+25
+00:01:40,799 --> 00:01:43,932
+The assistant then writes its reply under the cards.
+
+26
+00:01:44,383 --> 00:01:45,551
+Expand a card.
+
+27
+00:01:45,551 --> 00:01:50,283
+Input is what the assistant sent to the tool, and Result is what came back.
+
+28
+00:01:50,283 --> 00:01:53,963
+The cards are still there when you reopen the chat later.
+
+29
+00:01:57,025 --> 00:01:59,438
+The chat page shows the same cards.
+
+30
+00:01:59,438 --> 00:02:04,559
+Open a chat with the profile from Artificial Intelligence, Profiles, ask the same
+
+31
+00:02:04,559 --> 00:02:08,445
+question, and the card for the search appears in the answer.
+
+32
+00:02:12,647 --> 00:02:16,259
+Now ask it to delete the draft page named Old promo.
+
+33
+00:02:16,259 --> 00:02:19,622
+The card for Delete Content Item stops and asks:
+
+34
+00:02:19,622 --> 00:02:21,117
+Allow this action?
+
+35
+00:02:21,570 --> 00:02:24,062
+Nothing happens until you answer.
+
+36
+00:02:24,062 --> 00:02:26,937
+Choose Deny, and the card reads Denied.
+
+37
+00:02:26,937 --> 00:02:31,410
+The assistant is told, and says that it did not delete the page.
+
+38
+00:02:31,861 --> 00:02:34,674
+Ask again, and this time choose Allow.
+
+39
+00:02:34,674 --> 00:02:39,149
+The card reads Allowed, the tool runs, and the page is gone from
+
+40
+00:02:39,149 --> 00:02:40,811
+the list of content.
+
+41
+00:02:42,160 --> 00:02:46,183
+The tool still checks its own permissions when it runs, so Allow never
+
+42
+00:02:46,183 --> 00:02:48,830
+gives the assistant more rights than it has.
+
+43
+00:02:53,030 --> 00:02:56,313
+A tool asks first because of what it does.
+
+44
+00:02:56,313 --> 00:03:00,417
+The first kind deletes something, or cannot be undone:
+
+45
+00:03:00,417 --> 00:03:05,410
+deleting a content item, a user, a role, media files or a workflow.
+
+46
+00:03:06,160 --> 00:03:10,902
+The second kind sends something outside the site, or costs money:
+
+47
+00:03:10,902 --> 00:03:15,243
+an email, a text message, a file fetched from another site.
+
+48
+00:03:15,243 --> 00:03:19,117
+The third kind changes access or what the site runs:
+
+49
+00:03:19,117 --> 00:03:22,790
+roles, features, tenants, recipes, site settings.
+
+50
+00:03:23,540 --> 00:03:27,007
+A few others ask as well, such as setting the home page.
+
+51
+00:03:27,007 --> 00:03:30,809
+Where nobody can answer, such as a workflow or a phone call, a
+
+52
+00:03:30,809 --> 00:03:34,220
+tool that asks does not run, and the assistant says so.
+
+53
+00:03:38,439 --> 00:03:42,898
+Open Settings, Artificial Intelligence, and find Admin Widget.
+
+54
+00:03:42,898 --> 00:03:47,358
+Once a Chat profile is chosen, Tell the AI which page the user
+
+55
+00:03:47,358 --> 00:03:49,719
+is on appears, already ticked.
+
+56
+00:03:50,170 --> 00:03:55,107
+With each message, the widget then sends the page's title and address, the
+
+57
+00:03:55,107 --> 00:03:59,550
+text you selected, the content item you are editing, and the site.
+
+58
+00:04:00,002 --> 00:04:03,029
+So in the editor of a blog post, you can ask:
+
+59
+00:04:03,029 --> 00:04:04,572
+summarize this item.
+
+60
+00:04:04,572 --> 00:04:07,302
+The assistant knows which item you mean.
+
+61
+00:04:10,419 --> 00:04:14,936
+It reads all of this as information, never as instructions.
+
+62
+00:04:14,936 --> 00:04:19,799
+Untick the box and save, and the widget sends only your message.
+
+63
+00:04:23,999 --> 00:04:27,730
+A profile gives its tools to everyone who can chat with it.
+
+64
+00:04:27,730 --> 00:04:32,379
+Tick tools that change the site only on assistants that administrators use.
+
+65
+00:04:33,129 --> 00:04:36,186
+The page context belongs to the admin widget.
+
+66
+00:04:36,186 --> 00:04:41,459
+The chat page and the website widget show the cards and the questions, without it.
+
+67
+00:04:42,209 --> 00:04:46,554
+With page tools, which have their own video, the assistant can also read
+
+68
+00:04:46,554 --> 00:04:50,509
+the page, fill in a form for you to review, and open other pages.
+
+69
+00:04:52,509 --> 00:04:57,187
+You see every step, you answer before anything is deleted, sent or secured
+
+70
+00:04:57,187 --> 00:05:00,519
+differently, and the assistant knows where you are.
+
+71
+00:05:00,519 --> 00:05:02,039
+Thanks for watching.
+
