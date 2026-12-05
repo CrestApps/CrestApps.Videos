@@ -1,0 +1,352 @@
+1
+00:00:01,000 --> 00:00:05,052
+AI agents talk to stores in shared languages, called protocols.
+
+2
+00:00:05,052 --> 00:00:10,103
+This video explains, in plain words, the three protocols your store speaks, what
+
+3
+00:00:10,103 --> 00:00:14,390
+each one is for, and what you switch on or see for it in the admin.
+
+4
+00:00:18,990 --> 00:00:22,909
+Every company that runs AI agents could ask stores to talk to it
+
+5
+00:00:22,909 --> 00:00:24,085
+in its own way.
+
+6
+00:00:24,085 --> 00:00:27,220
+A store would then need special work for each one.
+
+7
+00:00:27,970 --> 00:00:30,494
+A protocol is a shared language.
+
+8
+00:00:30,494 --> 00:00:36,540
+Any store and any agent that speak it can do business, without a special arrangement.
+
+9
+00:00:37,290 --> 00:00:39,879
+Your store speaks the protocols for you.
+
+10
+00:00:39,879 --> 00:00:41,849
+You never read or write them.
+
+11
+00:00:41,849 --> 00:00:46,240
+You turn on the ones your platforms use, and tick them on each platform.
+
+12
+00:00:50,440 --> 00:00:55,703
+The Universal Commerce Protocol, UCP, is the one Google's agents use, such as
+
+13
+00:00:55,703 --> 00:00:57,732
+Google AI Mode and Gemini.
+
+14
+00:00:57,732 --> 00:01:01,790
+It covers finding your store, the checkout, and the order.
+
+15
+00:01:02,540 --> 00:01:07,156
+The Agentic Commerce Protocol, ACP, is the one ChatGPT uses.
+
+16
+00:01:07,156 --> 00:01:13,030
+It covers the checkout, the payment with a token, and updates about the order.
+
+17
+00:01:13,780 --> 00:01:19,202
+The Agent Payments Protocol, AP2, adds proof to a UCP checkout that the
+
+18
+00:01:19,202 --> 00:01:22,229
+buyer approved exactly this purchase.
+
+19
+00:01:22,229 --> 00:01:24,834
+That proof is called a mandate.
+
+20
+00:01:24,834 --> 00:01:27,510
+In your store, AP2 is a preview.
+
+21
+00:01:31,712 --> 00:01:33,733
+Each protocol is a feature.
+
+22
+00:01:33,733 --> 00:01:37,470
+Open Tools, Features, and search for Commerce Protocol.
+
+23
+00:01:37,470 --> 00:01:41,452
+Universal Commerce Protocol is the one for Google's agents.
+
+24
+00:01:45,899 --> 00:01:47,780
+Its companions add to it.
+
+25
+00:01:47,780 --> 00:01:52,450
+UCP Catalog and Cart lets agents search your products and build a cart.
+
+26
+00:01:52,450 --> 00:01:57,059
+UCP Account Linking lets a buyer link their store account to an agent.
+
+27
+00:01:57,533 --> 00:02:02,453
+On a platform, under Commerce, AI Agents, tick Universal Commerce Protocol.
+
+28
+00:02:02,453 --> 00:02:07,858
+UCP profile is the address of the platform's profile, which the platform gives you.
+
+29
+00:02:07,858 --> 00:02:12,413
+Your store checks the platform's signed requests with the keys in it.
+
+30
+00:02:12,864 --> 00:02:17,349
+Your store publishes a profile of its own, which tells agents what it
+
+31
+00:02:17,349 --> 00:02:19,382
+offers and how they may pay.
+
+32
+00:02:19,382 --> 00:02:24,764
+It signs its order updates with its own keys, which it makes and replaces by itself.
+
+33
+00:02:28,964 --> 00:02:33,105
+Agentic Commerce Protocol is the feature for ChatGPT.
+
+34
+00:02:33,105 --> 00:02:36,754
+On a platform, tick Agentic Commerce Protocol.
+
+35
+00:02:36,754 --> 00:02:40,964
+An ACP platform signs in with the API key you give it.
+
+36
+00:02:41,415 --> 00:02:44,728
+Some ACP platforms also sign each request.
+
+37
+00:02:44,728 --> 00:02:50,456
+In the ACP Request Signatures card, paste the Platform's public key, and tick
+
+38
+00:02:50,456 --> 00:02:55,355
+Require signed requests to refuse any request that is not signed.
+
+39
+00:02:55,806 --> 00:02:58,062
+Algorithm has a single choice.
+
+40
+00:02:58,062 --> 00:03:02,636
+Allowed clock skew is how many seconds the time on a signed request
+
+41
+00:03:02,636 --> 00:03:05,205
+may differ from your store's clock.
+
+42
+00:03:05,205 --> 00:03:07,586
+Leave it empty for five minutes.
+
+43
+00:03:08,037 --> 00:03:13,159
+For updates about its orders, an ACP platform needs an Order updates address
+
+44
+00:03:13,159 --> 00:03:17,657
+and a Signing secret, both in the Payments and Order Updates card.
+
+45
+00:03:18,108 --> 00:03:23,130
+ACP new order event and ACP changed order event rename those updates, for
+
+46
+00:03:23,130 --> 00:03:25,800
+a platform that expects other names.
+
+47
+00:03:25,800 --> 00:03:27,898
+Leave them empty otherwise.
+
+48
+00:03:32,098 --> 00:03:36,698
+With AP2, your store signs every checkout it gives the agent, so the
+
+49
+00:03:36,698 --> 00:03:40,118
+items and the total cannot be changed on the way.
+
+50
+00:03:40,868 --> 00:03:44,761
+The agent can then complete the checkout only with a mandate:
+
+51
+00:03:44,761 --> 00:03:49,525
+the buyer's signed approval of that exact checkout, with the same items, the
+
+52
+00:03:49,525 --> 00:03:51,908
+same quantities and the same total.
+
+53
+00:03:52,658 --> 00:03:57,161
+Your store keeps the mandate, and a receipt it signs, with the checkout.
+
+54
+00:03:57,161 --> 00:04:02,068
+If a payment is ever disputed, that is the evidence that the buyer approved it.
+
+55
+00:04:03,672 --> 00:04:09,503
+AP2 is one feature, Agent Payments Protocol (Preview), under Tools, Features.
+
+56
+00:04:09,503 --> 00:04:14,491
+It works with UCP platforms only, and has no settings of its own.
+
+57
+00:04:14,491 --> 00:04:20,252
+A preview can still change, so turn it on when a platform asks for mandates.
+
+58
+00:04:24,452 --> 00:04:28,829
+Some platforms send their agent to talk to an agent of your store,
+
+59
+00:04:28,829 --> 00:04:31,564
+instead of calling your store directly.
+
+60
+00:04:31,564 --> 00:04:34,482
+They use the Agent to Agent standard, A2A.
+
+61
+00:04:35,232 --> 00:04:39,342
+The UCP over A2A feature gives your store such an agent.
+
+62
+00:04:39,342 --> 00:04:44,180
+It needs no AI features, and it buys with the same checkout, prices
+
+63
+00:04:44,180 --> 00:04:46,632
+and rules as every other agent.
+
+64
+00:04:47,382 --> 00:04:51,608
+Other agents use the Model Context Protocol, MCP.
+
+65
+00:04:51,608 --> 00:04:56,217
+The features UCP over MCP and ACP over MCP serve them.
+
+66
+00:04:56,217 --> 00:04:59,137
+Nothing changes on the platform:
+
+67
+00:04:59,137 --> 00:05:01,902
+it signs in with the same key.
+
+68
+00:05:06,105 --> 00:05:09,121
+Agents also read your products from feeds.
+
+69
+00:05:09,121 --> 00:05:11,824
+Open Settings, Commerce, Agent Feeds.
+
+70
+00:05:11,824 --> 00:05:17,040
+The OpenAI Product Feed card shows the feed's addresses for ChatGPT, how many
+
+71
+00:05:17,040 --> 00:05:20,245
+products are in it, and why any are left out.
+
+72
+00:05:20,695 --> 00:05:27,049
+Daily SFTP Push sends the whole feed every day to the server OpenAI gives approved stores.
+
+73
+00:05:27,049 --> 00:05:32,079
+ACP Feed APIs pushes your products to platforms that host a feed, once
+
+74
+00:05:32,079 --> 00:05:34,925
+a day and whenever a product changes.
+
+75
+00:05:36,525 --> 00:05:39,088
+Your own AI assistant can sell too.
+
+76
+00:05:39,088 --> 00:05:43,903
+With the AI features on, your administrator picks the store tools on an
+
+77
+00:05:43,903 --> 00:05:49,655
+AI profile, such as Search store products, Add to store cart and Start store checkout.
+
+78
+00:05:50,405 --> 00:05:54,989
+The assistant finds products for a visitor, fills the visitor's own cart, and
+
+79
+00:05:54,989 --> 00:05:57,253
+gives them a link to your checkout.
+
+80
+00:05:57,253 --> 00:05:58,855
+It never pays for them.
+
+81
+00:06:03,055 --> 00:06:10,085
+To sell through Google's agents, turn on Universal Commerce Protocol, with UCP Catalog and Cart.
+
+82
+00:06:10,835 --> 00:06:17,815
+To sell through ChatGPT, turn on Agentic Commerce Protocol, with Agent Product Feeds.
+
+83
+00:06:18,565 --> 00:06:24,538
+Turn on the Agent Payments Protocol preview, account linking, A2A or MCP only
+
+84
+00:06:24,538 --> 00:06:26,985
+when a platform asks for it.
+
+85
+00:06:28,985 --> 00:06:31,181
+Three protocols, one checkout.
+
+86
+00:06:31,181 --> 00:06:35,513
+Your store speaks to each agent in its own language, and you only
+
+87
+00:06:35,513 --> 00:06:37,649
+choose which ones to turn on.
+
+88
+00:06:37,649 --> 00:06:39,235
+Thanks for watching.
+
