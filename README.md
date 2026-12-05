@@ -196,7 +196,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Site Administration Walkthroughs: Fields, Roles, Users and Imports](videos/site-administration-walkthroughs) | 5:14 | [https://youtu.be/f1en3LF024s](https://youtu.be/f1en3LF024s) | CrestApps/CrestApps.OrchardCore |
 | [Wizards, Recipes and Shared Resources: Guided Steps and Quick Setups](videos/site-wizard-recipes) | 5:50 | [https://youtu.be/zUdxT1apl6o](https://youtu.be/zUdxT1apl6o) | CrestApps/CrestApps.OrchardCore |
 | [Staff: One Record for Everyone Who Works for You](videos/staff) | 6:39 | [https://youtu.be/HFnSidq5vIE](https://youtu.be/HFnSidq5vIE) | CrestApps/CrestApps.OrchardCore |
-| [Staff: Leave, Leavers, Pay Rates and Badge PINs](videos/staff-employment-pay-and-badges) | 5:00 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Staff: Leave, Leavers, Pay Rates and Badge PINs](videos/staff-employment-pay-and-badges) | 5:00 | [https://youtu.be/6XAa7SnTbCk](https://youtu.be/6XAa7SnTbCk) | CrestApps/CrestApps.OrchardCore |
 | [Store Credit, Loyalty Points and Referrals](videos/store-credit-loyalty-referrals) | 5:40 | [https://youtu.be/Fj5tPfvyvt4](https://youtu.be/Fj5tPfvyvt4) | CrestApps/CrestApps.OrchardCore |
 | [Stripe: Cards, Apple Pay, Google Pay, Saved Cards and Disputes](videos/stripe-wallets-cards-disputes) | 4:37 | [https://youtu.be/Risxpz0rhnI](https://youtu.be/Risxpz0rhnI) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions and Memberships: Plans, Sign-up and Agreements](videos/subscriptions) | 5:23 | [https://youtu.be/et7VwbG0KWk](https://youtu.be/et7VwbG0KWk) | CrestApps/CrestApps.OrchardCore |
