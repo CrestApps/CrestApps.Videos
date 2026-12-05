@@ -235,6 +235,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Shift Templates, Rotations and Coverage: Building Blocks of a Schedule](videos/workforce-shift-templates-and-coverage) | 5:13 | [https://youtu.be/_fb2kSbonx0](https://youtu.be/_fb2kSbonx0) | CrestApps/CrestApps.OrchardCore |
 | [Skills and Certifications: Who Can Do What, and Until When](videos/workforce-skills-and-certifications) | 6:18 | [https://youtu.be/BLeuSLqD1eY](https://youtu.be/BLeuSLqD1eY) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Time Clock: Punches, Timesheets and Approvals](videos/workforce-time-clock) | 6:41 | [https://youtu.be/XWjXC_PCiAc](https://youtu.be/XWjXC_PCiAc) | CrestApps/CrestApps.OrchardCore |
+| [Time Clock Kiosks: Clock In With a Badge Number and a PIN](videos/workforce-time-clock-kiosks) | 4:23 | [https://youtu.be/d6yKyQe7GJw](https://youtu.be/d6yKyQe7GJw) | CrestApps/CrestApps.OrchardCore |
 <!-- videos:end -->
 
 This table is generated from each video's `video.json` by `python tools/youtube/youtube.py index`.
