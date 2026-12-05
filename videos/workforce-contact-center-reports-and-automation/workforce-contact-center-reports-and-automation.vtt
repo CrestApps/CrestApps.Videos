@@ -1,0 +1,197 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.344
+Adherence and forecasting record a lot about a contact center's day.
+
+00:00:05.344 --> 00:00:09.336
+This video shows how to report on it, start a workflow when an
+
+00:00:09.336 --> 00:00:13.621
+agent is out of adherence, give an AI assistant its tools, and move
+
+00:00:13.621 --> 00:00:15.500
+the setup to another site.
+
+00:00:20.100 --> 00:00:25.190
+The real-time board shows this minute, and a worker's day shows one person.
+
+00:00:25.190 --> 00:00:29.903
+Neither shows a team's adherence over a month, or how close last week
+
+00:00:29.903 --> 00:00:31.600
+came to its forecast.
+
+00:00:32.350 --> 00:00:36.246
+And a supervisor who is away from the board doesn't see an agent
+
+00:00:36.246 --> 00:00:39.140
+who has been out of adherence for ten minutes.
+
+00:00:39.890 --> 00:00:44.461
+Report data sets, a workflow event and tools for an AI assistant put
+
+00:00:44.461 --> 00:00:48.290
+those records to work, without anyone watching a screen.
+
+00:00:52.490 --> 00:00:57.923
+The Report Builder's Workforce data source gets Adherence days and Adherence segments from
+
+00:00:57.923 --> 00:01:02.280
+Workforce Adherence, and Forecast intervals from Workforce Forecasting.
+
+00:01:03.030 --> 00:01:07.880
+Workflows get the Agent Out Of Adherence event, in the Workforce group.
+
+00:01:08.630 --> 00:01:13.120
+AI profiles get tools in the Workforce category, among them Who's out of
+
+00:01:13.120 --> 00:01:15.250
+adherence and Forecast summary.
+
+00:01:16.000 --> 00:01:21.136
+Deployment plans get steps for the adherence rule sets, the forecasting setup and
+
+00:01:21.136 --> 00:01:23.320
+the Contact Center time stages.
+
+00:01:23.320 --> 00:01:26.390
+Each of these builders has a video of its own.
+
+00:01:30.584 --> 00:01:35.784
+Open Reports, Report Builder, click New Report, and add a data set.
+
+00:01:35.784 --> 00:01:38.847
+Under Workforce, pick Adherence days:
+
+00:01:38.847 --> 00:01:41.554
+one row for each worker and day.
+
+00:01:43.323 --> 00:01:48.839
+Its fields include the Worker, the Team, the Day, Adherence percent and Conformance
+
+00:01:48.839 --> 00:01:51.937
+percent, and the scheduled and worked hours.
+
+00:01:51.937 --> 00:01:56.833
+Put Team and Day on the report with the average adherence to see a trend.
+
+00:01:57.285 --> 00:02:01.045
+Adherence segments has a row for each stretch of a day:
+
+00:02:01.045 --> 00:02:05.976
+the Scheduled activity, the Agent state, whether it was In adherence or an
+
+00:02:05.976 --> 00:02:08.010
+Exception, and its Minutes.
+
+00:02:08.010 --> 00:02:10.845
+Use it to see which activity slips most.
+
+00:02:13.864 --> 00:02:18.228
+Forecast intervals has a row for each forecast and quarter hour:
+
+00:02:18.228 --> 00:02:22.841
+the Planning group, the Status, the Contacts, and the Agents needed.
+
+00:02:22.841 --> 00:02:27.204
+Filter on Status equals Active to report on the forecast in use.
+
+00:02:39.141 --> 00:02:44.851
+Readers see the rows of the teams they manage, so the same report serves every supervisor.
+
+00:02:49.045 --> 00:02:52.589
+Open Design, Workflows, and create a workflow.
+
+00:02:52.589 --> 00:02:57.836
+In its Activities list, open the Events tab, and in the Workforce group
+
+00:02:57.836 --> 00:03:00.085
+add Agent Out Of Adherence.
+
+00:03:07.204 --> 00:03:11.034
+It starts when an agent has been out of adherence for longer than
+
+00:03:11.034 --> 00:03:15.512
+their rule allows, which is the Alert after of the team's adherence rule set.
+
+00:03:15.512 --> 00:03:17.454
+It starts once for each lapse.
+
+00:03:17.905 --> 00:03:22.883
+Under Teams, choose the teams the workflow is for, or none for every team.
+
+00:03:22.883 --> 00:03:26.305
+A parent team doesn't include its sub-teams here.
+
+00:03:27.567 --> 00:03:32.109
+Connect the event to a task that notifies or emails the team lead.
+
+00:03:32.109 --> 00:03:37.597
+The workflow receives the worker and the team, so the message can name the agent.
+
+00:03:41.809 --> 00:03:47.584
+Open Artificial Intelligence, Profiles, edit a profile and open its Capabilities tab.
+
+00:03:47.584 --> 00:03:52.661
+In the Agents and Tools card, the Workforce category includes Who's out of
+
+00:03:52.661 --> 00:03:55.009
+adherence and Forecast summary.
+
+00:03:58.811 --> 00:04:03.511
+Who's out of adherence lists the agents out of adherence at that moment,
+
+00:04:03.511 --> 00:04:06.222
+in the teams the person asking manages.
+
+00:04:06.222 --> 00:04:11.103
+Forecast summary sums up the active forecast of a planning group for a day.
+
+00:04:11.103 --> 00:04:12.971
+Tick them and click Save.
+
+00:04:17.171 --> 00:04:22.245
+A supervisor asks who is out of adherence, and gets each agent's team,
+
+00:04:22.245 --> 00:04:25.451
+scheduled activity, state and minutes out.
+
+00:04:26.201 --> 00:04:30.981
+A planner asks what the forecast is for Support voice tomorrow, and gets
+
+00:04:30.981 --> 00:04:35.701
+the contacts expected, the handle time and the busiest part of the day.
+
+00:04:39.881 --> 00:04:45.297
+To copy the setup to another site, open Tools, Deployments, Plans, open a
+
+00:04:45.297 --> 00:04:47.354
+plan and click Add Step.
+
+00:04:47.354 --> 00:04:55.171
+In the Workforce category, Forecasting setup exports every planning group, forecast event and capacity plan.
+
+00:05:01.021 --> 00:05:06.112
+Adherence rule sets exports every adherence rule set, with the teams it applies
+
+00:05:06.112 --> 00:05:07.490
+to and its rules.
+
+00:05:07.490 --> 00:05:12.641
+Teams are matched by name on the site you import into, so bring the teams first.
+
+00:05:14.393 --> 00:05:19.525
+With the Contact Center Time Tracker feature on, a third step, Contact Center
+
+00:05:19.525 --> 00:05:24.903
+time stages, exports the Time Tracker stage of each agent state and break reason.
+
+00:05:26.903 --> 00:05:31.584
+The adherence days and the forecast become reports, an alert reaches the team
+
+00:05:31.584 --> 00:05:35.587
+lead as it happens, and the setup travels with a deployment plan.
+
+00:05:35.587 --> 00:05:37.053
+Thanks for watching.
+
