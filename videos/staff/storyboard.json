@@ -1,0 +1,277 @@
+{
+  "title": "Staff",
+  "output": "staff",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Staff",
+      "subtitle": "One record for everyone who works for you",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Staff keeps one record for every person who works for the business, with or without a sign-in. This video shows the staff directory, adding a staff member, the profile page, capabilities, and the settings other features rely on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why staff",
+      "subtitle": "One record for everyone who works for you",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every business keeps track of the people who work for it: who they are, what they do, who they report to and when they started."
+            },
+            {
+              "id": "why-2",
+              "text": "Without one place for that, each tool keeps its own list. Scheduling has one, the phone system another, the register a third, and they drift apart."
+            },
+            {
+              "id": "why-3",
+              "text": "The Staff feature keeps a single record for each person. Workforce, Contact Center, Dispatch, Scheduling and Point of Sale read that record instead of keeping their own."
+            },
+            {
+              "id": "why-4",
+              "text": "A staff member does not need a user account. People who never sign in can still be scheduled, assigned work and paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Users, staff members, profiles and capabilities",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A user is a sign-in account. A staff member is the employment record: job title, manager, dates and place of work. A staff member links to one user account, or to none."
+            },
+            {
+              "id": "how-2",
+              "text": "Staff, All Staff is the directory. Choosing a name opens that person's profile, with a section for each feature that keeps something about them."
+            },
+            {
+              "id": "how-3",
+              "text": "Staff, Capabilities lists the kinds of work people do, which decide who other features offer when you pick a person."
+            },
+            {
+              "id": "how-4",
+              "text": "Staff, My Profile shows each person their own record, and Settings, Staff controls who the people pickers offer and what the staff editor shows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The staff directory",
+      "subtitle": "Find the people who work for you",
+      "short": "directory",
+      "clips": [
+        {
+          "id": "03-directory",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dir-1",
+              "text": "Open Staff, All Staff. Each row shows a person's name and job title, with badges for the employee number, the kind of employment, and No account for people who cannot sign in."
+            },
+            {
+              "id": "dir-2",
+              "text": "Search by name, email, job title or employee number. The filters above the list narrow it by team, status and capability."
+            },
+            {
+              "id": "dir-3",
+              "text": "Managers who may not see everyone see only the people who report to them, and the members of the teams they manage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a staff member",
+      "subtitle": "The person, their employment and their place",
+      "short": "add",
+      "clips": [
+        {
+          "id": "04-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Click Add Staff Member. Under Person, enter the Name, and leave User account empty for someone who never signs in."
+            },
+            {
+              "id": "add-2",
+              "text": "Work email and Work phone are contact details. The Employee number is optional, but two people cannot share one."
+            },
+            {
+              "id": "add-3",
+              "text": "Under Employment, enter the Job title and choose a Manager, the person they report to. Managers can see and change the people who report to them."
+            },
+            {
+              "id": "add-4",
+              "text": "Employment says whether they are Full time, Part time, Seasonal, Temporary, a Contractor or a Subcontractor. Status starts at Active, and only active people are scheduled and assigned work."
+            },
+            {
+              "id": "add-5",
+              "text": "Enter the Hire date. Under Place of Work, Work location is the office, store or depot they work at. Click Save, and the profile of the saved person opens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Link a user account",
+      "subtitle": "For people who sign in",
+      "short": "account",
+      "clips": [
+        {
+          "id": "05-account",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "For someone who signs in, click Choose a user under User account. Only accounts that are not already another staff member's are offered."
+            },
+            {
+              "id": "acc-2",
+              "text": "The Name and Work email boxes give way to the account's name, because the user account owns them. The link is fixed once saved, so pay and history never move to someone else."
+            },
+            {
+              "id": "acc-3",
+              "text": "Working staff with an account are put in the Staff role. It lets them open Staff, My Profile, with their own details and the pages of the features they use."
+            },
+            {
+              "id": "acc-4",
+              "text": "You can also start from a user. On the user editor, the Staff card has They work for us, which makes that user a staff member when you save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The staff profile",
+      "subtitle": "Everything about one person",
+      "short": "profile",
+      "clips": [
+        {
+          "id": "06-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pro-1",
+              "text": "In the directory, click a name to open the profile. The header shows the name, job title, main team, status and user account, with Edit Staff Member for those who manage the person."
+            },
+            {
+              "id": "pro-2",
+              "text": "Overview lists the employment details and the Reporting line: who they report to, and their Direct reports."
+            },
+            {
+              "id": "pro-3",
+              "text": "The other sections come from the features that are on. Teams lists memberships, Skills lists skills and certificates, Work holds scheduling details, and Employment history logs each change to job title, status, manager and teams."
+            },
+            {
+              "id": "pro-4",
+              "text": "With the Staff Organization Chart feature on, Staff, Organization Chart draws the reporting line as a chart you can zoom, expand, collapse, and narrow to one team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Capabilities",
+      "subtitle": "The kinds of work people do",
+      "short": "capabilities",
+      "clips": [
+        {
+          "id": "07-capabilities",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cap-1",
+              "text": "Open Staff, Capabilities. A capability puts people in a pool, such as who can be booked or who goes out to jobs. Built in ones come from other features, and Custom ones are yours."
+            },
+            {
+              "id": "cap-2",
+              "text": "Click Add Capability. The Technical name is stored on staff members and cannot be changed later. Enter a Name and a Description, leave Offered ticked, and click Save."
+            },
+            {
+              "id": "cap-3",
+              "text": "Edit a staff member, and tick the capability on the Capabilities card. Pickers in other features then offer only the people with the right capability."
+            },
+            {
+              "id": "cap-4",
+              "text": "In a capability's Actions menu, Staff With It lists the people who have it. A built in capability cannot be deleted: untick Offered to turn it off, and Reset to Defaults undoes your changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Settings and permissions",
+      "subtitle": "Pickers, the editor, and who may manage staff",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "08-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Staff. Under People Pickers, Offer only staff where people are assigned work limits pickers, such as activity assignees and phone extensions, to working staff with an account."
+            },
+            {
+              "id": "set-1b",
+              "text": "Under Staff Editor, Show where each person works adds the Place of Work card, with the work location, home base and time zone. Leave it off when everyone works at one place."
+            },
+            {
+              "id": "set-2",
+              "text": "Three permissions control access. Manage staff covers everyone, Manage the staff you manage covers a manager's own people, and View staff opens the directory without the right to change it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep one record for each person, and every feature that needs people reads the same one. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

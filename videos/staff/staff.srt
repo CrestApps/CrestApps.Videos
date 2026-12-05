@@ -1,0 +1,344 @@
+1
+00:00:01,000 --> 00:00:05,843
+Staff keeps one record for every person who works for the business, with
+
+2
+00:00:05,843 --> 00:00:07,519
+or without a sign-in.
+
+3
+00:00:07,519 --> 00:00:12,735
+This video shows the staff directory, adding a staff member, the profile page,
+
+4
+00:00:12,735 --> 00:00:16,460
+capabilities, and the settings other features rely on.
+
+5
+00:00:21,060 --> 00:00:24,324
+Every business keeps track of the people who work for it:
+
+6
+00:00:24,324 --> 00:00:28,210
+who they are, what they do, who they report to and when they started.
+
+7
+00:00:28,960 --> 00:00:32,931
+Without one place for that, each tool keeps its own list.
+
+8
+00:00:32,931 --> 00:00:38,920
+Scheduling has one, the phone system another, the register a third, and they drift apart.
+
+9
+00:00:39,670 --> 00:00:43,363
+The Staff feature keeps a single record for each person.
+
+10
+00:00:43,363 --> 00:00:49,082
+Workforce, Contact Center, Dispatch, Scheduling and Point of Sale read that record instead
+
+11
+00:00:49,082 --> 00:00:50,690
+of keeping their own.
+
+12
+00:00:51,440 --> 00:00:54,393
+A staff member does not need a user account.
+
+13
+00:00:54,393 --> 00:00:59,000
+People who never sign in can still be scheduled, assigned work and paid.
+
+14
+00:01:03,200 --> 00:01:05,549
+A user is a sign-in account.
+
+15
+00:01:05,549 --> 00:01:08,728
+A staff member is the employment record:
+
+16
+00:01:08,728 --> 00:01:12,183
+job title, manager, dates and place of work.
+
+17
+00:01:12,183 --> 00:01:16,260
+A staff member links to one user account, or to none.
+
+18
+00:01:17,010 --> 00:01:19,410
+Staff, All Staff is the directory.
+
+19
+00:01:19,410 --> 00:01:24,330
+Choosing a name opens that person's profile, with a section for each feature
+
+20
+00:01:24,330 --> 00:01:26,610
+that keeps something about them.
+
+21
+00:01:27,360 --> 00:01:32,601
+Staff, Capabilities lists the kinds of work people do, which decide who other
+
+22
+00:01:32,601 --> 00:01:35,380
+features offer when you pick a person.
+
+23
+00:01:36,130 --> 00:01:41,484
+Staff, My Profile shows each person their own record, and Settings, Staff controls
+
+24
+00:01:41,484 --> 00:01:45,560
+who the people pickers offer and what the staff editor shows.
+
+25
+00:01:49,743 --> 00:01:51,417
+Open Staff, All Staff.
+
+26
+00:01:51,417 --> 00:01:55,663
+Each row shows a person's name and job title, with badges for the
+
+27
+00:01:55,663 --> 00:02:01,163
+employee number, the kind of employment, and No account for people who cannot sign in.
+
+28
+00:02:01,618 --> 00:02:05,911
+Search by name, email, job title or employee number.
+
+29
+00:02:05,911 --> 00:02:11,388
+The filters above the list narrow it by team, status and capability.
+
+30
+00:02:13,019 --> 00:02:17,121
+Managers who may not see everyone see only the people who report to
+
+31
+00:02:17,121 --> 00:02:20,099
+them, and the members of the teams they manage.
+
+32
+00:02:24,288 --> 00:02:26,110
+Click Add Staff Member.
+
+33
+00:02:26,110 --> 00:02:32,138
+Under Person, enter the Name, and leave User account empty for someone who never signs in.
+
+34
+00:02:32,590 --> 00:02:35,947
+Work email and Work phone are contact details.
+
+35
+00:02:35,947 --> 00:02:40,530
+The Employee number is optional, but two people cannot share one.
+
+36
+00:02:40,983 --> 00:02:46,220
+Under Employment, enter the Job title and choose a Manager, the person they report to.
+
+37
+00:02:46,220 --> 00:02:49,863
+Managers can see and change the people who report to them.
+
+38
+00:02:50,315 --> 00:02:58,033
+Employment says whether they are Full time, Part time, Seasonal, Temporary, a Contractor or a Subcontractor.
+
+39
+00:02:58,033 --> 00:03:03,855
+Status starts at Active, and only active people are scheduled and assigned work.
+
+40
+00:03:04,307 --> 00:03:06,095
+Enter the Hire date.
+
+41
+00:03:06,095 --> 00:03:11,871
+Under Place of Work, Work location is the office, store or depot they work at.
+
+42
+00:03:11,871 --> 00:03:15,997
+Click Save, and the profile of the saved person opens.
+
+43
+00:03:20,197 --> 00:03:24,163
+For someone who signs in, click Choose a user under User account.
+
+44
+00:03:24,163 --> 00:03:28,407
+Only accounts that are not already another staff member's are offered.
+
+45
+00:03:28,858 --> 00:03:33,338
+The Name and Work email boxes give way to the account's name, because
+
+46
+00:03:33,338 --> 00:03:35,309
+the user account owns them.
+
+47
+00:03:35,309 --> 00:03:40,208
+The link is fixed once saved, so pay and history never move to someone else.
+
+48
+00:03:41,498 --> 00:03:45,027
+Working staff with an account are put in the Staff role.
+
+49
+00:03:45,027 --> 00:03:49,182
+It lets them open Staff, My Profile, with their own details and the
+
+50
+00:03:49,182 --> 00:03:51,288
+pages of the features they use.
+
+51
+00:03:51,739 --> 00:03:53,902
+You can also start from a user.
+
+52
+00:03:53,902 --> 00:03:57,877
+On the user editor, the Staff card has They work for us, which
+
+53
+00:03:57,877 --> 00:04:00,859
+makes that user a staff member when you save.
+
+54
+00:04:05,048 --> 00:04:08,618
+In the directory, click a name to open the profile.
+
+55
+00:04:08,618 --> 00:04:13,567
+The header shows the name, job title, main team, status and user account,
+
+56
+00:04:13,567 --> 00:04:17,388
+with Edit Staff Member for those who manage the person.
+
+57
+00:04:17,842 --> 00:04:21,805
+Overview lists the employment details and the Reporting line:
+
+58
+00:04:21,805 --> 00:04:24,822
+who they report to, and their Direct reports.
+
+59
+00:04:26,367 --> 00:04:30,241
+The other sections come from the features that are on.
+
+60
+00:04:30,241 --> 00:04:36,892
+Teams lists memberships, Skills lists skills and certificates, Work holds scheduling details, and
+
+61
+00:04:36,892 --> 00:04:42,187
+Employment history logs each change to job title, status, manager and teams.
+
+62
+00:04:42,637 --> 00:04:49,087
+With the Staff Organization Chart feature on, Staff, Organization Chart draws the reporting
+
+63
+00:04:49,087 --> 00:04:54,207
+line as a chart you can zoom, expand, collapse, and narrow to one team.
+
+64
+00:04:58,409 --> 00:05:00,351
+Open Staff, Capabilities.
+
+65
+00:05:00,351 --> 00:05:04,549
+A capability puts people in a pool, such as who can be booked
+
+66
+00:05:04,549 --> 00:05:06,428
+or who goes out to jobs.
+
+67
+00:05:06,428 --> 00:05:10,939
+Built in ones come from other features, and Custom ones are yours.
+
+68
+00:05:11,395 --> 00:05:13,114
+Click Add Capability.
+
+69
+00:05:13,114 --> 00:05:18,209
+The Technical name is stored on staff members and cannot be changed later.
+
+70
+00:05:18,209 --> 00:05:22,985
+Enter a Name and a Description, leave Offered ticked, and click Save.
+
+71
+00:05:23,435 --> 00:05:27,920
+Edit a staff member, and tick the capability on the Capabilities card.
+
+72
+00:05:27,920 --> 00:05:32,935
+Pickers in other features then offer only the people with the right capability.
+
+73
+00:05:33,387 --> 00:05:38,577
+In a capability's Actions menu, Staff With It lists the people who have it.
+
+74
+00:05:38,577 --> 00:05:41,525
+A built in capability cannot be deleted:
+
+75
+00:05:41,525 --> 00:05:46,587
+untick Offered to turn it off, and Reset to Defaults undoes your changes.
+
+76
+00:05:50,789 --> 00:05:52,422
+Open Settings, Staff.
+
+77
+00:05:52,422 --> 00:05:57,927
+Under People Pickers, Offer only staff where people are assigned work limits pickers,
+
+78
+00:05:57,927 --> 00:06:03,249
+such as activity assignees and phone extensions, to working staff with an account.
+
+79
+00:06:03,702 --> 00:06:08,436
+Under Staff Editor, Show where each person works adds the Place of Work
+
+80
+00:06:08,436 --> 00:06:12,125
+card, with the work location, home base and time zone.
+
+81
+00:06:12,125 --> 00:06:15,322
+Leave it off when everyone works at one place.
+
+82
+00:06:15,774 --> 00:06:18,175
+Three permissions control access.
+
+83
+00:06:18,175 --> 00:06:23,469
+Manage staff covers everyone, Manage the staff you manage covers a manager's own
+
+84
+00:06:23,469 --> 00:06:28,394
+people, and View staff opens the directory without the right to change it.
+
+85
+00:06:30,394 --> 00:06:36,073
+Keep one record for each person, and every feature that needs people reads the same one.
+
+86
+00:06:36,073 --> 00:06:37,644
+Thanks for watching.
+
