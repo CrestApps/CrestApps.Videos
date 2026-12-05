@@ -1,0 +1,314 @@
+{
+  "title": "Contact Center Adherence",
+  "output": "workforce-contact-center-adherence",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Center Adherence",
+      "subtitle": "Do agents follow their published schedule?",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Adherence tells you whether contact center agents are doing what their published schedule says. This video shows how to give every agent a worker, watch the real-time board, review a day, record exceptions and set the rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why adherence",
+      "subtitle": "A schedule only works when people follow it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A schedule only works when people follow it. If agents take their breaks at the wrong time, the queue is short just when it is busy."
+            },
+            {
+              "id": "why-2",
+              "text": "A supervisor cannot watch every agent's state and every shift at once."
+            },
+            {
+              "id": "why-3",
+              "text": "Adherence compares each agent's contact center state with what the published schedule has them doing. You see who is out right away, and every day keeps its numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Agents, the board, exceptions and rule sets",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Workforce for Contact Center gives every agent a worker, so agents are scheduled like everyone else. Workforce, Contact Center Agents lists them."
+            },
+            {
+              "id": "how-2",
+              "text": "Workforce Adherence adds three pages under Workforce, Adherence: Real-Time, Exceptions and Rule Sets."
+            },
+            {
+              "id": "how-3",
+              "text": "Contact Center Sign-in Punches clocks agents in and out, and the My Work portal shows agents their own days. Here, the Customer Care team has published shifts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give every agent a worker",
+      "subtitle": "Workforce, Contact Center Agents",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "agent-1",
+              "text": "Open Workforce, Contact Center Agents. Each agent with a user account is listed with its worker, and agents with the No worker badge come first."
+            },
+            {
+              "id": "agent-2",
+              "text": "An agent added while the feature is on gets a worker by itself. For the others, choose Customer Care under Team for the new workers, and click Create 1 Worker."
+            },
+            {
+              "id": "agent-3",
+              "text": "Each agent shows its worker, and Staff Profile opens the person's profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Clock agents in at sign-in",
+      "subtitle": "Contact Center Sign-in Punches",
+      "short": "sign-in",
+      "clips": [
+        {
+          "id": "04-punches",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "punch-1",
+              "text": "With Contact Center Sign-in Punches on, signing in to the contact center clocks the agent in, and signing out clocks them out. The team's time clock policy must allow it."
+            },
+            {
+              "id": "punch-2",
+              "text": "Open Workforce, Time Management, Time Clock Policies and edit the policy. Under Workers can punch from, tick The contact center, or tick none to allow all."
+            },
+            {
+              "id": "punch-3",
+              "text": "Jamie Chen signed in this morning, and the timesheet shows a Clocked in punch. A worker who already clocked in another way isn't clocked in again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The real-time board",
+      "subtitle": "Every agent against the schedule",
+      "short": "board",
+      "clips": [
+        {
+          "id": "05-board",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "board-1",
+              "text": "Open Workforce, Adherence, Real-Time. Each agent in the teams you manage has a card, and agents out of adherence come first."
+            },
+            {
+              "id": "board-2",
+              "text": "A card shows what is Scheduled, such as Work with its times, the agent's State and for how many minutes, and what comes Next."
+            },
+            {
+              "id": "board-3",
+              "text": "Jamie Chen is scheduled for Work and is Available, so the badge says In adherence. Priya Patel is on a Break during Work, so the badge says Out, with the minutes."
+            },
+            {
+              "id": "board-4",
+              "text": "Past the alert time, the badge and the edge of the card turn red. The board refreshes every five seconds, and the team list narrows it to one team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "A worker's day",
+      "subtitle": "Adherence, conformance and the timeline",
+      "short": "day",
+      "clips": [
+        {
+          "id": "06-day",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "day-1",
+              "text": "Click a name to open the worker's day. The title reads Adherence of Priya Patel, and the date box opens another day."
+            },
+            {
+              "id": "day-2",
+              "text": "Adherence is the share of scheduled time spent in the right state. Conformance compares the hours worked with the scheduled work. Scheduled and Exceptions show the hours behind them."
+            },
+            {
+              "id": "day-3",
+              "text": "The bar and the list show each stretch of the day: the scheduled activity, the agent's state, and In, Out or Exception. Times are in the worker's time zone."
+            },
+            {
+              "id": "day-4",
+              "text": "A day is saved by itself each hour once it is over. Until then, the page computes it as you open it. Save stores it, and Compute Again refreshes a saved day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Record an exception",
+      "subtitle": "Time that should not count",
+      "short": "exception",
+      "clips": [
+        {
+          "id": "07-exception",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "exc-1",
+              "text": "Some time should not count against an agent, such as coaching or a phone outage. On the worker's day, click Add Exception."
+            },
+            {
+              "id": "exc-2",
+              "text": "The Worker and the Day are filled in. Set From and To in the worker's time zone, choose a Reason, such as Coaching or System outage, add a Note, and click Add."
+            },
+            {
+              "id": "exc-3",
+              "text": "Back on the day, click Compute Again. The stretch turns grey, is marked Exception, and stays out of the adherence share."
+            },
+            {
+              "id": "exc-4",
+              "text": "Workforce, Adherence, Exceptions lists every exception with its reason and team. Remove deletes one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Set the rules",
+      "subtitle": "Which states are in adherence",
+      "short": "rules",
+      "clips": [
+        {
+          "id": "08-rules",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rule-1",
+              "text": "Open Workforce, Adherence, Rule Sets. A team without a rule set uses the default rules. Add Rule Set makes one; here, click Edit on Customer Care."
+            },
+            {
+              "id": "rule-2",
+              "text": "A rule set has a Name and its Teams, and their sub-teams use it too. Below, each scheduled activity has a card, such as Work, Break and Meal."
+            },
+            {
+              "id": "rule-3",
+              "text": "In adherence when lists the agent states that count for the activity. For Work, Available, Offered work, Busy and Wrap-up are ticked. Reasons narrows a state to the reasons you name, such as Meal."
+            },
+            {
+              "id": "rule-4",
+              "text": "Start grace and End grace let an agent finish one activity late or start the next early. Shortest slip forgives a short lapse, and Alert after sets the minutes before an alert. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Agents see their own days",
+      "subtitle": "Adherence in My Work",
+      "short": "my-work",
+      "clips": [
+        {
+          "id": "09-my-work",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mine-1",
+              "text": "With the My Work portal on, an agent who has saved days finds Adherence in the My Work menu."
+            },
+            {
+              "id": "mine-2",
+              "text": "It lists the latest scheduled days, newest first, with Adherence, Conformance and the minutes Out of adherence: the numbers the supervisor sees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Reports, alerts and permissions",
+      "subtitle": "What else adherence feeds",
+      "clips": [
+        {
+          "id": "10-more",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "more-1",
+              "text": "In the Report Builder, the Workforce data source has two data sets, Adherence days and Adherence segments, for trends by agent, team and day."
+            },
+            {
+              "id": "more-2",
+              "text": "An agent out longer than the alert time starts the Agent Out Of Adherence workflow event once, so a workflow can message the team lead."
+            },
+            {
+              "id": "more-3",
+              "text": "An AI profile with the Who's out of adherence tool answers that question in a chat, for the teams the person manages."
+            },
+            {
+              "id": "more-4",
+              "text": "View adherence opens the board, the days and the exception list. Manage adherence rules and exceptions adds the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give every agent a worker and publish their shifts, and adherence shows who follows the schedule, as it happens and day by day. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
