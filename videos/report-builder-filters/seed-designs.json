@@ -1,0 +1,61 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "Reports": [
+        {
+          "displayText": "Activities by agent and status",
+          "description": "How many activities each agent has in each status.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "Activities",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "Activities.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [ "30" ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              }
+            ],
+            "columns": [
+              {
+                "id": "agent",
+                "field": "Activities.AssignedToUsername",
+                "label": "Assigned to"
+              },
+              {
+                "id": "status",
+                "field": "Activities.Status",
+                "label": "Status"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "label": "Number of rows"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "agent"
+              }
+            ]
+          },
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "activities-by-agent-and-status",
+          "group": "Operations"
+        }
+      ]
+    }
+  ]
+}

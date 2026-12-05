@@ -1,0 +1,253 @@
+{
+  "title": "Report Builder filters",
+  "output": "report-builder-filters",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Report Builder filters",
+      "subtitle": "Conditions, result filters and viewer controls",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Filters decide which data a report shows, and which choices the people who run it get. This video covers conditions and values, date filters, filters on the result, and the controls viewers use, in the Report Builder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why filters",
+      "subtitle": "Narrow the data, and let the reader choose",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A report over everything is slow to run and hard to read. Most questions are about a part of the data: this month, one campaign, the open activities."
+            },
+            {
+              "id": "why-2",
+              "text": "Some of those limits are yours to set once. Others belong to the reader, who wants to pick a period or an agent without opening the builder."
+            },
+            {
+              "id": "why-3",
+              "text": "A filter does both: it narrows the data, and it can show above the report as a control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Filters shelf and Properties",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Filters sit on the Filters shelf, on the Design tab of a report. Click one, and its settings are under Properties."
+            },
+            {
+              "id": "how-2",
+              "text": "A filter on a field narrows the rows before they are grouped. A filter on a result column narrows the finished rows, such as agents with at least ten activities."
+            },
+            {
+              "id": "how-3",
+              "text": "Filters combine: a row must match every one of them. A filter viewers cannot change always applies, and they never see it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a filter",
+      "subtitle": "A field, a condition and a value",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Drag a field onto Filters, or click the filter icon next to it in the Data pane. Here it is Channel."
+            },
+            {
+              "id": "add-2",
+              "text": "Condition says how the value is compared. For text: is, is not, is one of, contains, starts with, ends with, is empty, and their opposites. Pick is, and type Phone."
+            },
+            {
+              "id": "add-3",
+              "text": "For is one of, enter one value per line. Text is compared without regard to upper and lower case."
+            },
+            {
+              "id": "add-4",
+              "text": "A column's menu has Filter on this field, which adds the same kind of filter. The cross on a filter removes it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Dates and numbers",
+      "subtitle": "Periods, ranges and the starting filter",
+      "short": "dates",
+      "clips": [
+        {
+          "id": "04-dates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "date-1",
+              "text": "A report starts with a filter on its main date, as a recent period. Its Default period offers days, weeks, months, quarters and years, from Today to Last year, or All time."
+            },
+            {
+              "id": "date-2",
+              "text": "A date field has conditions of its own. Is between takes a From and a To, and either side can stay empty. A date without a time covers the whole day."
+            },
+            {
+              "id": "date-3",
+              "text": "Is in the last number of days counts back from today, and today is the first day. Numbers compare the same way, with is at least and is at most."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Filter the result",
+      "subtitle": "After grouping, on a column",
+      "short": "result",
+      "clips": [
+        {
+          "id": "05-result",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "res-1",
+              "text": "Drag a measure, such as Number of rows, onto Filters. It is added as a result filter: Applies to reads Result, after grouping, and Column names the column compared."
+            },
+            {
+              "id": "res-2",
+              "text": "Its condition starts on is at least. Type 10, and the report keeps only the groups with ten activities or more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Let viewers change a filter",
+      "subtitle": "Filter label and Control",
+      "short": "viewers",
+      "clips": [
+        {
+          "id": "06-viewers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "view-1",
+              "text": "Tick Let viewers change this filter. The filter shows above the report, the values you set become its defaults, and its pill gets a Viewer badge."
+            },
+            {
+              "id": "view-2",
+              "text": "Filter label is the name viewers see, and Control is how they choose. For text: Automatic, Text box, Drop-down list or List with several choices. A list takes its Choices from the data, unless you pick another source."
+            },
+            {
+              "id": "view-3",
+              "text": "A date offers Recent period and Date range, a number offers Number range, and a yes or no field offers Yes or no."
+            },
+            {
+              "id": "view-4",
+              "text": "Some controls set the condition for you: a list with several choices uses is one of, and a range uses is between. The Preview shows the controls; click Apply to try them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "On the report page",
+      "subtitle": "What the people who run it see",
+      "short": "run",
+      "clips": [
+        {
+          "id": "07-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Publish, and run the report. The filters viewers can change are above it, each with its control. Pick the values, and click Show."
+            },
+            {
+              "id": "run-2",
+              "text": "The filters they cannot change still apply, out of sight. And when nothing matches, the table is empty and its total is zero."
+            },
+            {
+              "id": "run-3",
+              "text": "Reset Filters goes back to the report's default filters. A report set to wait for its viewers has Run Report in place of Show."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Where they fit",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "08-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A report for one period at a time: the main date as a recent period that viewers change."
+            },
+            {
+              "id": "use-2",
+              "text": "A report for one agent at a time: Assigned to as a drop-down list."
+            },
+            {
+              "id": "use-3",
+              "text": "Only what matters: a result filter that hides the small groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Filter the rows, filter the result, and hand the reader the controls that are theirs to change. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
