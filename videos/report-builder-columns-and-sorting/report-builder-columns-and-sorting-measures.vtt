@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:03.167 --> 00:00:08.080
+This report has two dimensions, Campaign and Assigned to, and no measure, so
+
+00:00:08.080 --> 00:00:10.537
+it shows one row for each activity.
+
+00:00:10.993 --> 00:00:13.011
+Drag Attempts onto Columns.
+
+00:00:13.011 --> 00:00:16.680
+A number is added as a Sum, and the report has one row
+
+00:00:16.680 --> 00:00:20.593
+for each campaign and agent, with their attempts added up.
+
+00:00:21.044 --> 00:00:26.146
+Under Properties, Aggregate picks how the values are combined:
+
+00:00:26.146 --> 00:00:31.398
+Count, Count distinct, Sum, Average, Minimum, Maximum or Median.
+
+00:00:31.398 --> 00:00:32.824
+Pick Average.
+
+00:00:33.277 --> 00:00:35.169
+Text can be a measure too.
+
+00:00:35.169 --> 00:00:39.604
+Drag Contact ID onto Columns and set its Aggregate to Count distinct:
+
+00:00:39.604 --> 00:00:42.737
+the number of different contacts in each group.
+
+00:00:43.194 --> 00:00:46.108
+None makes a column a dimension again.
+
+00:00:46.108 --> 00:00:51.474
+And Number of rows, under Calculated fields, counts the rows of each group.
+

@@ -1,0 +1,51 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "Reports": [
+        {
+          "displayText": "Activities by campaign and agent",
+          "description": "Who works on each campaign.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "Activities",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "Activities.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [ "90" ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              }
+            ],
+            "columns": [
+              {
+                "id": "campaign",
+                "field": "Activities.Campaign",
+                "label": "Campaign"
+              },
+              {
+                "id": "agent",
+                "field": "Activities.AssignedToUsername",
+                "label": "Assigned to"
+              }
+            ]
+          },
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "activities-by-campaign-and-agent",
+          "group": "Operations"
+        }
+      ]
+    }
+  ]
+}
