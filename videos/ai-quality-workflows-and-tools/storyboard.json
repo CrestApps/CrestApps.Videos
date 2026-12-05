@@ -1,0 +1,277 @@
+{
+  "title": "AI Quality in Workflows, Assistant Tools and Reports",
+  "output": "ai-quality-workflows-and-tools",
+  "spoken": {
+    "QA": "Q.A."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI Quality in Workflows, Assistant Tools and Reports",
+      "subtitle": "Automate the tests, react to alerts, and ask how quality is going",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The tests, scores and alert rules of AI Quality also work outside their own pages. This video shows them in workflows, as tools for an assistant, and as a data set for your own reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automate AI quality",
+      "subtitle": "Tests that run themselves, alerts that reach people",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Tests that someone has to remember to run stop being run. A workflow can run them every night instead."
+            },
+            {
+              "id": "why-2",
+              "text": "An alert rule sends an email. A workflow can do more when the rule triggers: a notification, a text message, or a ticket in another system."
+            },
+            {
+              "id": "why-3",
+              "text": "When a manager asks how the assistant did this week, an assistant with the quality tools can answer, or your own report can."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Tasks, events, tools and a data set",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "In the workflow editor, under AI Conversations, Simulate AI Conversation runs a test, and Check AI Conversation Metric measures a number against a threshold."
+            },
+            {
+              "id": "how-2",
+              "text": "The AI Alert Triggered and AI Alert Resolved events start a workflow when one of your alert rules changes state."
+            },
+            {
+              "id": "how-3",
+              "text": "On an AI profile's Capabilities tab, the AI Quality and AI Conversations groups hold tools that read scores, tests, alerts and conversations."
+            },
+            {
+              "id": "how-4",
+              "text": "In the Report Builder, the AI chat data source has a Conversation evaluations data set, one row per score."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Run tests on a schedule",
+      "subtitle": "The Simulate AI Conversation task",
+      "short": "simulate",
+      "clips": [
+        {
+          "id": "03-simulate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sim-1",
+              "text": "Open Design, Workflows, and edit a workflow that starts with a Timer, here Release tests. Click Add Task, and under AI Conversations, add Simulate AI Conversation."
+            },
+            {
+              "id": "sim-2",
+              "text": "Profile is the AI profile under test. Customer describes who the simulated customer is, what they want and how they behave. Variables gives the test the conversation variables it starts with."
+            },
+            {
+              "id": "sim-3",
+              "text": "Under Evaluation, Criteria lists the conditions the conversation must meet, one per line. Most customer turns is where the test stops, and Passing score is the lowest score that passes."
+            },
+            {
+              "id": "sim-4",
+              "text": "Label names the run, such as Release tests, so reports can group the results. Customer model and Judge model choose the models that play the customer and score it."
+            },
+            {
+              "id": "sim-5",
+              "text": "Click Save. The task ends on Passed, Failed or Error. Connect Failed and Error to a notification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Watch a metric from a workflow",
+      "subtitle": "The Check AI Conversation Metric task",
+      "short": "metric",
+      "clips": [
+        {
+          "id": "04-metric",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "met-1",
+              "text": "To watch a number in your own process, start a workflow with a Timer and add Check AI Conversation Metric. Metric is what to measure."
+            },
+            {
+              "id": "met-2",
+              "text": "Conversation metrics, such as Resolution rate and Rated down, need AI Chat Session Analytics. QA metrics, such as QA failures, need scored conversations. Call metrics, such as AI calls handed to a person, need AI phone calls."
+            },
+            {
+              "id": "met-3",
+              "text": "Profile limits the measure to one profile, or stays on All profiles. Alert when the value compares it with the Threshold: above it, below it, or a rise or fall from the window before."
+            },
+            {
+              "id": "met-4",
+              "text": "Window is how many minutes back to measure. Fewest samples is how many conversations a window needs before it counts."
+            },
+            {
+              "id": "met-5",
+              "text": "The task has four outcomes. Alert started and Resolved are taken once, at each change, so connect them to a notification. Still alerting and Normal are taken at every other check."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "React to an alert rule",
+      "subtitle": "AI Alert Triggered and AI Alert Resolved",
+      "short": "alert-events",
+      "clips": [
+        {
+          "id": "05-alert-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "evt-1",
+              "text": "An alert rule can start a workflow too. Click Add Event, and under AI Conversations, add AI Alert Triggered. It has no settings: it starts for every rule that crosses its threshold."
+            },
+            {
+              "id": "evt-2",
+              "text": "The workflow receives the rule's name, its metric and the value, so a condition can choose which rules it acts on. AI Alert Resolved starts when a rule is back within its threshold."
+            },
+            {
+              "id": "evt-3",
+              "text": "The rule itself emails the addresses in its Email field when it triggers and resolves, once the Email feature is set up. The events start either way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ask an assistant about quality",
+      "subtitle": "The AI Quality and AI Conversations tools",
+      "short": "tools",
+      "clips": [
+        {
+          "id": "06-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tool-1",
+              "text": "An assistant can answer questions about quality. Open Artificial Intelligence, Profiles, edit a profile your supervisors use, and open the Capabilities tab. Under Tools, the search box narrows the long list."
+            },
+            {
+              "id": "tool-2",
+              "text": "The AI Quality group sums up the scores, lists and runs test cases, lists their runs, turns a conversation into a test case, and lists alerts. The AI Conversations group lists, opens and deletes conversations, and reads contact memory."
+            },
+            {
+              "id": "tool-3",
+              "text": "Tick what you need and click Save. Keep them to a profile for supervisors: anyone who can chat with the profile gets what these tools read."
+            },
+            {
+              "id": "tool-4",
+              "text": "Then ask, for example, how the support assistant did this week. The assistant sums up the scores, the common issues and the questions asked most."
+            },
+            {
+              "id": "tool-5",
+              "text": "It can also list the test cases, queue them, and report the results once they finish. The runs appear under Artificial Intelligence, Tests, in All Runs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Your own quality reports",
+      "subtitle": "The Conversation evaluations data set",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "07-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "For a table of your own, open Reports, Report Builder, and click New Report. On the Design tab, click Add data set, pick AI chat, and click Add on Conversation evaluations."
+            },
+            {
+              "id": "rep-2",
+              "text": "Each row is one evaluation, from a cohort, a workflow or a test. The Evaluation fields say which Profile and Profile version was scored, its Label, when, and whether it was Simulated."
+            },
+            {
+              "id": "rep-3",
+              "text": "The Result fields hold the Score, Passed, Resolved, the Sentiment and the criteria met. The Issues fields count the issues by kind."
+            },
+            {
+              "id": "rep-4",
+              "text": "Drag Profile version onto Columns, then Score, as an average, and the preview compares the versions of a profile. The Chat sessions data set has a Profile version field too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who can manage quality",
+      "subtitle": "One permission for tests, cohorts and alert rules",
+      "short": "permission",
+      "clips": [
+        {
+          "id": "08-permission",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Tests, QA cohorts, alert rules and the QA dashboard share one permission. Open Access Control, Roles, edit a role, and tick Manage AI tests, QA cohorts and alert rules."
+            },
+            {
+              "id": "perm-2",
+              "text": "Profile versions need Manage AI profiles instead. Give both to the people who change your assistants, and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Run tests on a schedule, let workflows react to a metric or an alert, and ask an assistant or a report how quality is going. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

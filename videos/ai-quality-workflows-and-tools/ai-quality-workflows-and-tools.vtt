@@ -1,0 +1,263 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.600
+The tests, scores and alert rules of AI Quality also work outside their own pages.
+
+00:00:06.600 --> 00:00:11.372
+This video shows them in workflows, as tools for an assistant, and as
+
+00:00:11.372 --> 00:00:13.790
+a data set for your own reports.
+
+00:00:18.390 --> 00:00:22.644
+Tests that someone has to remember to run stop being run.
+
+00:00:22.644 --> 00:00:26.020
+A workflow can run them every night instead.
+
+00:00:26.770 --> 00:00:28.969
+An alert rule sends an email.
+
+00:00:28.969 --> 00:00:32.237
+A workflow can do more when the rule triggers:
+
+00:00:32.237 --> 00:00:36.510
+a notification, a text message, or a ticket in another system.
+
+00:00:37.260 --> 00:00:41.747
+When a manager asks how the assistant did this week, an assistant with
+
+00:00:41.747 --> 00:00:45.230
+the quality tools can answer, or your own report can.
+
+00:00:49.430 --> 00:00:55.529
+In the workflow editor, under AI Conversations, Simulate AI Conversation runs a test,
+
+00:00:55.529 --> 00:01:00.690
+and Check AI Conversation Metric measures a number against a threshold.
+
+00:01:01.440 --> 00:01:05.987
+The AI Alert Triggered and AI Alert Resolved events start a workflow when
+
+00:01:05.987 --> 00:01:08.520
+one of your alert rules changes state.
+
+00:01:09.270 --> 00:01:15.041
+On an AI profile's Capabilities tab, the AI Quality and AI Conversations groups
+
+00:01:15.041 --> 00:01:19.590
+hold tools that read scores, tests, alerts and conversations.
+
+00:01:20.340 --> 00:01:25.483
+In the Report Builder, the AI chat data source has a Conversation evaluations
+
+00:01:25.483 --> 00:01:27.590
+data set, one row per score.
+
+00:01:31.795 --> 00:01:38.544
+Open Design, Workflows, and edit a workflow that starts with a Timer, here Release tests.
+
+00:01:38.544 --> 00:01:44.155
+Click Add Task, and under AI Conversations, add Simulate AI Conversation.
+
+00:01:49.283 --> 00:01:52.071
+Profile is the AI profile under test.
+
+00:01:52.071 --> 00:01:57.971
+Customer describes who the simulated customer is, what they want and how they behave.
+
+00:01:57.971 --> 00:02:02.703
+Variables gives the test the conversation variables it starts with.
+
+00:02:03.180 --> 00:02:09.329
+Under Evaluation, Criteria lists the conditions the conversation must meet, one per line.
+
+00:02:09.329 --> 00:02:14.184
+Most customer turns is where the test stops, and Passing score is the
+
+00:02:14.184 --> 00:02:16.190
+lowest score that passes.
+
+00:02:16.642 --> 00:02:21.532
+Label names the run, such as Release tests, so reports can group the results.
+
+00:02:21.532 --> 00:02:26.892
+Customer model and Judge model choose the models that play the customer and score it.
+
+00:02:27.349 --> 00:02:28.533
+Click Save.
+
+00:02:28.533 --> 00:02:31.807
+The task ends on Passed, Failed or Error.
+
+00:02:31.807 --> 00:02:35.219
+Connect Failed and Error to a notification.
+
+00:02:39.425 --> 00:02:43.610
+To watch a number in your own process, start a workflow with a
+
+00:02:43.610 --> 00:02:46.625
+Timer and add Check AI Conversation Metric.
+
+00:02:46.625 --> 00:02:48.595
+Metric is what to measure.
+
+00:02:58.143 --> 00:03:05.135
+Conversation metrics, such as Resolution rate and Rated down, need AI Chat Session Analytics.
+
+00:03:05.135 --> 00:03:09.725
+QA metrics, such as QA failures, need scored conversations.
+
+00:03:09.725 --> 00:03:15.163
+Call metrics, such as AI calls handed to a person, need AI phone calls.
+
+00:03:15.614 --> 00:03:20.612
+Profile limits the measure to one profile, or stays on All profiles.
+
+00:03:20.612 --> 00:03:24.529
+Alert when the value compares it with the Threshold:
+
+00:03:24.529 --> 00:03:29.054
+above it, below it, or a rise or fall from the window before.
+
+00:03:35.319 --> 00:03:38.435
+Window is how many minutes back to measure.
+
+00:03:38.435 --> 00:03:43.459
+Fewest samples is how many conversations a window needs before it counts.
+
+00:03:43.931 --> 00:03:46.202
+The task has four outcomes.
+
+00:03:46.202 --> 00:03:53.015
+Alert started and Resolved are taken once, at each change, so connect them to a notification.
+
+00:03:53.015 --> 00:03:57.351
+Still alerting and Normal are taken at every other check.
+
+00:04:01.551 --> 00:04:04.522
+An alert rule can start a workflow too.
+
+00:04:04.522 --> 00:04:09.409
+Click Add Event, and under AI Conversations, add AI Alert Triggered.
+
+00:04:09.409 --> 00:04:11.060
+It has no settings:
+
+00:04:11.060 --> 00:04:14.891
+it starts for every rule that crosses its threshold.
+
+00:04:33.489 --> 00:04:37.993
+The workflow receives the rule's name, its metric and the value, so a
+
+00:04:37.993 --> 00:04:40.995
+condition can choose which rules it acts on.
+
+00:04:40.995 --> 00:04:45.319
+AI Alert Resolved starts when a rule is back within its threshold.
+
+00:05:05.775 --> 00:05:10.224
+The rule itself emails the addresses in its Email field when it triggers
+
+00:05:10.224 --> 00:05:13.246
+and resolves, once the Email feature is set up.
+
+00:05:13.246 --> 00:05:15.185
+The events start either way.
+
+00:05:19.374 --> 00:05:22.687
+An assistant can answer questions about quality.
+
+00:05:22.687 --> 00:05:29.619
+Open Artificial Intelligence, Profiles, edit a profile your supervisors use, and open the Capabilities tab.
+
+00:05:29.619 --> 00:05:33.054
+Under Tools, the search box narrows the long list.
+
+00:05:33.506 --> 00:05:38.412
+The AI Quality group sums up the scores, lists and runs test cases,
+
+00:05:38.412 --> 00:05:43.789
+lists their runs, turns a conversation into a test case, and lists alerts.
+
+00:05:43.789 --> 00:05:50.376
+The AI Conversations group lists, opens and deletes conversations, and reads contact memory.
+
+00:05:50.826 --> 00:05:53.198
+Tick what you need and click Save.
+
+00:05:53.198 --> 00:05:55.866
+Keep them to a profile for supervisors:
+
+00:05:55.866 --> 00:06:00.016
+anyone who can chat with the profile gets what these tools read.
+
+00:06:01.740 --> 00:06:05.699
+Then ask, for example, how the support assistant did this week.
+
+00:06:05.699 --> 00:06:10.690
+The assistant sums up the scores, the common issues and the questions asked most.
+
+00:06:11.141 --> 00:06:17.226
+It can also list the test cases, queue them, and report the results once they finish.
+
+00:06:17.226 --> 00:06:22.041
+The runs appear under Artificial Intelligence, Tests, in All Runs.
+
+00:06:26.244 --> 00:06:31.836
+For a table of your own, open Reports, Report Builder, and click New Report.
+
+00:06:31.836 --> 00:06:36.473
+On the Design tab, click Add data set, pick AI chat, and click
+
+00:06:36.473 --> 00:06:39.064
+Add on Conversation evaluations.
+
+00:06:47.013 --> 00:06:51.705
+Each row is one evaluation, from a cohort, a workflow or a test.
+
+00:06:51.705 --> 00:06:57.605
+The Evaluation fields say which Profile and Profile version was scored, its Label,
+
+00:06:57.605 --> 00:07:00.353
+when, and whether it was Simulated.
+
+00:07:00.803 --> 00:07:07.359
+The Result fields hold the Score, Passed, Resolved, the Sentiment and the criteria met.
+
+00:07:07.359 --> 00:07:10.813
+The Issues fields count the issues by kind.
+
+00:07:12.760 --> 00:07:17.872
+Drag Profile version onto Columns, then Score, as an average, and the preview
+
+00:07:17.872 --> 00:07:20.397
+compares the versions of a profile.
+
+00:07:20.397 --> 00:07:24.400
+The Chat sessions data set has a Profile version field too.
+
+00:07:28.601 --> 00:07:34.702
+Tests, QA cohorts, alert rules and the QA dashboard share one permission.
+
+00:07:34.702 --> 00:07:40.494
+Open Access Control, Roles, edit a role, and tick Manage AI tests, QA
+
+00:07:40.494 --> 00:07:42.811
+cohorts and alert rules.
+
+00:07:43.262 --> 00:07:46.541
+Profile versions need Manage AI profiles instead.
+
+00:07:46.541 --> 00:07:50.892
+Give both to the people who change your assistants, and click Save.
+
+00:07:52.892 --> 00:07:57.019
+Run tests on a schedule, let workflows react to a metric or an
+
+00:07:57.019 --> 00:08:01.084
+alert, and ask an assistant or a report how quality is going.
+
+00:08:01.084 --> 00:08:02.662
+Thanks for watching.
+

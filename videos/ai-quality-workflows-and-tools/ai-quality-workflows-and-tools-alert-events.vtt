@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.171
+An alert rule can start a workflow too.
+
+00:00:06.171 --> 00:00:11.058
+Click Add Event, and under AI Conversations, add AI Alert Triggered.
+
+00:00:11.058 --> 00:00:12.709
+It has no settings:
+
+00:00:12.709 --> 00:00:16.540
+it starts for every rule that crosses its threshold.
+
+00:00:35.138 --> 00:00:39.641
+The workflow receives the rule's name, its metric and the value, so a
+
+00:00:39.641 --> 00:00:42.644
+condition can choose which rules it acts on.
+
+00:00:42.644 --> 00:00:46.968
+AI Alert Resolved starts when a rule is back within its threshold.
+
+00:01:07.424 --> 00:01:11.872
+The rule itself emails the addresses in its Email field when it triggers
+
+00:01:11.872 --> 00:01:14.895
+and resolves, once the Email feature is set up.
+
+00:01:14.895 --> 00:01:16.834
+The events start either way.
+

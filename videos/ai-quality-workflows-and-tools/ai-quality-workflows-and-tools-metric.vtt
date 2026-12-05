@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:03.205 --> 00:00:07.390
+To watch a number in your own process, start a workflow with a
+
+00:00:07.390 --> 00:00:10.406
+Timer and add Check AI Conversation Metric.
+
+00:00:10.406 --> 00:00:12.375
+Metric is what to measure.
+
+00:00:21.924 --> 00:00:28.916
+Conversation metrics, such as Resolution rate and Rated down, need AI Chat Session Analytics.
+
+00:00:28.916 --> 00:00:33.506
+QA metrics, such as QA failures, need scored conversations.
+
+00:00:33.506 --> 00:00:38.944
+Call metrics, such as AI calls handed to a person, need AI phone calls.
+
+00:00:39.395 --> 00:00:44.393
+Profile limits the measure to one profile, or stays on All profiles.
+
+00:00:44.393 --> 00:00:48.310
+Alert when the value compares it with the Threshold:
+
+00:00:48.310 --> 00:00:52.835
+above it, below it, or a rise or fall from the window before.
+
+00:00:59.100 --> 00:01:02.216
+Window is how many minutes back to measure.
+
+00:01:02.216 --> 00:01:07.240
+Fewest samples is how many conversations a window needs before it counts.
+
+00:01:07.712 --> 00:01:09.983
+The task has four outcomes.
+
+00:01:09.983 --> 00:01:16.796
+Alert started and Resolved are taken once, at each change, so connect them to a notification.
+
+00:01:16.796 --> 00:01:21.132
+Still alerting and Normal are taken at every other check.
+
