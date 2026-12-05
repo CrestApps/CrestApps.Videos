@@ -16,7 +16,7 @@
           "steps": [
             {
               "id": "intro",
-              "text": "The agent workspace is where an agent works a shift. This video shows the three places an agent works from: the soft phone, My workspace and the docked agent bar. It covers how to sign in to queues, set presence, and read what each screen says."
+              "text": "The agent workspace is where an agent works a shift. This video shows the three places an agent works from: the soft phone, My Workspace and the docked agent bar. It covers signing in to queues, setting presence, and reading each screen."
             }
           ]
         }
@@ -37,7 +37,7 @@
             },
             {
               "id": "why-2",
-              "text": "Three things carry it. The soft phone holds the call audio, and is where you sign in. My workspace shows your presence, queues and recent work. The docked agent bar follows you to every admin page."
+              "text": "Three things carry it. The soft phone holds the call audio, and is where you sign in. My Workspace shows your presence, queues and recent work. The docked agent bar follows you to every admin page."
             }
           ]
         }
@@ -46,7 +46,7 @@
     {
       "id": "02",
       "title": "Your shift at a glance",
-      "subtitle": "Six steps",
+      "subtitle": "Four steps",
       "clips": [
         {
           "id": "02-shift",
@@ -54,7 +54,7 @@
           "steps": [
             {
               "id": "gl-1",
-              "text": "Open the soft phone and My workspace. Sign in to the queues and campaigns you work today."
+              "text": "Open the soft phone and My Workspace. Sign in to the queues and campaigns you work today."
             },
             {
               "id": "gl-2",
@@ -76,6 +76,7 @@
       "id": "03",
       "title": "Sign in to queues",
       "subtitle": "From the soft phone Work tab",
+      "short": "signin",
       "clips": [
         {
           "id": "03-signin",
@@ -83,7 +84,7 @@
           "steps": [
             {
               "id": "sg-1",
-              "text": "Open the soft phone, and choose the Work tab. You sign in here, not from My workspace. It reads Signed out until you do."
+              "text": "Open the soft phone, and choose the Work tab. You sign in here, not from My Workspace. The badge reads Signed out until you do."
             },
             {
               "id": "sg-2",
@@ -91,21 +92,21 @@
             },
             {
               "id": "sg-3",
-              "text": "Click Sign in. You must pick at least one queue or campaign. You then become Available, and the Work tab lists each queue with its own Sign out button."
+              "text": "Click Sign In. You must pick at least one queue or campaign. You then become Available, the badge reads Signed in, and the Work tab lists each queue with its own Sign Out button."
             },
             {
               "id": "sg-4",
-              "text": "Sign out leaves one queue and keeps you in the others. At the end of your shift, click Sign out of all."
+              "text": "Sign Out leaves one queue and keeps you in the others. At the end of your shift, click Sign Out of All."
             }
           ]
         }
-      ],
-      "short": "signin"
+      ]
     },
     {
       "id": "04",
       "title": "Set your presence",
       "subtitle": "Available, a reason, a break or offline",
+      "short": "presence",
       "clips": [
         {
           "id": "04-presence",
@@ -113,11 +114,11 @@
           "steps": [
             {
               "id": "prs-1",
-              "text": "Pick your presence from the menu at the top of the soft phone. My workspace has the same menu in its presence button."
+              "text": "Pick your presence from the menu at the top of the soft phone. My Workspace has the same choices in its presence button."
             },
             {
               "id": "prs-2",
-              "text": "Available means you can receive work. A reason code, such as Team meeting, makes you not ready and records why. Break reasons are grouped under a Break heading."
+              "text": "Available means you can receive work. A reason code, such as Team meeting, makes you not ready and records why. Break reasons, such as Lunch, are grouped under a Break heading."
             },
             {
               "id": "prs-3",
@@ -125,13 +126,13 @@
             }
           ]
         }
-      ],
-      "short": "presence"
+      ]
     },
     {
       "id": "05",
-      "title": "My workspace",
+      "title": "My Workspace",
       "subtitle": "What each area shows",
+      "short": "workspace",
       "clips": [
         {
           "id": "05-workspace",
@@ -139,29 +140,29 @@
           "steps": [
             {
               "id": "wsp-1",
-              "text": "Open Interaction Center, My workspace. At the top are your name, your presence button, and the connection. Connected means live updates work."
+              "text": "Open Interaction Center, My Workspace. At the top are your name, your presence button, and the connection. Connected means live updates work."
             },
             {
               "id": "wsp-2",
-              "text": "Signed in to lists the queues you are signed in to, and how many items are waiting in each, so you can see where the pressure is."
-            },
-            {
-              "id": "wsp-3",
               "text": "Active interaction shows the call or message you are working. It says No active interactions right now until you accept something."
             },
             {
+              "id": "wsp-3",
+              "text": "Signed in to lists the queues and campaigns you are signed in to, and how many items are waiting in each, so you can see where the pressure is."
+            },
+            {
               "id": "wsp-4",
-              "text": "Recent activity lists the interactions you finished most recently, with the outcome and the talk time."
+              "text": "Recent activity lists the latest interactions you finished, with the outcome and the talk time."
             }
           ]
         }
-      ],
-      "short": "workspace"
+      ]
     },
     {
       "id": "06",
       "title": "The docked agent bar",
       "subtitle": "A small tab on every admin page",
+      "short": "bar",
       "clips": [
         {
           "id": "06-bar",
@@ -169,20 +170,33 @@
           "steps": [
             {
               "id": "bar-1",
-              "text": "While you are signed in, the agent bar sits as a small tab at the bottom of every admin page. It shows your presence. Click it to expand."
+              "text": "While you are signed in, the agent bar sits as a small tab at the bottom of every admin page. It shows your presence, which you change from the soft phone. Click the tab to expand it."
             },
             {
               "id": "bar-2",
-              "text": "It opens by itself when an offer arrives, and when you are connected to a call. The headset icon opens My workspace."
+              "text": "It opens by itself when an offer arrives, and when you are connected to a call. The headset icon opens My Workspace."
             },
             {
               "id": "bar-3",
-              "text": "So you can stay on any page of the CRM, and still answer. The bar keeps working when the soft phone runs in a window of its own."
+              "text": "So you can stay on any page of the customer records, and still answer. The bar keeps working when the soft phone runs in a window of its own."
+            }
+          ]
+        },
+        {
+          "id": "06-notices",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "note-1",
+              "text": "If you are signed in to take calls but no phone of yours is open, the bar says so, because calls cannot reach you. Open the phone opens the soft phone in its own tab, and the notice goes away."
+            },
+            {
+              "id": "note-2",
+              "text": "After a call, the bar keeps the work until you finish it. It shows Activity to complete, with a Complete activity button. Dialer work must be completed before you get your next one."
             }
           ]
         }
-      ],
-      "short": "bar"
+      ]
     },
     {
       "id": "07",
@@ -203,11 +217,11 @@
             },
             {
               "id": "use-3",
-              "text": "An agent who steps away for lunch with a reason code, and signs back in to Available."
+              "text": "An agent who steps away for lunch with a break reason, and comes back to Available."
             },
             {
               "id": "use-4",
-              "text": "A new agent who learns the shift by following the same six steps every day."
+              "text": "An agent in training who learns the shift by following the same four steps every day."
             }
           ]
         }
@@ -224,7 +238,7 @@
           "steps": [
             {
               "id": "outro",
-              "text": "Sign in, set your presence, and keep the workspace and the bar in view. Offers, calls and wrap-up are in the next video. Thanks for watching."
+              "text": "Sign in, set your presence, and keep the workspace and the bar in view. Offers, calls and wrap-up have a video of their own. Thanks for watching."
             }
           ]
         }
