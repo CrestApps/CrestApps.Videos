@@ -1,0 +1,236 @@
+{
+  "title": "Calendars on the dashboard, in follow-ups and in reports",
+  "output": "calendars-dashboard-follow-ups-and-reports",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Calendars on the dashboard, in follow-ups and in reports",
+      "subtitle": "Three places the calendar reaches beyond its own page",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The calendar is not only on the calendar page. This video shows three places it reaches: a Calendar widget on the admin dashboard, follow-up activities that go on your own calendar, and the calendar and appointment data in the Report Builder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why beyond the calendar page",
+      "subtitle": "Where people already look",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People start their day on the dashboard, not on the calendar page. If today's meetings are not there, they are easy to miss."
+            },
+            {
+              "id": "why-2",
+              "text": "An agent who promises to call back tomorrow at ten needs that promise where the rest of the day is: on the calendar."
+            },
+            {
+              "id": "why-3",
+              "text": "And a manager wants numbers: how many appointments each week, how many no-shows, which rooms are used. Those come from reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A widget, a tick box and two data sources",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Calendar widget comes with the Calendars feature, once Orchard Core's Admin Dashboard is on. There is nothing else to enable."
+            },
+            {
+              "id": "how-2",
+              "text": "Add to my calendar appears on follow-up activities when Calendars and the contact center's activities are both on."
+            },
+            {
+              "id": "how-3",
+              "text": "The Report Builder lists two data sources, Calendars and Scheduling, when those features are on. Each person only sees the calendars they may open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a Calendar widget",
+      "subtitle": "Which calendars, and which view",
+      "short": "widget",
+      "clips": [
+        {
+          "id": "03-widget",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wid-1",
+              "text": "Open the Dashboard and choose Manage Dashboard, then Add Widget, and Calendar. Give it a Title, such as My week."
+            },
+            {
+              "id": "wid-2",
+              "text": "Calendars to show has three choices. The viewer's own calendars shows each person their personal calendar, and the calendars they may add events to."
+            },
+            {
+              "id": "wid-3",
+              "text": "Every calendar of a type shows, for example, every Room calendar, including rooms added later. Chosen calendars lets you pick them one by one."
+            },
+            {
+              "id": "wid-4",
+              "text": "Open on is the view the widget starts with. The agenda lists the week's events, and fits a small widget best. Choose Publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Use the widget",
+      "subtitle": "Your week on the dashboard",
+      "short": "dashboard",
+      "clips": [
+        {
+          "id": "04-dashboard",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Back on the dashboard, the widget lists this week's events. Day, Week, Month and Agenda switch the view, and the arrows and Today move through the dates."
+            },
+            {
+              "id": "use-2",
+              "text": "Under the events, each calendar is named with its color. Click an event you may change, and its editor opens. Open the calendar goes to the calendar page with the same calendars ticked."
+            },
+            {
+              "id": "use-3",
+              "text": "A dashboard can hold several Calendar widgets. Here a second one shows every meeting room for the day, next to your own week."
+            },
+            {
+              "id": "use-4",
+              "text": "A calendar you may only see as free or busy shows Busy blocks without titles, and a disabled calendar is left out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Put a follow-up on your calendar",
+      "subtitle": "Add to my calendar",
+      "short": "followup",
+      "clips": [
+        {
+          "id": "05-followup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fol-1",
+              "text": "Now the contact center. Open Interaction Center, Activities, and choose Complete on an activity. Pick a disposition that creates a follow-up. The follow-up has a Schedule at time."
+            },
+            {
+              "id": "fol-2",
+              "text": "Tick Add to my calendar, then choose Choose on my calendar. Your calendar opens with your events on it, so you see when you are free."
+            },
+            {
+              "id": "fol-3",
+              "text": "Click, or drag across, the time you want. It goes into Schedule at. Then choose Complete."
+            },
+            {
+              "id": "fol-4",
+              "text": "The follow-up is now on the calendar of the person it is assigned to, as a fifteen-minute event with the contact's name."
+            },
+            {
+              "id": "fol-5",
+              "text": "The two stay together. Drag the event to another time, and the activity is rescheduled. Reschedule the activity, and the event moves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Reports on calendars and appointments",
+      "subtitle": "Two data sources in the Report Builder",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "06-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "The Report Builder, which has its own videos, has two data sources for this. Create a report, and choose Add data set."
+            },
+            {
+              "id": "rep-2",
+              "text": "Under Calendars are Calendars and Calendar events. A private event on a calendar you can't change keeps its time, and loses its title."
+            },
+            {
+              "id": "rep-3",
+              "text": "Under Scheduling are Appointments, Appointment resources, Appointment types, Scheduling resources and Waitlist. Add Appointments, and group by Status to count the no-shows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "Permissions, and what follows what",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "People without the Use calendars permission see a short message in the widget instead of events."
+            },
+            {
+              "id": "know-2",
+              "text": "Cancelling the activity cancels its event. Cancelling or deleting the event only takes the activity off the calendar, and leaves the activity as it is."
+            },
+            {
+              "id": "know-3",
+              "text": "The scheduling data sets need the View appointments permission, and the waitlist needs Manage appointments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The dashboard shows the day, follow-ups land on your calendar, and reports count what happened. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
