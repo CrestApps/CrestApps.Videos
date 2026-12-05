@@ -1,0 +1,95 @@
+{
+  "title": "AI Chat: Tool Cards, Approvals and Page Context in the Admin Widget | CrestApps for Orchard Core",
+  "description": "An AI assistant that can search content, change settings and send email needs a person in charge. In CrestApps for Orchard Core every chat shows a card for each tool the assistant calls, with what it sent and what came back. Tools that delete, send, or change access and security ask Allow this action? and wait for your answer. And the admin widget tells the assistant which page you are on, so you can ask about the item in front of you.\n\nIn this video:\n• Why watch and approve what an assistant does\n• Cards, questions and the page: how it is organized\n• Watch what the assistant does: a card for every tool call\n• Allow or deny an action\n• Which actions ask first\n• Tell the assistant which page you are on\n• Tools, widgets and page tools",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI chat",
+    "AI assistant",
+    "AG-UI",
+    "tool approval",
+    "human in the loop",
+    "admin widget",
+    "page context",
+    "AI tools",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why watch and approve"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:19",
+      "title": "Watch what the assistant does"
+    },
+    {
+      "time": "2:09",
+      "title": "Allow or deny an action"
+    },
+    {
+      "time": "2:49",
+      "title": "Which actions ask first"
+    },
+    {
+      "time": "3:35",
+      "title": "Tell the assistant which page you are on"
+    },
+    {
+      "time": "4:20",
+      "title": "Good to know"
+    },
+    {
+      "time": "4:51",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: chat widgets",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/chat-widgets"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/chat"
+    },
+    {
+      "label": "AI tools catalog",
+      "url": "https://orchardcore.crestapps.com/docs/ai/tools"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Chat.AdminWidget"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/chat-widgets.md",
+    "src/CrestApps.Docs/docs/ai/chat.md"
+  ],
+  "length": "5:03"
+}

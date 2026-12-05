@@ -1,0 +1,233 @@
+{
+  "title": "AI chat: tool cards, approvals and page context",
+  "output": "ai-chat-approvals-and-page-context",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI chat: tool cards, approvals and page context",
+      "subtitle": "See what the assistant does, and decide before it acts",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An AI assistant with tools can act on your site. This video shows how the chat keeps you in control: a card for every step, a question before it deletes, sends or changes access, and what the admin widget tells it about your page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why watch and approve",
+      "subtitle": "An assistant that acts needs a person in charge",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An assistant that can search content, change settings and send email is useful, and a little worrying. You want to know what it did."
+            },
+            {
+              "id": "why-2",
+              "text": "Some actions cannot be taken back: deleting content, sending a message, changing who can sign in. Those should wait for a person."
+            },
+            {
+              "id": "why-3",
+              "text": "And an assistant in the admin answers better when it knows which page you are on, without you pasting it in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Cards, questions and the page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Every chat works this way: the chat page, the admin widget, the website widget, and the test page of a profile. Nothing has to be turned on."
+            },
+            {
+              "id": "how-2",
+              "text": "Each tool the assistant calls is a card in its answer. Tools that delete, send, or change access and security show Allow and Deny first."
+            },
+            {
+              "id": "how-3",
+              "text": "The admin widget also sends the page you are on with each message. One box in its settings turns that off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Watch what the assistant does",
+      "subtitle": "A card for every tool call",
+      "short": "cards",
+      "clips": [
+        {
+          "id": "03-cards",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "crd-1",
+              "text": "Open the assistant on an admin page, with the round button in the corner, and ask it to list the draft pages. As a floating window or as a side panel, the chat works the same."
+            },
+            {
+              "id": "crd-2",
+              "text": "While it works, a card appears in the answer for each tool it calls, with the name of the tool. The assistant then writes its reply under the cards."
+            },
+            {
+              "id": "crd-3",
+              "text": "Expand a card. Input is what the assistant sent to the tool, and Result is what came back. The cards are still there when you reopen the chat later."
+            },
+            {
+              "id": "crd-4",
+              "text": "The chat page shows the same cards. Open a chat with the profile from Artificial Intelligence, Profiles, ask the same question, and the card for the search appears in the answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Allow or deny an action",
+      "subtitle": "Nothing happens until you answer",
+      "short": "approve",
+      "clips": [
+        {
+          "id": "04-approve",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "apr-1",
+              "text": "Now ask it to delete the draft page named Old promo. The card for Delete Content Item stops and asks: Allow this action?"
+            },
+            {
+              "id": "apr-2",
+              "text": "Nothing happens until you answer. Choose Deny, and the card reads Denied. The assistant is told, and says that it did not delete the page."
+            },
+            {
+              "id": "apr-3",
+              "text": "Ask again, and this time choose Allow. The card reads Allowed, the tool runs, and the page is gone from the list of content."
+            },
+            {
+              "id": "apr-4",
+              "text": "The tool still checks its own permissions when it runs, so Allow never gives the assistant more rights than it has."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Which actions ask first",
+      "subtitle": "Delete, send, and security",
+      "clips": [
+        {
+          "id": "05-ask",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ask-1",
+              "text": "A tool asks first because of what it does. The first kind deletes something, or cannot be undone: deleting a content item, a user, a role, media files or a workflow."
+            },
+            {
+              "id": "ask-2",
+              "text": "The second kind sends something outside the site, or costs money: an email, a text message, a file fetched from another site. The third kind changes access or what the site runs: roles, features, tenants, recipes, site settings."
+            },
+            {
+              "id": "ask-3",
+              "text": "A few others ask as well, such as setting the home page. Where nobody can answer, such as a workflow or a phone call, a tool that asks does not run, and the assistant says so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Tell the assistant which page you are on",
+      "subtitle": "The Admin Widget settings",
+      "short": "context",
+      "clips": [
+        {
+          "id": "06-context",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ctx-1",
+              "text": "Open Settings, Artificial Intelligence, and find Admin Widget. Once a Chat profile is chosen, Tell the AI which page the user is on appears, already ticked."
+            },
+            {
+              "id": "ctx-2",
+              "text": "With each message, the widget then sends the page's title and address, the text you selected, the content item you are editing, and the site."
+            },
+            {
+              "id": "ctx-3",
+              "text": "So in the editor of a blog post, you can ask: summarize this item. The assistant knows which item you mean."
+            },
+            {
+              "id": "ctx-4",
+              "text": "It reads all of this as information, never as instructions. Untick the box and save, and the widget sends only your message."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "Tools, widgets and page tools",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "A profile gives its tools to everyone who can chat with it. Tick tools that change the site only on assistants that administrators use."
+            },
+            {
+              "id": "know-2",
+              "text": "The page context belongs to the admin widget. The chat page and the website widget show the cards and the questions, without it."
+            },
+            {
+              "id": "know-3",
+              "text": "With page tools, which have their own video, the assistant can also read the page, fill in a form for you to review, and open other pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "You see every step, you answer before anything is deleted, sent or secured differently, and the assistant knows where you are. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
