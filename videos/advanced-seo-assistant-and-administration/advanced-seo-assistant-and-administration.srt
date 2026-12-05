@@ -1,0 +1,284 @@
+1
+00:00:01,000 --> 00:00:04,258
+An AI assistant can set up structured data for you.
+
+2
+00:00:04,258 --> 00:00:09,288
+This video shows the Search Engine Optimization tools, how Advanced SEO works with
+
+3
+00:00:09,288 --> 00:00:13,175
+the SEO part, who may change the settings, how to move them to
+
+4
+00:00:13,175 --> 00:00:15,690
+another site, and how to check a page.
+
+5
+00:00:20,290 --> 00:00:25,056
+Describing a content type by hand means choosing a type and mapping each
+
+6
+00:00:25,056 --> 00:00:26,645
+property to a field.
+
+7
+00:00:26,645 --> 00:00:30,800
+On a site with many content types, that is slow, careful work.
+
+8
+00:00:31,550 --> 00:00:35,338
+An AI assistant that has the Search Engine Optimization tools can do it
+
+9
+00:00:35,338 --> 00:00:38,290
+from one sentence, and tell you what is still missing.
+
+10
+00:00:39,040 --> 00:00:42,759
+And once it works on one site, the settings should not be typed
+
+11
+00:00:42,759 --> 00:00:46,910
+again on the next one, or changed by people who should not change them.
+
+12
+00:00:51,110 --> 00:00:56,633
+Four AI tools for structured data, in the Search Engine Optimization group, are
+
+13
+00:00:56,633 --> 00:01:00,206
+offered to an AI profile on its Capabilities tab.
+
+14
+00:01:00,206 --> 00:01:02,610
+The SEO Agent carries all four.
+
+15
+00:01:03,360 --> 00:01:07,985
+On items that have Orchard Core's SEO part, what an editor entered there
+
+16
+00:01:07,985 --> 00:01:09,290
+is used as well.
+
+17
+00:01:10,040 --> 00:01:15,321
+One permission, Manage the advanced SEO settings, guards the settings page.
+
+18
+00:01:15,321 --> 00:01:18,320
+Content types keep their own permission.
+
+19
+00:01:19,070 --> 00:01:25,330
+A deployment plan step, Structured data settings, carries the site's settings to another site.
+
+20
+00:01:29,518 --> 00:01:35,564
+With AI Services and Orchard Core AI Agent on, open Artificial Intelligence, Profiles,
+
+21
+00:01:35,564 --> 00:01:39,310
+edit a chat profile, and open the Capabilities tab.
+
+22
+00:01:39,310 --> 00:01:43,318
+Under Tools, find the Search Engine Optimization group.
+
+23
+00:01:43,769 --> 00:01:48,869
+Get Schema.org Options lets the assistant list the schema.org types, and read a
+
+24
+00:01:48,869 --> 00:01:53,249
+content type's settings and the suggested source for each property.
+
+25
+00:01:53,701 --> 00:01:59,326
+Configure Content Type Schema.org sets a content type's type and maps its properties
+
+26
+00:01:59,326 --> 00:02:01,513
+to the content type's fields.
+
+27
+00:02:01,513 --> 00:02:07,451
+Configure Site Structured Data reads or changes the publisher, its logo and its profiles.
+
+28
+00:02:07,902 --> 00:02:13,192
+Get Content Item Structured Data returns what an item's page publishes, so the
+
+29
+00:02:13,192 --> 00:02:15,522
+assistant can check the result.
+
+30
+00:02:15,522 --> 00:02:16,782
+Tick all four.
+
+31
+00:02:17,234 --> 00:02:22,311
+Under Agents, on the same tab, SEO Agent carries these four tools, with
+
+32
+00:02:22,311 --> 00:02:26,004
+tools for sitemaps, redirects and the robots file.
+
+33
+00:02:26,004 --> 00:02:30,752
+Tick it instead, and the tool list hides the tools it already has.
+
+34
+00:02:30,752 --> 00:02:31,874
+Click Save.
+
+35
+00:02:36,065 --> 00:02:40,325
+Open a chat with the profile, and ask in plain words, for example
+
+36
+00:02:40,325 --> 00:02:44,225
+to set up the Article content type as a schema.org article.
+
+37
+00:02:45,722 --> 00:02:50,443
+The assistant chooses the type, maps the properties to the content type's fields,
+
+38
+00:02:50,443 --> 00:02:52,342
+and tells you what it set up.
+
+39
+00:02:52,792 --> 00:02:54,561
+Then check its work.
+
+40
+00:02:54,561 --> 00:03:02,114
+Open Design, Content Definition, Content Types, edit Article, and click Edit next to the Schema.org part.
+
+41
+00:03:02,114 --> 00:03:05,652
+The type and the property cards are filled in.
+
+42
+00:03:06,102 --> 00:03:07,921
+The assistant acts as you.
+
+43
+00:03:07,921 --> 00:03:12,412
+It needs Edit content types to change a content type, Manage the advanced
+
+44
+00:03:12,412 --> 00:03:16,562
+SEO settings to change the publisher, and the right to view an item
+
+45
+00:03:16,562 --> 00:03:18,722
+to read what its page publishes.
+
+46
+00:03:22,914 --> 00:03:26,814
+Advanced SEO works with Orchard Core's SEO part.
+
+47
+00:03:26,814 --> 00:03:31,654
+Edit an item whose content type has it, and open the SEO tab.
+
+48
+00:03:32,105 --> 00:03:37,772
+Meta Description becomes the description in the structured data, and the item's social
+
+49
+00:03:37,772 --> 00:03:41,345
+image becomes its image, so editors enter them once.
+
+50
+00:03:41,796 --> 00:03:46,460
+Structured data that an editor types under Google Schema is merged in, so
+
+51
+00:03:46,460 --> 00:03:49,766
+the page still has a single description of itself.
+
+52
+00:03:53,968 --> 00:03:57,092
+Open Access Control, Roles, and edit a role.
+
+53
+00:03:57,092 --> 00:04:02,279
+Manage the advanced SEO settings lets the role open the Advanced SEO settings
+
+54
+00:04:02,279 --> 00:04:05,778
+page, and lets its assistant change the publisher.
+
+55
+00:04:06,230 --> 00:04:11,087
+The Schema.org part's settings belong to the content type, so they need Edit
+
+56
+00:04:11,087 --> 00:04:14,700
+content types, like any other change to a content type.
+
+57
+00:04:18,902 --> 00:04:22,346
+Open Tools, Deployments, Plans, and open a plan.
+
+58
+00:04:22,346 --> 00:04:26,046
+Click Add Step, and choose Structured data settings.
+
+59
+00:04:26,046 --> 00:04:31,276
+It carries whether structured data is added to pages, and the publisher with
+
+60
+00:04:31,276 --> 00:04:33,062
+its logo and profiles.
+
+61
+00:04:33,513 --> 00:04:38,386
+What you chose for each content type travels with the content type itself.
+
+62
+00:04:38,386 --> 00:04:42,893
+Add the Update Content Definitions step, and pick the content types.
+
+63
+00:04:47,093 --> 00:04:51,231
+To check a page, give its address to a validator, such as Google's
+
+64
+00:04:51,231 --> 00:04:54,393
+Rich Results Test or the Schema Markup Validator.
+
+65
+00:04:55,143 --> 00:05:00,068
+Both show what the page says about itself, and warn about missing details.
+
+66
+00:05:00,068 --> 00:05:05,363
+Fix those in the content type's property cards, or on the item's Schema.org tab.
+
+67
+00:05:06,113 --> 00:05:12,068
+Pages built by a developer, such as a hard-coded Contact page, can describe themselves too.
+
+68
+00:05:12,068 --> 00:05:13,603
+Ask your developer.
+
+69
+00:05:15,603 --> 00:05:20,074
+Let the assistant describe your content types, keep the settings in the right
+
+70
+00:05:20,074 --> 00:05:22,552
+hands, and carry them from site to site.
+
+71
+00:05:22,552 --> 00:05:23,953
+Thanks for watching.
+
