@@ -1,0 +1,253 @@
+{
+  "title": "Tool Instance Parameters",
+  "output": "ai-tool-instance-parameters",
+  "spoken": {
+    "API": "A.P.I.",
+    "HTTP": "H.T.T.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Tool Instance Parameters",
+      "subtitle": "Decide what a tool accepts, and who fills it in",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A tool instance gives an assistant something to do, and its parameters decide what the tool accepts. This video shows how to declare a parameter, who fills it in, how to fix a value or a secret, and how to take one from the conversation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why parameters",
+      "subtitle": "The assistant sends only what you allow",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A tool needs details to do its work: a date to look up, a location, the customer's phone number."
+            },
+            {
+              "id": "why-2",
+              "text": "If the assistant may send anything, it may also send something wrong, or something a customer talked it into."
+            },
+            {
+              "id": "why-3",
+              "text": "Parameters say exactly what the tool accepts. The assistant sees only the ones you let it fill in. The rest are set on the server, where it never sees them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A row per parameter, three ways to fill it",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Parameters are a card of the tool instance editor, under Artificial Intelligence, Tool Instances. Each parameter is a row."
+            },
+            {
+              "id": "how-2",
+              "text": "Filled by has three choices. AI model provides lets the assistant supply the value, Fixed value is the same on every call, and From context comes from the conversation."
+            },
+            {
+              "id": "how-3",
+              "text": "Send as says where the value goes. For a Workflow tool it is a Workflow argument. For an HTTP API Request it is a part of the request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "A parameter the AI fills in",
+      "subtitle": "Name, type, description and limits",
+      "short": "model",
+      "clips": [
+        {
+          "id": "03-model",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mod-1",
+              "text": "Open Artificial Intelligence, Tool Instances, and edit a tool instance, here a Workflow tool that books an appointment. In the Parameters card, click Add Parameter."
+            },
+            {
+              "id": "mod-2",
+              "text": "Give it a Name, here date, made of letters, digits and underscores. Type says what kind of value it is, such as String, Integer, Number or Boolean."
+            },
+            {
+              "id": "mod-3",
+              "text": "Leave Filled by on AI model provides, and choose Workflow argument in Send as. The Description is what the assistant reads to decide what to pass, so say what the value is and how to write it."
+            },
+            {
+              "id": "mod-4",
+              "text": "Tick Required when the tool cannot run without the value. Default is used when the assistant leaves it out. Allowed values limits it to a list, separated by commas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A fixed value, and a secret",
+      "subtitle": "The same on every call, never shown to the AI",
+      "short": "fixed",
+      "clips": [
+        {
+          "id": "04-fixed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fix-1",
+              "text": "Click Add Parameter again, here for location. Set Filled by to Fixed value, and the row changes: Value takes the place of the description."
+            },
+            {
+              "id": "fix-2",
+              "text": "Type the Value, here Downtown clinic. The tool gets it on every call, and the assistant neither sees it nor can change it."
+            },
+            {
+              "id": "fix-3",
+              "text": "For a key or a password, tick Treat as secret. The value is hidden as you type, kept encrypted, and never shown again. Later, leave the box empty to keep the stored one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "A value from the conversation",
+      "subtitle": "From context, and conversation variables",
+      "short": "context",
+      "clips": [
+        {
+          "id": "05-context",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ctx-1",
+              "text": "Add a third parameter, phone, and set Filled by to From context. Context key suggests what the conversation knows, such as Customer phone or email, Contact name, and Current user ID."
+            },
+            {
+              "id": "ctx-2",
+              "text": "Choose Customer phone or email, and its key fills the box. The value is worked out on the server for every call, so a caller cannot talk the assistant into booking for someone else's number."
+            },
+            {
+              "id": "ctx-3",
+              "text": "To pass a conversation variable, type the word variables, a dot, and the variable's name, here tier. A workflow sets those variables before or during the conversation. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Where the value goes",
+      "subtitle": "Send as, for each kind of tool",
+      "short": "send-as",
+      "clips": [
+        {
+          "id": "06-send-as",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "send-1",
+              "text": "Send as depends on the kind of tool. On an HTTP API Request instance, it offers Query string parameter, Path segment, Request body field and Request header."
+            },
+            {
+              "id": "send-2",
+              "text": "The assistant cannot fill a Request header. Only a fixed value or a context value can go there, which suits a key the other system asks for."
+            },
+            {
+              "id": "send-3",
+              "text": "Advanced opens Target name, the name the other system expects when it differs from the parameter's name. Leave it empty to use the parameter's name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Check and save",
+      "subtitle": "Shortcuts, the preview, and removing a parameter",
+      "short": "check",
+      "clips": [
+        {
+          "id": "07-check",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "On an HTTP API Request with no parameters yet, three shortcuts start one for you: Add a Query Parameter, Add a Path Segment and Add Current User ID."
+            },
+            {
+              "id": "chk-2",
+              "text": "Preview, under the list, sums up the tool: the request that is sent, and after The model fills, the parameters the assistant supplies. Everything else stays on the server."
+            },
+            {
+              "id": "chk-3",
+              "text": "The trash button removes a parameter, and two parameters cannot share a name. Click Save, and the tool instance keeps its parameters on every profile where it is ticked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Tips",
+      "subtitle": "Let the AI fill in little",
+      "clips": [
+        {
+          "id": "08-tips",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "tip-1",
+              "text": "Let the assistant fill in only what the customer actually says, such as a date or an order number."
+            },
+            {
+              "id": "tip-2",
+              "text": "Take who the customer is from the context, never from the assistant, so nobody can ask about someone else."
+            },
+            {
+              "id": "tip-3",
+              "text": "Use Required and Allowed values to keep bad calls away from the tool, and write each description the way you would brief a colleague on their first day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Declare what a tool accepts, let the assistant fill in only what it should, and keep the rest on the server. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

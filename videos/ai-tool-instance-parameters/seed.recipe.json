@@ -1,0 +1,91 @@
+{
+  "name": "ai-tool-instance-parameters-seed",
+  "displayName": "Tool instance parameters demo",
+  "description": "A workflow and two tool instances for the Tool Instance Parameters video.",
+  "author": "",
+  "website": "",
+  "version": "1.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "settings",
+      "DefaultAIDeploymentSettings": {
+        "DefaultChatDeploymentName": "gpt-4.1-mini",
+        "DefaultUtilityDeploymentName": "gpt-4.1-mini"
+      }
+    },
+    {
+      "name": "WorkflowType",
+      "data": [
+        {
+          "WorkflowTypeId": "4book0appointment0000000",
+          "Name": "Book appointment",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4book0tool0called000000",
+              "Name": "AIToolCalledEvent",
+              "X": 80,
+              "Y": 90,
+              "IsStart": true,
+              "Properties": {}
+            },
+            {
+              "ActivityId": "4book0set0output0000000",
+              "Name": "SetOutputTask",
+              "X": 330,
+              "Y": 90,
+              "IsStart": false,
+              "Properties": {
+                "OutputName": "result",
+                "Value": {
+                  "Expression": "'Booked.'"
+                }
+              }
+            }
+          ],
+          "Transitions": [
+            {
+              "Id": 1,
+              "SourceActivityId": "4book0tool0called000000",
+              "SourceOutcomeName": "Done",
+              "DestinationActivityId": "4book0set0output0000000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AIToolInstances",
+      "instances": [
+        {
+          "Source": "Workflow",
+          "Name": "book_appointment",
+          "Description": "Books an appointment at the time the customer chose. Use it once the customer has confirmed a time.",
+          "Properties": {
+            "WorkflowToolSettings": {
+              "WorkflowTypeId": "4book0appointment0000000"
+            }
+          }
+        },
+        {
+          "Source": "http-api-request",
+          "Name": "get_order_status",
+          "Description": "Looks up the status of a customer's order by order number.",
+          "Properties": {
+            "HttpApiRequestToolSettings": {
+              "BaseUrl": "https://orders.example.com/api/orders",
+              "HttpMethod": "GET"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+1
+00:00:03,204 --> 00:00:08,376
+Open Artificial Intelligence, Tool Instances, and edit a tool instance, here a Workflow
+
+2
+00:00:08,376 --> 00:00:10,433
+tool that books an appointment.
+
+3
+00:00:10,433 --> 00:00:13,214
+In the Parameters card, click Add Parameter.
+
+4
+00:00:13,668 --> 00:00:18,426
+Give it a Name, here date, made of letters, digits and underscores.
+
+5
+00:00:18,426 --> 00:00:23,968
+Type says what kind of value it is, such as String, Integer, Number or Boolean.
+
+6
+00:00:24,418 --> 00:00:29,353
+Leave Filled by on AI model provides, and choose Workflow argument in Send as.
+
+7
+00:00:29,353 --> 00:00:33,818
+The Description is what the assistant reads to decide what to pass, so
+
+8
+00:00:33,818 --> 00:00:36,638
+say what the value is and how to write it.
+
+9
+00:00:37,089 --> 00:00:41,002
+Tick Required when the tool cannot run without the value.
+
+10
+00:00:41,002 --> 00:00:44,418
+Default is used when the assistant leaves it out.
+
+11
+00:00:44,418 --> 00:00:48,269
+Allowed values limits it to a list, separated by commas.
+
