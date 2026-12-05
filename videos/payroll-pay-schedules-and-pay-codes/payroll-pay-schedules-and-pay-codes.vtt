@@ -1,0 +1,266 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.238
+A pay schedule says how often people are paid and when.
+
+00:00:05.238 --> 00:00:08.573
+A pay code says what a line of pay is for.
+
+00:00:08.573 --> 00:00:11.560
+This video shows every field of both.
+
+00:00:16.160 --> 00:00:18.763
+Every payroll starts with two questions:
+
+00:00:18.763 --> 00:00:23.290
+how often are people paid, and what is each amount on a pay statement for.
+
+00:00:24.040 --> 00:00:29.284
+Kept in a spreadsheet, pay dates drift onto weekends, and nobody remembers whether
+
+00:00:29.284 --> 00:00:31.310
+a bonus counts for overtime.
+
+00:00:32.060 --> 00:00:36.952
+Pay Setup keeps both answers in one place, for the time clock and for payroll:
+
+00:00:36.952 --> 00:00:40.854
+a pay schedule works out every period and its pay date, and a
+
+00:00:40.854 --> 00:00:43.940
+pay code carries the rules for one kind of pay.
+
+00:00:48.140 --> 00:00:55.193
+The Pay Setup feature adds Payroll, Management, Pay Schedules and Payroll, Management, Pay Codes.
+
+00:00:55.193 --> 00:00:58.480
+Both need the permission Manage pay setup.
+
+00:00:59.230 --> 00:01:01.362
+A pay schedule has two cards:
+
+00:01:01.362 --> 00:01:05.930
+Schedule, for the periods, and Pay Date, for the day people are paid.
+
+00:01:06.680 --> 00:01:09.300
+A pay code has the card Pay Code.
+
+00:01:09.300 --> 00:01:16.288
+With Payroll on, people who manage payroll settings also get Calculation, Taxes, Limits and Rules.
+
+00:01:16.288 --> 00:01:21.730
+The usual codes, from regular hours to salary and bonus, are added for you.
+
+00:01:26.030 --> 00:01:30.921
+Open Payroll, Management, Pay Schedules and click Add Pay Schedule.
+
+00:01:30.921 --> 00:01:35.813
+Enter a Name, then choose the Periods, from every week or every two
+
+00:01:35.813 --> 00:01:40.570
+weeks to twice a month, every month, every quarter or every year.
+
+00:01:44.672 --> 00:01:48.782
+A period starts on is any day one of your periods starts.
+
+00:01:48.782 --> 00:01:52.762
+Weekly, two-week and four-week schedules count from it.
+
+00:01:53.228 --> 00:01:56.657
+Second period starts on day is for twice a month.
+
+00:01:56.657 --> 00:02:01.768
+Overtime week starts on is the day the week begins when overtime is counted.
+
+00:02:05.974 --> 00:02:09.224
+On the Pay Date card, Paid chooses the rule.
+
+00:02:09.224 --> 00:02:14.879
+A number of days after the period ends uses the field Days after the period ends:
+
+00:02:14.879 --> 00:02:15.984
+here, five.
+
+00:02:16.436 --> 00:02:20.934
+On fixed days of the month is for monthly and twice-a-month schedules.
+
+00:02:20.934 --> 00:02:24.960
+Fixed pay days takes the day of the month for each period, and
+
+00:02:24.960 --> 00:02:26.736
+zero means the last day.
+
+00:02:27.186 --> 00:02:31.562
+On a day off says what happens when the pay date falls on a weekend:
+
+00:02:31.562 --> 00:02:35.996
+pay the business day before, the business day after, or keep the day.
+
+00:02:36.456 --> 00:02:40.489
+Approve by is the number of days before the pay date by which
+
+00:02:40.489 --> 00:02:42.476
+a pay run must be approved.
+
+00:02:42.933 --> 00:02:47.103
+A year with an extra pay date is for years with twenty-seven pay
+
+00:02:47.103 --> 00:02:48.771
+dates every two weeks:
+
+00:02:48.771 --> 00:02:54.193
+pay the usual salary each time, or divide the year's salary by that year's pay dates.
+
+00:02:55.189 --> 00:02:57.545
+Leave In use ticked and click Save.
+
+00:02:57.545 --> 00:02:59.270
+Open the schedule again:
+
+00:02:59.270 --> 00:03:03.179
+Next periods lists the next four periods with their pay dates.
+
+00:03:07.428 --> 00:03:10.482
+Open Payroll, Management, Pay Codes.
+
+00:03:10.482 --> 00:03:15.498
+Each row shows the code, its name, its class, what it pays for,
+
+00:03:15.498 --> 00:03:17.970
+and an earning's multiplier.
+
+00:03:17.970 --> 00:03:19.788
+Click Add Pay Code.
+
+00:03:21.169 --> 00:03:23.633
+Enter a short Code and a Name.
+
+00:03:23.633 --> 00:03:26.370
+Class says how the amount behaves:
+
+00:03:26.370 --> 00:03:33.761
+Earning, Deduction, Employer contribution, Imputed income, which is taxed but not paid, Reimbursement,
+
+00:03:33.761 --> 00:03:36.909
+paid but not taxed, or Memo, only shown.
+
+00:03:37.363 --> 00:03:41.944
+Pays for is the kind of pay, from regular hours and overtime to
+
+00:03:41.944 --> 00:03:45.263
+salary, bonus, tips and a plan contribution.
+
+00:03:45.713 --> 00:03:51.700
+Multiplier is what the hourly rate is multiplied by, such as one point five for overtime.
+
+00:03:51.700 --> 00:03:56.993
+Premium an hour is paid on top of the hours, such as for a shift differential.
+
+00:03:57.445 --> 00:04:02.300
+Export code is the name an outside payroll system knows the code by.
+
+00:04:02.300 --> 00:04:05.055
+In use keeps it available to choose.
+
+00:04:09.266 --> 00:04:13.400
+The Calculation card says how payroll works the amount out.
+
+00:04:13.400 --> 00:04:18.106
+Calculated as offers hours times the rate, an amount from a pay item
+
+00:04:18.106 --> 00:04:23.066
+or an input, a percent of earnings, or a percent of disposable earnings.
+
+00:04:23.519 --> 00:04:28.222
+For a percent of earnings, Percent of picks the earnings it is taken of.
+
+00:04:28.222 --> 00:04:31.659
+With none chosen, it is a percent of every earning.
+
+00:04:33.372 --> 00:04:36.640
+The Taxes card lists each tax with a Treatment.
+
+00:04:36.640 --> 00:04:39.169
+Left on Default, the class decides.
+
+00:04:39.169 --> 00:04:43.795
+This retirement deduction is Not taxed for Income tax, so it is taken
+
+00:04:43.795 --> 00:04:47.002
+before income tax and lowers those wages only.
+
+00:04:47.457 --> 00:04:52.228
+Supplemental pay marks pay apart from regular wages, such as a bonus.
+
+00:04:52.228 --> 00:04:58.207
+Counts in the regular rate and Counts as hours worked say how the code affects overtime.
+
+00:04:58.661 --> 00:05:03.403
+Recalculated by retro pay pays the difference on this code for past periods
+
+00:05:03.403 --> 00:05:05.861
+when a rate changes from a past day.
+
+00:05:10.076 --> 00:05:12.380
+The Limits card caps the code.
+
+00:05:12.380 --> 00:05:15.644
+Per pay period and Ever take one amount each.
+
+00:05:15.644 --> 00:05:19.612
+Per year takes a first day and an amount, with a row for
+
+00:05:19.612 --> 00:05:21.596
+each change of the limit.
+
+00:05:22.062 --> 00:05:25.239
+On the Rules card, Priority orders deductions:
+
+00:05:25.239 --> 00:05:29.578
+the smallest number is taken first, and when net pay is too small
+
+00:05:29.578 --> 00:05:32.022
+the largest numbers are cut first.
+
+00:05:32.484 --> 00:05:36.516
+When pay is too small either drops what could not be taken, or
+
+00:05:36.516 --> 00:05:39.066
+owes it and takes it on the next pay.
+
+00:05:39.066 --> 00:05:44.344
+Part of a period prorates a fixed amount by working days or calendar days employed.
+
+00:05:44.794 --> 00:05:49.320
+Tax form fields names the boxes of the tax forms the amounts are
+
+00:05:49.320 --> 00:05:53.005
+reported in, such as box twelve, code D of the W-2.
+
+00:05:53.005 --> 00:05:54.104
+Click Save.
+
+00:05:58.272 --> 00:06:02.079
+A schedule or a code that something uses can't be deleted.
+
+00:06:02.079 --> 00:06:05.529
+Choose Delete in the row's Actions menu and confirm:
+
+00:06:05.529 --> 00:06:09.812
+the page names what uses it, and tells you to turn it off instead.
+
+00:06:16.876 --> 00:06:18.933
+Edit it and clear In use.
+
+00:06:18.933 --> 00:06:23.646
+The row gets the badge Off, and everything already paid keeps it.
+
+00:06:25.646 --> 00:06:29.855
+Pay schedules set the periods and the pay dates, and pay codes carry
+
+00:06:29.855 --> 00:06:32.017
+the rules for every line of pay.
+
+00:06:32.017 --> 00:06:33.496
+Thanks for watching.
+

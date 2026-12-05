@@ -1,0 +1,98 @@
+{
+  "title": "Payroll Pay Schedules and Pay Codes: Periods, Pay Dates and Pay Rules | CrestApps for Orchard Core",
+  "description": "Every payroll starts with two questions: how often are people paid, and what is each amount on a pay statement for. With Pay Setup in CrestApps Payroll, a pay schedule works out every pay period and its pay date, and a pay code carries the rules for one kind of pay: how it is calculated, which taxes count it, its limits, its priority and the tax form boxes it is reported in. The time clock and payroll share the same schedules and codes.\n\nIn this video:\n• Why pay setup, and how pay schedules and pay codes are organized\n• Add a pay schedule: periods, the day a period starts on and the overtime week\n• The pay date: days after the period ends or fixed days, days off, the approval deadline and a year with an extra pay date\n• Pay codes: class, what a code pays for, multiplier, premium an hour and export code\n• Calculation and taxes: percent of earnings, tax treatment, supplemental pay, the regular rate and retro pay\n• Limits and rules: limits per period, per year and ever, priority, pay that is too small, proration and tax form fields\n• Turning a schedule or a code off instead of deleting it",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "pay schedule",
+    "pay period",
+    "pay date",
+    "pay codes",
+    "earnings and deductions",
+    "overtime",
+    "payroll setup",
+    "pre-tax deduction"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:12",
+      "title": "Why pay setup"
+    },
+    {
+      "time": "0:44",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Add a pay schedule"
+    },
+    {
+      "time": "2:02",
+      "title": "The pay date"
+    },
+    {
+      "time": "3:04",
+      "title": "Pay codes"
+    },
+    {
+      "time": "4:06",
+      "title": "Calculation and taxes"
+    },
+    {
+      "time": "5:06",
+      "title": "Limits and rules"
+    },
+    {
+      "time": "5:55",
+      "title": "Turn off instead of delete"
+    },
+    {
+      "time": "6:24",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Pay schedules and pay codes (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/pay-setup"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll.PaySetup"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/pay-setup.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "6:34"
+}
