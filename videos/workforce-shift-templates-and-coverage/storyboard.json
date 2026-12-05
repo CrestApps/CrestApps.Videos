@@ -1,0 +1,217 @@
+{
+  "title": "Shift Templates, Rotations and Coverage",
+  "output": "workforce-shift-templates-and-coverage",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Shift Templates, Rotations and Coverage",
+      "subtitle": "The building blocks of a schedule",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Before you plan a schedule, you describe your usual shifts, the patterns people work, and how many people each team needs. This video shows shift templates, rotations and coverage requirements, the three building blocks of shift planning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why templates, rotations and coverage",
+      "subtitle": "The building blocks of a schedule",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Most shifts repeat. The day shift starts and ends at the same time each day, with the same breaks, and people often work the same pattern week after week."
+            },
+            {
+              "id": "why-2",
+              "text": "Typing every shift by hand is slow, and it hides the question that matters: are enough people there at each hour?"
+            },
+            {
+              "id": "why-3",
+              "text": "Shift templates describe a usual shift once. Rotations repeat templates in a weekly pattern for the people who follow them."
+            },
+            {
+              "id": "why-4",
+              "text": "Coverage requirements say how many people a team needs at each time, so the planner can show where a schedule falls short."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three lists under Calendars",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "All three are under Calendars, beside Shift Schedules: Shift Templates, Rotations and Coverage."
+            },
+            {
+              "id": "how-2",
+              "text": "Shift templates are shared by every team, unless you limit a template to some teams."
+            },
+            {
+              "id": "how-3",
+              "text": "Rotations and coverage requirements belong to one team, so managers see only those of the teams they manage."
+            },
+            {
+              "id": "how-4",
+              "text": "On the planner board of a schedule, Apply Rotations and Auto-Schedule turn them into shifts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Shift templates",
+      "subtitle": "A usual shift, described once",
+      "short": "templates",
+      "clips": [
+        {
+          "id": "03-templates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tpl-1",
+              "text": "Open Calendars, Shift Templates and click Add Shift Template. On the Shift card, enter a Name, and under Hours, when the shift starts and ends. An end at or before the start is on the next day, for a night shift."
+            },
+            {
+              "id": "tpl-2",
+              "text": "Breaks and activities takes one line each: a time range, then an activity code, such as a meal. The hint lists your activity codes, and each line must fit inside the shift."
+            },
+            {
+              "id": "tpl-3",
+              "text": "Color is how the shift is drawn on the planner board, and Enabled can be unticked to stop offering the template."
+            },
+            {
+              "id": "tpl-4",
+              "text": "The card Who Can Work It has two lists. Teams limits the template to some teams; leave it empty for every team. Skills needed lists the skills a person needs to work the shift. Click Save, and the list shows the template with its hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Rotations",
+      "subtitle": "A pattern that repeats",
+      "short": "rotations",
+      "clips": [
+        {
+          "id": "04-rotations",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rot-1",
+              "text": "Open Calendars, Rotations, choose the team in the filter, and click Add Rotation. Enter a Name. The Team is filled in, and stays with the rotation once it is saved. Untick Enabled to stop using a rotation without deleting it."
+            },
+            {
+              "id": "rot-2",
+              "text": "On the Pattern card, Weeks is how long the pattern lasts before it repeats. The Pattern table has one row for each week: for each day, choose a shift template, or leave Off."
+            },
+            {
+              "id": "rot-3",
+              "text": "On the Workers card, Workers lists the people of the team who follow the rotation. New workers start is the day the people you add start week 1."
+            },
+            {
+              "id": "rot-4",
+              "text": "Click Save, and the list shows the rotation with its team, its length and how many people follow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Coverage",
+      "subtitle": "How many people the team needs",
+      "short": "coverage",
+      "clips": [
+        {
+          "id": "05-coverage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cov-1",
+              "text": "Open Calendars, Coverage, choose the team in the filter, and click Add Requirement. Enter a Name, such as Phones."
+            },
+            {
+              "id": "cov-2",
+              "text": "Skill is optional. With a skill chosen, only people who hold it that day count. Leave Anyone on the team to count everyone."
+            },
+            {
+              "id": "cov-3",
+              "text": "Under Staffing Needs, Rows takes one line each: a weekday or a date, a time range, then the minimum and the target number of people, and a maximum if you want one. A date replaces that weekday's rows, which suits a holiday."
+            },
+            {
+              "id": "cov-4",
+              "text": "On the Dates card, Applies can limit the requirement to a range of days. Click Save. A line that cannot be read is shown back to you, and nothing is saved until every line is right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "From building blocks to shifts",
+      "subtitle": "What the planner board does with them",
+      "short": "board",
+      "clips": [
+        {
+          "id": "06-board",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "board-1",
+              "text": "On the planner board of a schedule, Apply Rotations adds the shifts of everyone who follows one of the team's rotations, and Auto-Schedule adds shifts from the templates where the coverage is not met."
+            },
+            {
+              "id": "board-2",
+              "text": "The Coverage row under the board compares each day with the requirement. The Manage shift templates permission opens the templates, and Plan team schedules opens rotations and coverage."
+            },
+            {
+              "id": "board-3",
+              "text": "Each of the three lists has Delete in a row's Actions menu. Shifts already made from a template or a rotation are kept, and a rotation skips the days of a deleted template."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Describe your shifts, your patterns and your staffing once, and every schedule starts from them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
