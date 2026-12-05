@@ -1,0 +1,222 @@
+{
+  "title": "Contact Center interval statistics",
+  "output": "contact-center-interval-statistics",
+  "spoken": {
+    "UTC": "U.T.C."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Center interval statistics",
+      "subtitle": "Fifteen-minute numbers for every queue and agent",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Planning a contact center needs numbers by the quarter hour, not by the day. This video shows the Interval Statistics page: what is kept for every queue and agent, today's totals, rebuilding a range of days, and the data sets for your own reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why interval statistics",
+      "subtitle": "A daily total hides the peaks",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Calls do not arrive evenly. Monday at ten is nothing like Friday at four, and a daily total hides both."
+            },
+            {
+              "id": "why-2",
+              "text": "To staff a queue, you need to know how much work arrived in each quarter of an hour, how fast it was answered, and how long it took."
+            },
+            {
+              "id": "why-3",
+              "text": "With the Contact Center Interval Statistics feature on, the site keeps exactly that, for every queue and every agent, in the background."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A row per queue and per agent, every fifteen minutes",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Every fifteen minutes gets one row for each queue: offered, answered, abandoned, the service level, the waits and the handle time."
+            },
+            {
+              "id": "how-2",
+              "text": "And one row for each agent: how long they were signed in and in each state, and what they handled."
+            },
+            {
+              "id": "how-3",
+              "text": "The numbers feed workforce forecasting, which has its own videos, and the Report Builder. One page, under Interaction Center, Management, shows how they are doing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn it on",
+      "subtitle": "Tools, Features",
+      "short": "feature",
+      "clips": [
+        {
+          "id": "03-feature",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fea-1",
+              "text": "Open Tools, Features, and search for Interval. Enable Contact Center Interval Statistics. It keeps fifteen-minute statistics of every queue and agent."
+            },
+            {
+              "id": "fea-2",
+              "text": "Earlier days are filled in by themselves, a few every five minutes, starting from today. Nothing before the first call or agent sign-in is computed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Read the page",
+      "subtitle": "Progress, and today so far",
+      "short": "page",
+      "clips": [
+        {
+          "id": "04-page",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pag-1",
+              "text": "Open Interaction Center, Management, Interval Statistics. The Progress card shows the Last run, how many of the Last 30 days are computed, and how many of those are final."
+            },
+            {
+              "id": "pag-2",
+              "text": "Today computed says when today's numbers were last worked out, and Kept for says how many days the statistics are kept."
+            },
+            {
+              "id": "pag-3",
+              "text": "Today So Far adds up every queue: Offered, Answered, Abandoned with the short ones in brackets, the Service level, the Average speed of answer, and the Average handle time."
+            },
+            {
+              "id": "pag-4",
+              "text": "Until a queue has had work today, the card says No queue work today yet. Days are UTC days, so a day can start and end at another hour than yours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Rebuild a range of days",
+      "subtitle": "After a service level threshold changes",
+      "short": "rebuild",
+      "clips": [
+        {
+          "id": "05-rebuild",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "reb-1",
+              "text": "After you change a queue's service level threshold, compute the earlier days again, so their service level uses the new one."
+            },
+            {
+              "id": "reb-2",
+              "text": "Under Rebuild, choose the First day and the Last day, and click Rebuild. A few days are computed again every five minutes."
+            },
+            {
+              "id": "reb-3",
+              "text": "While it runs, the card says which days are being computed again, which day is next, and who asked for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Your own interval reports",
+      "subtitle": "Queue intervals and Agent intervals",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "06-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "In the Report Builder, the statistics are two data sets: Queue intervals and Agent intervals."
+            },
+            {
+              "id": "rep-2",
+              "text": "Queue intervals has the volume of each interval: Offered, Answered, Abandoned, Short abandons, Voicemail, Callbacks and Transferred. It also has the times, such as Talk and Wrap-up, in seconds."
+            },
+            {
+              "id": "rep-3",
+              "text": "Group by Interval start for quarter hours, or by Half hour, Hour or Day for longer ones. Agent intervals has the seconds each agent was signed in, and what they handled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "History, failures and permissions",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "Turn the feature on a few weeks before you need a forecast, so there is history to learn from."
+            },
+            {
+              "id": "know-2",
+              "text": "If the last run failed, or a rebuild has made no progress for thirty minutes, the page says so at the top. Check that background tasks are running."
+            },
+            {
+              "id": "know-3",
+              "text": "The page needs the permission to view Contact Center reports. Rebuilding needs the permission to manage the Contact Center."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Fifteen-minute statistics, kept in the background, for planning and for your own reports. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
