@@ -1,0 +1,216 @@
+1
+00:00:01,000 --> 00:00:05,935
+Planning a contact center needs numbers by the quarter hour, not by the day.
+
+2
+00:00:05,935 --> 00:00:09,065
+This video shows the Interval Statistics page:
+
+3
+00:00:09,065 --> 00:00:13,880
+what is kept for every queue and agent, today's totals, rebuilding a range
+
+4
+00:00:13,880 --> 00:00:17,130
+of days, and the data sets for your own reports.
+
+5
+00:00:21,730 --> 00:00:24,141
+Calls do not arrive evenly.
+
+6
+00:00:24,141 --> 00:00:30,060
+Monday at ten is nothing like Friday at four, and a daily total hides both.
+
+7
+00:00:30,810 --> 00:00:34,583
+To staff a queue, you need to know how much work arrived in
+
+8
+00:00:34,583 --> 00:00:39,110
+each quarter of an hour, how fast it was answered, and how long it took.
+
+9
+00:00:39,860 --> 00:00:45,266
+With the Contact Center Interval Statistics feature on, the site keeps exactly that,
+
+10
+00:00:45,266 --> 00:00:48,690
+for every queue and every agent, in the background.
+
+11
+00:00:52,890 --> 00:00:56,826
+Every fifteen minutes gets one row for each queue:
+
+12
+00:00:56,826 --> 00:01:02,800
+offered, answered, abandoned, the service level, the waits and the handle time.
+
+13
+00:01:03,550 --> 00:01:05,497
+And one row for each agent:
+
+14
+00:01:05,497 --> 00:01:09,980
+how long they were signed in and in each state, and what they handled.
+
+15
+00:01:10,730 --> 00:01:15,917
+The numbers feed workforce forecasting, which has its own videos, and the Report Builder.
+
+16
+00:01:15,917 --> 00:01:20,230
+One page, under Interaction Center, Management, shows how they are doing.
+
+17
+00:01:24,424 --> 00:01:28,033
+Open Tools, Features, and search for Interval.
+
+18
+00:01:28,033 --> 00:01:31,364
+Enable Contact Center Interval Statistics.
+
+19
+00:01:31,364 --> 00:01:35,944
+It keeps fifteen-minute statistics of every queue and agent.
+
+20
+00:01:36,395 --> 00:01:42,283
+Earlier days are filled in by themselves, a few every five minutes, starting from today.
+
+21
+00:01:42,283 --> 00:01:46,355
+Nothing before the first call or agent sign-in is computed.
+
+22
+00:01:50,536 --> 00:01:54,539
+Open Interaction Center, Management, Interval Statistics.
+
+23
+00:01:54,539 --> 00:01:58,795
+The Progress card shows the Last run, how many of the Last 30
+
+24
+00:01:58,795 --> 00:02:02,416
+days are computed, and how many of those are final.
+
+25
+00:02:02,866 --> 00:02:07,471
+Today computed says when today's numbers were last worked out, and Kept for
+
+26
+00:02:07,471 --> 00:02:10,256
+says how many days the statistics are kept.
+
+27
+00:02:10,706 --> 00:02:12,986
+Today So Far adds up every queue:
+
+28
+00:02:12,986 --> 00:02:18,247
+Offered, Answered, Abandoned with the short ones in brackets, the Service level, the
+
+29
+00:02:18,247 --> 00:02:21,696
+Average speed of answer, and the Average handle time.
+
+30
+00:02:22,148 --> 00:02:27,692
+Until a queue has had work today, the card says No queue work today yet.
+
+31
+00:02:27,692 --> 00:02:33,308
+Days are UTC days, so a day can start and end at another hour than yours.
+
+32
+00:02:37,549 --> 00:02:42,658
+After you change a queue's service level threshold, compute the earlier days again,
+
+33
+00:02:42,658 --> 00:02:45,299
+so their service level uses the new one.
+
+34
+00:02:48,566 --> 00:02:53,745
+Under Rebuild, choose the First day and the Last day, and click Rebuild.
+
+35
+00:02:53,745 --> 00:02:57,396
+A few days are computed again every five minutes.
+
+36
+00:02:57,850 --> 00:03:02,273
+While it runs, the card says which days are being computed again, which
+
+37
+00:03:02,273 --> 00:03:04,570
+day is next, and who asked for it.
+
+38
+00:03:08,832 --> 00:03:12,725
+In the Report Builder, the statistics are two data sets:
+
+39
+00:03:12,725 --> 00:03:15,362
+Queue intervals and Agent intervals.
+
+40
+00:03:21,157 --> 00:03:24,797
+Queue intervals has the volume of each interval:
+
+41
+00:03:24,797 --> 00:03:30,797
+Offered, Answered, Abandoned, Short abandons, Voicemail, Callbacks and Transferred.
+
+42
+00:03:30,797 --> 00:03:35,247
+It also has the times, such as Talk and Wrap-up, in seconds.
+
+43
+00:03:35,729 --> 00:03:40,370
+Group by Interval start for quarter hours, or by Half hour, Hour or
+
+44
+00:03:40,370 --> 00:03:42,023
+Day for longer ones.
+
+45
+00:03:42,023 --> 00:03:47,489
+Agent intervals has the seconds each agent was signed in, and what they handled.
+
+46
+00:03:51,689 --> 00:03:55,141
+Turn the feature on a few weeks before you need a forecast, so
+
+47
+00:03:55,141 --> 00:03:57,019
+there is history to learn from.
+
+48
+00:03:57,769 --> 00:04:01,991
+If the last run failed, or a rebuild has made no progress for
+
+49
+00:04:01,991 --> 00:04:05,141
+thirty minutes, the page says so at the top.
+
+50
+00:04:05,141 --> 00:04:08,039
+Check that background tasks are running.
+
+51
+00:04:08,789 --> 00:04:12,519
+The page needs the permission to view Contact Center reports.
+
+52
+00:04:12,519 --> 00:04:16,249
+Rebuilding needs the permission to manage the Contact Center.
+
+53
+00:04:18,249 --> 00:04:23,753
+Fifteen-minute statistics, kept in the background, for planning and for your own reports.
+
+54
+00:04:23,753 --> 00:04:25,259
+Thanks for watching.
+
