@@ -44,6 +44,8 @@ public static class Scenes
     // A bootstrap-select box shows the select as a button next to it.
     private static ILocator Picker(Scene scene, string selectName) => scene.Page.Locator($"select[name='{selectName}']").Locator("xpath=following-sibling::button[1]");
 
+    private static ILocator DatePicker(Scene scene) => scene.Page.Locator("button.form-select").Filter(new() { HasTextString = "Any date" }).First;
+
     private static async Task SearchAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
@@ -53,8 +55,8 @@ public static class Scenes
 
         await scene.StepAsync("find-1", async () =>
         {
-            await scene.HighlightAsync(Menu(scene, ListPath), "Interaction Center > Call recordings");
-            await scene.PauseAsync(3000);
+            await scene.HighlightAsync(Menu(scene, ListPath), "Interaction Center, Call Recordings");
+            await scene.PauseAsync(3500);
             await scene.ClearHighlightsAsync();
             await scene.HighlightAsync(scene.Page.GetByText("No recorded call matches").First, "Listed once the recording is saved");
         });
@@ -63,41 +65,46 @@ public static class Scenes
 
         await scene.StepAsync("find-2", async () =>
         {
-            await scene.HighlightAsync(scene.Page.GetByText("Any date").First, "Started");
+            await scene.TypeAsync(scene.Page.Locator("#Number"), "555 0142", delay: 90);
+            await scene.HighlightAsync(scene.Page.Locator("button.btn-outline-secondary").Filter(new() { HasTextString = "Search" }).First, "Search");
+            await scene.PauseAsync(1500);
+            await scene.ClearHighlightsAsync();
+            await scene.WaitForNavigationAsync(() => scene.Page.Keyboard.PressAsync("Enter"));
+            await scene.PauseAsync(800);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("find-3", async () =>
         {
-            await scene.TypeAsync(scene.Page.Locator("#Number"), "5550142", delay: 90);
-            await scene.HighlightAsync(scene.Page.Locator("#Number"), "Phone number");
+            await scene.ClickAsync(DatePicker(scene), pauseAfter: 1500);
+            await scene.HighlightAsync(scene.Page.Locator(".dropdown-menu.show, .daterangepicker, .date-range-picker").First, "Today, Last 7 Days, Custom Range");
+            await scene.PauseAsync(2500);
+            await scene.ClearHighlightsAsync();
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("find-4", async () =>
         {
-            await scene.HighlightAsync(Picker(scene, "Direction"), "Direction");
-            await scene.PauseAsync(2500);
-            await scene.ClearHighlightsAsync();
-            await scene.HighlightAsync(Picker(scene, "Source"), "Call type");
+            await scene.ClickAsync(Picker(scene, "Direction"), pauseAfter: 1200);
+            await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.show .dropdown-item").Filter(new() { HasTextString = "Inbound" }).First, pauseAfter: 1500);
+            await scene.Page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+            await scene.ClickAsync(Picker(scene, "Source"), pauseAfter: 3500);
+            await scene.Page.Keyboard.PressAsync("Escape");
+            await scene.PauseAsync(600);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("find-5", async () =>
         {
-            await scene.HighlightAsync(Picker(scene, "AgentUserId"), "Agent");
+            await scene.ClickAsync(Picker(scene, "AgentUserId"), pauseAfter: 3500);
+            await scene.Page.Keyboard.PressAsync("Escape");
+            await scene.PauseAsync(600);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("find-6", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Filter" }).First);
+            await scene.HighlightAsync(scene.Page.Locator("a.btn-link").Filter(new() { HasTextString = "Clear" }).First, "Clear");
+            await scene.PauseAsync(2000);
+            await scene.ClearHighlightsAsync();
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn-link").Filter(new() { HasTextString = "Clear" }).First);
             await scene.PauseAsync(1500);
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByText("Clear", new() { Exact = true }).First);
         });
     }
 }
