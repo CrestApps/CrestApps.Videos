@@ -1,0 +1,266 @@
+{
+  "title": "Pay Codes and Payroll Export",
+  "output": "workforce-pay-codes-and-payroll-export",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "SFTP": "S.F.T.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Pay Codes and Payroll Export",
+      "subtitle": "From approved timesheets to a payroll file",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Approved timesheets end as hours for payroll. This video shows the pay codes hours are paid under, shift differentials, overtime, holidays and weekends in a time clock policy, a worker's pay rates, and how to lock a period and export it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why pay codes and an export",
+      "subtitle": "Hours that payroll can use",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Payroll doesn't want punches. It wants hours for each person, split into regular time, overtime, holidays and time off."
+            },
+            {
+              "id": "why-2",
+              "text": "Splitting them by hand, and typing them into the payroll system, is slow, and a mistake ends up on someone's pay."
+            },
+            {
+              "id": "why-3",
+              "text": "The time clock puts every hour of a timesheet under a pay code, by the rules of the team's policy."
+            },
+            {
+              "id": "why-4",
+              "text": "Once a period is approved and locked, its hours go to payroll as pay inputs, and a data pipeline writes them to a file for an outside payroll system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Codes, policy, rates, then the export",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Pay codes are under Payroll, Management, Pay Codes, shared with payroll. The usual ones are there from the start."
+            },
+            {
+              "id": "how-2",
+              "text": "The time clock policy decides which hours are overtime, double time, holiday or weekend hours."
+            },
+            {
+              "id": "how-3",
+              "text": "Pay rates are kept on the staff member's Pay card, and show, read only, on their Time Clock page."
+            },
+            {
+              "id": "how-4",
+              "text": "Timesheets are locked under Workforce, Time Management, Timesheets. The export is a data pipeline, under Tools, Data Pipelines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Pay codes",
+      "subtitle": "What each hour is paid as",
+      "short": "pay-codes",
+      "clips": [
+        {
+          "id": "03-codes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "code-1",
+              "text": "Open Payroll, Management, Pay Codes. The list has the codes for regular hours, overtime, double time, paid time off, predictability pay, holidays, weekends and unpaid time."
+            },
+            {
+              "id": "code-2",
+              "text": "Edit Overtime. Pays for says what the time clock uses the code for. Multiplier is what the hourly rate is multiplied by, here 1.5."
+            },
+            {
+              "id": "code-3",
+              "text": "Export code is what an outside payroll system calls the code, when that differs. In use keeps the code active."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A shift differential",
+      "subtitle": "A premium for the hours in a window",
+      "short": "shift-differential",
+      "clips": [
+        {
+          "id": "04-differential",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dif-1",
+              "text": "A shift differential pays a premium for hours in a window, such as nights. Click Add Pay Code, enter the Code NIGHT and a Name, and under Pays for, choose Shift differential."
+            },
+            {
+              "id": "dif-2",
+              "text": "Premium an hour is the amount paid on top of each of those hours, in place of a multiplier."
+            },
+            {
+              "id": "dif-3",
+              "text": "The Shift Differential Hours card belongs to the time clock. Enter the Hours, from 22:00 to 06:00, and tick the days under On, or none for every day. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Overtime, holidays and weekends",
+      "subtitle": "The policy decides which code applies",
+      "short": "overtime",
+      "clips": [
+        {
+          "id": "05-policy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ot-1",
+              "text": "Open Workforce, Time Management, Time Clock Policies and edit the policy. On the Overtime card, Overtime after is the hours a week, Daily overtime after the hours a day, and Double time after a higher daily limit."
+            },
+            {
+              "id": "ot-2",
+              "text": "Seventh day in a row is overtime pays the seventh day worked in a week as overtime, then double time. Only regular hours count toward the weekly limit, so no hour is counted twice."
+            },
+            {
+              "id": "ot-3",
+              "text": "On the Holidays And Weekends card, list the Holidays, one date a line, and tick the Weekend days. Regular hours on those days use the Holiday and Weekend pay codes."
+            },
+            {
+              "id": "ot-4",
+              "text": "Back in the list, each policy's badges sum it up: its rounding, its overtime limits, At the site, Attendance points and Not in use. Delete, in a policy's actions, stops its teams from clocking time until they get another policy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Pay rates",
+      "subtitle": "What an hour is worth",
+      "short": "pay-rates",
+      "clips": [
+        {
+          "id": "06-rates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rate-1",
+              "text": "Open Staff, All Staff, and choose Time Clock in a person's actions. Pay Rates lists each rate: the day it applies From, the Rate an hour, and what it is For, All work or one activity."
+            },
+            {
+              "id": "rate-2",
+              "text": "Rates are changed on the staff member's Pay card, by people who manage staff pay. Without a rate, payroll files leave the rate and the amount empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Lock the period",
+      "subtitle": "Approved timesheets that go to payroll",
+      "short": "lock",
+      "clips": [
+        {
+          "id": "07-lock",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lock-1",
+              "text": "Open Workforce, Time Management, Timesheets and choose the pay period. Make This Period's Timesheets adds a timesheet for every worker of your teams who has a policy and none yet."
+            },
+            {
+              "id": "lock-2",
+              "text": "Once the period has ended and its timesheets are approved, click the Lock button. Locked timesheets go to payroll and can't change. Locking needs the Lock timesheets for payroll permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Export for payroll",
+      "subtitle": "A data pipeline writes the file",
+      "short": "export",
+      "clips": [
+        {
+          "id": "08-export",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "exp-1",
+              "text": "The export is a data pipeline. Open Tools, Recipes, and run Payroll: export pay inputs to a CSV file. It adds a draft pipeline named Pay inputs export."
+            },
+            {
+              "id": "exp-2",
+              "text": "Click Export to Payroll on the Timesheets page, or open Tools, Data Pipelines, and edit the pipeline. It reads the pay inputs, marks them exported, and writes a row per person, period, pay code and rate."
+            },
+            {
+              "id": "exp-3",
+              "text": "The Columns step holds the headings and their order. After Payroll CSV, add how the file is delivered, such as an upload to an SFTP server, an email, or here, Save to the media library."
+            },
+            {
+              "id": "exp-4",
+              "text": "Click Publish, then Run. The run's page shows each step, the rows it read and wrote, and where the file went."
+            },
+            {
+              "id": "exp-5",
+              "text": "Each timesheet is exported once, and only when the whole run succeeds. Back under Timesheets, an exported timesheet carries an Exported badge next to Locked."
+            },
+            {
+              "id": "exp-6",
+              "text": "Past Payroll Exports, in the same menu, lists the files an earlier export wrote, each with a Download button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Pay codes say what each hour is, rates say what it is worth, and a data pipeline hands a locked period to payroll. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

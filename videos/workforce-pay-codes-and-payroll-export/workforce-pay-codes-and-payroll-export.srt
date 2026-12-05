@@ -1,0 +1,324 @@
+1
+00:00:01,000 --> 00:00:04,145
+Approved timesheets end as hours for payroll.
+
+2
+00:00:04,145 --> 00:00:09,633
+This video shows the pay codes hours are paid under, shift differentials, overtime,
+
+3
+00:00:09,633 --> 00:00:14,382
+holidays and weekends in a time clock policy, a worker's pay rates, and
+
+4
+00:00:14,382 --> 00:00:16,910
+how to lock a period and export it.
+
+5
+00:00:21,510 --> 00:00:23,952
+Payroll doesn't want punches.
+
+6
+00:00:23,952 --> 00:00:30,580
+It wants hours for each person, split into regular time, overtime, holidays and time off.
+
+7
+00:00:31,330 --> 00:00:36,102
+Splitting them by hand, and typing them into the payroll system, is slow,
+
+8
+00:00:36,102 --> 00:00:38,820
+and a mistake ends up on someone's pay.
+
+9
+00:00:39,570 --> 00:00:43,640
+The time clock puts every hour of a timesheet under a pay code,
+
+10
+00:00:43,640 --> 00:00:46,000
+by the rules of the team's policy.
+
+11
+00:00:46,750 --> 00:00:51,002
+Once a period is approved and locked, its hours go to payroll as
+
+12
+00:00:51,002 --> 00:00:56,470
+pay inputs, and a data pipeline writes them to a file for an outside payroll system.
+
+13
+00:01:00,670 --> 00:01:05,639
+Pay codes are under Payroll, Management, Pay Codes, shared with payroll.
+
+14
+00:01:05,639 --> 00:01:08,570
+The usual ones are there from the start.
+
+15
+00:01:09,320 --> 00:01:16,140
+The time clock policy decides which hours are overtime, double time, holiday or weekend hours.
+
+16
+00:01:16,890 --> 00:01:21,150
+Pay rates are kept on the staff member's Pay card, and show, read
+
+17
+00:01:21,150 --> 00:01:23,370
+only, on their Time Clock page.
+
+18
+00:01:24,120 --> 00:01:28,944
+Timesheets are locked under Workforce, Time Management, Timesheets.
+
+19
+00:01:28,944 --> 00:01:33,240
+The export is a data pipeline, under Tools, Data Pipelines.
+
+20
+00:01:37,431 --> 00:01:40,423
+Open Payroll, Management, Pay Codes.
+
+21
+00:01:40,423 --> 00:01:46,121
+The list has the codes for regular hours, overtime, double time, paid time
+
+22
+00:01:46,121 --> 00:01:50,821
+off, predictability pay, holidays, weekends and unpaid time.
+
+23
+00:01:51,279 --> 00:01:52,663
+Edit Overtime.
+
+24
+00:01:52,663 --> 00:01:56,675
+Pays for says what the time clock uses the code for.
+
+25
+00:01:56,675 --> 00:02:01,379
+Multiplier is what the hourly rate is multiplied by, here 1.5.
+
+26
+00:02:03,774 --> 00:02:09,282
+Export code is what an outside payroll system calls the code, when that differs.
+
+27
+00:02:09,282 --> 00:02:11,524
+In use keeps the code active.
+
+28
+00:02:15,713 --> 00:02:20,774
+A shift differential pays a premium for hours in a window, such as nights.
+
+29
+00:02:20,774 --> 00:02:25,076
+Click Add Pay Code, enter the Code NIGHT and a Name, and under
+
+30
+00:02:25,076 --> 00:02:27,733
+Pays for, choose Shift differential.
+
+31
+00:02:28,184 --> 00:02:31,917
+Premium an hour is the amount paid on top of each of those
+
+32
+00:02:31,917 --> 00:02:34,134
+hours, in place of a multiplier.
+
+33
+00:02:34,584 --> 00:02:39,059
+The Shift Differential Hours card belongs to the time clock.
+
+34
+00:02:39,059 --> 00:02:43,873
+Enter the Hours, from 22:00 to 06:00, and tick the days under On,
+
+35
+00:02:43,873 --> 00:02:45,772
+or none for every day.
+
+36
+00:02:45,772 --> 00:02:46,924
+Click Save.
+
+37
+00:02:51,135 --> 00:02:56,582
+Open Workforce, Time Management, Time Clock Policies and edit the policy.
+
+38
+00:02:56,582 --> 00:03:01,960
+On the Overtime card, Overtime after is the hours a week, Daily overtime
+
+39
+00:03:01,960 --> 00:03:06,925
+after the hours a day, and Double time after a higher daily limit.
+
+40
+00:03:07,595 --> 00:03:12,165
+Seventh day in a row is overtime pays the seventh day worked in
+
+41
+00:03:12,165 --> 00:03:15,012
+a week as overtime, then double time.
+
+42
+00:03:15,012 --> 00:03:20,575
+Only regular hours count toward the weekly limit, so no hour is counted twice.
+
+43
+00:03:21,026 --> 00:03:25,932
+On the Holidays And Weekends card, list the Holidays, one date a line,
+
+44
+00:03:25,932 --> 00:03:27,998
+and tick the Weekend days.
+
+45
+00:03:27,998 --> 00:03:32,646
+Regular hours on those days use the Holiday and Weekend pay codes.
+
+46
+00:03:35,358 --> 00:03:38,929
+Back in the list, each policy's badges sum it up:
+
+47
+00:03:38,929 --> 00:03:44,576
+its rounding, its overtime limits, At the site, Attendance points and Not in use.
+
+48
+00:03:44,576 --> 00:03:51,198
+Delete, in a policy's actions, stops its teams from clocking time until they get another policy.
+
+49
+00:03:55,383 --> 00:04:00,132
+Open Staff, All Staff, and choose Time Clock in a person's actions.
+
+50
+00:04:00,132 --> 00:04:02,213
+Pay Rates lists each rate:
+
+51
+00:04:02,213 --> 00:04:06,311
+the day it applies From, the Rate an hour, and what it is
+
+52
+00:04:06,311 --> 00:04:08,653
+For, All work or one activity.
+
+53
+00:04:09,105 --> 00:04:14,516
+Rates are changed on the staff member's Pay card, by people who manage staff pay.
+
+54
+00:04:14,516 --> 00:04:18,995
+Without a rate, payroll files leave the rate and the amount empty.
+
+55
+00:04:23,197 --> 00:04:27,520
+Open Workforce, Time Management, Timesheets and choose the pay period.
+
+56
+00:04:27,520 --> 00:04:32,240
+Make This Period's Timesheets adds a timesheet for every worker of your teams
+
+57
+00:04:32,240 --> 00:04:34,287
+who has a policy and none yet.
+
+58
+00:04:34,739 --> 00:04:39,751
+Once the period has ended and its timesheets are approved, click the Lock button.
+
+59
+00:04:39,751 --> 00:04:42,919
+Locked timesheets go to payroll and can't change.
+
+60
+00:04:42,919 --> 00:04:46,549
+Locking needs the Lock timesheets for payroll permission.
+
+61
+00:04:50,735 --> 00:04:53,358
+The export is a data pipeline.
+
+62
+00:04:53,358 --> 00:04:56,491
+Open Tools, Recipes, and run Payroll:
+
+63
+00:04:56,491 --> 00:04:59,259
+export pay inputs to a CSV file.
+
+64
+00:04:59,259 --> 00:05:03,265
+It adds a draft pipeline named Pay inputs export.
+
+65
+00:05:07,904 --> 00:05:13,386
+Click Export to Payroll on the Timesheets page, or open Tools, Data Pipelines,
+
+66
+00:05:13,386 --> 00:05:15,214
+and edit the pipeline.
+
+67
+00:05:15,214 --> 00:05:19,913
+It reads the pay inputs, marks them exported, and writes a row per
+
+68
+00:05:19,913 --> 00:05:22,524
+person, period, pay code and rate.
+
+69
+00:05:31,103 --> 00:05:35,021
+The Columns step holds the headings and their order.
+
+70
+00:05:35,021 --> 00:05:39,953
+After Payroll CSV, add how the file is delivered, such as an upload
+
+71
+00:05:39,953 --> 00:05:44,683
+to an SFTP server, an email, or here, Save to the media library.
+
+72
+00:05:45,134 --> 00:05:46,953
+Click Publish, then Run.
+
+73
+00:05:46,953 --> 00:05:51,137
+The run's page shows each step, the rows it read and wrote, and
+
+74
+00:05:51,137 --> 00:05:52,714
+where the file went.
+
+75
+00:05:59,354 --> 00:06:04,348
+Each timesheet is exported once, and only when the whole run succeeds.
+
+76
+00:06:04,348 --> 00:06:10,394
+Back under Timesheets, an exported timesheet carries an Exported badge next to Locked.
+
+77
+00:06:10,845 --> 00:06:16,217
+Past Payroll Exports, in the same menu, lists the files an earlier export
+
+78
+00:06:16,217 --> 00:06:19,005
+wrote, each with a Download button.
+
+79
+00:06:21,005 --> 00:06:24,930
+Pay codes say what each hour is, rates say what it is worth,
+
+80
+00:06:24,930 --> 00:06:28,439
+and a data pipeline hands a locked period to payroll.
+
+81
+00:06:28,439 --> 00:06:29,985
+Thanks for watching.
+

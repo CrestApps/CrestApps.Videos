@@ -1,0 +1,98 @@
+{
+  "title": "Pay Codes and Payroll Export: From Timesheets to a Payroll File | CrestApps for Orchard Core",
+  "description": "Payroll doesn't want punches. It wants hours for each person, split into regular time, overtime, holidays and time off. The CrestApps Workforce time clock puts every hour of a timesheet under a pay code, by the rules of the team's time clock policy. A locked pay period goes to payroll as pay inputs, and a data pipeline writes them to a CSV file with the columns your payroll system expects.\n\nIn this video:\n• Why pay codes and an export, and how codes, policy, rates and the export fit together\n• Pay codes: what they pay for, multipliers and export codes\n• A shift differential: a premium for the hours in a window\n• Overtime, double time, the seventh day, holidays and weekends in the time clock policy\n• A worker's pay rates\n• Making and locking the timesheets of a pay period\n• Exporting locked timesheets with a data pipeline, and the files of earlier exports",
+  "hashtags": [
+    "OrchardCore",
+    "WorkforceManagement",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "workforce management",
+    "payroll export",
+    "pay codes",
+    "overtime",
+    "shift differential",
+    "timesheets",
+    "pay rates",
+    "CSV export",
+    "time clock",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "data pipelines"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Calendars, Scheduling and Workforce",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why pay codes and an export"
+    },
+    {
+      "time": "0:57",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:34",
+      "title": "Pay codes"
+    },
+    {
+      "time": "2:12",
+      "title": "A shift differential"
+    },
+    {
+      "time": "2:47",
+      "title": "Overtime, holidays and weekends"
+    },
+    {
+      "time": "3:52",
+      "title": "Pay rates"
+    },
+    {
+      "time": "4:20",
+      "title": "Lock the period"
+    },
+    {
+      "time": "4:47",
+      "title": "Export for payroll"
+    },
+    {
+      "time": "6:20",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Time Clock (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/workforce/time-clock"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/workforce"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Workforce.TimeClock"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/workforce/time-clock.md"
+  ],
+  "length": "6:31"
+}
