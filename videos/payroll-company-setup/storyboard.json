@@ -1,0 +1,261 @@
+{
+  "title": "Payroll Company Setup",
+  "output": "payroll-company-setup",
+  "spoken": {
+    "SUI": "S.U.I.",
+    "IRS": "I.R.S.",
+    "US": "U.S."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll Company Setup",
+      "subtitle": "The company that pays your staff",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Payroll pays your staff as your company. This video shows the Company page: the name and tax ID, the signatory, the tax registrations, the assigned rates, the address, and the bank account pay comes from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why set up the company",
+      "subtitle": "The legal entity that pays your staff",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every pay statement, every paycheck and every tax form names an employer: the legal entity that pays the person, with its tax ID and its address."
+            },
+            {
+              "id": "why-2",
+              "text": "Tax agencies know that employer by account numbers and expect deposits on a schedule, and some assign it a rate of its own, such as an unemployment insurance rate."
+            },
+            {
+              "id": "why-3",
+              "text": "Payroll keeps all of this on one page. Fill it in once, and pay runs, checks, liabilities and filings read from it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One page, six cards",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Payroll feature adds Payroll, Management, Company to the menu, for people with the permission Manage payroll settings and employers."
+            },
+            {
+              "id": "how-2",
+              "text": "The page has the cards Company, Signatory and Contact, Tax Registrations, Assigned Rates and Address, and with Bank Accounts on, Funding Account."
+            },
+            {
+              "id": "how-3",
+              "text": "Registrations use the tax jurisdictions of Taxation and of your income tax rules. Assigned rates come from those rules, which have a video of their own."
+            },
+            {
+              "id": "how-4",
+              "text": "Every pay run and pay profile belongs to this company, so you never choose an employer. Paying the people of several employers is the Multiple Employers feature, shown in its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The company",
+      "subtitle": "Name, tax ID, country pack and currency",
+      "short": "company",
+      "clips": [
+        {
+          "id": "03-company",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "co-1",
+              "text": "Open Payroll, Management, Company. Until the first save, Name holds the name of your site. Legal name is printed on statements, checks and forms when it differs from the name."
+            },
+            {
+              "id": "co-2",
+              "text": "Employer tax id is the company's own tax ID, such as its employer identification number. Country pack says where its taxes and forms come from, such as US, and Currency is the currency people are paid in."
+            },
+            {
+              "id": "co-3",
+              "text": "Logo is a path in the media library. The image is printed on statements and checks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Signatory and contact",
+      "subtitle": "Who signs checks, who to ask",
+      "clips": [
+        {
+          "id": "04-contact",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sig-1",
+              "text": "On Signatory and Contact, Signatory takes a name and a title. They are printed as the signatory of checks."
+            },
+            {
+              "id": "sig-2",
+              "text": "Payroll contact takes a name, an email and a phone number: the person to ask about payroll."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Tax registrations",
+      "subtitle": "The accounts with tax agencies",
+      "short": "registrations",
+      "clips": [
+        {
+          "id": "05-registrations",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "reg-1",
+              "text": "Tax Registrations holds the company's accounts with tax agencies. Click Add Registration, and a row appears with Jurisdiction, Agency, Account id, Deposits and Taxes."
+            },
+            {
+              "id": "reg-2",
+              "text": "Choose the Jurisdiction, here US, type the Agency and the Account id, and choose under Deposits how often the taxes are deposited, such as Semi-weekly."
+            },
+            {
+              "id": "reg-3",
+              "text": "Add a second row for the state. With several accounts in one jurisdiction, Taxes says which tax each account covers, such as Unemployment insurance. All taxes covers everything."
+            },
+            {
+              "id": "reg-4",
+              "text": "The trash button removes a row, and the link Manage tax jurisdictions opens the list the jurisdictions come from."
+            },
+            {
+              "id": "reg-5",
+              "text": "Where people work lists the tax jurisdictions of your place of business. People whose pay profile names no work site are taxed as working there, so a business with one location needs nothing more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Address and funding account",
+      "subtitle": "Printed on checks, paid from the bank",
+      "short": "funding",
+      "clips": [
+        {
+          "id": "06-address",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "adr-1",
+              "text": "Scroll to Address. Choose the Country, then enter the street address, the city, the state and the ZIP code. The address is printed on statements and checks."
+            },
+            {
+              "id": "adr-2",
+              "text": "On Funding Account, Pay from chooses one of the business's own bank accounts, added under Banking, Bank Accounts with no owner. Deposits are sent and paychecks are drawn from it."
+            },
+            {
+              "id": "adr-3",
+              "text": "Click Save. A message confirms that your company's payroll details have been saved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Assigned rates",
+      "subtitle": "Rates an agency gives your company",
+      "short": "rates",
+      "clips": [
+        {
+          "id": "07-rates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rate-1",
+              "text": "After the save, the Assigned Rates card lists the taxes of the registered jurisdictions that take a rate for each employer. Here it shows Washington unemployment, with the rate used when you enter none."
+            },
+            {
+              "id": "rate-2",
+              "text": "Click Add Rate. Enter the day the rate starts under From, and the Rate as a percent, such as zero point nine five."
+            },
+            {
+              "id": "rate-3",
+              "text": "When the agency sends another rate, add a row with its first day and keep the old one. A pay run uses the rate in effect on its pay date."
+            },
+            {
+              "id": "rate-4",
+              "text": "A tax that is a multiple of another one has the button Add Multiplier instead. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Use cases",
+      "subtitle": "Three companies, one page",
+      "clips": [
+        {
+          "id": "08-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A business with one office: one federal registration, one state registration, and the state under Where people work."
+            },
+            {
+              "id": "use-2",
+              "text": "A company with a state withholding account and an unemployment account: two rows for the same jurisdiction, each with its tax under Taxes."
+            },
+            {
+              "id": "use-3",
+              "text": "A company whose unemployment rate changes each January: one row a year under Assigned Rates, and past pay runs keep the rate of their pay date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set the company up once, and every pay run, check and tax form carries the right name, accounts and rates. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
