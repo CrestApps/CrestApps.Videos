@@ -1,0 +1,232 @@
+1
+00:00:01,000 --> 00:00:05,603
+The Workforce time clock, approved time off and the Contact Center can each
+
+2
+00:00:05,603 --> 00:00:07,989
+keep a person's day in Time Tracker.
+
+3
+00:00:07,989 --> 00:00:11,967
+This video shows how to choose the stage each of them writes to,
+
+4
+00:00:11,967 --> 00:00:15,660
+what people see, and how to move the setup to another site.
+
+5
+00:00:20,260 --> 00:00:24,192
+Some people clock in on the time clock, some are agents signed in
+
+6
+00:00:24,192 --> 00:00:27,460
+to the Contact Center, and some track their own time.
+
+7
+00:00:28,210 --> 00:00:33,257
+Counted apart, their hours never meet in one report, and the same hour
+
+8
+00:00:33,257 --> 00:00:35,050
+can be counted twice.
+
+9
+00:00:35,800 --> 00:00:40,097
+Each clock keeps its people's day in Time Tracker as entries in the
+
+10
+00:00:40,097 --> 00:00:45,160
+stages you choose, so the hours by category report counts everyone the same way.
+
+11
+00:00:49,360 --> 00:00:54,717
+The time clock writes an entry for each stretch of work, meal and break.
+
+12
+00:00:54,717 --> 00:01:00,280
+The stage is chosen on each activity code, under Workforce, Activity Codes.
+
+13
+00:01:01,030 --> 00:01:05,707
+Approved time off writes an entry for each day once the day comes,
+
+14
+00:01:05,707 --> 00:01:08,760
+in the stage chosen on the time-off type.
+
+15
+00:01:09,510 --> 00:01:15,756
+With the Contact Center Time Tracker feature, agents' states are written while they are signed in.
+
+16
+00:01:15,756 --> 00:01:19,660
+Their stages are under Time Tracker, Contact Center Stages.
+
+17
+00:01:20,410 --> 00:01:23,285
+These entries are read-only in Time Tracker.
+
+18
+00:01:23,285 --> 00:01:25,930
+They are corrected where they come from.
+
+19
+00:01:30,119 --> 00:01:33,737
+Open Workforce, Activity Codes and edit Work.
+
+20
+00:01:33,737 --> 00:01:39,909
+With the time clock on, the editor has a Time Tracker card with one field, Stage.
+
+21
+00:01:40,365 --> 00:01:44,936
+Time clocked in this activity is kept in that stage, and counts toward
+
+22
+00:01:44,936 --> 00:01:47,100
+its categories in the reports.
+
+23
+00:01:47,100 --> 00:01:49,385
+Choose the stage and click Save.
+
+24
+00:01:49,838 --> 00:01:52,318
+Meals and breaks work the same way:
+
+25
+00:01:52,318 --> 00:01:55,765
+a meal or a break is kept in the stage of the first
+
+26
+00:01:55,765 --> 00:01:57,277
+meal or break code.
+
+27
+00:01:57,277 --> 00:02:02,298
+Every code gets a stage when the time clock is turned on, so check them once.
+
+28
+00:02:06,503 --> 00:02:11,174
+In Time Tracker, Time Entries, an entry made from punches is marked From
+
+29
+00:02:11,174 --> 00:02:13,630
+the Time Clock and opens with View.
+
+30
+00:02:13,630 --> 00:02:16,803
+A notice says to correct it there, with a link.
+
+31
+00:02:17,740 --> 00:02:21,465
+On My Time, a worker on the time clock reads that their time
+
+32
+00:02:21,465 --> 00:02:25,472
+is kept by the Time Clock, and uses its buttons right there, such
+
+33
+00:02:25,472 --> 00:02:27,390
+as Clock In and Start Break.
+
+34
+00:02:31,593 --> 00:02:34,696
+Open Time Tracker, Contact Center Stages.
+
+35
+00:02:34,696 --> 00:02:39,515
+Under Agent States, each state of an agent, such as Available, On a
+
+36
+00:02:39,515 --> 00:02:43,013
+call or task and Wrap-up, has a list of stages.
+
+37
+00:02:43,465 --> 00:02:47,836
+Choose the stage the state is kept in, or Not tracked to leave it out.
+
+38
+00:02:47,836 --> 00:02:51,575
+The usual states get a stage when the feature is turned on.
+
+39
+00:02:52,025 --> 00:02:55,880
+Under Reasons, a reason can have a stage of its own, such as
+
+40
+00:02:55,880 --> 00:02:57,632
+Lunch for a lunch break.
+
+41
+00:02:57,632 --> 00:03:01,253
+As its state keeps the reason in the stage of its state.
+
+42
+00:03:01,253 --> 00:03:02,245
+Click Save.
+
+43
+00:03:02,696 --> 00:03:06,977
+While an agent is signed in, these stages take the place of the
+
+44
+00:03:06,977 --> 00:03:11,816
+work the time clock recorded for that time, so no hour is counted twice.
+
+45
+00:03:16,020 --> 00:03:21,249
+To copy the setup to another site, add the step Time stages, categories
+
+46
+00:03:21,249 --> 00:03:23,897
+and entries to a deployment plan.
+
+47
+00:03:23,897 --> 00:03:26,750
+It exports every category and stage.
+
+48
+00:03:27,200 --> 00:03:31,565
+Tick Include the time entries to bring recorded time too, and set Days
+
+49
+00:03:31,565 --> 00:03:33,460
+back to how far back to go.
+
+50
+00:03:37,646 --> 00:03:42,191
+With the Audit Trail feature on, Time Tracker records four events:
+
+51
+00:03:42,191 --> 00:03:47,683
+Time entry recorded, Time entry ended, Time entry changed and Time entry removed.
+
+52
+00:03:47,683 --> 00:03:52,670
+They are listed in the Audit Trail settings, under Time Tracker, and each
+
+53
+00:03:52,670 --> 00:03:54,186
+can be turned off.
+
+54
+00:03:54,637 --> 00:03:58,634
+The Audit Trail then shows who clocked in, who changed an entry and
+
+55
+00:03:58,634 --> 00:04:02,577
+who removed one, next to everything else that happens on the site.
+
+56
+00:04:04,577 --> 00:04:09,249
+Choose a stage for every activity and every agent state, and one report
+
+57
+00:04:09,249 --> 00:04:12,769
+counts everyone's time, whichever clock recorded it.
+
+58
+00:04:12,769 --> 00:04:14,347
+Thanks for watching.
+

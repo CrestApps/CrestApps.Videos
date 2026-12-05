@@ -1,0 +1,217 @@
+{
+  "title": "Time Tracker and the Other Clocks",
+  "output": "time-tracker-other-clocks",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Time Tracker and the Other Clocks",
+      "subtitle": "Stages for the time clock, time off and the Contact Center",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Workforce time clock, approved time off and the Contact Center can each keep a person's day in Time Tracker. This video shows how to choose the stage each of them writes to, what people see, and how to move the setup to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why connect the clocks",
+      "subtitle": "One report for everyone's time",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some people clock in on the time clock, some are agents signed in to the Contact Center, and some track their own time."
+            },
+            {
+              "id": "why-2",
+              "text": "Counted apart, their hours never meet in one report, and the same hour can be counted twice."
+            },
+            {
+              "id": "why-3",
+              "text": "Each clock keeps its people's day in Time Tracker as entries in the stages you choose, so the hours by category report counts everyone the same way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Who writes the entries, and where the stage is chosen",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The time clock writes an entry for each stretch of work, meal and break. The stage is chosen on each activity code, under Workforce, Activity Codes."
+            },
+            {
+              "id": "how-2",
+              "text": "Approved time off writes an entry for each day once the day comes, in the stage chosen on the time-off type."
+            },
+            {
+              "id": "how-3",
+              "text": "With the Contact Center Time Tracker feature, agents' states are written while they are signed in. Their stages are under Time Tracker, Contact Center Stages."
+            },
+            {
+              "id": "how-4",
+              "text": "These entries are read-only in Time Tracker. They are corrected where they come from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Stages for the time clock",
+      "subtitle": "A stage on each activity code",
+      "short": "time-clock",
+      "clips": [
+        {
+          "id": "03-activity",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "act-1",
+              "text": "Open Workforce, Activity Codes and edit Work. With the time clock on, the editor has a Time Tracker card with one field, Stage."
+            },
+            {
+              "id": "act-2",
+              "text": "Time clocked in this activity is kept in that stage, and counts toward its categories in the reports. Choose the stage and click Save."
+            },
+            {
+              "id": "act-3",
+              "text": "Meals and breaks work the same way: a meal or a break is kept in the stage of the first meal or break code. Every code gets a stage when the time clock is turned on, so check them once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "What people see",
+      "subtitle": "Read-only entries and the time clock's buttons",
+      "short": "entries",
+      "clips": [
+        {
+          "id": "04-entries",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "see-1",
+              "text": "In Time Tracker, Time Entries, an entry made from punches is marked From the Time Clock and opens with View. A notice says to correct it there, with a link."
+            },
+            {
+              "id": "see-2",
+              "text": "On My Time, a worker on the time clock reads that their time is kept by the Time Clock, and uses its buttons right there, such as Clock In and Start Break."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Stages for agent states",
+      "subtitle": "Time Tracker, Contact Center Stages",
+      "short": "contact-center",
+      "clips": [
+        {
+          "id": "05-states",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "st-1",
+              "text": "Open Time Tracker, Contact Center Stages. Under Agent States, each state of an agent, such as Available, On a call or task and Wrap-up, has a list of stages."
+            },
+            {
+              "id": "st-2",
+              "text": "Choose the stage the state is kept in, or Not tracked to leave it out. The usual states get a stage when the feature is turned on."
+            },
+            {
+              "id": "st-3",
+              "text": "Under Reasons, a reason can have a stage of its own, such as Lunch for a lunch break. As its state keeps the reason in the stage of its state. Click Save."
+            },
+            {
+              "id": "st-4",
+              "text": "While an agent is signed in, these stages take the place of the work the time clock recorded for that time, so no hour is counted twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Move the setup",
+      "subtitle": "A deployment plan step for Time Tracker",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "06-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy the setup to another site, add the step Time stages, categories and entries to a deployment plan. It exports every category and stage."
+            },
+            {
+              "id": "dep-2",
+              "text": "Tick Include the time entries to bring recorded time too, and set Days back to how far back to go."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "A record of every change",
+      "subtitle": "Time Tracker events in the Audit Trail",
+      "short": "audit-trail",
+      "clips": [
+        {
+          "id": "07-audit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "aud-1",
+              "text": "With the Audit Trail feature on, Time Tracker records four events: Time entry recorded, Time entry ended, Time entry changed and Time entry removed. They are listed in the Audit Trail settings, under Time Tracker, and each can be turned off."
+            },
+            {
+              "id": "aud-2",
+              "text": "The Audit Trail then shows who clocked in, who changed an entry and who removed one, next to everything else that happens on the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose a stage for every activity and every agent state, and one report counts everyone's time, whichever clock recorded it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
