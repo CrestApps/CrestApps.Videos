@@ -1,0 +1,207 @@
+{
+  "title": "Workforce Attendance",
+  "output": "workforce-attendance",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Workforce Attendance",
+      "subtitle": "Exceptions and points from the time clock",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Attendance lists what the time clock found against the published schedule: late starts, missed punches, no-shows and more. This video shows how exceptions are raised, how to confirm or excuse them, and how attendance points add up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why attendance",
+      "subtitle": "Know about it the same day",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "When someone starts late or doesn't show up, the team is short, and the manager often hears about it last."
+            },
+            {
+              "id": "why-2",
+              "text": "Found later on a timesheet, it is one line among many, and nobody remembers whether there was a good reason."
+            },
+            {
+              "id": "why-3",
+              "text": "The time clock compares every punch with the published schedule and raises an exception for what doesn't match."
+            },
+            {
+              "id": "why-4",
+              "text": "A manager confirms each exception or excuses it, and a policy can give confirmed ones points that add up for each worker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A policy, a list and the worker's page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Exceptions are found when timesheets are worked out, which happens every hour and whenever a timesheet is opened."
+            },
+            {
+              "id": "how-2",
+              "text": "The time clock policy of the team says what counts: the grace for late starts, the longest meal, the work site, and the points of each kind."
+            },
+            {
+              "id": "how-3",
+              "text": "The list is under Workforce, Time Management, Attendance, for people with the Approve timesheets permission, and it shows the teams they manage."
+            },
+            {
+              "id": "how-4",
+              "text": "The same exceptions show on the worker's timesheet and, for managers, under Approvals in My Work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Points in the policy",
+      "subtitle": "What each kind of exception earns",
+      "short": "points",
+      "clips": [
+        {
+          "id": "03-policy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pts-1",
+              "text": "Open Workforce, Time Management, Time Clock Policies and edit the team's policy. Late grace is how late a clock-in still counts as on time. Longest meal turns a longer one into a long meal."
+            },
+            {
+              "id": "pts-2",
+              "text": "Scroll to Attendance Points. Enter the points each exception earns: here 1 for a Late start, half a point for a Missed punch, and 2 for a No-show. Leave a box empty for none."
+            },
+            {
+              "id": "pts-3",
+              "text": "Points count for is the number of days a point stays on the worker's total. Tell the manager at is the total at which their line manager is told in My Work. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The attendance list",
+      "subtitle": "Filter, confirm and excuse",
+      "short": "list",
+      "clips": [
+        {
+          "id": "04-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Workforce, Time Management, Attendance. Each row is one exception: the worker, the kind, such as Late start or No-show, and the day."
+            },
+            {
+              "id": "list-2",
+              "text": "The badges show the minutes, the points it earns, the status, which starts as Open, and the team. The filters narrow the list by Team, by Kind and by Status."
+            },
+            {
+              "id": "list-3",
+              "text": "Tick two or more rows and choose Confirm in the actions to keep them, or Excuse, so they earn no points. An excused exception stays in the list under its own status."
+            },
+            {
+              "id": "list-4",
+              "text": "Timesheet opens the worker's timesheet on that day, to see the punches behind the exception."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "On the timesheet",
+      "subtitle": "Decide in place, and fix a missed punch",
+      "short": "timesheet",
+      "clips": [
+        {
+          "id": "05-timesheet",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sheet-1",
+              "text": "On the timesheet, the day shows the exception next to its punches, with Confirm and Excuse right there."
+            },
+            {
+              "id": "sheet-2",
+              "text": "A missed punch is different: add the missing punch with a reason, and its exception goes away without a decision."
+            },
+            {
+              "id": "sheet-3",
+              "text": "Managers can do the same from My Work, Approvals, where the Attendance section lists the open exceptions of their teams with Confirm and Excuse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "A worker's points",
+      "subtitle": "The total, and when the manager hears",
+      "short": "worker",
+      "clips": [
+        {
+          "id": "06-worker",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wrk-1",
+              "text": "Open Staff, All Staff, and choose Time Clock in a person's actions. The page shows whether they are clocked in, their Time clock policy, and their Attendance points against the policy's limit."
+            },
+            {
+              "id": "wrk-2",
+              "text": "Attendance opens the list for this one person, with every status. Timesheet opens their current timesheet."
+            },
+            {
+              "id": "wrk-3",
+              "text": "When the points reach the limit, the line manager gets a notification in My Work. Two workflow events, Attendance Exception Raised and Attendance Points Threshold Reached, can start a workflow of your own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The time clock finds the exceptions, you decide which ones count, and the points tell you when to talk to someone. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
