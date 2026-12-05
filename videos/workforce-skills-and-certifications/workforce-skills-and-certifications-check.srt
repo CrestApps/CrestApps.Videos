@@ -1,0 +1,40 @@
+1
+00:00:03,199 --> 00:00:05,275
+Open Content, Certificates.
+
+2
+00:00:05,275 --> 00:00:10,559
+Each row shows who holds the certificate, its status and its Valid until date.
+
+3
+00:00:10,559 --> 00:00:15,779
+One that has not been checked shows Pending check, and only Valid ones count.
+
+4
+00:00:16,232 --> 00:00:20,252
+The Actions menu has Mark as Checked for one waiting to be checked,
+
+5
+00:00:20,252 --> 00:00:24,052
+Withdraw for a valid one that should stop counting, and Delete.
+
+6
+00:00:31,243 --> 00:00:36,976
+The filters show one certification, one status, or Expiring in 60 days, which
+
+7
+00:00:36,976 --> 00:00:40,843
+lists the valid certificates that run out soonest.
+
+8
+00:00:41,295 --> 00:00:44,715
+Once a day the site checks every valid certificate.
+
+9
+00:00:44,715 --> 00:00:49,275
+It raises each reminder once, which a workflow can turn into an email,
+
+10
+00:00:49,275 --> 00:00:53,415
+and the day after Valid until it marks the certificate Expired.
+
