@@ -1,0 +1,267 @@
+{
+  "title": "Bank Accounts",
+  "output": "banking-bank-accounts",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Bank Accounts",
+      "subtitle": "Every account, protected and verified",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Bank Accounts keeps the business's own accounts and the accounts of the people it pays in one place. This video adds both kinds, verifies an account, shows a full number, and ends with the page where people keep their own accounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why bank accounts",
+      "subtitle": "Numbers kept safe, payments held until checked",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Paying people by bank means holding their account numbers, and numbers kept in spreadsheets, or separately by every feature, are a risk."
+            },
+            {
+              "id": "why-2",
+              "text": "Bank Accounts stores each account number protected and shows only its last digits. Routing numbers are checked when you save, so a wrong digit is refused."
+            },
+            {
+              "id": "why-3",
+              "text": "No payment goes to an account until it is verified, and seeing a full number takes its own permission and leaves a record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Business accounts, payee accounts and statuses",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Everything is under Banking in the admin menu. Bank Accounts lists every account, and My Bank Accounts lists only your own."
+            },
+            {
+              "id": "how-2",
+              "text": "An account with no owner belongs to the business, and money leaves from it. An account with an owner, such as a staff member, is a payee's account, and money goes to it."
+            },
+            {
+              "id": "how-3",
+              "text": "Each account has a status: Unverified, Verification sent, Verified, Failed or Closed. Checks, disbursements and payroll use these accounts instead of keeping numbers of their own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The business's own account",
+      "subtitle": "Where money leaves from",
+      "short": "Add a bank account",
+      "clips": [
+        {
+          "id": "03-business",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "biz-1",
+              "text": "Open Banking, Bank Accounts and click Add Bank Account. In the card The Account, Name is what the account is listed by. Type Contoso Operating."
+            },
+            {
+              "id": "biz-2",
+              "text": "Leave Owner empty for one of the company's own accounts. Account holder is the name on the account as the bank knows it, and Account type offers Checking, Savings, Credit card, Line of credit, Cash and Other."
+            },
+            {
+              "id": "biz-3",
+              "text": "In the card Bank, enter the Bank name, the two-letter Country, which decides how the routing number is checked, and the Currency."
+            },
+            {
+              "id": "biz-4",
+              "text": "Type the Routing number and the Account number. One of the business's own accounts can be saved without them, and Last four digits tells such an account apart until the full number is entered. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A payee's account",
+      "subtitle": "Where money goes",
+      "clips": [
+        {
+          "id": "04-payee",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Add another account, for a person you pay. Click Choose an owner, search, and pick Jamie Chen. The owner can be a staff member or another kind of record the site keeps."
+            },
+            {
+              "id": "pay-2",
+              "text": "A payee's account needs both numbers. Type a routing number with a wrong digit and click Save: the page refuses it and asks you to check each digit."
+            },
+            {
+              "id": "pay-3",
+              "text": "Correct it and save. The list shows the holder, the bank and the number masked to its last digits, with badges for the status, the account type, the currency and the owner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Verify an account",
+      "subtitle": "Unverified, Verified, Failed and Closed",
+      "short": "Check an account",
+      "clips": [
+        {
+          "id": "05-verify",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ver-1",
+              "text": "A new account is Unverified. Open it and scroll to the card Verification. Status moves it to Verified once you have checked it, and Reason records how, such as a call to the bank."
+            },
+            {
+              "id": "ver-2",
+              "text": "Failed marks an account whose check did not pass, and Closed retires it. A closed account never opens again."
+            },
+            {
+              "id": "ver-3",
+              "text": "The Account number field stays empty and its hint shows what is stored. Typing another number takes the account back to Unverified, so no payment goes to a number nobody checked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "See a full number",
+      "subtitle": "One page, one permission, always recorded",
+      "short": "See a full account number",
+      "clips": [
+        {
+          "id": "06-reveal",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-1",
+              "text": "At the bottom of the page, Show the Full Number opens a page with the Routing number and the Account number in full."
+            },
+            {
+              "id": "rev-2",
+              "text": "The warning says your viewing has been recorded. Each time is written to the Audit Trail with who and when. Click Back to return to the account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Remove or close an account",
+      "subtitle": "Delete what nothing uses, close the rest",
+      "short": "Remove an account",
+      "clips": [
+        {
+          "id": "07-remove",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rem-1",
+              "text": "In the list, Edit opens an account. Delete, in the row's Actions menu, removes an account nothing uses."
+            },
+            {
+              "id": "rem-2",
+              "text": "An account that payments or checks were made from or to cannot be deleted, and the page says what uses it. Set its Status to Closed instead, which keeps its history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who can do what",
+      "subtitle": "Three permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Three permissions guard these pages. Open Access Control, Roles and edit a role. Manage bank accounts opens the Bank Accounts list and every account in it."
+            },
+            {
+              "id": "perm-2",
+              "text": "Reveal bank account numbers adds the Show the Full Number button, and Manage one's own bank accounts gives a person only the My Bank Accounts page. Administrators start with all three."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "My Bank Accounts",
+      "subtitle": "The accounts you are paid into",
+      "short": "Your own bank accounts",
+      "clips": [
+        {
+          "id": "09-mine",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mine-1",
+              "text": "Signed in as Jamie, Banking has one entry, My Bank Accounts: the accounts you are paid into. Click Add Bank Account."
+            },
+            {
+              "id": "mine-2",
+              "text": "The form has the same cards, with no owner to search for. When you are also a staff member, Whose account chooses between you and your staff record. Enter the numbers and click Save."
+            },
+            {
+              "id": "mine-3",
+              "text": "The account waits as Unverified until someone checks it. Open it again: the Verification card shows the status only, and the full number is never shown to you after you save."
+            },
+            {
+              "id": "mine-4",
+              "text": "Close, in the row's Actions menu, stops payments to an account you have stopped using. It cannot be opened again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Bank Accounts holds every account the business pays from and pays into, protected, checked, and verified before money moves. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
