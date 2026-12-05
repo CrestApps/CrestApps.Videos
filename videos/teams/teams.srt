@@ -1,0 +1,312 @@
+1
+00:00:01,000 --> 00:00:07,165
+Teams describe how your organization is built, from regions and sites down to teams and crews.
+
+2
+00:00:07,165 --> 00:00:11,603
+This video shows how to build the team tree, what each field does,
+
+3
+00:00:11,603 --> 00:00:17,460
+how people join teams as members and managers, and how other features use the same teams.
+
+4
+00:00:22,060 --> 00:00:24,081
+People work in groups:
+
+5
+00:00:24,081 --> 00:00:27,329
+a region, a site, a department, a crew.
+
+6
+00:00:27,329 --> 00:00:32,310
+Who manages whom, and who sees what, follows from those groups.
+
+7
+00:00:33,060 --> 00:00:37,868
+When each feature keeps its own groups, the scheduling teams, the call center
+
+8
+00:00:37,868 --> 00:00:42,850
+teams and the field crews stop matching, and every change is made several times.
+
+9
+00:00:43,600 --> 00:00:47,253
+The Teams feature keeps one team tree for the site.
+
+10
+00:00:47,253 --> 00:00:52,700
+You build it once, and every feature that organizes people uses the same teams.
+
+11
+00:00:53,450 --> 00:00:58,047
+Because teams sit inside other teams, the managers of a team also manage
+
+12
+00:00:58,047 --> 00:00:59,520
+the teams under it.
+
+13
+00:01:03,720 --> 00:01:06,382
+Content, Teams holds the tree.
+
+14
+00:01:06,382 --> 00:01:08,378
+Each team has a kind:
+
+15
+00:01:08,378 --> 00:01:12,740
+Organization, Region, Site, Department, Team or Crew.
+
+16
+00:01:13,490 --> 00:01:17,514
+A team is part of another team, or sits at the top level.
+
+17
+00:01:17,514 --> 00:01:20,260
+That one field builds the whole tree.
+
+18
+00:01:21,010 --> 00:01:23,446
+Members are not added on the team.
+
+19
+00:01:23,446 --> 00:01:28,013
+Each staff member's Teams card lists the teams they belong to, with a
+
+20
+00:01:28,013 --> 00:01:29,840
+role and optional dates.
+
+21
+00:01:30,590 --> 00:01:34,721
+Other features add their own cards to the team editor and their own
+
+22
+00:01:34,721 --> 00:01:37,550
+actions to the team list, as Workforce does.
+
+23
+00:01:41,752 --> 00:01:43,412
+Open Content, Teams.
+
+24
+00:01:43,412 --> 00:01:47,371
+The list shows each team followed by the teams under it.
+
+25
+00:01:47,371 --> 00:01:48,712
+Click Add Team.
+
+26
+00:01:49,167 --> 00:01:52,450
+Enter a Name and choose the Kind, here a Region.
+
+27
+00:01:52,450 --> 00:01:55,489
+Part of places the team inside another team.
+
+28
+00:01:55,489 --> 00:01:59,867
+Leave it on Nothing, top level, for a team at the top of the tree.
+
+29
+00:02:00,320 --> 00:02:01,296
+Click Save.
+
+30
+00:02:01,296 --> 00:02:05,372
+The message says the team has been created, and the list shows it
+
+31
+00:02:05,372 --> 00:02:07,380
+under the team it is part of.
+
+32
+00:02:07,833 --> 00:02:11,511
+To go one level down, open the Actions menu of a team and
+
+33
+00:02:11,511 --> 00:02:13,437
+choose Add a Team Under It.
+
+34
+00:02:13,437 --> 00:02:17,173
+The editor opens with that team already chosen in Part of.
+
+35
+00:02:21,376 --> 00:02:25,986
+Description says what the team does, and shows under its name in the list.
+
+36
+00:02:26,438 --> 00:02:28,905
+Time zone is where the team works.
+
+37
+00:02:28,905 --> 00:02:32,543
+Its days start and end at midnight in that time zone.
+
+38
+00:02:32,543 --> 00:02:36,058
+Leave it on The site's time zone to use the site's.
+
+39
+00:02:36,510 --> 00:02:38,252
+Linked role is optional.
+
+40
+00:02:38,252 --> 00:02:42,260
+Users in that role are treated as part of the team, for example
+
+41
+00:02:42,260 --> 00:02:44,410
+to read its Workforce calendar.
+
+42
+00:02:44,862 --> 00:02:47,386
+In use is ticked for a working team.
+
+43
+00:02:47,386 --> 00:02:50,812
+Untick it to stop using a team without deleting it.
+
+44
+00:02:51,264 --> 00:02:55,805
+With the Addresses feature on, the Address card holds where the team works,
+
+45
+00:02:55,805 --> 00:02:57,935
+such as a site's street address.
+
+46
+00:02:57,935 --> 00:03:01,971
+It is optional, and other features read it, for example to place a
+
+47
+00:03:01,971 --> 00:03:03,484
+work site on the map.
+
+48
+00:03:04,116 --> 00:03:07,869
+Add one more team under the site, with the kind Crew.
+
+49
+00:03:07,869 --> 00:03:11,176
+A crew is sent out as one unit for field work.
+
+50
+00:03:15,378 --> 00:03:18,695
+People join a team from their staff record.
+
+51
+00:03:18,695 --> 00:03:23,298
+Open Staff, All Staff, edit a person, and find the Teams card.
+
+52
+00:03:23,748 --> 00:03:25,581
+Each row is one team.
+
+53
+00:03:25,581 --> 00:03:27,822
+Choose the Team and a Role:
+
+54
+00:03:27,822 --> 00:03:30,605
+Member, Lead, Scheduler or Manager.
+
+55
+00:03:30,605 --> 00:03:33,728
+The first row is the person's main team.
+
+56
+00:03:34,180 --> 00:03:39,045
+From and Until are optional dates for when the membership starts and ends,
+
+57
+00:03:39,045 --> 00:03:41,782
+so a move can be entered ahead of time.
+
+58
+00:03:41,782 --> 00:03:43,850
+Save to get more empty rows.
+
+59
+00:03:44,302 --> 00:03:49,712
+Managers and schedulers of a team manage its members, and those of the teams under it.
+
+60
+00:03:49,712 --> 00:03:55,122
+In the staff directory, the team filter lists a team together with the teams under it.
+
+61
+00:03:59,313 --> 00:04:03,889
+Back in Content, Teams, badges show each team's kind, the team it is
+
+62
+00:04:03,889 --> 00:04:05,868
+part of and its time zone.
+
+63
+00:04:05,868 --> 00:04:09,826
+A team that is turned off shows Not in use, and the search
+
+64
+00:04:09,826 --> 00:04:11,743
+box finds a team by name.
+
+65
+00:04:12,195 --> 00:04:14,751
+Delete is in a team's Actions menu.
+
+66
+00:04:14,751 --> 00:04:18,929
+A team that still has teams under it cannot be deleted, and a
+
+67
+00:04:18,929 --> 00:04:21,672
+feature can keep a team it still uses.
+
+68
+00:04:21,672 --> 00:04:23,355
+The message says why.
+
+69
+00:04:27,542 --> 00:04:29,908
+Features build on the same teams.
+
+70
+00:04:29,908 --> 00:04:34,092
+With Workforce on, the team editor gains a Work Site card and a
+
+71
+00:04:34,092 --> 00:04:37,792
+Members list, and each team gets a calendar of its own.
+
+72
+00:04:38,245 --> 00:04:43,307
+The Actions menu of a team gains Staff, Add a Staff Member and Calendar.
+
+73
+00:04:43,307 --> 00:04:48,305
+Add a Staff Member opens the staff editor with the team already chosen.
+
+74
+00:04:49,230 --> 00:04:53,923
+The Manage teams permission opens the team list, the editor and Delete.
+
+75
+00:04:53,923 --> 00:04:55,690
+Administrators have it.
+
+76
+00:04:57,690 --> 00:05:02,129
+Build the team tree once, and scheduling, time off and every other feature
+
+77
+00:05:02,129 --> 00:05:04,238
+that organizes people follow it.
+
+78
+00:05:04,238 --> 00:05:05,680
+Thanks for watching.
+
