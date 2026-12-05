@@ -1,0 +1,60 @@
+1
+00:00:03,190 --> 00:00:09,084
+Under How Agents Pay, Stripe business profile is your Stripe business profile ID.
+
+2
+00:00:09,084 --> 00:00:13,149
+Google's agents give your store payment tokens for it.
+
+3
+00:00:13,149 --> 00:00:17,010
+ChatGPT's agents pay with Stripe tokens without it.
+
+4
+00:00:17,460 --> 00:00:23,635
+Offer Google Pay to UCP agents lets Google's agents pay with Google Pay, charged through Stripe.
+
+5
+00:00:23,635 --> 00:00:28,357
+Enter your Google Pay merchant ID and Google Pay merchant name, and keep
+
+6
+00:00:28,357 --> 00:00:33,200
+Use Google Pay's test environment ticked until Stripe uses your live keys.
+
+7
+00:00:33,651 --> 00:00:37,722
+Some banks ask the buyer to approve a payment with 3-D Secure.
+
+8
+00:00:37,722 --> 00:00:41,911
+Normally the agent then gives the buyer a link to your checkout.
+
+9
+00:00:42,362 --> 00:00:47,340
+Under 3-D Secure by Agents, tick Let agents run 3-D Secure, and enter
+
+10
+00:00:47,340 --> 00:00:54,840
+the Acquirer BIN, Acquirer country, Acquirer merchant ID and Merchant name your payment provider gives you.
+
+11
+00:00:54,840 --> 00:00:57,627
+3-D Secure requestor ID is optional.
+
+12
+00:00:57,627 --> 00:01:01,012
+An agent that can run it then does so itself.
+
+13
+00:01:01,463 --> 00:01:06,478
+On a platform's own page, Payment handlers limits the ways its agents may
+
+14
+00:01:06,478 --> 00:01:08,001
+pay, one per line.
+
+15
+00:01:08,001 --> 00:01:11,683
+Leave it empty to allow every way your store offers.
+

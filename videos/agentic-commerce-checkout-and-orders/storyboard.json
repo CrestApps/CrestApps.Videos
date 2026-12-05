@@ -1,0 +1,291 @@
+{
+  "title": "AI agents: checkout, payment and orders",
+  "output": "agentic-commerce-checkout-and-orders",
+  "spoken": {
+    "UCP": "U.C.P.",
+    "ACP": "A.C.P.",
+    "API": "A.P.I.",
+    "IP": "I.P.",
+    "ID": "I.D.",
+    "OAuth": "O.Auth",
+    "OpenID": "Open I.D.",
+    "ChatGPT": "Chat G.P.T.",
+    "3-D": "three D",
+    "https": "H.T.T.P.S."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI agents: checkout, payment and orders",
+      "subtitle": "Stay in charge of what agents buy",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Once an agent platform may buy from your store, you decide how its agents check out and pay. This video shows the Agentic Commerce settings, orders from AI agents, embedded checkout, linked accounts, and how to stop a platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these settings",
+      "subtitle": "Stock, payment and orders stay yours",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An agent's checkout holds your stock while the buyer makes up their mind. You decide for how long, and how many checkouts a platform may keep open."
+            },
+            {
+              "id": "why-2",
+              "text": "Agents pay with tokens, not cards. Your store has to know which tokens to offer, and what happens when the buyer's bank wants to approve a payment."
+            },
+            {
+              "id": "why-3",
+              "text": "And once the order is placed, it has to be an order like any other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Settings for all platforms, and settings for one",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Settings, Commerce, Agentic Commerce has three cards: Agent Checkouts, How Agents Pay, and 3-D Secure by Agents. They apply to every platform."
+            },
+            {
+              "id": "how-2",
+              "text": "A platform's own page, under Commerce, AI Agents, holds what is particular to it: how its agents may pay, where its pages may show your checkout, and whether its agents may buy."
+            },
+            {
+              "id": "how-3",
+              "text": "Agent orders are under Commerce, Orders, with every other order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Agent Checkouts",
+      "subtitle": "How long, how many, and from whom",
+      "short": "checkouts",
+      "clips": [
+        {
+          "id": "03-checkouts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "co-1",
+              "text": "Open Settings, Commerce, Agentic Commerce. Checkout lifetime is how many hours an agent's checkout holds its items in stock before it expires, from 1 to 72."
+            },
+            {
+              "id": "co-2",
+              "text": "Open checkouts per platform is the most checkouts one platform may keep open at once, so no agent can hold all your stock."
+            },
+            {
+              "id": "co-3",
+              "text": "Let UCP platforms the store doesn't know buy lets a platform that is not in your list buy, when it signs its requests with a key from its own published profile. Leave it off to sell only to the platforms you added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "How Agents Pay",
+      "subtitle": "Stripe, Google Pay and 3-D Secure",
+      "short": "pay",
+      "clips": [
+        {
+          "id": "04-pay",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Under How Agents Pay, Stripe business profile is your Stripe business profile ID. Google's agents give your store payment tokens for it. ChatGPT's agents pay with Stripe tokens without it."
+            },
+            {
+              "id": "pay-2",
+              "text": "Offer Google Pay to UCP agents lets Google's agents pay with Google Pay, charged through Stripe. Enter your Google Pay merchant ID and Google Pay merchant name, and keep Use Google Pay's test environment ticked until Stripe uses your live keys."
+            },
+            {
+              "id": "pay-3",
+              "text": "Some banks ask the buyer to approve a payment with 3-D Secure. Normally the agent then gives the buyer a link to your checkout."
+            },
+            {
+              "id": "pay-4",
+              "text": "Under 3-D Secure by Agents, tick Let agents run 3-D Secure, and enter the Acquirer BIN, Acquirer country, Acquirer merchant ID and Merchant name your payment provider gives you. 3-D Secure requestor ID is optional. An agent that can run it then does so itself."
+            },
+            {
+              "id": "pay-5",
+              "text": "On a platform's own page, Payment handlers limits the ways its agents may pay, one per line. Leave it empty to allow every way your store offers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Orders from AI agents",
+      "subtitle": "Ordinary orders, with their own channel",
+      "short": "orders",
+      "clips": [
+        {
+          "id": "05-orders",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ord-1",
+              "text": "Open Commerce, Orders, and choose AI agents in the channel filter. An agent's order is an ordinary order: you fulfill, ship, cancel and refund it as usual."
+            },
+            {
+              "id": "ord-2",
+              "text": "While the agent's checkout is open, the order is held as a draft, with its stock. It is paid when the agent completes the checkout. A checkout that is canceled, or that expires, releases the stock."
+            },
+            {
+              "id": "ord-3",
+              "text": "When the order is paid, canceled or refunded, or its shipment ships or is delivered, your store tells the platform. If the platform does not answer, the store tries again for nearly two days."
+            },
+            {
+              "id": "ord-4",
+              "text": "When only the buyer can finish, such as approving a payment with their bank, the agent gives them a link. It opens your own checkout in their browser, with the items already in it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Let buyers finish inside the agent",
+      "subtitle": "Embedded checkout",
+      "short": "embedded",
+      "clips": [
+        {
+          "id": "06-embedded",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "emb-1",
+              "text": "Some UCP platforms can show your checkout inside their own page, so the buyer finishes without leaving the agent. Ask the platform for the addresses of the pages that show checkouts."
+            },
+            {
+              "id": "emb-2",
+              "text": "Open the platform, and enter them under Embedding origins, one per line, as https and a host, with no path. Click Save."
+            },
+            {
+              "id": "emb-3",
+              "text": "Then, under Settings, Commerce, Agentic Commerce, tick Allow embedded checkout, and save. Your checkout shows inside the platform's page only when your site uses https."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Let buyers link their account",
+      "subtitle": "The agent checks out as the buyer",
+      "short": "linking",
+      "clips": [
+        {
+          "id": "07-link",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "link-1",
+              "text": "A buyer can link their account on your store to an agent. The agent then checks out as them, with their saved addresses, and can see their orders."
+            },
+            {
+              "id": "link-2",
+              "text": "Your administrator turns on UCP Account Linking and adds an OpenID Connect application for the platform. Enter that application's client ID in the platform's OAuth client ID. The buyer approves the link on your site's sign-in page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Stop or remove a platform",
+      "subtitle": "Pause it, or delete it",
+      "short": "stop",
+      "clips": [
+        {
+          "id": "08-stop",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stop-1",
+              "text": "To pause a platform, untick Its agents may buy, and save. Its agents cannot start, change or complete checkouts, and the list shows the platform as Disabled."
+            },
+            {
+              "id": "stop-2",
+              "text": "To remove a platform, click Delete on the list, and confirm. Its agents cannot buy any more, and its key stops working."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Troubleshooting",
+      "subtitle": "Four things to check",
+      "clips": [
+        {
+          "id": "09-fix",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "fix-1",
+              "text": "The platform says your store refused its key. Check that it has the latest key, that Its agents may buy is ticked, and that its address is in Allowed IP addresses."
+            },
+            {
+              "id": "fix-2",
+              "text": "An agent cannot pay. Check that Stripe is connected and, for Google's agents, that Stripe business profile is filled in. A platform in Test mode pays only with test credentials."
+            },
+            {
+              "id": "fix-3",
+              "text": "The platform gets no order updates. For an ACP platform, fill in Order updates address, and give it a signing secret."
+            },
+            {
+              "id": "fix-4",
+              "text": "A product is not offered to agents. Check Show to AI agents and Let AI agents check out on the product, and in the product feed's settings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set once how agents check out and pay, and their orders arrive in the same screens as every other order. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
