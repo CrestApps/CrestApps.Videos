@@ -63,6 +63,7 @@ were published earlier and creates a playlist that doesn't exist yet). A video c
 | `Payments, Orders and Fulfillment` | orders, payments, returns, invoices, shipping, taxes |
 | `Subscriptions, Memberships and Fundraising` | recurring plans, memberships, donations |
 | `Calendars, Scheduling and Workforce` | calendars, scheduling and bookings, agent availability, time zones |
+| `Field Service` | dispatching technicians, work orders and visits, the field page, equipment, service levels |
 | `Reports and Data` | reports, the report builder, data connectors, analytics |
 | `Site Administration and Setup` | users and roles, wizards and recipes, tenants, content transfer, deployment, settings |
 

@@ -309,13 +309,13 @@ public static class Scenes
         await scene.StepAsync("brd-4", async () =>
         {
             await scene.ClickAsync(WaitingCard(scene, "Noisy blower").GetByRole(AriaRole.Button, new() { Name = "Find technician" }), pauseAfter: 1800);
-            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Assign", Exact = true }).First, pauseAfter: 1500);
+            await scene.ClickAsync(scene.Page.Locator("button, a, input[type=submit]").Filter(new() { HasTextRegex = new Regex(@"^\s*Assign\s*$") }).First, pauseAfter: 1500);
         });
 
         await scene.StepAsync("brd-5", async () =>
         {
             await scene.ClickAsync(scene.Page.GetByTitle("The Day After").First, pauseAfter: 1200);
-            await scene.ClickAsync(Button(scene, "Today"), pauseAfter: 1000);
+            await scene.ClickAsync(Link(scene, "Today"), pauseAfter: 1000);
             await ShowAsync(scene, scene.Page.Locator("select").Filter(new() { HasText = "Every team" }).First, pause: 1200);
             await scene.ClearHighlightsAsync();
             await ShowAsync(scene, scene.Page.Locator("select").Filter(new() { HasText = "Technicians (Technician)" }).First, pause: 1200);
@@ -351,7 +351,7 @@ public static class Scenes
 
         await scene.StepAsync("opt-3", async () =>
         {
-            var moves = scene.Page.Locator("label").Filter(new() { HasText = new Regex("→|->") });
+            var moves = scene.Page.Locator("label").Filter(new() { HasTextRegex = new Regex("→|->") });
 
             if (await moves.CountAsync() > 1)
             {
