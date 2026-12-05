@@ -242,6 +242,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Shift Planning: Plan, Auto-Schedule and Publish a Team's Shifts](videos/workforce-shift-planning) | 6:35 | [https://youtu.be/l8DCIftz-00](https://youtu.be/l8DCIftz-00) | CrestApps/CrestApps.OrchardCore |
 | [Shift Templates, Rotations and Coverage: Building Blocks of a Schedule](videos/workforce-shift-templates-and-coverage) | 5:13 | [https://youtu.be/_fb2kSbonx0](https://youtu.be/_fb2kSbonx0) | CrestApps/CrestApps.OrchardCore |
 | [Skills and Certifications: Who Can Do What, and Until When](videos/workforce-skills-and-certifications) | 6:18 | [https://youtu.be/BLeuSLqD1eY](https://youtu.be/BLeuSLqD1eY) | CrestApps/CrestApps.OrchardCore |
+| [Workforce Reports: Punches, Timesheets, Attendance and Premiums](videos/workforce-time-and-attendance-reports) | 4:10 | [https://youtu.be/g9YffGtGBHk](https://youtu.be/g9YffGtGBHk) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Time Clock: Punches, Timesheets and Approvals](videos/workforce-time-clock) | 6:41 | [https://youtu.be/XWjXC_PCiAc](https://youtu.be/XWjXC_PCiAc) | CrestApps/CrestApps.OrchardCore |
 | [Time Clock Kiosks: Clock In With a Badge Number and a PIN](videos/workforce-time-clock-kiosks) | 4:23 | [https://youtu.be/d6yKyQe7GJw](https://youtu.be/d6yKyQe7GJw) | CrestApps/CrestApps.OrchardCore |
 | [Time Off: Types, Accrual Policies and Balances](videos/workforce-time-off) | 6:02 | [https://youtu.be/FQpqOiP4Kg8](https://youtu.be/FQpqOiP4Kg8) | CrestApps/CrestApps.OrchardCore |
