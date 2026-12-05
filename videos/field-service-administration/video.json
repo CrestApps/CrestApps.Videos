@@ -1,0 +1,109 @@
+{
+  "title": "Field Service: Features, Sample Data, Permissions and Deployment | CrestApps for Orchard Core",
+  "description": "A dispatcher, a technician and an office manager need different screens, and a small company needs fewer of them than a large one. So CrestApps field service comes as separate features, each with its own permissions, and what you set up once can be copied to another site.\n\nIn this video:\n• Why field service comes in parts, and how features, roles, reports and deployment plans fit together\n• The features: Work Orders with Service Levels and Timeline, Service Agreements, Dispatch, Technician Mobile, Field Service API, Assets, Fleet, Geo and the map providers\n• The Field service sample recipe and the Get Started checklist\n• Permissions for work orders, service levels, agreements, dispatch, assets and territories\n• The Field Service data sets of the Report Builder\n• Deployment plan steps for work order settings, service level policies, assets, territories and settings\n• The OR-Tools solvers for Optimize the Day and for shift schedules",
+  "hashtags": [
+    "OrchardCore",
+    "FieldService",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "field service",
+    "administration",
+    "permissions",
+    "roles",
+    "deployment plans",
+    "recipes",
+    "Report Builder",
+    "OR-Tools",
+    "ASP.NET Core",
+    ".NET"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Field Service",
+    "Site Administration and Setup",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why it comes in parts"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:19",
+      "title": "The features"
+    },
+    {
+      "time": "2:20",
+      "title": "The sample and the checklist"
+    },
+    {
+      "time": "3:17",
+      "title": "Permissions"
+    },
+    {
+      "time": "4:16",
+      "title": "Field Service in the Report Builder"
+    },
+    {
+      "time": "4:58",
+      "title": "Copy the setup to another site"
+    },
+    {
+      "time": "5:59",
+      "title": "The OR-Tools solvers"
+    },
+    {
+      "time": "6:31",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Dispatch (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/field-service/dispatch"
+    },
+    {
+      "label": "Dispatch (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/dispatch"
+    },
+    {
+      "label": "Work Orders (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/work-orders"
+    },
+    {
+      "label": "OR-Tools (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/or-tools"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Dispatch"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/dispatch.md",
+    "src/CrestApps.Docs/docs/modules/work-orders.md",
+    "src/CrestApps.Docs/docs/modules/assets.md",
+    "src/CrestApps.Docs/docs/modules/geo.md",
+    "src/CrestApps.Docs/docs/modules/or-tools.md",
+    "src/CrestApps.Docs/docs/user-manual/field-service/dispatch.md"
+  ],
+  "length": "6:41"
+}

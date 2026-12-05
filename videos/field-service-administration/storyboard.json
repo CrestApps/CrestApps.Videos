@@ -1,0 +1,264 @@
+{
+  "title": "Field Service: Features, Sample Data, Permissions, Reports and Deployment",
+  "output": "field-service-administration",
+  "spoken": {
+    "OR-Tools": "O.R. Tools",
+    "OSRM": "O.S.R.M.",
+    "API": "A.P.I.",
+    "KPIs": "K.P.I.s"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Field Service Administration",
+      "subtitle": "What to turn on, who may do what, and how to copy it",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Field service comes as features you turn on as you need them. This video shows what each adds, the sample and the Get Started checklist, the permissions for each role, the Field Service report data, and how to copy the setup to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why it comes in parts",
+      "subtitle": "Only the screens each company and each person needs",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A dispatcher, a technician and an office manager need different screens, and a small company needs fewer of them than a large one."
+            },
+            {
+              "id": "why-2",
+              "text": "So field service comes as separate features, each with its own permissions. A feature adds its menu items only while it is on."
+            },
+            {
+              "id": "why-3",
+              "text": "And what you set up once, the job types, checklists, territories and assets, can be copied to another site instead of typed in again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Features, roles, reports and deployment plans",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Features are turned on under Tools, Features. Work Orders is the base, and Dispatch builds on Work Orders, Workforce and Geo."
+            },
+            {
+              "id": "how-2",
+              "text": "Permissions are given to roles: who sees work orders, who dispatches, and who changes the settings."
+            },
+            {
+              "id": "how-3",
+              "text": "Reports come from the KPIs page, and from the Field Service source of the Report Builder. Deployment plans copy the setup between sites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The features",
+      "subtitle": "What each one adds",
+      "short": "features",
+      "clips": [
+        {
+          "id": "03-features",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "Open Tools, Features, and find the Field Service category. Work Orders adds work orders with their types, checklists and sub-statuses, and turns on Service Levels and Timeline with it."
+            },
+            {
+              "id": "feat-1b",
+              "text": "Service Agreements adds recurring visits to agreements with accounts, so it turns on Agreements too. Their work orders are made ahead of each visit."
+            },
+            {
+              "id": "feat-2",
+              "text": "Dispatch adds visits, the dispatch board and its settings, and turns on Workforce and Geo with it. Technician Mobile adds the Field page for technicians. Field Service API serves other systems, and has no screen."
+            },
+            {
+              "id": "feat-3",
+              "text": "Assets adds the asset lists, and Fleet books vehicles and equipment, and keeps van stock."
+            },
+            {
+              "id": "feat-4",
+              "text": "In the Geo category, Geo, Maps and Territories adds the territories and the map settings. Azure Maps, Google Maps and OSRM each add a map provider."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The sample and the checklist",
+      "subtitle": "A site to try it on",
+      "short": "sample",
+      "clips": [
+        {
+          "id": "04-sample",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "smp-1",
+              "text": "To try field service on an empty site, open Tools, Recipes, find Field service sample, and click Run. It turns the features on, and adds a field team, a shift template, two territories, asset types, a checklist, a service level and two work order types."
+            },
+            {
+              "id": "smp-2",
+              "text": "Then open Field Service, Dispatch Board, and click Get Started. The checklist lists the setup in order, from maps and territories to the first visits. Each step shows what is there, a Done badge, and a button that opens its page."
+            },
+            {
+              "id": "smp-3",
+              "text": "After the sample, two steps come first: tick Technician on the Capabilities card of each technician, and publish a schedule for the team under Calendars, Shift Schedules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Permissions",
+      "subtitle": "Who may see, do and change",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "05-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Edit a role to give it permissions. For work orders there are View work orders, Manage work orders, and Manage work order types, checklists and service levels."
+            },
+            {
+              "id": "perm-1b",
+              "text": "Two shared features bring their own. Manage service level policies is for the service levels, and Manage agreements with accounts is for the agreements that service agreements add visits to."
+            },
+            {
+              "id": "perm-2",
+              "text": "For dispatch: View visits and the dispatch board, Dispatch visits, which assigns and moves them, and Manage dispatch settings. In each of these chains, the stronger permission includes the weaker ones."
+            },
+            {
+              "id": "perm-3",
+              "text": "Assets has View assets and Manage assets. Geo has Manage service territories, and Manage maps and geocoding settings. A dispatcher usually gets Dispatch visits, Manage work orders and View assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Field Service in the Report Builder",
+      "subtitle": "Data sets for your own reports",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "06-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "In the Report Builder, add a data set, and find the Field Service source. Work orders has a row per work order, with its type, status, priority, territory, customer, and whether its response and resolution times were met."
+            },
+            {
+              "id": "rep-2",
+              "text": "Visits has a row per visit, with the technician, the travel, the arrival, and whether the job was done the first time."
+            },
+            {
+              "id": "rep-3",
+              "text": "With Assets on, there are also Assets, Meter readings, and Service history, a row for each asset on each work order. Each person sees only the data sets their permissions allow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Copy the setup to another site",
+      "subtitle": "Deployment plan steps",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "07-deployment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "Open Tools, Deployments, Plans, add a plan, and click Add Step. Work order settings exports the types, checklists and sub-statuses. Tick Include the agreements to take the agreements with visits too."
+            },
+            {
+              "id": "dep-1b",
+              "text": "Service levels travel in a step of their own, Service level policies, which exports every policy with its targets. Add it to the same plan."
+            },
+            {
+              "id": "dep-2",
+              "text": "Asset types and assets exports every asset type. Tick Include the assets to take each asset with its owner, place and parent. Service territories exports every territory with its shape, postal codes, parent and time zone."
+            },
+            {
+              "id": "dep-3",
+              "text": "Dispatch settings, and Maps and geocoding settings, export the two settings pages. Provider keys aren't exported, and work orders and visits stay on the site they were made on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The OR-Tools solvers",
+      "subtitle": "A second opinion for the day and the schedule",
+      "short": "or-tools",
+      "clips": [
+        {
+          "id": "08-or-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ort-1",
+              "text": "OR-Tools Dispatch adds a second solver to Optimize the Day on the dispatch board. Both look for a better day, the better plan is proposed, and the card names the solver that made it."
+            },
+            {
+              "id": "ort-2",
+              "text": "OR-Tools Shift Scheduling does the same for Auto-Schedule in shift planning. The message after a run names the solver, and how long it took."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Turn on what you need, give each role its permissions, and carry the setup from one site to the next. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
