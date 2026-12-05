@@ -1,0 +1,288 @@
+{
+  "title": "Manage Report Builder reports",
+  "output": "report-builder-managing-reports",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Manage Report Builder reports",
+      "subtitle": "Drafts, versions, copies and moving reports",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Reports change: you start one, improve it, publish it, and sometimes need the earlier one back. This video covers the list of reports, drafts, publishing, versions, copies, working on a report with someone else, and moving reports to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why drafts and versions",
+      "subtitle": "Improve a report without breaking it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A report that people run every day cannot break while you improve it."
+            },
+            {
+              "id": "why-2",
+              "text": "So the builder saves your work as a draft, apart from the published report, and keeps a version each time you publish."
+            },
+            {
+              "id": "why-3",
+              "text": "You can leave at any moment, come back later, and go back to an earlier version when a change was wrong."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The list, the builder's bar, Publish and Versions",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Reports, Report Builder lists every report you can open. Reports you never published come first."
+            },
+            {
+              "id": "how-2",
+              "text": "In the builder, the words next to the buttons say whether your changes are saved, and a bar above the tabs says what state the report is in."
+            },
+            {
+              "id": "how-3",
+              "text": "Publish makes the draft live, Versions goes back, and the actions of the list copy or delete a report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The list of reports",
+      "subtitle": "Badges, search and status",
+      "short": "list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Each report shows its group, a Menu badge when it is in the admin menu, a Shared badge when others can run it, and Yours or the name of its owner."
+            },
+            {
+              "id": "list-2",
+              "text": "A report that was never published has a Not published badge. Only you, and the people who manage every report, see it, and it has Edit but no Run."
+            },
+            {
+              "id": "list-3",
+              "text": "Search finds a report by its title or its group, and the Status menu shows All, Published or Not Published."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Drafts",
+      "subtitle": "Saved as you work",
+      "short": "drafts",
+      "clips": [
+        {
+          "id": "04-drafts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "draft-1",
+              "text": "Change anything in the builder, and the words at the top say Saving, then Draft saved. You can close the page at any time."
+            },
+            {
+              "id": "draft-2",
+              "text": "For a report never published, the bar above the tabs offers Delete draft, which throws the report away."
+            },
+            {
+              "id": "draft-3",
+              "text": "For a published report, the bar says Unpublished changes, who made them and when. People who run the report still see the published version, and Discard changes goes back to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Publish",
+      "subtitle": "Checks, versions and Run report",
+      "short": "publish",
+      "clips": [
+        {
+          "id": "05-publish",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "Click Publish, or press Control S. A report needs a title to be published: the Report title, and the Description shown above the report, are on the Settings tab."
+            },
+            {
+              "id": "pub-2",
+              "text": "The builder then checks the design. A report with a problem is still published, and its problems are listed. Until they are fixed, the report shows them instead of running."
+            },
+            {
+              "id": "pub-3",
+              "text": "When the report changed, the builder says Published as version, with its number. Run report opens it as people see it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Versions",
+      "subtitle": "Preview and Restore",
+      "short": "versions",
+      "clips": [
+        {
+          "id": "06-versions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ver-1",
+              "text": "Versions lists every published version, with who published it and when. Preview shows one of them."
+            },
+            {
+              "id": "ver-2",
+              "text": "Restore copies a version into the draft. Check it, then publish it: restoring changes nothing for the people who run the report until you publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Copy and delete",
+      "subtitle": "Clone and Delete",
+      "short": "clone-and-delete",
+      "clips": [
+        {
+          "id": "07-clone",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "clone-1",
+              "text": "In the list, Clone makes your own copy of a report you can run, with its settings. It is named after the report, with copy, it opens in the builder, and it is shared with nobody."
+            },
+            {
+              "id": "clone-2",
+              "text": "Delete removes a report with its versions and its share links."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Work with others",
+      "subtitle": "When two people change one report",
+      "short": "together",
+      "clips": [
+        {
+          "id": "08-together",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tog-1",
+              "text": "When someone else changed the report since you opened it, your next change is not saved, and a bar says who changed it."
+            },
+            {
+              "id": "tog-2",
+              "text": "Reload their changes shows their version, and your unsaved changes are lost. Keep mine saves your version over theirs."
+            }
+          ]
+        },
+        {
+          "id": "08-live",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tog-3",
+              "text": "With real-time updates on for the site, the builder also shows the initials of the others who have the report open, and tells you as soon as someone saves or publishes, with a Reload button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Report groups",
+      "subtitle": "Change, move and delete a group",
+      "short": "groups",
+      "clips": [
+        {
+          "id": "09-groups",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "grp-1",
+              "text": "Reports are listed under groups, kept in Reports, Report Groups. Search finds a group, and Edit changes its Name, its Parent group or its Display order."
+            },
+            {
+              "id": "grp-2",
+              "text": "Delete removes a group that is empty. A group that still holds groups or reports is kept, and the message says to move them first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Move reports to another site",
+      "subtitle": "The Designed Reports and Views step",
+      "short": "deploy",
+      "clips": [
+        {
+          "id": "10-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To take reports to another site, add the step Designed Reports and Views to a deployment plan. Include all reports and views, or pick the ones to export. Share links are not exported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Work in a draft, publish when it is right, and go back when it is not. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

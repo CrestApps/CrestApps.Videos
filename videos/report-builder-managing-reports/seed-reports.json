@@ -1,0 +1,500 @@
+{
+  "steps": [
+    {
+      "name": "Roles",
+      "Roles": [
+        {
+          "Name": "Report manager",
+          "Description": "Can manage every report and view.",
+          "Permissions": [
+            "AccessAdminPanel",
+            "ManageAllReportDesigns"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ReportDesigns",
+      "DefaultOwnerUserName": "admin",
+      "Reports": [
+        {
+          "displayText": "Activities by role and agent",
+          "description": "Activities per role, agent and status, with a subtotal for each agent within a role, a subtotal for each role, and a grand total.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "R",
+                "source": "Users",
+                "dataSet": "UserRoles"
+              },
+              {
+                "alias": "A",
+                "source": "Omnichannel",
+                "dataSet": "Activities"
+              }
+            ],
+            "joins": [
+              {
+                "alias": "A",
+                "type": "Inner",
+                "conditions": [
+                  {
+                    "leftField": "R.UserId",
+                    "rightField": "A.AssignedToId"
+                  }
+                ]
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "A.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [
+                  "365"
+                ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              },
+              {
+                "id": "role",
+                "field": "R.RoleName",
+                "stage": "Rows",
+                "operator": "In",
+                "exposed": true,
+                "label": "Role",
+                "control": "MultiSelect"
+              }
+            ],
+            "columns": [
+              {
+                "id": "role",
+                "field": "R.RoleName",
+                "label": "Role"
+              },
+              {
+                "id": "agent",
+                "field": "R.UserName",
+                "label": "Agent"
+              },
+              {
+                "id": "status",
+                "field": "A.Status",
+                "label": "Status"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "label": "Activities"
+              },
+              {
+                "id": "att",
+                "field": "A.Attempts",
+                "label": "Attempts",
+                "aggregate": "Sum"
+              },
+              {
+                "id": "avg",
+                "field": "A.Attempts",
+                "label": "Avg. attempts",
+                "aggregate": "Average",
+                "format": "N1"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "role"
+              },
+              {
+                "columnId": "agent"
+              },
+              {
+                "columnId": "status"
+              }
+            ]
+          },
+          "visuals": [
+            {
+              "id": "t",
+              "type": "Table",
+              "title": "By role, agent and status",
+              "width": 12,
+              "chartType": "Line",
+              "showTotals": true,
+              "showSubtotals": true,
+              "showLegend": true
+            }
+          ],
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "rb-mg-role",
+          "group": "Operations",
+          "isPublished": true
+        },
+        {
+          "displayText": "Activity outcomes by agent",
+          "description": "Activities joined to Users across two data sources, with a calculated completion rate, an average, viewer filters, a metric strip, a bar chart and a table with totals.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "A",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              },
+              {
+                "alias": "U",
+                "source": "Users",
+                "dataSet": "Users",
+                "displayName": "Users"
+              }
+            ],
+            "joins": [
+              {
+                "alias": "U",
+                "type": "Left",
+                "conditions": [
+                  {
+                    "leftField": "A.AssignedToId",
+                    "rightField": "U.UserId"
+                  }
+                ]
+              }
+            ],
+            "calculatedFields": [
+              {
+                "name": "Agent",
+                "label": "Agent",
+                "expression": "IFNULL([U.UserName], 'Unassigned')"
+              },
+              {
+                "name": "CompletionRate",
+                "label": "Completion rate",
+                "expression": "SUM(IF([A.Status] = 'Completed', 1, 0)) / COUNT()"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "A.CreatedUtc",
+                "stage": "Rows",
+                "operator": "Between",
+                "exposed": true,
+                "label": "Created",
+                "control": "DateRange"
+              },
+              {
+                "id": "channel",
+                "field": "A.Channel",
+                "stage": "Rows",
+                "operator": "In",
+                "exposed": true,
+                "label": "Channel",
+                "control": "MultiSelect"
+              }
+            ],
+            "columns": [
+              {
+                "id": "agent",
+                "field": "Agent",
+                "label": "Agent"
+              },
+              {
+                "id": "total",
+                "field": "$count",
+                "label": "Activities"
+              },
+              {
+                "id": "rate",
+                "field": "CompletionRate",
+                "label": "Completion rate",
+                "format": "P1"
+              },
+              {
+                "id": "minutes",
+                "field": "A.HandleMinutes",
+                "label": "Avg minutes to complete",
+                "aggregate": "Average",
+                "format": "N1"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "total",
+                "descending": true
+              }
+            ]
+          },
+          "visuals": [
+            {
+              "id": "m",
+              "type": "Metrics",
+              "title": "Totals",
+              "width": 12,
+              "chartType": "Line",
+              "valueColumnIds": [
+                "total",
+                "rate",
+                "minutes"
+              ],
+              "showLegend": true
+            },
+            {
+              "id": "c",
+              "type": "Chart",
+              "title": "Activities by agent",
+              "width": 6,
+              "chartType": "Bar",
+              "categoryColumnId": "agent",
+              "valueColumnIds": [
+                "total"
+              ],
+              "showLegend": true
+            },
+            {
+              "id": "t",
+              "type": "Table",
+              "title": "By agent",
+              "width": 6,
+              "chartType": "Line",
+              "showTotals": true,
+              "showLegend": true
+            }
+          ],
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "rb-mg-outcomes",
+          "group": "Operations",
+          "isPublished": true,
+          "showInAdminMenu": true,
+          "sharedRoles": [
+            "Report manager"
+          ]
+        },
+        {
+          "displayText": "Campaign activity summary",
+          "description": "A plain table with no chart: activities, completions and attempts per campaign and channel, with a completion rate, viewer filters and totals.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "A",
+                "source": "Omnichannel",
+                "dataSet": "Activities"
+              }
+            ],
+            "calculatedFields": [
+              {
+                "name": "Completed",
+                "label": "Completed",
+                "expression": "IF([A.Status] = 'Completed', 1, 0)"
+              },
+              {
+                "name": "CompletionRate",
+                "label": "Completion rate",
+                "expression": "SUM(IF([A.Status] = 'Completed', 1, 0)) / COUNT()"
+              },
+              {
+                "name": "CampaignName",
+                "label": "Campaign",
+                "expression": "IFNULL([A.Campaign], '(No campaign)')"
+              },
+              {
+                "name": "ChannelName",
+                "label": "Channel",
+                "expression": "IFNULL([A.Channel], '(None)')"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "A.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [
+                  "365"
+                ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              },
+              {
+                "id": "channel",
+                "field": "A.Channel",
+                "stage": "Rows",
+                "operator": "In",
+                "exposed": true,
+                "label": "Channel",
+                "control": "MultiSelect"
+              }
+            ],
+            "columns": [
+              {
+                "id": "campaign",
+                "field": "CampaignName",
+                "label": "Campaign"
+              },
+              {
+                "id": "channel",
+                "field": "ChannelName",
+                "label": "Channel"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "label": "Activities"
+              },
+              {
+                "id": "c",
+                "field": "Completed",
+                "label": "Completed",
+                "aggregate": "Sum"
+              },
+              {
+                "id": "rate",
+                "field": "CompletionRate",
+                "label": "Completion rate",
+                "format": "P1"
+              },
+              {
+                "id": "att",
+                "field": "A.Attempts",
+                "label": "Attempts",
+                "aggregate": "Sum"
+              },
+              {
+                "id": "last",
+                "field": "A.CreatedUtc",
+                "label": "Last created",
+                "aggregate": "Max",
+                "format": "g"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "n",
+                "descending": true
+              }
+            ]
+          },
+          "visuals": [
+            {
+              "id": "t",
+              "type": "Table",
+              "title": "Campaigns",
+              "width": 12,
+              "chartType": "Line",
+              "showTotals": true,
+              "showLegend": true
+            }
+          ],
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "rb-mg-campaign",
+          "group": "Campaigns",
+          "isPublished": true
+        },
+        {
+          "displayText": "Dispositions by channel",
+          "description": "Activities joined to their dispositions: the share of each disposition as a pie chart, and dispositions by channel as a pivot table.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "A",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              },
+              {
+                "alias": "D",
+                "source": "Omnichannel",
+                "dataSet": "Dispositions",
+                "displayName": "Dispositions"
+              }
+            ],
+            "joins": [
+              {
+                "alias": "D",
+                "type": "Inner",
+                "conditions": [
+                  {
+                    "leftField": "A.DispositionId",
+                    "rightField": "D.ItemId"
+                  }
+                ]
+              }
+            ],
+            "columns": [
+              {
+                "id": "disposition",
+                "field": "D.Name",
+                "label": "Disposition"
+              },
+              {
+                "id": "channel",
+                "field": "ChannelName",
+                "label": "Channel"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "label": "Activities"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "n",
+                "descending": true
+              }
+            ],
+            "calculatedFields": [
+              {
+                "name": "ChannelName",
+                "label": "Channel",
+                "expression": "IFNULL([A.Channel], 'Other')"
+              }
+            ]
+          },
+          "visuals": [
+            {
+              "id": "p",
+              "type": "Chart",
+              "title": "Share by disposition",
+              "width": 5,
+              "chartType": "Pie",
+              "categoryColumnId": "disposition",
+              "valueColumnIds": [
+                "n"
+              ],
+              "showLegend": true
+            },
+            {
+              "id": "v",
+              "type": "Pivot",
+              "title": "Dispositions by channel",
+              "width": 7,
+              "chartType": "Line",
+              "seriesColumnId": "channel",
+              "valueColumnIds": [
+                "n"
+              ],
+              "columnIds": [
+                "disposition"
+              ],
+              "showTotals": true,
+              "showLegend": true
+            }
+          ],
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "rb-mg-dispositions",
+          "group": "Operations",
+          "isPublished": true,
+          "OwnerUserName": "maria.lopez",
+          "author": "maria.lopez"
+        }
+      ]
+    }
+  ]
+}
