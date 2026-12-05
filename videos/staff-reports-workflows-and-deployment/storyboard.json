@@ -1,0 +1,236 @@
+{
+  "title": "Staff, Teams and Skills: Reports, Workflows and Deployment",
+  "output": "staff-reports-workflows-and-deployment",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Staff, Teams and Skills: Reports, Workflows and Deployment",
+      "subtitle": "Put what you know about your people to work",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "What the site knows about its people can do more than sit in a list. This video shows the Staff and Skills reports, their workflow events, the tools for an AI assistant, and the deployment steps for staff, teams and skills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why reports and automation",
+      "subtitle": "Put what you know about your people to work",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Once people, teams and skills are on record, the questions start: how many people joined this year, who left, whose certificate runs out next month."
+            },
+            {
+              "id": "why-2",
+              "text": "And each event calls for something to happen: a welcome when someone starts, accounts closed when they leave, a reminder before a licence expires."
+            },
+            {
+              "id": "why-3",
+              "text": "Staff and Skills add to features you may already use: data sets for the Report Builder, events for Workflows, tools for AI profiles, and steps for deployment plans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Additions to four features",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each part appears only when its feature is on. The Report Builder gets a Staff and a Skills data source, and the Reports menu gets a Skill holders report."
+            },
+            {
+              "id": "how-2",
+              "text": "Workflows get a Staff group and a Skills group of activities, under Design, Workflows."
+            },
+            {
+              "id": "how-3",
+              "text": "AI profiles get a Staff category of tools, and deployment plans get three steps: Staff, Teams, and Skills and certifications."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Staff reports",
+      "subtitle": "Headcount, joiners, leavers, certificates and skill holders",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "03-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "With the Report Builder on, open Reports, Report Builder, click New Report, and on the Design tab add a data set. Under Staff there are two."
+            },
+            {
+              "id": "rep-2",
+              "text": "Staff members has one row per person, with fields such as Job title, Main team, Manager, Employment, Status, Hired and Left. Drag Main team and Employment onto Columns, add Number of rows, and you have a headcount."
+            },
+            {
+              "id": "rep-3",
+              "text": "Staff history has one row per change to someone's employment: what changed, from, to and when. It answers who joined, who left and who changed manager in a period."
+            },
+            {
+              "id": "rep-4",
+              "text": "The Skills data source has two data sets as well. Certifications has one row per certification type, and Certificates one row per certificate a person holds, with its number, dates, status and renewals."
+            },
+            {
+              "id": "rep-5",
+              "text": "There is a ready report too. Open Reports, Operations, Skill holders. It counts the people who hold each skill today, with their average level, then lists each person, skill and level. The Category filter narrows it to one group of skills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Staff workflow events",
+      "subtitle": "Hired, left, or under another manager",
+      "short": "staff-events",
+      "clips": [
+        {
+          "id": "04-staff-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "With Workflows on, open Design, Workflows and create a workflow. In its Activities list, the Staff group has three events."
+            },
+            {
+              "id": "ev-2",
+              "text": "Staff Member Hired starts when a person starts working: hired, rehired or back from suspension. Staff Member Left starts when a person leaves, at once or after their last working day."
+            },
+            {
+              "id": "ev-3",
+              "text": "Staff Manager Changed starts when a person gets another manager. Each event hands the workflow the person, their job title, manager, team and status, so a task can write to the right people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Skills workflows",
+      "subtitle": "Expiring certificates and changed skills",
+      "short": "skills-events",
+      "clips": [
+        {
+          "id": "05-skills-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sk-1",
+              "text": "The Skills group has events for certificates and for skills. Certificate Expiring starts when a certificate reaches one of its reminder days, and Certificate Expired when it passes its expiry date."
+            },
+            {
+              "id": "sk-2",
+              "text": "Both have a Certification types box. Choose the types that should start the workflow, or leave it empty for every certification. Certificate Issued, Certificate Renewed and Certificate Revoked have the same box, for the certificates the site issues itself."
+            },
+            {
+              "id": "sk-3",
+              "text": "Skills Changed starts when the skills a person holds change, and tells the workflow which skills changed and which were removed."
+            },
+            {
+              "id": "sk-4",
+              "text": "Among the tasks, Assign Skill gives a person a skill. Held by and the id say who, Skill takes the skill's name, and Proficiency takes a level from 1 to 5, or 0 to take the skill away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Staff tools for an AI assistant",
+      "subtitle": "Find staff and Reporting line",
+      "short": "ai-tools",
+      "clips": [
+        {
+          "id": "06-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "With the Orchard Core AI Agent feature on, open Artificial Intelligence, Profiles, edit a profile and open its Capabilities tab. Under Agents and Tools, the Skills, Staff and Teams groups hold the tools an assistant can use."
+            },
+            {
+              "id": "ai-2",
+              "text": "Find staff finds people by name, job title, team or capability. Reporting line gives who a person reports to and who reports to them. Both answer only people who have the View staff permission."
+            },
+            {
+              "id": "ai-3",
+              "text": "The other tools read and change records, such as Save Staff Member. Each one asks for the permission of its admin page, whoever is chatting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move staff, teams and skills between sites",
+      "subtitle": "Three deployment steps",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "07-deployment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy your people setup to another site, open Tools, Deployments, Plans, add a plan and click Add Step."
+            },
+            {
+              "id": "dep-2",
+              "text": "Teams exports the team tree, each team with its parent by name. Staff exports every staff member, with their teams by name and their user by user name. Tick Include sensitive data only if the other site must have the date of birth."
+            },
+            {
+              "id": "dep-3",
+              "text": "Skills and certifications exports the skills and the certification types. Tick Include the skills people hold, and Include the certificates people hold, to bring those too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Reports, workflows, an assistant and deployment plans all read the same staff, teams and skills. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
