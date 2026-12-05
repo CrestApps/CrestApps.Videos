@@ -30,6 +30,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI File Sources: Keep Knowledge in Step With a Folder](videos/ai-file-sources) | 6:08 | [https://youtu.be/TKctcLGwHJU](https://youtu.be/TKctcLGwHJU) | CrestApps/CrestApps.OrchardCore |
 | [AI Knowledge: Answers From Your Own Documents](videos/ai-knowledge) | 6:52 | [https://youtu.be/geI91kCg9xY](https://youtu.be/geI91kCg9xY) | CrestApps/CrestApps.OrchardCore |
 | [Build an AI Knowledge Assistant That Answers From Your Own Content](videos/ai-knowledge-assistant) | 3:16 | [https://youtu.be/libAAfX0WCA](https://youtu.be/libAAfX0WCA) | CrestApps/CrestApps.OrchardCore |
+| [Live AI Calls: Message, Transfer or End a Call from a Workflow](videos/ai-live-call-actions) | 6:29 | [https://youtu.be/xoQPJNFDnOw](https://youtu.be/xoQPJNFDnOw) | CrestApps/CrestApps.OrchardCore |
 | [Model Context Protocol (MCP): Connect Tools to Your AI Assistants](videos/ai-mcp) | 7:08 | [https://youtu.be/WHZYbtZB2io](https://youtu.be/WHZYbtZB2io) | CrestApps/CrestApps.OrchardCore |
 | [MCP Resources: Share Files and Data with AI Apps](videos/ai-mcp-resources) | 4:32 | [https://youtu.be/HVynNqdNys8](https://youtu.be/HVynNqdNys8) | CrestApps/CrestApps.OrchardCore |
 | [AI Memory: Assistants That Remember Each User](videos/ai-memory) | 5:35 | [https://youtu.be/bE4Y1NkpU0E](https://youtu.be/bE4Y1NkpU0E) | CrestApps/CrestApps.OrchardCore |
