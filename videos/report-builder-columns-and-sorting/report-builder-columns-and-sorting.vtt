@@ -1,0 +1,188 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.513
+A report is made of columns, and each column decides how its values
+
+00:00:05.513 --> 00:00:07.863
+are grouped, added up and shown.
+
+00:00:07.863 --> 00:00:14.107
+This video covers dimensions and measures, aggregates, transforms, headers and formats, and how
+
+00:00:14.107 --> 00:00:17.940
+to order, sort and cut the result in the Report Builder.
+
+00:00:22.540 --> 00:00:25.968
+The same field can answer different questions.
+
+00:00:25.968 --> 00:00:31.440
+Attempts can be a list of numbers, a total, an average, or the largest value.
+
+00:00:32.190 --> 00:00:36.348
+A date can be a moment, a day, a month, or a weekday.
+
+00:00:36.348 --> 00:00:41.000
+The column decides which, before the report groups its rows.
+
+00:00:41.750 --> 00:00:45.426
+So a few settings on each column turn a list of records into
+
+00:00:45.426 --> 00:00:46.930
+the summary you need.
+
+00:00:51.130 --> 00:00:55.077
+A column is a field placed on the Columns shelf, on the Design
+
+00:00:55.077 --> 00:00:56.353
+tab of a report.
+
+00:00:56.353 --> 00:01:00.300
+Click it, and its settings are under Properties, on the right.
+
+00:01:01.050 --> 00:01:05.696
+A dimension shows values as they are, and the report groups by it.
+
+00:01:05.696 --> 00:01:10.600
+A measure combines the values of each group, such as a sum or a count.
+
+00:01:11.350 --> 00:01:16.770
+Sort and Top rows, under the shelves, order the result and keep its first rows.
+
+00:01:20.937 --> 00:01:25.850
+This report has two dimensions, Campaign and Assigned to, and no measure, so
+
+00:01:25.850 --> 00:01:28.307
+it shows one row for each activity.
+
+00:01:28.763 --> 00:01:30.781
+Drag Attempts onto Columns.
+
+00:01:30.781 --> 00:01:34.450
+A number is added as a Sum, and the report has one row
+
+00:01:34.450 --> 00:01:38.363
+for each campaign and agent, with their attempts added up.
+
+00:01:38.814 --> 00:01:43.916
+Under Properties, Aggregate picks how the values are combined:
+
+00:01:43.916 --> 00:01:49.168
+Count, Count distinct, Sum, Average, Minimum, Maximum or Median.
+
+00:01:49.168 --> 00:01:50.594
+Pick Average.
+
+00:01:51.047 --> 00:01:52.939
+Text can be a measure too.
+
+00:01:52.939 --> 00:01:57.374
+Drag Contact ID onto Columns and set its Aggregate to Count distinct:
+
+00:01:57.374 --> 00:02:00.507
+the number of different contacts in each group.
+
+00:02:00.964 --> 00:02:03.878
+None makes a column a dimension again.
+
+00:02:03.878 --> 00:02:09.244
+And Number of rows, under Calculated fields, counts the rows of each group.
+
+00:02:13.434 --> 00:02:17.303
+Transform changes each value before the report groups.
+
+00:02:17.303 --> 00:02:19.367
+Drag Created onto Columns:
+
+00:02:19.367 --> 00:02:23.494
+every activity has its own time, so the groups fall apart.
+
+00:02:23.944 --> 00:02:28.181
+Set Transform to Month, and the rows group by month.
+
+00:02:28.181 --> 00:02:33.442
+A date also offers Year, Quarter, Week, Day, Day of week, Month of
+
+00:02:33.442 --> 00:02:35.414
+year and Hour of day.
+
+00:02:35.867 --> 00:02:41.063
+Day of week compares weekdays, and Hour of day finds the busiest hours.
+
+00:02:41.063 --> 00:02:44.437
+Dates and times follow the site's time zone.
+
+00:02:44.896 --> 00:02:49.958
+Text offers Upper case, Lower case, Trim spaces and Number of characters, and
+
+00:02:49.958 --> 00:02:52.886
+a number can be rounded to a whole number.
+
+00:02:57.073 --> 00:02:59.038
+Header names the column.
+
+00:02:59.038 --> 00:03:04.343
+Left empty, the name comes from the field, its aggregate and its transform.
+
+00:03:04.795 --> 00:03:07.115
+Format decides how values show.
+
+00:03:07.115 --> 00:03:12.006
+Click the question mark for the common formats, and click one to use it:
+
+00:03:12.006 --> 00:03:14.515
+here, one decimal for the average.
+
+00:03:14.965 --> 00:03:18.432
+A date takes a date format, such as month and year.
+
+00:03:18.432 --> 00:03:20.985
+You can also type a format yourself.
+
+00:03:22.458 --> 00:03:28.640
+Hide from tables keeps a column for grouping, charts and filters without showing it in tables.
+
+00:03:28.640 --> 00:03:32.658
+Field, at the top, is the technical name that formulas use.
+
+00:03:36.858 --> 00:03:41.488
+Drag a column along the shelf to move it, and click its cross to remove it.
+
+00:03:43.077 --> 00:03:45.009
+Pick a column in Add sort.
+
+00:03:45.009 --> 00:03:51.047
+Click the sort to switch between ascending and descending, and add another sort to break ties.
+
+00:03:51.497 --> 00:03:55.072
+Top rows keeps only the first rows after sorting.
+
+00:03:55.072 --> 00:04:00.207
+Type 5 for the five busiest groups, and leave it empty to keep every row.
+
+00:04:04.407 --> 00:04:05.966
+A workload report:
+
+00:04:05.966 --> 00:04:11.487
+agents as a dimension, the number of rows and the average attempts as measures.
+
+00:04:12.237 --> 00:04:13.266
+A trend:
+
+00:04:13.266 --> 00:04:18.117
+the date kept to its month, a count, and a sort by the date.
+
+00:04:18.867 --> 00:04:20.018
+A top five:
+
+00:04:20.018 --> 00:04:23.807
+sort by the count, descending, and keep five rows.
+
+00:04:25.807 --> 00:04:31.406
+Dimensions group, measures add up, transforms and formats shape the values, and Sort
+
+00:04:31.406 --> 00:04:33.770
+and Top rows order what is left.
+
+00:04:33.770 --> 00:04:35.387
+Thanks for watching.
+
