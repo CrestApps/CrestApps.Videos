@@ -1,0 +1,27 @@
+# Contact Center Adherence
+
+**Feature:** `CrestApps.OrchardCore.Workforce.Adherence` (with `CrestApps.OrchardCore.Workforce.ContactCenter` and `CrestApps.OrchardCore.Workforce.ContactCenter.SignInPunches`)
+
+Why adherence matters, how Workforce for Contact Center, Workforce Adherence and Contact Center Sign-in Punches fit together, and how to give every agent a worker, let the contact center clock agents in, read the real-time board, open a worker's day with its adherence, conformance and timeline, record an exception, edit a rule set, and show agents their own days in My Work, plus the report data sets, the workflow event, the AI tool and the permissions on a slide. The video shows the admin only: no code or configuration files. Shift Planning, the time clock, agent states and the Report Builder have their own videos and are only named here.
+
+## Recording it again
+
+Everything is fake: the company Contoso, the team Customer Care, the people Jamie Chen, Priya Patel, Sofia Garcia, Daniel Kim and Marcus Hill with `name@example.com` addresses. No telephony provider is contacted: run the site with `HTTP_PROXY`/`HTTPS_PROXY` set to `http://127.0.0.1:9`.
+
+1. **Setup recipe:** Blank, site name **Contoso**, SQLite, user `admin`.
+2. **Features, first pass** (before the agents exist as workers): Contact Center Agents and Contact Center Work Distribution. Create the user `daniel.kim` and sign him in to Interaction Center, My Workspace once, so he is an agent without a worker.
+3. **Features, second pass:** Workforce for Contact Center, Workforce Adherence, Contact Center Sign-in Punches, Workforce Time Clock, Workforce Shift Planning, Workforce My Work Portal (ids in `shots.md`), then run the **Workforce for Contact Center sample** recipe from Tools, Recipes: it adds the team Customer Care, the queue Support and the adherence rule set Customer Care.
+4. **Seed data** (`shots.md`, "Seed data"): staff members and agents for Jamie Chen, Priya Patel and Sofia Garcia, a pay schedule (Payroll, Management, Pay Schedules) and a time clock policy on Customer Care, and shifts published for two days: the day before the recording (the agents work it live, so their states are in the log) and the recording day, covering the time of the recording. The board is live: the agents must be signed in and in the states the shot list names while `05-board` is recorded.
+5. **Clips, in order:** `03-agents`, `04-punches`, `05-board`, `06-day`, `07-exception`, `08-rules`, `09-my-work`. `03-agents` creates the missing worker, so it can be recorded once per site copy. `06-day` opens Priya Patel's previous day, `07-exception` adds an exception to it and computes it again; `09-my-work` is recorded signed in as `jamie.chen`, whose previous day must be saved.
+
+### What the recording did
+
+- **Site:** a copy of the site of the intraday video, with Workforce Adherence, My Work Portal, Contact Center Sign-in Punches, Contact Center Inbound Voice and the SoftPhone extension on (the last two only so the agent desktop can set states while the history is made), and the role **Portal user** (Use the Workforce portal, Sign into queues) given to the four agents.
+- **Agent without a worker:** `daniel.kim` was made an agent and his worker was deleted again, so `03-agents` shows **No worker** and creates it. His shifts are removed so he has no schedule.
+- **Pay schedule and policy:** a biweekly pay schedule, a time clock policy **Customer Care hourly** that allows the web and the contact center, set on the team Customer Care, and **Make This Period's Timesheets** before `04-punches`. Jamie Chen's punch was moved to 09:00 on the recording day.
+- **Shifts:** published for 30 Nov to 6 Dec: Sofia Garcia 08:00 to 16:00, Jamie Chen 09:00 to 17:00, Priya Patel 12:00 to 20:00 (team time, America/Los_Angeles). On the recording day the shifts carry activities, so the cards show a **Next**: Jamie Work with a Break at 15:00, Sofia Work with a Meal at 13:00, Priya Work with a Meal at 16:00.
+- **Agent states** (written straight into the event log of the Contact Center collection, `InteractionEvent` documents of the type `AgentStateChanged`, because the day before cannot be lived): the day before, Jamie Available from 09:03 with a short break 11:00 to 11:15, Priya Available from 12:00 with a meeting (reason Coaching) 15:00 to 15:30, Sofia Available 08:00 to 16:00. On the recording day, Jamie Available since 09:00, Sofia Available since 08:00 and Priya Available, then on a Break about four minutes before the board is recorded. The seed script is rerun with the site stopped right before `05-board` so the break is 4 to 5 minutes old: the alert is after 5 minutes, so Priya's card turns red during `board-4`.
+- **Saved days:** the day before is saved for Jamie Chen and Priya Patel (Save on the worker's day) before `07-exception`, which computes it again after the exception. The portal shows **Adherence** only for an agent with a saved day.
+- **Menu quirk:** in My Work the entries **Adherence** and **Offers** both get the menu class `oc-navigation-admin-my_work-`, so the recorder clicks the link by its address.
+- **Sign-in of the agent:** run setup once more with `VIDEO_USER_NAME=jamie.chen` and a separate `VIDEO_ROOT`, and give `09-my-work` that state file with `VIDEO_WORKER_STATE`.
+- **Board time:** the cards show the real clock (the recording was made after 12:00 in team time, so Priya's shift had started).
