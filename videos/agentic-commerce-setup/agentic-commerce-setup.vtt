@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.691
+AI assistants such as Gemini and ChatGPT can shop for their users.
+
+00:00:05.691 --> 00:00:10.318
+This video explains how an AI agent buys from your store, what to
+
+00:00:10.318 --> 00:00:15.400
+prepare, and how to add an agent platform, give it its key, and test it.
+
+00:00:20.000 --> 00:00:24.099
+Many buyers ask an AI assistant to find and buy things for them,
+
+00:00:24.099 --> 00:00:26.910
+instead of visiting each store themselves.
+
+00:00:27.660 --> 00:00:31.484
+If the assistant cannot buy from your store, the sale goes to a
+
+00:00:31.484 --> 00:00:32.870
+store where it can.
+
+00:00:33.620 --> 00:00:38.978
+With Agentic Commerce, agents buy from your store with your own prices, tax,
+
+00:00:38.978 --> 00:00:44.010
+shipping, discounts and stock, and every purchase is an ordinary order.
+
+00:00:48.210 --> 00:00:53.540
+The agent finds your products, in your product feeds or by searching your store.
+
+00:00:54.290 --> 00:00:59.331
+It starts a checkout with the items, the buyer's email and the address to ship to.
+
+00:00:59.331 --> 00:01:04.200
+Your store works out the prices, the tax and the shipping, and holds the stock.
+
+00:01:04.950 --> 00:01:09.030
+The buyer approves the purchase with the agent, and the agent pays with
+
+00:01:09.030 --> 00:01:11.680
+a payment token from the buyer's saved card.
+
+00:01:11.680 --> 00:01:14.170
+The card number never reaches your store.
+
+00:01:14.920 --> 00:01:19.902
+Your store charges the token through your payment provider, and the order is paid.
+
+00:01:19.902 --> 00:01:24.035
+When it ships or is refunded, your store tells the platform, so the
+
+00:01:24.035 --> 00:01:25.790
+agent can tell the buyer.
+
+00:01:29.990 --> 00:01:35.041
+The business that runs the agents is an agent platform, such as Google or OpenAI.
+
+00:01:35.041 --> 00:01:39.803
+You choose which platforms may buy, under Commerce, AI Agents, and give each
+
+00:01:39.803 --> 00:01:41.080
+one its own key.
+
+00:01:41.830 --> 00:01:43.810
+Agents speak a protocol.
+
+00:01:43.810 --> 00:01:47.967
+Google's agents use the Universal Commerce Protocol, UCP.
+
+00:01:47.967 --> 00:01:51.531
+ChatGPT uses the Agentic Commerce Protocol, ACP.
+
+00:01:51.531 --> 00:01:56.810
+Your administrator turns on the feature of each protocol you sell through.
+
+00:01:57.560 --> 00:02:04.420
+Settings, Commerce, Agentic Commerce says how agents check out and pay, for every platform.
+
+00:02:08.627 --> 00:02:11.269
+Platforms ask for a few things first.
+
+00:02:11.269 --> 00:02:16.246
+Open Settings, General, and set Base url to your store's public address, so
+
+00:02:16.246 --> 00:02:18.827
+links to your store work outside it.
+
+00:02:19.941 --> 00:02:22.273
+Open Settings, Commerce, Store.
+
+00:02:22.273 --> 00:02:28.639
+Under Website and Policies, enter the address of your Terms of service and your Privacy policy.
+
+00:02:28.639 --> 00:02:30.971
+Google and OpenAI ask for both.
+
+00:02:30.971 --> 00:02:34.941
+Agents show these links to the buyer with every checkout.
+
+00:02:35.394 --> 00:02:39.789
+Connect your payment provider, because agents pay through Stripe.
+
+00:02:39.789 --> 00:02:45.112
+Then open Settings, Commerce, Product Feeds, and tick Show products to AI agents
+
+00:02:45.112 --> 00:02:47.774
+and Let AI agents check products out.
+
+00:02:51.974 --> 00:02:55.490
+Open Commerce, AI Agents, and click Add Platform.
+
+00:02:55.490 --> 00:03:00.220
+Enter a Name, the business whose agents buy from your store, and any
+
+00:03:00.220 --> 00:03:02.074
+Notes you want to keep.
+
+00:03:03.018 --> 00:03:06.750
+Under Protocols, tick the protocols its agents use:
+
+00:03:06.750 --> 00:03:11.334
+Universal Commerce Protocol, Agentic Commerce Protocol, or both.
+
+00:03:11.334 --> 00:03:13.168
+You need at least one.
+
+00:03:13.618 --> 00:03:15.670
+Its agents may buy is ticked.
+
+00:03:15.670 --> 00:03:18.660
+Untick it later to stop the platform at once.
+
+00:03:18.660 --> 00:03:22.061
+Tick Test mode while the platform checks your store:
+
+00:03:22.061 --> 00:03:26.868
+its agents may then pay only with test credentials, which are never charged.
+
+00:03:27.320 --> 00:03:32.667
+Under How It Signs In, Allowed IP addresses limits where its requests may
+
+00:03:32.667 --> 00:03:36.186
+come from, with one address or range per line.
+
+00:03:36.186 --> 00:03:39.029
+Leave it empty to allow any address.
+
+00:03:39.029 --> 00:03:40.180
+Click Save.
+
+00:03:44.381 --> 00:03:48.346
+A platform needs a key before its agents can sign in.
+
+00:03:48.346 --> 00:03:50.362
+Open the platform again.
+
+00:03:50.362 --> 00:03:53.521
+Under How It Signs In, click New API Key.
+
+00:03:53.972 --> 00:03:56.468
+A message shows the key, once.
+
+00:03:56.468 --> 00:04:00.421
+Copy it, and give it to the platform in a safe way.
+
+00:04:00.421 --> 00:04:04.721
+Afterwards the page shows only its last four characters.
+
+00:04:04.721 --> 00:04:07.842
+A new key replaces the old one at once.
+
+00:04:08.292 --> 00:04:13.616
+Under Payments and Order Updates, Order updates address is where your store sends
+
+00:04:13.616 --> 00:04:16.186
+updates about the platform's orders.
+
+00:04:16.186 --> 00:04:20.041
+A UCP platform gives it in its profile, so you fill it in
+
+00:04:20.041 --> 00:04:21.632
+for an ACP platform.
+
+00:04:21.632 --> 00:04:22.672
+Click Save.
+
+00:04:23.123 --> 00:04:26.446
+Then, for an ACP platform, click New Secret.
+
+00:04:26.446 --> 00:04:29.569
+A message shows the signing secret, once.
+
+00:04:29.569 --> 00:04:34.953
+The platform checks with it that order updates really come from your store.
+
+00:04:39.159 --> 00:04:42.809
+Platforms check a store before they send it real buyers.
+
+00:04:42.809 --> 00:04:46.577
+The list shows a Test mode tag on a platform in test mode.
+
+00:04:46.577 --> 00:04:52.288
+Test credentials need the Test payments feature, which your administrator turns on, usually
+
+00:04:52.288 --> 00:04:53.819
+on a test site only.
+
+00:04:54.893 --> 00:04:59.318
+The platform's agent then runs a purchase with a test credential.
+
+00:04:59.318 --> 00:05:04.615
+One succeeds, one is declined, and one makes the buyer's bank ask for approval.
+
+00:05:04.615 --> 00:05:06.173
+Nothing is charged.
+
+00:05:06.625 --> 00:05:10.960
+A purchase that succeeds is an order under Commerce, Orders.
+
+00:05:10.960 --> 00:05:16.345
+Choose AI agents in the channel filter to see only the orders agents placed.
+
+00:05:17.875 --> 00:05:24.401
+When the platform has finished checking your store, open it, untick Test mode, and click Save.
+
+00:05:24.401 --> 00:05:26.685
+Its agents then pay for real.
+
+00:05:28.685 --> 00:05:33.218
+Prepare your store, add each agent platform, give it its key and test
+
+00:05:33.218 --> 00:05:36.783
+it, and AI agents can buy from you on your own terms.
+
+00:05:36.783 --> 00:05:38.355
+Thanks for watching.
+
