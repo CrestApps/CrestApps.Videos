@@ -1,0 +1,263 @@
+{
+  "title": "Dispatch: Schedule Visits and Run the Dispatch Board",
+  "output": "field-service-dispatch-board",
+  "spoken": {
+    "OR-Tools": "O.R. Tools"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Dispatch: Schedule Visits and Run the Dispatch Board",
+      "subtitle": "The right technician, at the right time",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Dispatch plans who does each job, and when. This video shows who can be dispatched, schedules a visit, reads the dispatch board, optimizes a day, and sends a crew of two."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why dispatch",
+      "subtitle": "Skills, shifts, travel and no double-booking",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every job needs a person, a day and a time. The dispatcher has to know who has the skills, who is on shift, who is free, and who is closest."
+            },
+            {
+              "id": "why-2",
+              "text": "Worked out from memory and a wall calendar, a technician ends up in two places at once, or drives across town twice in a day."
+            },
+            {
+              "id": "why-3",
+              "text": "Dispatch gives each work order a visit, finds the technicians who can take it, and books one without double-booking, with the job on their calendar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Visits, technicians, the board and the settings",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A visit is one trip to do a work order's job. Every work order gets an unscheduled visit when it is created."
+            },
+            {
+              "id": "how-2",
+              "text": "Technicians are staff members with the Technician capability. They are offered visits only on a published shift, less their breaks and time off."
+            },
+            {
+              "id": "how-3",
+              "text": "Field Service, Dispatch Board shows everyone's day, and Field Service, Visits lists every visit."
+            },
+            {
+              "id": "how-4",
+              "text": "Settings, Dispatch holds the rules, such as the arrival window and what counts when technicians are ranked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Before you start",
+      "subtitle": "Who can be dispatched, and where the jobs are",
+      "short": "before-you-start",
+      "clips": [
+        {
+          "id": "03-before",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pre-1",
+              "text": "On the dispatch board, Get Started opens a checklist of what to set up, in order. Each step shows what is there now, with a button that opens its screen."
+            },
+            {
+              "id": "pre-2",
+              "text": "Technicians come first. Open a staff member under Staff, All Staff, and on the Capabilities card, tick Technician. Give them a Home base, on the Place of Work card, so travel is counted from there."
+            },
+            {
+              "id": "pre-3",
+              "text": "Publish their shifts under Calendars, Shift Schedules. A technician with no published shift that day is never offered a visit."
+            },
+            {
+              "id": "pre-4",
+              "text": "A work order type names the skills and certifications a job needs, under Who Can Do It, and a territory names Who Serves It. Dispatch uses both to decide who is offered a job."
+            },
+            {
+              "id": "pre-5",
+              "text": "Last, each job needs a place. On the work order, click the map under the address. Until then, it shows Not on the map yet, and travel to it isn't counted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Schedule a visit",
+      "subtitle": "Find technicians, then assign",
+      "short": "schedule",
+      "clips": [
+        {
+          "id": "04-schedule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sch-1",
+              "text": "Open a work order. Its Visits panel shows the visit as Unscheduled. Click Schedule It to open the visit's page, with the job, its address and its contact."
+            },
+            {
+              "id": "sch-2",
+              "text": "Under Schedule It, choose the day and click Find Technicians. The best technicians are listed with their Earliest time, the Travel there, and a Score. Hover the score to see what it is made of."
+            },
+            {
+              "id": "sch-3",
+              "text": "To know holds warnings, such as a technician who works outside the territory. Below the table, ruled out lists everyone else with the reason, such as Doesn't have Gas heating at level 2."
+            },
+            {
+              "id": "sch-3b",
+              "text": "To steer the choice for one job, edit the work order. Its Technicians card has Preferred, who are suggested first, and Never send, who are never offered it."
+            },
+            {
+              "id": "sch-4",
+              "text": "Click Assign next to a technician. Or pick people yourself under Or choose who, with the time under Starting at. The first one chosen leads."
+            },
+            {
+              "id": "sch-5",
+              "text": "The visit is Scheduled. When and Who shows the time, the Arrival window to tell the customer, and the travel from the stop before. The job is on the technician's calendar, and the work order becomes Scheduled."
+            },
+            {
+              "id": "sch-6",
+              "text": "If the technician isn't free then, nothing changes, and the page says who or what is in the way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The dispatch board",
+      "subtitle": "Everyone's day on one screen",
+      "short": "board",
+      "clips": [
+        {
+          "id": "05-board",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "brd-1",
+              "text": "Open Field Service, Dispatch Board. Each technician has a row. The shift is a green band, time off is hatched, and each visit is a block colored by its status, with a dashed bar for the trip before it."
+            },
+            {
+              "id": "brd-2",
+              "text": "Unscheduled, on the right, lists the waiting visits, most urgent first. The Map below shows every visit of the day."
+            },
+            {
+              "id": "brd-3",
+              "text": "Drag a waiting visit onto a technician's row at the time it should start. It is scheduled on the spot, to the quarter hour, with the same checks as on the visit's page."
+            },
+            {
+              "id": "brd-4",
+              "text": "Or click Find technician on a waiting visit. The best choices come up with their travel and score, and Assign books one with a click."
+            },
+            {
+              "id": "brd-5",
+              "text": "The arrows and the date change the day, and Today comes back. The team list shows one team, and the list next to it shows staff with another capability. The badge says Live when the board updates by itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Optimize the day",
+      "subtitle": "Less driving, more visits",
+      "short": "optimize",
+      "clips": [
+        {
+          "id": "06-optimize",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "opt-1",
+              "text": "Click Optimize the Day. Fit in unscheduled, next to it, also places the waiting visits, and it is ticked to start with."
+            },
+            {
+              "id": "opt-2",
+              "text": "A better day lists the proposed moves, with the day's travel as it is and with the moves, and the solver that proposed them. Nothing has changed yet."
+            },
+            {
+              "id": "opt-3",
+              "text": "Untick any move you don't want, and click Apply the chosen moves. Pinned visits and visits already started stay where they are."
+            },
+            {
+              "id": "opt-4",
+              "text": "With the OR-Tools Dispatch feature on, a second solver also looks for a better day, and the better of the two plans is proposed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Crews and equipment",
+      "subtitle": "Jobs that take more than one person",
+      "short": "crews",
+      "clips": [
+        {
+          "id": "07-crews",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "crew-1",
+              "text": "On a work order type, People needed sets the crew. A visit of that type is assigned only with that many technicians."
+            },
+            {
+              "id": "crew-2",
+              "text": "Assign it to one person, and it is refused: This job needs 2 people. Choose two under Or choose who. The first leads, and the job goes on both calendars."
+            },
+            {
+              "id": "crew-3",
+              "text": "With Fleet on, a job that needs equipment, such as a lift, also books a free one on its Equipment calendar, so it can't be in two places. The visit's page names it under Equipment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One board shows who is where, and every visit goes to someone who can do it and is free. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
