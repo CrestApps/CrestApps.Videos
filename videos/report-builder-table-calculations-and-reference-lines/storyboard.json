@@ -1,0 +1,247 @@
+{
+  "title": "Report Builder table calculations and reference lines",
+  "output": "report-builder-table-calculations-and-reference-lines",
+  "spoken": {
+    "PDF": "P.D.F.",
+    "P0": "P zero"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Table calculations and reference lines",
+      "subtitle": "Share, rank and change, without a formula",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A total tells you how much. A calculation tells you how it compares: its share, its rank, its change. This video shows how the Report Builder shows a measure as a quick table calculation, and draws reference lines on a chart."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why table calculations",
+      "subtitle": "The questions after the total",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A column of totals answers one question: how many. The next questions compare: what share of the whole, which comes first, how much it changed since last week."
+            },
+            {
+              "id": "why-2",
+              "text": "Each of those would need a formula. Show as gives them from a list: percent of total, running total, difference, percent difference and rank."
+            },
+            {
+              "id": "why-3",
+              "text": "On a chart, a reference line does the same for the eye: a dashed line at the average, the median or a target."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A setting of a measure, and a setting of a chart",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Show as is a setting of a measure, on the Design tab of a report: in the column's menu, and under Properties."
+            },
+            {
+              "id": "how-2",
+              "text": "A calculation runs over the values in the order the table shows them, so the sort of the report decides how a running total runs."
+            },
+            {
+              "id": "how-3",
+              "text": "Reference lines are a setting of a chart, in the Visuals card. Bar, line and area charts draw them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Show a measure as a calculation",
+      "subtitle": "Percent of total, rank and running total",
+      "short": "show-as",
+      "clips": [
+        {
+          "id": "03-show-as",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sa-1",
+              "text": "This report counts activities by status. Click the arrow on Number of rows, point at Show as, and pick Percent of total."
+            },
+            {
+              "id": "sa-2",
+              "text": "Each status shows its share of all the activities, and the column is named after its calculation, so readers know what they see."
+            },
+            {
+              "id": "sa-3",
+              "text": "To keep the count beside it, drag Number of rows onto Columns a second time: one column shows the value, the other the calculation."
+            },
+            {
+              "id": "sa-4",
+              "text": "Under Properties, Show as holds the same list. Rank numbers the values, with 1 for the largest. Equal values share a rank."
+            },
+            {
+              "id": "sa-5",
+              "text": "Running total adds the values up to each row. This report is sorted from the largest status down, so the last row reaches the total."
+            },
+            {
+              "id": "sa-6",
+              "text": "The Total row keeps the plain total, whatever the column is shown as."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Change over time",
+      "subtitle": "Difference and percent difference from previous",
+      "short": "change",
+      "clips": [
+        {
+          "id": "04-change",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ch-1",
+              "text": "This report counts activities per week, sorted by week. Show the second count as Difference from previous: each week shows its change from the week before. A rise has a plus sign, and the first week is empty."
+            },
+            {
+              "id": "ch-2",
+              "text": "Percent difference from previous gives the same change as a percentage of the week before."
+            },
+            {
+              "id": "ch-3",
+              "text": "Type a Header of your own, such as Change, and the column's pill shows a small badge for its calculation."
+            },
+            {
+              "id": "ch-4",
+              "text": "Percentages show with one decimal. To change that, set the column's Format to a percent format, such as P0."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Compute along",
+      "subtitle": "Down the rows, across the columns, or the whole table",
+      "short": "compute-along",
+      "clips": [
+        {
+          "id": "05-compute-along",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ca-1",
+              "text": "In a cross-tab, a calculation can run three ways. This one has statuses down the side and channels across the top, shown as Percent of total."
+            },
+            {
+              "id": "ca-2",
+              "text": "Compute along starts on Down the rows: each cell is its share of its column, so a status's share of the channel's activities."
+            },
+            {
+              "id": "ca-3",
+              "text": "Pick Across the columns, and each cell is its share of its row: the channel's share of that status. Over the whole table gives each cell's share of everything."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Reference lines",
+      "subtitle": "The average, the median or a target on a chart",
+      "short": "reference-lines",
+      "clips": [
+        {
+          "id": "06-lines",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rl-1",
+              "text": "This report has a bar chart of activities per week. Click the chart in the Visuals card, and click Add reference line."
+            },
+            {
+              "id": "rl-2",
+              "text": "A line starts as the Average of the chart's first value. Line at can also be the Median, and Of picks the value column it is computed from."
+            },
+            {
+              "id": "rl-3",
+              "text": "Add another line, and set Line at to Constant, for a target. Type its Value, 40, and its Label, Target."
+            },
+            {
+              "id": "rl-4",
+              "text": "The chart draws both as dashed lines, each with its label and its value, and stretches its axis so every line shows."
+            },
+            {
+              "id": "rl-5",
+              "text": "Reference lines are drawn on screen and in PDF exports. Pie and doughnut charts draw none, so the setting disappears for them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where they fit",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "07-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "The biggest causes first: counts sorted from the largest, with a running total beside them."
+            },
+            {
+              "id": "use-2",
+              "text": "A weekly review: the change from the week before, as a number and as a percentage."
+            },
+            {
+              "id": "use-3",
+              "text": "A goal on a chart: a constant line at the target, and an average line to compare with."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Show as compares each value with the others, and a reference line gives a chart something to measure against. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
