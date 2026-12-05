@@ -1,0 +1,96 @@
+{
+  "title": "NLWeb: Let People and AI Agents Ask Your Site Questions | CrestApps for Orchard Core",
+  "description": "People ask questions the way they talk, a search box wants keywords, and every AI assistant would need custom work to query your site. The CrestApps NLWeb feature implements the open NLWeb standard: people, apps and AI agents ask your site questions in plain language, and the site answers with the content items that match, each described with the same structured data its page publishes. With AI on, it also understands follow-up questions, ranks the results, and writes a summary or an answer from them.\n\nIn this video:\n• Why NLWeb, and what it needs before you start: the site's search, or an AI data source\n• Choosing what NLWeb answers from: search indexes, content types, the number of results and the default mode\n• Using AI to improve the answers: follow-up questions, ranking, summaries and answers\n• Letting AI assistants ask through the MCP server, and the site's own chat\n• Who can ask and who can change the settings: the two permissions, and the Rate Limits feature\n• Moving the settings to another site with a deployment plan\n• Tips for better answers",
+  "hashtags": [
+    "OrchardCore",
+    "NLWeb",
+    "AI",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "NLWeb",
+    "natural language search",
+    "AI agents",
+    "site search",
+    "structured data",
+    "schema.org",
+    "Model Context Protocol",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why NLWeb"
+    },
+    {
+      "time": "1:01",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:38",
+      "title": "Choose what NLWeb answers from"
+    },
+    {
+      "time": "2:54",
+      "title": "Use AI to improve the answers"
+    },
+    {
+      "time": "3:59",
+      "title": "Let AI assistants ask"
+    },
+    {
+      "time": "5:00",
+      "title": "Who can ask"
+    },
+    {
+      "time": "5:46",
+      "title": "Move the settings to another site"
+    },
+    {
+      "time": "6:18",
+      "title": "Tips"
+    },
+    {
+      "time": "6:42",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "NLWeb (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/administration/nlweb"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/nlweb"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.NLWeb"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/administration/nlweb.md",
+    "src/CrestApps.Docs/docs/modules/nlweb.md"
+  ],
+  "length": "6:53"
+}

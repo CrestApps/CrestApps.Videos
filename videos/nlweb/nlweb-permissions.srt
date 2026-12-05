@@ -1,0 +1,44 @@
+1
+00:00:03,172 --> 00:00:07,620
+Everyone can ask at first, including visitors who are not signed in, because
+
+2
+00:00:07,620 --> 00:00:11,472
+the answers only hold content they could already see on the site.
+
+3
+00:00:11,923 --> 00:00:16,691
+To limit it, open Access Control, Roles, and edit the Anonymous role.
+
+4
+00:00:16,691 --> 00:00:21,585
+Clear the permission Ask the site questions with NLWeb, and do the same
+
+5
+00:00:21,585 --> 00:00:23,683
+for the Authenticated role.
+
+6
+00:00:23,683 --> 00:00:26,543
+Then give it to the roles that may ask.
+
+7
+00:00:26,994 --> 00:00:32,045
+Manage the NLWeb settings, in the same list, decides which roles can open
+
+8
+00:00:32,045 --> 00:00:33,964
+the NLWeb settings page.
+
+9
+00:00:33,964 --> 00:00:36,714
+Administrators have both permissions.
+
+10
+00:00:37,164 --> 00:00:42,473
+On a public site, also turn on the Rate Limits feature, under Tools, Features.
+
+11
+00:00:42,473 --> 00:00:45,444
+It limits how often each visitor can ask.
+
