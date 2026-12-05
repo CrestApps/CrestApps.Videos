@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.623
+Bank Accounts keeps the business's own accounts and the accounts of the people
+
+00:00:05.623 --> 00:00:07.109
+it pays in one place.
+
+00:00:07.109 --> 00:00:11.458
+This video adds both kinds, verifies an account, shows a full number, and
+
+00:00:11.458 --> 00:00:14.870
+ends with the page where people keep their own accounts.
+
+00:00:19.470 --> 00:00:24.584
+Paying people by bank means holding their account numbers, and numbers kept in
+
+00:00:24.584 --> 00:00:28.420
+spreadsheets, or separately by every feature, are a risk.
+
+00:00:29.170 --> 00:00:34.839
+Bank Accounts stores each account number protected and shows only its last digits.
+
+00:00:34.839 --> 00:00:39.800
+Routing numbers are checked when you save, so a wrong digit is refused.
+
+00:00:40.550 --> 00:00:44.413
+No payment goes to an account until it is verified, and seeing a
+
+00:00:44.413 --> 00:00:47.890
+full number takes its own permission and leaves a record.
+
+00:00:52.090 --> 00:00:55.210
+Everything is under Banking in the admin menu.
+
+00:00:55.210 --> 00:01:00.130
+Bank Accounts lists every account, and My Bank Accounts lists only your own.
+
+00:01:00.880 --> 00:01:05.442
+An account with no owner belongs to the business, and money leaves from it.
+
+00:01:05.442 --> 00:01:09.272
+An account with an owner, such as a staff member, is a payee's
+
+00:01:09.272 --> 00:01:11.300
+account, and money goes to it.
+
+00:01:12.050 --> 00:01:14.252
+Each account has a status:
+
+00:01:14.252 --> 00:01:18.657
+Unverified, Verification sent, Verified, Failed or Closed.
+
+00:01:18.657 --> 00:01:25.470
+Checks, disbursements and payroll use these accounts instead of keeping numbers of their own.
+
+00:01:29.649 --> 00:01:33.370
+Open Banking, Bank Accounts and click Add Bank Account.
+
+00:01:33.370 --> 00:01:37.580
+In the card The Account, Name is what the account is listed by.
+
+00:01:37.580 --> 00:01:39.349
+Type Contoso Operating.
+
+00:01:47.962 --> 00:01:51.768
+Leave Owner empty for one of the company's own accounts.
+
+00:01:51.768 --> 00:01:56.003
+Account holder is the name on the account as the bank knows it,
+
+00:01:56.003 --> 00:02:01.712
+and Account type offers Checking, Savings, Credit card, Line of credit, Cash and Other.
+
+00:02:02.164 --> 00:02:07.014
+In the card Bank, enter the Bank name, the two-letter Country, which decides
+
+00:02:07.014 --> 00:02:10.444
+how the routing number is checked, and the Currency.
+
+00:02:11.390 --> 00:02:14.341
+Type the Routing number and the Account number.
+
+00:02:14.341 --> 00:02:18.574
+One of the business's own accounts can be saved without them, and Last
+
+00:02:18.574 --> 00:02:22.973
+four digits tells such an account apart until the full number is entered.
+
+00:02:22.973 --> 00:02:23.920
+Click Save.
+
+00:02:28.121 --> 00:02:31.113
+Add another account, for a person you pay.
+
+00:02:31.113 --> 00:02:34.666
+Click Choose an owner, search, and pick Jamie Chen.
+
+00:02:34.666 --> 00:02:39.591
+The owner can be a staff member or another kind of record the site keeps.
+
+00:02:47.156 --> 00:02:49.731
+A payee's account needs both numbers.
+
+00:02:49.731 --> 00:02:53.443
+Type a routing number with a wrong digit and click Save:
+
+00:02:53.443 --> 00:02:56.976
+the page refuses it and asks you to check each digit.
+
+00:03:02.977 --> 00:03:04.590
+Correct it and save.
+
+00:03:04.590 --> 00:03:08.931
+The list shows the holder, the bank and the number masked to its
+
+00:03:08.931 --> 00:03:14.637
+last digits, with badges for the status, the account type, the currency and the owner.
+
+00:03:18.847 --> 00:03:20.875
+A new account is Unverified.
+
+00:03:20.875 --> 00:03:23.858
+Open it and scroll to the card Verification.
+
+00:03:23.858 --> 00:03:28.510
+Status moves it to Verified once you have checked it, and Reason records
+
+00:03:28.510 --> 00:03:30.777
+how, such as a call to the bank.
+
+00:03:31.980 --> 00:03:36.686
+Failed marks an account whose check did not pass, and Closed retires it.
+
+00:03:36.686 --> 00:03:39.160
+A closed account never opens again.
+
+00:03:39.611 --> 00:03:44.041
+The Account number field stays empty and its hint shows what is stored.
+
+00:03:44.041 --> 00:03:48.873
+Typing another number takes the account back to Unverified, so no payment goes
+
+00:03:48.873 --> 00:03:50.771
+to a number nobody checked.
+
+00:03:54.963 --> 00:03:58.481
+At the bottom of the page, Show the Full Number opens a page
+
+00:03:58.481 --> 00:04:01.733
+with the Routing number and the Account number in full.
+
+00:04:02.758 --> 00:04:05.901
+The warning says your viewing has been recorded.
+
+00:04:05.901 --> 00:04:09.625
+Each time is written to the Audit Trail with who and when.
+
+00:04:09.625 --> 00:04:12.068
+Click Back to return to the account.
+
+00:04:16.289 --> 00:04:19.058
+In the list, Edit opens an account.
+
+00:04:19.058 --> 00:04:23.989
+Delete, in the row's Actions menu, removes an account nothing uses.
+
+00:04:33.295 --> 00:04:37.531
+An account that payments or checks were made from or to cannot be
+
+00:04:37.531 --> 00:04:40.276
+deleted, and the page says what uses it.
+
+00:04:40.276 --> 00:04:44.095
+Set its Status to Closed instead, which keeps its history.
+
+00:04:48.341 --> 00:04:51.106
+Three permissions guard these pages.
+
+00:04:51.106 --> 00:04:54.333
+Open Access Control, Roles and edit a role.
+
+00:04:54.333 --> 00:04:59.601
+Manage bank accounts opens the Bank Accounts list and every account in it.
+
+00:05:08.352 --> 00:05:12.870
+Reveal bank account numbers adds the Show the Full Number button, and Manage
+
+00:05:12.870 --> 00:05:17.058
+one's own bank accounts gives a person only the My Bank Accounts page.
+
+00:05:17.058 --> 00:05:19.372
+Administrators start with all three.
+
+00:05:23.578 --> 00:05:27.768
+Signed in as Jamie, Banking has one entry, My Bank Accounts:
+
+00:05:27.768 --> 00:05:30.117
+the accounts you are paid into.
+
+00:05:30.117 --> 00:05:31.958
+Click Add Bank Account.
+
+00:05:35.920 --> 00:05:39.808
+The form has the same cards, with no owner to search for.
+
+00:05:39.808 --> 00:05:45.733
+When you are also a staff member, Whose account chooses between you and your staff record.
+
+00:05:45.733 --> 00:05:48.140
+Enter the numbers and click Save.
+
+00:06:05.130 --> 00:06:08.869
+The account waits as Unverified until someone checks it.
+
+00:06:08.869 --> 00:06:10.075
+Open it again:
+
+00:06:10.075 --> 00:06:14.840
+the Verification card shows the status only, and the full number is never
+
+00:06:14.840 --> 00:06:16.890
+shown to you after you save.
+
+00:06:17.343 --> 00:06:23.130
+Close, in the row's Actions menu, stops payments to an account you have stopped using.
+
+00:06:23.130 --> 00:06:25.143
+It cannot be opened again.
+
+00:06:27.143 --> 00:06:32.444
+Bank Accounts holds every account the business pays from and pays into, protected,
+
+00:06:32.444 --> 00:06:35.276
+checked, and verified before money moves.
+
+00:06:35.276 --> 00:06:36.843
+Thanks for watching.
+

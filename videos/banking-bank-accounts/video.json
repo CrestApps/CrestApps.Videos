@@ -1,0 +1,98 @@
+{
+  "title": "Bank Accounts: Protected Numbers, Verified Before Payment | CrestApps for Orchard Core",
+  "description": "Paying people by bank means holding their account numbers, and numbers kept in spreadsheets or separately by every feature are a risk. The Bank Accounts feature of the CrestApps Banking module keeps the business's own accounts and the accounts of the people it pays in one place: account numbers are stored protected and shown by their last digits, routing numbers are checked, no payment goes to an account until it is verified, and showing a full number takes its own permission and is recorded.\n\nIn this video:\n• Why bank accounts, and how business accounts, payee accounts and statuses fit together\n• Add one of the business's own accounts: name, holder, account type, bank, routing and account numbers\n• Add a payee's account with an owner, and what a wrong routing number does\n• Verify an account: Unverified, Verified, Failed and Closed\n• Show a full account number, recorded in the Audit Trail\n• Delete an unused account, or close one that has history\n• The three permissions\n• My Bank Accounts: add, change and close your own accounts",
+  "hashtags": [
+    "OrchardCore",
+    "Banking",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "banking",
+    "bank accounts",
+    "routing number",
+    "account verification",
+    "payee accounts",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why bank accounts"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "The business's own account"
+    },
+    {
+      "time": "2:24",
+      "title": "A payee's account"
+    },
+    {
+      "time": "3:15",
+      "title": "Verify an account"
+    },
+    {
+      "time": "3:51",
+      "title": "See a full number"
+    },
+    {
+      "time": "4:13",
+      "title": "Remove or close an account"
+    },
+    {
+      "time": "4:45",
+      "title": "Who can do what"
+    },
+    {
+      "time": "5:20",
+      "title": "My Bank Accounts"
+    },
+    {
+      "time": "6:26",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Bank accounts (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/bank-accounts"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/banking"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Banking"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/bank-accounts.md",
+    "src/CrestApps.Docs/docs/modules/banking.md"
+  ],
+  "length": "6:38"
+}
