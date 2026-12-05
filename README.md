@@ -223,6 +223,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Users and Roles: Manage Access, Names and Avatars](videos/users-roles) | 6:03 | [https://youtu.be/ACsj5JyaGfw](https://youtu.be/ACsj5JyaGfw) | CrestApps/CrestApps.OrchardCore |
 | [Commerce Webhooks: Tell Another System When Orders, Shipments and Stock Change](videos/webhooks) | 5:53 | [https://youtu.be/0oMUwHf6pOs](https://youtu.be/0oMUwHf6pOs) | CrestApps/CrestApps.OrchardCore |
 | [The CrestApps Wizard: Settings, Resuming, Access and Workflow Events](videos/wizard) | 4:04 | [https://youtu.be/KSx8kzxY204](https://youtu.be/KSx8kzxY204) | CrestApps/CrestApps.OrchardCore |
+| [Workforce Time Clock: Punches, Timesheets and Approvals](videos/workforce-time-clock) | 6:41 | [https://youtu.be/XWjXC_PCiAc](https://youtu.be/XWjXC_PCiAc) | CrestApps/CrestApps.OrchardCore |
 <!-- videos:end -->
 
 This table is generated from each video's `video.json` by `python tools/youtube/youtube.py index`.
