@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:03.192 --> 00:00:07.961
+Add a third parameter, phone, and set Filled by to From context.
+
+00:00:07.961 --> 00:00:13.957
+Context key suggests what the conversation knows, such as Customer phone or email,
+
+00:00:13.957 --> 00:00:16.682
+Contact name, and Current user ID.
+
+00:00:17.133 --> 00:00:20.839
+Choose Customer phone or email, and its key fills the box.
+
+00:00:20.839 --> 00:00:24.546
+The value is worked out on the server for every call, so a
+
+00:00:24.546 --> 00:00:29.063
+caller cannot talk the assistant into booking for someone else's number.
+
+00:00:29.514 --> 00:00:34.541
+To pass a conversation variable, type the word variables, a dot, and the
+
+00:00:34.541 --> 00:00:36.668
+variable's name, here tier.
+
+00:00:36.668 --> 00:00:41.308
+A workflow sets those variables before or during the conversation.
+
+00:00:41.308 --> 00:00:42.404
+Click Save.
+

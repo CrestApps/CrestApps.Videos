@@ -1,0 +1,100 @@
+{
+  "title": "AI Tool Parameters: What the Assistant Fills In, and What It Never Sees | CrestApps for Orchard Core",
+  "description": "A tool instance gives an AI assistant something to do: run one of your workflows, or call another system. Left open, the assistant could send the tool anything, including something a customer talked it into. The Parameters section of a tool instance says exactly what the tool accepts. The assistant fills in only the parameters you allow, with a type, a description and limits, while fixed values, secrets and values taken from the conversation are set on the server, where the assistant never sees them.\n\nIn this video:\n• Why parameters, and how Filled by and Send as work\n• A parameter the AI fills in: Name, Type, Description, Required, Default and Allowed values\n• A fixed value, and a secret\n• A value from the conversation: context keys and conversation variables\n• Where the value goes: Send as for a Workflow tool and for an HTTP API Request, and Target name\n• The preview, removing a parameter, and the shortcuts\n• Tips",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "ToolCalling",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI tools",
+    "tool calling",
+    "tool parameters",
+    "AI assistant",
+    "AI workflows",
+    "function calling",
+    "AI security",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why parameters"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:23",
+      "title": "A parameter the AI fills in"
+    },
+    {
+      "time": "2:12",
+      "title": "A fixed value, and a secret"
+    },
+    {
+      "time": "2:48",
+      "title": "A value from the conversation"
+    },
+    {
+      "time": "3:31",
+      "title": "Where the value goes"
+    },
+    {
+      "time": "4:09",
+      "title": "Check and save"
+    },
+    {
+      "time": "4:46",
+      "title": "Tips"
+    },
+    {
+      "time": "5:13",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Automate AI Conversations with Workflows (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/conversation-workflows"
+    },
+    {
+      "label": "Tools, agents and connections (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/tools-and-agents"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/tool-instances"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.ToolInstances"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/conversation-workflows.md",
+    "src/CrestApps.Docs/docs/user-manual/ai/tools-and-agents.md",
+    "src/CrestApps.Docs/docs/ai/tool-instances.md"
+  ],
+  "length": "5:23"
+}

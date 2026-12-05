@@ -1,0 +1,296 @@
+1
+00:00:01,000 --> 00:00:05,935
+A tool instance gives an assistant something to do, and its parameters decide
+
+2
+00:00:05,935 --> 00:00:07,600
+what the tool accepts.
+
+3
+00:00:07,600 --> 00:00:11,821
+This video shows how to declare a parameter, who fills it in, how
+
+4
+00:00:11,821 --> 00:00:16,340
+to fix a value or a secret, and how to take one from the conversation.
+
+5
+00:00:20,940 --> 00:00:23,456
+A tool needs details to do its work:
+
+6
+00:00:23,456 --> 00:00:27,350
+a date to look up, a location, the customer's phone number.
+
+7
+00:00:28,100 --> 00:00:32,533
+If the assistant may send anything, it may also send something wrong, or
+
+8
+00:00:32,533 --> 00:00:34,920
+something a customer talked it into.
+
+9
+00:00:35,670 --> 00:00:38,602
+Parameters say exactly what the tool accepts.
+
+10
+00:00:38,602 --> 00:00:41,938
+The assistant sees only the ones you let it fill in.
+
+11
+00:00:41,938 --> 00:00:45,560
+The rest are set on the server, where it never sees them.
+
+12
+00:00:49,760 --> 00:00:56,319
+Parameters are a card of the tool instance editor, under Artificial Intelligence, Tool Instances.
+
+13
+00:00:56,319 --> 00:00:58,230
+Each parameter is a row.
+
+14
+00:00:58,980 --> 00:01:01,229
+Filled by has three choices.
+
+15
+00:01:01,229 --> 00:01:06,454
+AI model provides lets the assistant supply the value, Fixed value is the
+
+16
+00:01:06,454 --> 00:01:11,150
+same on every call, and From context comes from the conversation.
+
+17
+00:01:11,900 --> 00:01:14,775
+Send as says where the value goes.
+
+18
+00:01:14,775 --> 00:01:18,512
+For a Workflow tool it is a Workflow argument.
+
+19
+00:01:18,512 --> 00:01:22,680
+For an HTTP API Request it is a part of the request.
+
+20
+00:01:26,884 --> 00:01:32,056
+Open Artificial Intelligence, Tool Instances, and edit a tool instance, here a Workflow
+
+21
+00:01:32,056 --> 00:01:34,113
+tool that books an appointment.
+
+22
+00:01:34,113 --> 00:01:36,894
+In the Parameters card, click Add Parameter.
+
+23
+00:01:37,348 --> 00:01:42,106
+Give it a Name, here date, made of letters, digits and underscores.
+
+24
+00:01:42,106 --> 00:01:47,648
+Type says what kind of value it is, such as String, Integer, Number or Boolean.
+
+25
+00:01:48,098 --> 00:01:53,033
+Leave Filled by on AI model provides, and choose Workflow argument in Send as.
+
+26
+00:01:53,033 --> 00:01:57,498
+The Description is what the assistant reads to decide what to pass, so
+
+27
+00:01:57,498 --> 00:02:00,318
+say what the value is and how to write it.
+
+28
+00:02:00,769 --> 00:02:04,682
+Tick Required when the tool cannot run without the value.
+
+29
+00:02:04,682 --> 00:02:08,098
+Default is used when the assistant leaves it out.
+
+30
+00:02:08,098 --> 00:02:11,949
+Allowed values limits it to a list, separated by commas.
+
+31
+00:02:16,151 --> 00:02:19,403
+Click Add Parameter again, here for location.
+
+32
+00:02:19,403 --> 00:02:22,974
+Set Filled by to Fixed value, and the row changes:
+
+33
+00:02:22,974 --> 00:02:25,971
+Value takes the place of the description.
+
+34
+00:02:26,438 --> 00:02:28,837
+Type the Value, here Downtown clinic.
+
+35
+00:02:28,837 --> 00:02:32,799
+The tool gets it on every call, and the assistant neither sees it
+
+36
+00:02:32,799 --> 00:02:34,138
+nor can change it.
+
+37
+00:02:34,589 --> 00:02:38,092
+For a key or a password, tick Treat as secret.
+
+38
+00:02:38,092 --> 00:02:43,278
+The value is hidden as you type, kept encrypted, and never shown again.
+
+39
+00:02:43,278 --> 00:02:47,049
+Later, leave the box empty to keep the stored one.
+
+40
+00:02:51,241 --> 00:02:56,011
+Add a third parameter, phone, and set Filled by to From context.
+
+41
+00:02:56,011 --> 00:03:02,006
+Context key suggests what the conversation knows, such as Customer phone or email,
+
+42
+00:03:02,006 --> 00:03:04,731
+Contact name, and Current user ID.
+
+43
+00:03:05,182 --> 00:03:08,889
+Choose Customer phone or email, and its key fills the box.
+
+44
+00:03:08,889 --> 00:03:12,595
+The value is worked out on the server for every call, so a
+
+45
+00:03:12,595 --> 00:03:17,112
+caller cannot talk the assistant into booking for someone else's number.
+
+46
+00:03:17,563 --> 00:03:22,590
+To pass a conversation variable, type the word variables, a dot, and the
+
+47
+00:03:22,590 --> 00:03:24,717
+variable's name, here tier.
+
+48
+00:03:24,717 --> 00:03:29,357
+A workflow sets those variables before or during the conversation.
+
+49
+00:03:29,357 --> 00:03:30,453
+Click Save.
+
+50
+00:03:34,656 --> 00:03:37,581
+Send as depends on the kind of tool.
+
+51
+00:03:37,581 --> 00:03:43,571
+On an HTTP API Request instance, it offers Query string parameter, Path segment,
+
+52
+00:03:43,571 --> 00:03:46,636
+Request body field and Request header.
+
+53
+00:03:47,087 --> 00:03:49,974
+The assistant cannot fill a Request header.
+
+54
+00:03:49,974 --> 00:03:54,039
+Only a fixed value or a context value can go there, which suits
+
+55
+00:03:54,039 --> 00:03:56,277
+a key the other system asks for.
+
+56
+00:03:59,004 --> 00:04:03,644
+Advanced opens Target name, the name the other system expects when it differs
+
+57
+00:04:03,644 --> 00:04:05,434
+from the parameter's name.
+
+58
+00:04:05,434 --> 00:04:08,174
+Leave it empty to use the parameter's name.
+
+59
+00:04:12,384 --> 00:04:18,518
+On an HTTP API Request with no parameters yet, three shortcuts start one for you:
+
+60
+00:04:18,518 --> 00:04:23,594
+Add a Query Parameter, Add a Path Segment and Add Current User ID.
+
+61
+00:04:24,052 --> 00:04:26,719
+Preview, under the list, sums up the tool:
+
+62
+00:04:26,719 --> 00:04:32,108
+the request that is sent, and after The model fills, the parameters the assistant supplies.
+
+63
+00:04:32,108 --> 00:04:34,442
+Everything else stays on the server.
+
+64
+00:04:34,892 --> 00:04:39,794
+The trash button removes a parameter, and two parameters cannot share a name.
+
+65
+00:04:39,794 --> 00:04:45,522
+Click Save, and the tool instance keeps its parameters on every profile where it is ticked.
+
+66
+00:04:49,722 --> 00:04:54,010
+Let the assistant fill in only what the customer actually says, such as
+
+67
+00:04:54,010 --> 00:04:55,792
+a date or an order number.
+
+68
+00:04:56,542 --> 00:05:00,872
+Take who the customer is from the context, never from the assistant, so
+
+69
+00:05:00,872 --> 00:05:03,122
+nobody can ask about someone else.
+
+70
+00:05:03,872 --> 00:05:07,714
+Use Required and Allowed values to keep bad calls away from the tool,
+
+71
+00:05:07,714 --> 00:05:12,222
+and write each description the way you would brief a colleague on their first day.
+
+72
+00:05:14,222 --> 00:05:18,219
+Declare what a tool accepts, let the assistant fill in only what it
+
+73
+00:05:18,219 --> 00:05:20,738
+should, and keep the rest on the server.
+
+74
+00:05:20,738 --> 00:05:22,162
+Thanks for watching.
+
