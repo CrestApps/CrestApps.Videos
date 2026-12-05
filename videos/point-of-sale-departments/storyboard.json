@@ -1,0 +1,233 @@
+{
+  "title": "Point of sale: departments and department keys",
+  "output": "point-of-sale-departments",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Departments and department keys",
+      "subtitle": "Sell by amount at the register",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A department is how a register rings up an amount with no item to look up. This video shows how to add departments, program a register's keys, give staff the right permissions, and where department sales show afterwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why departments",
+      "subtitle": "Not everything is an item",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Not everything a store sells is worth an item in the catalog: loose candy, a newspaper, a lottery ticket."
+            },
+            {
+              "id": "why-2",
+              "text": "A cash register solves that with departments. Key in the amount, press the department, and the sale counts toward the right kind of goods, at the right tax."
+            },
+            {
+              "id": "why-3",
+              "text": "Departments bring that to your registers. They are only for the counter, and never show in your online store."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Departments, keys and where the sales go",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Departments are under Commerce, Point of Sale, Departments. Each has a name, a tax category, a key color and limits."
+            },
+            {
+              "id": "how-2",
+              "text": "A register shows a key for every department that is on, until you program its own keys on the register's page."
+            },
+            {
+              "id": "how-3",
+              "text": "Department sales are counted on the shift, are lines of the order, and are listed with your products in the sales reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a department",
+      "subtitle": "Name, tax, key and limits",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-department",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "d-1",
+              "text": "Open Commerce, Point of Sale, Departments, and click Add Department. Name is what its key, receipts and reports say, such as Candy."
+            },
+            {
+              "id": "d-2",
+              "text": "Number is the department's number, if your store numbers them. No two departments can share one."
+            },
+            {
+              "id": "d-3",
+              "text": "Tax category is what its sales are taxed as, from your tax categories, such as groceries at a lower rate. Leave it on The store's default rate to tax them like anything else."
+            },
+            {
+              "id": "d-4",
+              "text": "Position decides where its key comes on registers whose keys are not programmed: a smaller number comes first. Turn the On switch off, and registers drop its key."
+            },
+            {
+              "id": "d-5",
+              "text": "Under Key and Limits, Key color colors its key. Least amount and Most amount limit one ring-up, so the most amount catches a mistyped amount. Click Save."
+            },
+            {
+              "id": "d-6",
+              "text": "The list shows each department with its status, On or Off. Edit changes one, and Delete removes it. Its past sales keep its name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Program a register's keys",
+      "subtitle": "The Department Keys card",
+      "short": "keys",
+      "clips": [
+        {
+          "id": "04-keys",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "k-1",
+              "text": "Open Commerce, Point of Sale, Registers, and edit a register. The Department Keys card holds the keys of this register. While it is empty, the register shows a key for every department that is on."
+            },
+            {
+              "id": "k-2",
+              "text": "Click Add Key, and choose its Department. Key reads changes what the key says. Leave it empty to use the department's name."
+            },
+            {
+              "id": "k-3",
+              "text": "Preset amount makes the key ring that amount up when nothing is keyed in, such as a dollar fifty for a coffee. Leave it empty for a key that needs an amount."
+            },
+            {
+              "id": "k-4",
+              "text": "The arrow moves a key up, and the bin removes it. The keys show on the register in this order. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Features and permissions",
+      "subtitle": "Who may sell, and who may set up",
+      "short": "access",
+      "clips": [
+        {
+          "id": "05-access",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "a-1",
+              "text": "Under Tools, Features, Point of Sale adds registers, shifts and departments, and Point of Sale Web Register adds the register in the browser."
+            },
+            {
+              "id": "a-2",
+              "text": "Open Access Control, Roles, and edit a role. Sell at a register lets staff sell at the registers their roles may use. Manage registers and shifts opens the Registers, Shifts and Departments pages, and selling at every register."
+            },
+            {
+              "id": "a-3",
+              "text": "For the web register, the role also needs Access admin panel, because the web register is a page of the admin. On a register, the Who May Sell Here card limits it to the roles you tick."
+            },
+            {
+              "id": "a-4",
+              "text": "With the Staff feature on, whoever opens a register becomes a staff member with the Cashier capability, so your cashiers are listed under Staff without being added by hand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Where department sales show",
+      "subtitle": "Shifts and orders",
+      "short": "sales",
+      "clips": [
+        {
+          "id": "06-sales",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "s-1",
+              "text": "Open a shift under Commerce, Point of Sale, Shifts. The Departments card lists what each department rang up: how many, and the amount before tax. Tax collected is the tax on all the shift's sales."
+            },
+            {
+              "id": "s-2",
+              "text": "Under Commerce, Orders, an amount rung up in a department is a line of the order, with the department's name. It takes no stock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Reports, and moving to another site",
+      "subtitle": "Report Builder data sets and deployment steps",
+      "short": "move",
+      "clips": [
+        {
+          "id": "07-move",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "r-1",
+              "text": "In the Report Builder, the Point of Sale source offers two data sets. Registers has a row per register. Register shifts has a row per shift, with its staff, its cash and its sales. Both need Manage registers and shifts."
+            },
+            {
+              "id": "r-2",
+              "text": "To copy your setup to another site, open Tools, Deployments, Plans, and add the Register departments step and the Registers step to a plan. On the other site, import the departments before the registers that use them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Add a department for each kind of sale you ring up by amount, put its key on your registers, and every amount lands in the right place. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

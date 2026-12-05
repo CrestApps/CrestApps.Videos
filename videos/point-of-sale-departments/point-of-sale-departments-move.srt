@@ -1,0 +1,28 @@
+1
+00:00:03,204 --> 00:00:08,079
+In the Report Builder, the Point of Sale source offers two data sets.
+
+2
+00:00:08,079 --> 00:00:10,614
+Registers has a row per register.
+
+3
+00:00:10,614 --> 00:00:15,944
+Register shifts has a row per shift, with its staff, its cash and its sales.
+
+4
+00:00:15,944 --> 00:00:18,804
+Both need Manage registers and shifts.
+
+5
+00:00:28,706 --> 00:00:33,420
+To copy your setup to another site, open Tools, Deployments, Plans, and add
+
+6
+00:00:33,420 --> 00:00:37,436
+the Register departments step and the Registers step to a plan.
+
+7
+00:00:37,436 --> 00:00:42,266
+On the other site, import the departments before the registers that use them.
+
