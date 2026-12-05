@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:03.223 --> 00:00:09.879
+With the AI Quality feature on, open Artificial Intelligence, Tests, and click Add Test Case.
+
+00:00:09.879 --> 00:00:13.643
+Give it a Name, and choose the AI profile to test.
+
+00:00:20.969 --> 00:00:24.108
+Version tests one saved version of the profile.
+
+00:00:24.108 --> 00:00:27.069
+Leave it empty to test the profile as it is.
+
+00:00:27.519 --> 00:00:34.700
+Under Scenario, Simulated customer describes who the customer is, what they want and how they behave.
+
+00:00:34.700 --> 00:00:40.069
+Here, Jamie Chen was charged twice for one order and wants a refund today.
+
+00:00:40.520 --> 00:00:45.948
+Conversation variables give the test the values a real conversation starts with.
+
+00:00:45.948 --> 00:00:50.430
+Mocked tools make a named tool return a fixed result, so the test
+
+00:00:50.430 --> 00:00:53.460
+books, charges and sends nothing for real.
+
+00:00:53.910 --> 00:01:00.695
+Under Evaluation, Success criteria are the conditions a good conversation meets, one per line.
+
+00:01:00.695 --> 00:01:04.970
+Passing score is the lowest score out of 100 that passes.
+
+00:01:05.421 --> 00:01:10.545
+Most customer turns is where the test stops if the customer has not finished.
+
+00:01:10.545 --> 00:01:15.792
+Customer model and Judge model choose which models play the customer and score.
+
+00:01:15.792 --> 00:01:16.841
+Click Save.
+

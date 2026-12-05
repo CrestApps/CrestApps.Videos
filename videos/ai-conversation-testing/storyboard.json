@@ -1,0 +1,262 @@
+{
+  "title": "AI Conversation Testing",
+  "output": "ai-conversation-testing",
+  "spoken": {
+    "QA": "Q.A."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI Conversation Testing",
+      "subtitle": "Versions, simulated customers and live comparisons",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A change to an AI profile can fix one conversation and break another. This video shows how to keep every version of a profile, test it against simulated customers, and compare two versions on live traffic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why test AI conversations",
+      "subtitle": "Know what a change does before customers do",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An AI profile is its instructions, its tools and its knowledge. Change one sentence, and the answers change for every customer."
+            },
+            {
+              "id": "why-2",
+              "text": "Trying a change by hand means typing the same questions again after every edit."
+            },
+            {
+              "id": "why-3",
+              "text": "A test case keeps a simulated customer and the conditions a good conversation meets. One model plays the customer, and another judges the result."
+            },
+            {
+              "id": "why-4",
+              "text": "Every save of a profile is kept as a version, so you can compare, restore, and send part of your real traffic to one version."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Versions, tests and workflow tasks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Versions belong to each AI profile. You open them from the profile's row under Artificial Intelligence, Profiles."
+            },
+            {
+              "id": "how-2",
+              "text": "With the AI Quality feature on, Artificial Intelligence, Tests keeps your test cases and every run of them."
+            },
+            {
+              "id": "how-3",
+              "text": "In workflows, Split Traffic with Use AI Profile shares live conversations between versions. The Simulate AI Conversation task, which runs a test as a workflow step, is in the AI quality workflows video."
+            },
+            {
+              "id": "how-4",
+              "text": "A test calls a model, so the site needs a working AI deployment. The tests need the permission Manage AI tests, QA cohorts and alert rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Profile versions",
+      "subtitle": "Compare and restore",
+      "short": "versions",
+      "clips": [
+        {
+          "id": "03-versions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ver-1",
+              "text": "Open Artificial Intelligence, Profiles. On the Contoso support assistant, open the actions menu and click Versions."
+            },
+            {
+              "id": "ver-2",
+              "text": "Every save of the profile is a row, numbered from one, with when it was saved and by whom. The Current badge marks the version the profile is at."
+            },
+            {
+              "id": "ver-3",
+              "text": "Click Compare on version 3. Every setting is listed, grouped like the tabs of the profile editor, with version 3 on the left and the profile as it is on the right."
+            },
+            {
+              "id": "ver-4",
+              "text": "Changed settings are highlighted and carry a Changed badge. Turn on Only differences to hide the rest, or pick another version in Compare with."
+            },
+            {
+              "id": "ver-5",
+              "text": "Restore Version 3 gives the profile that version's settings back. The restore is saved as a new version, with a note that says where it came from, so nothing is lost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a test case",
+      "subtitle": "A simulated customer and what success looks like",
+      "short": "tests",
+      "clips": [
+        {
+          "id": "04-test-case",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tc-1",
+              "text": "With the AI Quality feature on, open Artificial Intelligence, Tests, and click Add Test Case. Give it a Name, and choose the AI profile to test."
+            },
+            {
+              "id": "tc-2",
+              "text": "Version tests one saved version of the profile. Leave it empty to test the profile as it is."
+            },
+            {
+              "id": "tc-3",
+              "text": "Under Scenario, Simulated customer describes who the customer is, what they want and how they behave. Here, Jamie Chen was charged twice for one order and wants a refund today."
+            },
+            {
+              "id": "tc-4",
+              "text": "Conversation variables give the test the values a real conversation starts with. Mocked tools make a named tool return a fixed result, so the test books, charges and sends nothing for real."
+            },
+            {
+              "id": "tc-5",
+              "text": "Under Evaluation, Success criteria are the conditions a good conversation meets, one per line. Passing score is the lowest score out of 100 that passes."
+            },
+            {
+              "id": "tc-6",
+              "text": "Most customer turns is where the test stops if the customer has not finished. Customer model and Judge model choose which models play the customer and score. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Run tests and read the results",
+      "subtitle": "The pass rate, the verdict and the conversation",
+      "short": "runs",
+      "clips": [
+        {
+          "id": "05-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Click Run on a test. The run is queued and starts within a minute: its badge reads Queued, then Running. The page shows the Pass rate of the batch, and how many runs are Still running."
+            },
+            {
+              "id": "run-2",
+              "text": "Reload the page. Each run shows Passed, Failed or Error, with its score out of 100. Click View to open one."
+            },
+            {
+              "id": "run-3",
+              "text": "Verdict gives the result, the score, and each criterion, met or not, with the judge's reason. Conversation shows what the simulated customer and the AI said."
+            },
+            {
+              "id": "run-4",
+              "text": "A model answers a little differently each time. Select several tests and choose Run 5 times in the list's actions to see how often they pass. All Runs lists every run."
+            },
+            {
+              "id": "run-5",
+              "text": "Back on the Tests list, each test shows its latest result: Passed, Failed, Error or Not run yet. Edit reopens its form, which has its own Run button."
+            },
+            {
+              "id": "run-6",
+              "text": "The actions menu of a test has Run 5 Times, Runs for the history of that one test, and Delete, which keeps the runs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "A test from a real conversation",
+      "subtitle": "Keep the conversation that went wrong",
+      "clips": [
+        {
+          "id": "06-from-conversation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "real-1",
+              "text": "A conversation that went wrong makes a good test. Under Profiles, open the assistant's actions menu and choose View Chat History. Then open the actions of the conversation, and choose Create Test."
+            },
+            {
+              "id": "real-2",
+              "text": "The test case opens filled in from that conversation, with its customer and its variables. Review it, write the criteria it should have met, and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Compare on live traffic",
+      "subtitle": "Split Traffic and Use AI Profile",
+      "short": "live",
+      "clips": [
+        {
+          "id": "07-split",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "split-1",
+              "text": "To try a version on real customers, create a workflow that starts with AI Conversation Starting. It runs before the AI answers."
+            },
+            {
+              "id": "split-2",
+              "text": "Add Split Traffic. In Outcomes, write one name and weight per line, here Current 50 and Candidate 50. Keep the same outcome for keeps a returning customer on the same side."
+            },
+            {
+              "id": "split-3",
+              "text": "Connect Candidate to Use AI Profile. Choose the Profile, and enter a Version number from its Versions page. The other outcome answers with the profile as it is. The task ends on Done, or on Not starting when no conversation is starting."
+            },
+            {
+              "id": "split-4",
+              "text": "The first conversation on that version makes a copy of the profile, with a Version 3 copy badge in the profiles list. Leave the copy alone: its conversations report as version 3 of the original, so reports compare the two by Profile version."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep every version, test each change against simulated customers, and compare on live traffic before you commit. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
