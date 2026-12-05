@@ -1,0 +1,55 @@
+{
+  "name": "live-call-seed",
+  "displayName": "Seed for ai-live-call-actions",
+  "description": "",
+  "author": "",
+  "website": "",
+  "version": "1.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "settings",
+      "DefaultAIDeploymentSettings": { "DefaultChatDeploymentName": "gpt-4.1-mini", "DefaultUtilityDeploymentName": "gpt-4.1-mini" }
+    },
+    {
+      "name": "AIProfile",
+      "Profiles": [
+        {
+          "Source": "Azure", "Name": "contoso-assistant", "DisplayText": "Contoso assistant",
+          "WelcomeMessage": "Hello, how can I help you today?", "Type": "Chat", "TitleType": "InitialPrompt",
+          "Properties": { "AIProfileMetadata": { "SystemMessage": "You are the assistant of Contoso, a clinic. You help customers book, move and cancel appointments. Keep answers short." } }
+        },
+        {
+          "Source": "Azure", "Name": "contoso-billing-assistant", "DisplayText": "Contoso billing assistant",
+          "WelcomeMessage": "Hello, how can I help with your bill?", "Type": "Chat", "TitleType": "InitialPrompt",
+          "Properties": { "AIProfileMetadata": { "SystemMessage": "You are the billing assistant of Contoso. You answer questions about invoices and refunds. Keep answers short." } }
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "Users": [
+        { "UserName": "priya.patel", "Email": "priya.patel@example.com", "Password": "Password1!", "EmailConfirmed": true, "IsEnabled": true, "RoleNames": [] }
+      ]
+    },
+    {
+      "name": "WorkflowType",
+      "data": [
+        {
+          "WorkflowTypeId": "4watch0cancellations0000", "Name": "Watch for cancellations", "IsEnabled": true, "IsSingleton": false,
+          "LockTimeout": 0, "LockExpiration": 0, "DeleteFinishedWorkflows": false,
+          "Activities": [ { "ActivityId": "4watch0turn00000000000", "Name": "AIConversationTurnEvent", "X": 60, "Y": 60, "IsStart": true, "Properties": {} } ],
+          "Transitions": []
+        },
+        {
+          "WorkflowTypeId": "4callback0web0leads00000", "Name": "Call back web leads", "IsEnabled": true, "IsSingleton": false,
+          "LockTimeout": 0, "LockExpiration": 0, "DeleteFinishedWorkflows": false,
+          "Activities": [ { "ActivityId": "4callback0http0event000", "Name": "HttpRequestEvent", "X": 60, "Y": 60, "IsStart": true, "Properties": {} } ],
+          "Transitions": []
+        }
+      ]
+    }
+  ]
+}

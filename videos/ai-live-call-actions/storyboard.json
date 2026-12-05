@@ -1,0 +1,270 @@
+{
+  "title": "Act on a Live AI Call",
+  "output": "ai-live-call-actions",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Act on a Live AI Call",
+      "subtitle": "Workflows that step into a call the AI is holding",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "When an AI voice agent holds a phone call, a workflow can step in. This video shows the two tasks that act on a live call, how numbers typed on the keypad stay private, and how a workflow starts a call or a text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why act on a live call",
+      "subtitle": "Decisions from outside the conversation",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An AI voice agent handles a call on its own. Some moments need a decision from outside the conversation: a caller who mentions a lawyer, or an offer only a supervisor may approve."
+            },
+            {
+              "id": "why-2",
+              "text": "A workflow can make that decision, because it sees every turn of the call and can check your own systems."
+            },
+            {
+              "id": "why-3",
+              "text": "Two workflow tasks then act on the call itself, while the caller is still on the line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two tasks, one call",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Both tasks are in the workflow editor, under AI Conversations. AI Call Action sends the AI a note, hands the call over, switches the AI profile, or ends the call."
+            },
+            {
+              "id": "how-2",
+              "text": "Transfer AI Call rings a phone number, and can brief whoever answers before the caller is connected."
+            },
+            {
+              "id": "how-3",
+              "text": "Each task has a Call field. It is filled in with the call the workflow was started for, so a workflow that reacts to a turn, or one the AI runs as a tool, acts on its own call."
+            },
+            {
+              "id": "how-4",
+              "text": "Live AI calls need a phone provider, which the AI voice agent videos cover. This video shows the editors of the two tasks, not a call in progress."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Act on the call",
+      "subtitle": "The AI Call Action task",
+      "short": "action",
+      "clips": [
+        {
+          "id": "03-action",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "act-1",
+              "text": "Open a workflow that starts with AI Conversation Turn, here Watch for cancellations. Under AI Conversations in the activity list, drag AI Call Action onto the canvas."
+            },
+            {
+              "id": "act-2",
+              "text": "Action chooses what happens. Message the AI sends it a note, typed in Value, such as offer the retention discount. The AI acts on it in its own words."
+            },
+            {
+              "id": "act-3",
+              "text": "Hand the call to an agent stops the AI and rings the agent whose user name is in Value. Transfer the call to a phone number connects the caller to a number, written with its country code."
+            },
+            {
+              "id": "act-4",
+              "text": "Answer with another AI profile lets a different profile take over, with the same transcript and variables. End the call needs no value. Click Apply."
+            },
+            {
+              "id": "act-5",
+              "text": "The task has two outcomes, Done and Failed. Connect Failed to a notification, so a call that could not be changed never goes unnoticed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Warm and screened transfers",
+      "subtitle": "The Transfer AI Call task",
+      "short": "transfer",
+      "clips": [
+        {
+          "id": "04-transfer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tr-1",
+              "text": "Drag the Transfer AI Call task onto the canvas. Phone number is the number to ring, with its country code. How chooses the kind of transfer."
+            },
+            {
+              "id": "tr-2",
+              "text": "Cold connects the caller, and the AI drops off. Warm rings the number while the caller holds, and whoever answers hears a private briefing first. Screened also asks them whether they can take the call."
+            },
+            {
+              "id": "tr-3",
+              "text": "Briefing is what the person answering hears. Leave it empty, and the AI writes it from the conversation. Introduction is a line spoken once the two are connected."
+            },
+            {
+              "id": "tr-4",
+              "text": "Ring for sets how long the number rings, from 5 to 120 seconds. Hold audio is what the caller hears meanwhile. Show the caller's number displays their number instead of yours, where the carrier allows it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "When nobody takes the call",
+      "subtitle": "The caller goes back to the AI",
+      "clips": [
+        {
+          "id": "05-fallback",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "fall-1",
+              "text": "On a warm or screened transfer, the caller returns to the AI when the line is busy, nobody answers, a voicemail picks up, or the person says no."
+            },
+            {
+              "id": "fall-2",
+              "text": "The AI is told why, so it can offer to take a message or arrange a callback."
+            },
+            {
+              "id": "fall-3",
+              "text": "Warm and screened transfers need a phone provider that can place a second call, which Telnyx can. With another provider, the caller is transferred cold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Numbers on the keypad",
+      "subtitle": "The AI never hears them",
+      "short": "keypad",
+      "clips": [
+        {
+          "id": "06-keypad",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "key-1",
+              "text": "With the Contact Center Secure Data Capture feature on, an AI call can take a card number, an expiry date, a bank account number or an identity number on the caller's keypad."
+            },
+            {
+              "id": "key-2",
+              "text": "The AI switches to secure entry before it asks. From then on, the keys go to secure data capture, not to the AI, until the caller presses the pound key, or star to cancel."
+            },
+            {
+              "id": "key-3",
+              "text": "The AI learns only that the number was saved, and its masked form, such as the last four digits. The digits never reach the transcript, the activity or a log, and a security code is not kept at all."
+            },
+            {
+              "id": "key-4",
+              "text": "The saved reference and the masked value become conversation variables, so a workflow the AI runs as a tool can take the payment without seeing the number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Start a call or a text",
+      "subtitle": "The Create AI Activity task",
+      "short": "create",
+      "clips": [
+        {
+          "id": "07-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cr-1",
+              "text": "A workflow can also start an AI conversation. Drag the Create AI Activity task onto the canvas. Channel is Phone call or Text message, and AI profile is the profile that holds the conversation."
+            },
+            {
+              "id": "cr-2",
+              "text": "From is the number it comes from, or The default number. To is the customer's number, usually taken from whatever started the workflow. Variables gives the conversation the values it starts with."
+            },
+            {
+              "id": "cr-3",
+              "text": "The call or text is not placed at once. It goes out on the next pass of the automated activities, after the usual opt-out, do-not-call and calling-hours checks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Workflows to build first",
+      "subtitle": "Four starting points",
+      "short": "starting-points",
+      "clips": [
+        {
+          "id": "08-start",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "sp-1",
+              "text": "Save what the AI learned. Start with AI Chat Session Field Extracted, and update the contact with the value it captured."
+            },
+            {
+              "id": "sp-2",
+              "text": "Update another system. Start with AI Chat Session Post-Processed, and send the summary on with an HTTP Request."
+            },
+            {
+              "id": "sp-3",
+              "text": "Follow up after a call. Start with Contact Center Event set to Activity disposition applied, then send a text message or schedule a callback."
+            },
+            {
+              "id": "sp-4",
+              "text": "Alert someone when things go wrong. Start with a Timer, run a report of the problem conversations, and notify a supervisor when it has rows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A workflow can brief the AI, transfer the caller, keep typed numbers private, and start the next conversation. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+1
+00:00:03,200 --> 00:00:05,103
+Save what the AI learned.
+
+2
+00:00:05,103 --> 00:00:11,240
+Start with AI Chat Session Field Extracted, and update the contact with the value it captured.
+
+3
+00:00:11,990 --> 00:00:13,874
+Update another system.
+
+4
+00:00:13,874 --> 00:00:20,200
+Start with AI Chat Session Post-Processed, and send the summary on with an HTTP Request.
+
+5
+00:00:20,950 --> 00:00:22,666
+Follow up after a call.
+
+6
+00:00:22,666 --> 00:00:27,755
+Start with Contact Center Event set to Activity disposition applied, then send a
+
+7
+00:00:27,755 --> 00:00:30,240
+text message or schedule a callback.
+
+8
+00:00:30,990 --> 00:00:33,418
+Alert someone when things go wrong.
+
+9
+00:00:33,418 --> 00:00:38,098
+Start with a Timer, run a report of the problem conversations, and notify
+
+10
+00:00:38,098 --> 00:00:40,230
+a supervisor when it has rows.
+

@@ -1,0 +1,40 @@
+1
+00:00:03,209 --> 00:00:06,457
+A workflow can also start an AI conversation.
+
+2
+00:00:06,457 --> 00:00:09,960
+Drag the Create AI Activity task onto the canvas.
+
+3
+00:00:09,960 --> 00:00:14,673
+Channel is Phone call or Text message, and AI profile is the profile
+
+4
+00:00:14,673 --> 00:00:16,839
+that holds the conversation.
+
+5
+00:00:17,294 --> 00:00:21,032
+From is the number it comes from, or The default number.
+
+6
+00:00:21,032 --> 00:00:26,095
+To is the customer's number, usually taken from whatever started the workflow.
+
+7
+00:00:26,095 --> 00:00:30,014
+Variables gives the conversation the values it starts with.
+
+8
+00:00:30,465 --> 00:00:33,208
+The call or text is not placed at once.
+
+9
+00:00:33,208 --> 00:00:37,659
+It goes out on the next pass of the automated activities, after the
+
+10
+00:00:37,659 --> 00:00:41,195
+usual opt-out, do-not-call and calling-hours checks.
+

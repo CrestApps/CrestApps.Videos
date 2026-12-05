@@ -1,0 +1,364 @@
+1
+00:00:01,000 --> 00:00:05,471
+When an AI voice agent holds a phone call, a workflow can step in.
+
+2
+00:00:05,471 --> 00:00:09,508
+This video shows the two tasks that act on a live call, how
+
+3
+00:00:09,508 --> 00:00:14,166
+numbers typed on the keypad stay private, and how a workflow starts a
+
+4
+00:00:14,166 --> 00:00:15,470
+call or a text.
+
+5
+00:00:20,070 --> 00:00:23,349
+An AI voice agent handles a call on its own.
+
+6
+00:00:23,349 --> 00:00:27,613
+Some moments need a decision from outside the conversation:
+
+7
+00:00:27,613 --> 00:00:32,860
+a caller who mentions a lawyer, or an offer only a supervisor may approve.
+
+8
+00:00:33,610 --> 00:00:37,623
+A workflow can make that decision, because it sees every turn of the
+
+9
+00:00:37,623 --> 00:00:39,900
+call and can check your own systems.
+
+10
+00:00:40,650 --> 00:00:44,767
+Two workflow tasks then act on the call itself, while the caller is
+
+11
+00:00:44,767 --> 00:00:46,120
+still on the line.
+
+12
+00:00:50,320 --> 00:00:55,015
+Both tasks are in the workflow editor, under AI Conversations.
+
+13
+00:00:55,015 --> 00:00:59,917
+AI Call Action sends the AI a note, hands the call over, switches
+
+14
+00:00:59,917 --> 00:01:02,610
+the AI profile, or ends the call.
+
+15
+00:01:03,360 --> 00:01:07,899
+Transfer AI Call rings a phone number, and can brief whoever answers before
+
+16
+00:01:07,899 --> 00:01:09,580
+the caller is connected.
+
+17
+00:01:10,330 --> 00:01:12,243
+Each task has a Call field.
+
+18
+00:01:12,243 --> 00:01:16,185
+It is filled in with the call the workflow was started for, so
+
+19
+00:01:16,185 --> 00:01:19,721
+a workflow that reacts to a turn, or one the AI runs as
+
+20
+00:01:19,721 --> 00:01:21,750
+a tool, acts on its own call.
+
+21
+00:01:22,500 --> 00:01:27,711
+Live AI calls need a phone provider, which the AI voice agent videos cover.
+
+22
+00:01:27,711 --> 00:01:32,600
+This video shows the editors of the two tasks, not a call in progress.
+
+23
+00:01:36,829 --> 00:01:43,104
+Open a workflow that starts with AI Conversation Turn, here Watch for cancellations.
+
+24
+00:01:43,104 --> 00:01:49,169
+Under AI Conversations in the activity list, drag AI Call Action onto the canvas.
+
+25
+00:01:49,621 --> 00:01:51,867
+Action chooses what happens.
+
+26
+00:01:51,867 --> 00:01:57,881
+Message the AI sends it a note, typed in Value, such as offer the retention discount.
+
+27
+00:01:57,881 --> 00:02:00,591
+The AI acts on it in its own words.
+
+28
+00:02:01,043 --> 00:02:04,683
+Hand the call to an agent stops the AI and rings the agent
+
+29
+00:02:04,683 --> 00:02:06,617
+whose user name is in Value.
+
+30
+00:02:06,617 --> 00:02:10,826
+Transfer the call to a phone number connects the caller to a number,
+
+31
+00:02:10,826 --> 00:02:12,873
+written with its country code.
+
+32
+00:02:13,324 --> 00:02:18,419
+Answer with another AI profile lets a different profile take over, with the
+
+33
+00:02:18,419 --> 00:02:20,683
+same transcript and variables.
+
+34
+00:02:20,683 --> 00:02:22,822
+End the call needs no value.
+
+35
+00:02:22,822 --> 00:02:23,954
+Click Apply.
+
+36
+00:02:25,464 --> 00:02:28,911
+The task has two outcomes, Done and Failed.
+
+37
+00:02:28,911 --> 00:02:35,734
+Connect Failed to a notification, so a call that could not be changed never goes unnoticed.
+
+38
+00:02:39,924 --> 00:02:43,342
+Drag the Transfer AI Call task onto the canvas.
+
+39
+00:02:43,342 --> 00:02:47,469
+Phone number is the number to ring, with its country code.
+
+40
+00:02:47,469 --> 00:02:49,984
+How chooses the kind of transfer.
+
+41
+00:02:50,449 --> 00:02:53,619
+Cold connects the caller, and the AI drops off.
+
+42
+00:02:53,619 --> 00:02:59,780
+Warm rings the number while the caller holds, and whoever answers hears a private briefing first.
+
+43
+00:02:59,780 --> 00:03:03,429
+Screened also asks them whether they can take the call.
+
+44
+00:03:03,882 --> 00:03:07,051
+Briefing is what the person answering hears.
+
+45
+00:03:07,051 --> 00:03:11,170
+Leave it empty, and the AI writes it from the conversation.
+
+46
+00:03:11,170 --> 00:03:15,162
+Introduction is a line spoken once the two are connected.
+
+47
+00:03:15,613 --> 00:03:19,948
+Ring for sets how long the number rings, from 5 to 120 seconds.
+
+48
+00:03:19,948 --> 00:03:23,214
+Hold audio is what the caller hears meanwhile.
+
+49
+00:03:23,214 --> 00:03:29,433
+Show the caller's number displays their number instead of yours, where the carrier allows it.
+
+50
+00:03:33,633 --> 00:03:38,251
+On a warm or screened transfer, the caller returns to the AI when
+
+51
+00:03:38,251 --> 00:03:43,713
+the line is busy, nobody answers, a voicemail picks up, or the person says no.
+
+52
+00:03:44,463 --> 00:03:47,847
+The AI is told why, so it can offer to take a message
+
+53
+00:03:47,847 --> 00:03:49,453
+or arrange a callback.
+
+54
+00:03:50,203 --> 00:03:55,103
+Warm and screened transfers need a phone provider that can place a second
+
+55
+00:03:55,103 --> 00:03:56,902
+call, which Telnyx can.
+
+56
+00:03:56,902 --> 00:04:00,623
+With another provider, the caller is transferred cold.
+
+57
+00:04:04,823 --> 00:04:09,307
+With the Contact Center Secure Data Capture feature on, an AI call can
+
+58
+00:04:09,307 --> 00:04:13,378
+take a card number, an expiry date, a bank account number or an
+
+59
+00:04:13,378 --> 00:04:16,033
+identity number on the caller's keypad.
+
+60
+00:04:16,783 --> 00:04:20,394
+The AI switches to secure entry before it asks.
+
+61
+00:04:20,394 --> 00:04:24,891
+From then on, the keys go to secure data capture, not to the
+
+62
+00:04:24,891 --> 00:04:29,523
+AI, until the caller presses the pound key, or star to cancel.
+
+63
+00:04:30,273 --> 00:04:34,606
+The AI learns only that the number was saved, and its masked form,
+
+64
+00:04:34,606 --> 00:04:36,713
+such as the last four digits.
+
+65
+00:04:36,713 --> 00:04:41,106
+The digits never reach the transcript, the activity or a log, and a
+
+66
+00:04:41,106 --> 00:04:43,453
+security code is not kept at all.
+
+67
+00:04:44,203 --> 00:04:49,258
+The saved reference and the masked value become conversation variables, so a workflow
+
+68
+00:04:49,258 --> 00:04:53,423
+the AI runs as a tool can take the payment without seeing the number.
+
+69
+00:04:57,632 --> 00:05:00,880
+A workflow can also start an AI conversation.
+
+70
+00:05:00,880 --> 00:05:04,383
+Drag the Create AI Activity task onto the canvas.
+
+71
+00:05:04,383 --> 00:05:09,096
+Channel is Phone call or Text message, and AI profile is the profile
+
+72
+00:05:09,096 --> 00:05:11,262
+that holds the conversation.
+
+73
+00:05:11,717 --> 00:05:15,455
+From is the number it comes from, or The default number.
+
+74
+00:05:15,455 --> 00:05:20,519
+To is the customer's number, usually taken from whatever started the workflow.
+
+75
+00:05:20,519 --> 00:05:24,437
+Variables gives the conversation the values it starts with.
+
+76
+00:05:24,888 --> 00:05:27,632
+The call or text is not placed at once.
+
+77
+00:05:27,632 --> 00:05:32,082
+It goes out on the next pass of the automated activities, after the
+
+78
+00:05:32,082 --> 00:05:35,618
+usual opt-out, do-not-call and calling-hours checks.
+
+79
+00:05:39,818 --> 00:05:41,721
+Save what the AI learned.
+
+80
+00:05:41,721 --> 00:05:47,858
+Start with AI Chat Session Field Extracted, and update the contact with the value it captured.
+
+81
+00:05:48,608 --> 00:05:50,493
+Update another system.
+
+82
+00:05:50,493 --> 00:05:56,818
+Start with AI Chat Session Post-Processed, and send the summary on with an HTTP Request.
+
+83
+00:05:57,568 --> 00:05:59,284
+Follow up after a call.
+
+84
+00:05:59,284 --> 00:06:04,373
+Start with Contact Center Event set to Activity disposition applied, then send a
+
+85
+00:06:04,373 --> 00:06:06,858
+text message or schedule a callback.
+
+86
+00:06:07,608 --> 00:06:10,037
+Alert someone when things go wrong.
+
+87
+00:06:10,037 --> 00:06:14,716
+Start with a Timer, run a report of the problem conversations, and notify
+
+88
+00:06:14,716 --> 00:06:16,848
+a supervisor when it has rows.
+
+89
+00:06:18,848 --> 00:06:23,794
+A workflow can brief the AI, transfer the caller, keep typed numbers private,
+
+90
+00:06:23,794 --> 00:06:26,059
+and start the next conversation.
+
+91
+00:06:26,059 --> 00:06:27,608
+Thanks for watching.
+
