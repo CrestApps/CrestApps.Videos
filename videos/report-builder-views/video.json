@@ -1,0 +1,87 @@
+{
+  "title": "Report Builder Views: Prepare Data Once and Refresh It on a Schedule | CrestApps for Orchard Core",
+  "description": "Several reports often need the same joined, filtered and calculated data, and building it in each report repeats the work. A view of the CrestApps Report Builder prepares that data set once: reports use its columns as fields, and a view over a lot of data can store its result on a schedule so reports read it quickly.\n\nIn this video:\n• Why views, and where they are\n• Create a view: View name, Description, the design and Save\n• Refresh on a schedule: Live, the schedules, Refresh now, and the owner's access\n• The list of views: schedule, last refresh, Edit and Delete\n• Use a view in a report",
+  "hashtags": [
+    "OrchardCore",
+    "Reports",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "report builder",
+    "reports",
+    "report views",
+    "reusable data set",
+    "scheduled refresh",
+    "snapshot",
+    "materialized view",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why views"
+    },
+    {
+      "time": "0:43",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:14",
+      "title": "Create a view"
+    },
+    {
+      "time": "1:50",
+      "title": "Refresh on a schedule"
+    },
+    {
+      "time": "2:40",
+      "title": "The list of views"
+    },
+    {
+      "time": "3:04",
+      "title": "Use a view"
+    },
+    {
+      "time": "3:31",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: reuse data with views",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/report-builder/views"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/report-builder"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "pullRequest": 814,
+    "feature": "CrestApps.OrchardCore.Reports.Builder"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/report-builder/views.md"
+  ],
+  "length": "3:42"
+}

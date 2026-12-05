@@ -1,0 +1,152 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.000
+A view prepares a data set once, joined, filtered and calculated, so many
+
+00:00:06.000 --> 00:00:08.025
+reports can start from it.
+
+00:00:08.025 --> 00:00:12.709
+This video shows how to create a view in the Report Builder, refresh
+
+00:00:12.709 --> 00:00:15.620
+it on a schedule, and use it in reports.
+
+00:00:20.220 --> 00:00:23.367
+Several reports often need the same data:
+
+00:00:23.367 --> 00:00:27.920
+the same data sets, the same join, the same calculated fields.
+
+00:00:28.670 --> 00:00:32.965
+Built in each report, that work is repeated, and a later change has
+
+00:00:32.965 --> 00:00:35.200
+to be made in every one of them.
+
+00:00:35.950 --> 00:00:37.522
+A view does it once.
+
+00:00:37.522 --> 00:00:42.720
+Reports use its columns as fields, and a change to the view reaches all of them.
+
+00:00:46.920 --> 00:00:49.593
+Reports, Report Views lists the views.
+
+00:00:49.593 --> 00:00:54.271
+Everyone who builds reports can use every view; only its owner, and the
+
+00:00:54.271 --> 00:00:57.430
+people who manage every report, can change it.
+
+00:00:58.180 --> 00:01:03.981
+A view is built in the same builder, without visuals, sharing, drafts or versions:
+
+00:01:03.981 --> 00:01:07.540
+you save it, and reports use the change at once.
+
+00:01:08.290 --> 00:01:13.330
+In a report, a view is a data set of the Report views data source.
+
+00:01:17.533 --> 00:01:18.764
+Click Add View.
+
+00:01:18.764 --> 00:01:23.042
+On the Settings tab, enter the View name, which is how reports list
+
+00:01:23.042 --> 00:01:27.203
+it, and a Description that tells other builders what it prepares.
+
+00:01:28.804 --> 00:01:34.929
+On the Design tab, add the data sets, the joins, the calculated fields and the filters.
+
+00:01:34.929 --> 00:01:36.773
+Then drag the columns:
+
+00:01:36.773 --> 00:01:39.144
+they are what reports can use.
+
+00:01:44.710 --> 00:01:45.929
+Click Save.
+
+00:01:45.929 --> 00:01:49.730
+A view needs a name, and it cannot read itself.
+
+00:01:53.960 --> 00:01:57.211
+A view runs each time a report reads it:
+
+00:01:57.211 --> 00:01:58.553
+that is Live.
+
+00:01:58.553 --> 00:02:03.288
+For a view over a lot of data, pick a schedule under Refresh:
+
+00:02:03.288 --> 00:02:07.740
+Every 15 minutes, Every hour, Every 6 hours or Every day.
+
+00:02:08.192 --> 00:02:14.639
+A scheduled view stores its result, and reports read it quickly, as of the last refresh.
+
+00:02:14.639 --> 00:02:18.686
+Save, and the tab says the view is not refreshed yet:
+
+00:02:18.686 --> 00:02:21.292
+until then, reports run it live.
+
+00:02:21.747 --> 00:02:24.040
+Refresh now updates it at once.
+
+00:02:24.040 --> 00:02:28.687
+The tab then shows when it last refreshed and how many rows it holds.
+
+00:02:29.141 --> 00:02:34.121
+A scheduled view refreshes with its owner's access, so everyone who uses it
+
+00:02:34.121 --> 00:02:36.211
+sees what the owner may see.
+
+00:02:36.211 --> 00:02:39.531
+Schedule only views whose data they may all see.
+
+00:02:43.721 --> 00:02:48.627
+Report Views shows each view with its description, its number of columns, its
+
+00:02:48.627 --> 00:02:52.941
+owner, and Live or its schedule, with the time of the last refresh.
+
+00:02:53.393 --> 00:02:56.368
+Edit opens a view, and Delete removes it.
+
+00:02:56.368 --> 00:03:00.608
+A view that a report or another view reads cannot be deleted:
+
+00:03:00.608 --> 00:03:03.013
+the message names what reads it.
+
+00:03:07.195 --> 00:03:11.433
+In a report, click Add data set, pick Report views on the left,
+
+00:03:11.433 --> 00:03:12.845
+and add the view.
+
+00:03:12.845 --> 00:03:14.995
+Its columns appear as fields.
+
+00:03:20.167 --> 00:03:23.406
+From there it is a data set like any other:
+
+00:03:23.406 --> 00:03:28.099
+join it to other data sets, filter it, and add calculated fields.
+
+00:03:28.099 --> 00:03:30.677
+A view can read other views, too.
+
+00:03:32.677 --> 00:03:36.537
+Prepare the data once in a view, refresh it on a schedule when
+
+00:03:36.537 --> 00:03:39.261
+it is heavy, and build your reports on it.
+
+00:03:39.261 --> 00:03:40.737
+Thanks for watching.
+

@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "DefaultOwnerUserName": "admin",
+      "Views": [
+        {
+          "itemId": "rb-views-completed",
+          "displayText": "Completed activities",
+          "description": "Completed activities with their campaign and disposition.",
+          "refreshIntervalMinutes": 0,
+          "query": {
+            "dataSets": [
+              { "alias": "A", "source": "Omnichannel", "dataSet": "Activities", "displayName": "Activities" }
+            ],
+            "filters": [
+              { "id": "status", "field": "A.Status", "stage": "Rows", "operator": "Equals", "values": [ "Completed" ] }
+            ],
+            "columns": [
+              { "id": "id", "field": "A.ItemId", "label": "Activity ID" },
+              { "id": "campaign", "field": "A.Campaign", "label": "Campaign" },
+              { "id": "disposition", "field": "A.Disposition", "label": "Disposition" },
+              { "id": "completed", "field": "A.CompletedUtc", "label": "Completed", "format": "g" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
