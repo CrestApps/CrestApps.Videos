@@ -1,0 +1,233 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.885
+Before an agent can sell your products, it has to know them.
+
+00:00:04.885 --> 00:00:09.359
+This video shows which products agents may show and buy, the feed your
+
+00:00:09.359 --> 00:00:13.892
+store publishes for ChatGPT, how to push it to agent platforms, and how
+
+00:00:13.892 --> 00:00:16.070
+your own AI assistant can sell.
+
+00:00:20.670 --> 00:00:23.486
+An AI agent recommends what it knows.
+
+00:00:23.486 --> 00:00:26.170
+It learns your catalog from a feed:
+
+00:00:26.170 --> 00:00:31.540
+a file with every product, its price, its photo, and whether it is in stock.
+
+00:00:32.290 --> 00:00:35.986
+A feed that is out of date sells products you do not have,
+
+00:00:35.986 --> 00:00:37.950
+at prices you do not charge.
+
+00:00:38.700 --> 00:00:42.696
+Your store builds the feed from your catalog, keeps it current, and sends
+
+00:00:42.696 --> 00:00:44.820
+it to the platforms that ask for it.
+
+00:00:49.020 --> 00:00:54.066
+The feed uses the products, prices, photos and stock of your shopping feed,
+
+00:00:54.066 --> 00:00:58.240
+and the name, website and policy links of your store profile.
+
+00:00:58.990 --> 00:01:04.872
+Settings, Commerce, Product Feeds decides whether agents may show and buy your products.
+
+00:01:04.872 --> 00:01:07.250
+A product can decide for itself.
+
+00:01:08.000 --> 00:01:14.690
+Settings, Commerce, Agent Feeds publishes the feed in OpenAI's format, and pushes it
+
+00:01:14.690 --> 00:01:17.960
+over SFTP or to a platform's feed API.
+
+00:01:22.189 --> 00:01:25.113
+Open Settings, Commerce, Product Feeds.
+
+00:01:25.113 --> 00:01:29.921
+Show products to AI agents lets agents show your products to buyers.
+
+00:01:29.921 --> 00:01:34.145
+Let AI agents check products out lets them buy for a buyer.
+
+00:01:34.145 --> 00:01:37.329
+Agents can only buy products they may show.
+
+00:01:37.780 --> 00:01:39.952
+A product can say otherwise.
+
+00:01:39.952 --> 00:01:44.297
+On a product with the Product Feed part, Show to AI agents and
+
+00:01:44.297 --> 00:01:48.770
+Let AI agents check out are each The store's default, Yes or No.
+
+00:01:52.956 --> 00:01:55.895
+Open Settings, Commerce, Agent Feeds.
+
+00:01:55.895 --> 00:02:01.500
+The OpenAI Product Feed card shows the feed's two addresses for ChatGPT, one
+
+00:02:01.500 --> 00:02:04.576
+for each file format the feed comes in.
+
+00:02:05.034 --> 00:02:08.061
+It says how many items are in the feed, and how many are
+
+00:02:08.061 --> 00:02:11.772
+left out because they would be refused, with the reason for each, such
+
+00:02:11.772 --> 00:02:13.384
+as a product with no brand.
+
+00:02:13.834 --> 00:02:18.434
+Target countries are the two-letter codes of the countries you sell to through
+
+00:02:18.434 --> 00:02:20.077
+agents, apart by commas.
+
+00:02:20.077 --> 00:02:22.814
+Leave it empty for your store's own country.
+
+00:02:27.014 --> 00:02:32.845
+OpenAI reads the feed from an SFTP server it gives the stores it approves.
+
+00:02:32.845 --> 00:02:38.604
+In the Daily SFTP Push card, tick Push the full feed over SFTP every day.
+
+00:02:39.055 --> 00:02:43.342
+Enter the Host, the Port and the User name, and a Password, or
+
+00:02:43.342 --> 00:02:46.115
+a Private key with its Key passphrase.
+
+00:02:46.574 --> 00:02:49.556
+A saved password or key is not shown again.
+
+00:02:49.556 --> 00:02:53.998
+Leave the field empty to keep it, or tick Remove the saved password
+
+00:02:53.998 --> 00:02:56.554
+or Remove the saved key to clear it.
+
+00:02:57.004 --> 00:02:59.416
+Host key fingerprint is optional:
+
+00:02:59.416 --> 00:03:02.817
+the push stops when the server shows another key.
+
+00:03:02.817 --> 00:03:04.981
+Folder is where the files go.
+
+00:03:04.981 --> 00:03:11.164
+File format has two choices, both gzipped, and Currency prices the whole feed in one currency.
+
+00:03:11.615 --> 00:03:16.410
+Each push writes the whole catalog and replaces the files of the last one.
+
+00:03:16.410 --> 00:03:21.265
+The card shows when the last push ran, and whether it was Pushed or Failed.
+
+00:03:25.512 --> 00:03:30.078
+Some platforms host a feed that you push your products to.
+
+00:03:30.078 --> 00:03:34.502
+In the ACP Feed APIs card, under Add a feed API, enter a
+
+00:03:34.502 --> 00:03:38.212
+Name, the platform's Address, and its API key.
+
+00:03:38.683 --> 00:03:42.556
+Feed ID, Target country and Currency are optional.
+
+00:03:42.556 --> 00:03:47.881
+Leave Feed ID empty, and your store creates the feed on the first push.
+
+00:03:47.881 --> 00:03:52.998
+After you save, Push products to this platform turns the feed API on
+
+00:03:52.998 --> 00:03:56.663
+or off, and Remove this feed API takes it away.
+
+00:03:57.192 --> 00:04:01.717
+Your store pushes every product once a day, and pushes a product again
+
+00:04:01.717 --> 00:04:04.574
+when it is published or its stock changes.
+
+00:04:04.574 --> 00:04:08.801
+Under each saved feed API, the card shows when the last push ran,
+
+00:04:08.801 --> 00:04:11.302
+and whether it was Pushed or Failed.
+
+00:04:15.497 --> 00:04:18.242
+Your own AI assistant can sell too.
+
+00:04:18.242 --> 00:04:21.657
+Open an AI profile, and its Capabilities tab.
+
+00:04:21.657 --> 00:04:27.817
+Under Tools, the Commerce category has Search store products, Get store product, Start
+
+00:04:27.817 --> 00:04:31.767
+store checkout, Add to store cart and Get store cart.
+
+00:04:32.218 --> 00:04:36.940
+With them, the assistant finds products for a visitor, fills the visitor's own
+
+00:04:36.940 --> 00:04:39.807
+cart, and gives them a link to your checkout.
+
+00:04:39.807 --> 00:04:41.438
+It never pays for them.
+
+00:04:41.889 --> 00:04:46.109
+Under Agents, on the same tab, the Shop Agent brings these five tools
+
+00:04:46.109 --> 00:04:48.753
+with it, and knows how to help a shopper.
+
+00:04:48.753 --> 00:04:53.479
+Tick it instead of the tools, and the assistant hands shopping requests to it.
+
+00:04:53.930 --> 00:04:57.911
+A shopper's own browser assistant can use the same tools.
+
+00:04:57.911 --> 00:05:04.040
+Under Settings, Artificial Intelligence, on the WebMCP card, tick Offer storefront tools to
+
+00:05:04.040 --> 00:05:06.820
+visitors, and tick the tools to offer.
+
+00:05:11.022 --> 00:05:14.746
+The feature is Agent Product Feeds, under Tools, Features.
+
+00:05:14.746 --> 00:05:18.295
+It turns on Agentic Commerce and Product Feeds with it.
+
+00:05:18.295 --> 00:05:23.241
+The Agent Feeds page needs the Manage agent product feeds permission, which the
+
+00:05:23.241 --> 00:05:26.092
+Administrator and Store manager roles have.
+
+00:05:28.092 --> 00:05:32.211
+Choose what agents may show, check the feed, and push it where your
+
+00:05:32.211 --> 00:05:36.105
+platforms read it, and agents always sell what you really have.
+
+00:05:36.105 --> 00:05:37.572
+Thanks for watching.
+

@@ -1,0 +1,103 @@
+{
+  "title": "Product Feeds for AI Agents and ChatGPT, and Your Own AI Assistant | CrestApps for Orchard Core",
+  "description": "An AI agent recommends what it knows, and it learns your catalog from a feed. A feed that is out of date sells products you do not have, at prices you do not charge. CrestApps Agent Product Feeds builds the feed from your catalog in OpenAI's format, shows which products are left out and why, pushes it every day over SFTP, and keeps agent platforms that host a feed API up to date. Your own AI assistant can sell from the same catalog.\n\nIn this video:\n• Why feeds for agents, and the two settings pages behind them\n• Which products agents may show and buy: the store's default and each product\n• The OpenAI Product Feed: its addresses, what is left out, and target countries\n• The daily SFTP push\n• Pushing products to a platform's feed API, and when the store pushes\n• Your own AI assistant: the store tools and the Shop Agent on an AI profile, and storefront tools for visitors\n• The feature and the permission",
+  "hashtags": [
+    "OrchardCore",
+    "AgenticCommerce",
+    "Ecommerce",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "agentic commerce",
+    "product feed",
+    "OpenAI Product Feed",
+    "ChatGPT shopping",
+    "AI agents",
+    "SFTP",
+    "ACP feed API",
+    "AI assistant",
+    "WebMCP",
+    "ecommerce",
+    "ASP.NET Core",
+    ".NET"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Commerce and Store",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why feeds for agents"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:18",
+      "title": "Which products agents may show"
+    },
+    {
+      "time": "1:49",
+      "title": "The OpenAI Product Feed"
+    },
+    {
+      "time": "2:23",
+      "title": "Push the feed over SFTP"
+    },
+    {
+      "time": "3:22",
+      "title": "Push products to a feed API"
+    },
+    {
+      "time": "4:12",
+      "title": "Your own AI assistant"
+    },
+    {
+      "time": "5:07",
+      "title": "Who may change the feeds"
+    },
+    {
+      "time": "5:27",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Feeds for AI agents (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/product-listings#feeds-for-ai-agents"
+    },
+    {
+      "label": "Sell through AI agents (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/ai-agents"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/agentic-commerce#agent-product-feeds"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AgenticCommerce.Feeds"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/product-listings.md",
+    "src/CrestApps.Docs/docs/user-manual/commerce/ai-agents.md"
+  ],
+  "length": "5:39",
+  "produced": "2026-12-05"
+}

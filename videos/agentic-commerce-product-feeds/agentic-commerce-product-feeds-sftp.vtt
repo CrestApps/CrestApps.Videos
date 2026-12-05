@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:09.031
+OpenAI reads the feed from an SFTP server it gives the stores it approves.
+
+00:00:09.031 --> 00:00:14.790
+In the Daily SFTP Push card, tick Push the full feed over SFTP every day.
+
+00:00:15.241 --> 00:00:19.527
+Enter the Host, the Port and the User name, and a Password, or
+
+00:00:19.527 --> 00:00:22.301
+a Private key with its Key passphrase.
+
+00:00:22.760 --> 00:00:25.742
+A saved password or key is not shown again.
+
+00:00:25.742 --> 00:00:30.184
+Leave the field empty to keep it, or tick Remove the saved password
+
+00:00:30.184 --> 00:00:32.740
+or Remove the saved key to clear it.
+
+00:00:33.190 --> 00:00:35.601
+Host key fingerprint is optional:
+
+00:00:35.601 --> 00:00:39.002
+the push stops when the server shows another key.
+
+00:00:39.002 --> 00:00:41.166
+Folder is where the files go.
+
+00:00:41.166 --> 00:00:47.350
+File format has two choices, both gzipped, and Currency prices the whole feed in one currency.
+
+00:00:47.801 --> 00:00:52.596
+Each push writes the whole catalog and replaces the files of the last one.
+
+00:00:52.596 --> 00:00:57.451
+The card shows when the last push ran, and whether it was Pushed or Failed.
+
