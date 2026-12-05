@@ -45,6 +45,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Realtime Voice: Set Up a Spoken Conversation With Your AI Assistant](videos/ai-realtime-voice) | 4:42 | [https://youtu.be/-cuUgCEB_wc](https://youtu.be/-cuUgCEB_wc) | CrestApps/CrestApps.OrchardCore |
 | [AI Roles and Permissions: Who Can Do What With AI](videos/ai-roles-permissions) | 3:31 | [https://youtu.be/M7qNeIcrasU](https://youtu.be/M7qNeIcrasU) | CrestApps/CrestApps.OrchardCore |
 | [AI Site Settings: A Tour of Settings, Artificial Intelligence](videos/ai-site-settings) | 3:40 | [https://youtu.be/MhyG13Wmmuk](https://youtu.be/MhyG13Wmmuk) | CrestApps/CrestApps.OrchardCore |
+| [AI Speaking Styles, Guardrails and Conversation Privacy](videos/ai-speaking-style-guardrails-privacy) | 6:51 | [https://youtu.be/_f0pGEIYPu4](https://youtu.be/_f0pGEIYPu4) | CrestApps/CrestApps.OrchardCore |
 | [AI Tool Parameters: What the Assistant Fills In, and What It Never Sees](videos/ai-tool-instance-parameters) | 5:23 | [https://youtu.be/faMkwDek69s](https://youtu.be/faMkwDek69s) | CrestApps/CrestApps.OrchardCore |
 | [AI Tools and Tool Instances: Let an Assistant Take Action](videos/ai-tools-and-tool-instances) | 6:10 | [https://youtu.be/nJI61orbkyM](https://youtu.be/nJI61orbkyM) | CrestApps/CrestApps.OrchardCore |
 | [AI Usage Analytics: Models, Tokens, Voice Calls and Report Builder Data Sets](videos/ai-usage-analytics) | 6:24 | [https://youtu.be/xj8zAkkehKc](https://youtu.be/xj8zAkkehKc) | CrestApps/CrestApps.OrchardCore |
@@ -139,6 +140,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Setup: Connect SMS and Start Receiving Texts](videos/messaging-setup) | 5:59 | [https://youtu.be/qglLcS_dp8s](https://youtu.be/qglLcS_dp8s) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Templates and Broadcasts: Canned Replies and Group Texts](videos/messaging-templates-broadcasts) | 5:32 | [https://youtu.be/nBWsEwCUFsQ](https://youtu.be/nBWsEwCUFsQ) | CrestApps/CrestApps.OrchardCore |
+| [NLWeb: Let People and AI Agents Ask Your Site Questions](videos/nlweb) | 6:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Management 2.0 Walkthroughs](videos/omnichannel-2-walkthroughs) | 6:43 | [https://youtu.be/YPLb7Wf9f-4](https://youtu.be/YPLb7Wf9f-4) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Accounts and Opportunities: Companies, Deals and CRM Reports](videos/omnichannel-accounts-opportunities) | 4:28 | [https://youtu.be/_lmSYRe75h4](https://youtu.be/_lmSYRe75h4) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Activities: Work, Complete and Log Calls and Texts](videos/omnichannel-activities) | 5:19 | [https://youtu.be/o8cWTXlrHPs](https://youtu.be/o8cWTXlrHPs) | CrestApps/CrestApps.OrchardCore |
