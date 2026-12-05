@@ -1,0 +1,48 @@
+1
+00:00:03,230 --> 00:00:06,481
+A view runs each time a report reads it:
+
+2
+00:00:06,481 --> 00:00:07,823
+that is Live.
+
+3
+00:00:07,823 --> 00:00:12,558
+For a view over a lot of data, pick a schedule under Refresh:
+
+4
+00:00:12,558 --> 00:00:17,010
+Every 15 minutes, Every hour, Every 6 hours or Every day.
+
+5
+00:00:17,462 --> 00:00:23,909
+A scheduled view stores its result, and reports read it quickly, as of the last refresh.
+
+6
+00:00:23,909 --> 00:00:27,956
+Save, and the tab says the view is not refreshed yet:
+
+7
+00:00:27,956 --> 00:00:30,562
+until then, reports run it live.
+
+8
+00:00:31,017 --> 00:00:33,310
+Refresh now updates it at once.
+
+9
+00:00:33,310 --> 00:00:37,957
+The tab then shows when it last refreshed and how many rows it holds.
+
+10
+00:00:38,411 --> 00:00:43,391
+A scheduled view refreshes with its owner's access, so everyone who uses it
+
+11
+00:00:43,391 --> 00:00:45,481
+sees what the owner may see.
+
+12
+00:00:45,481 --> 00:00:48,801
+Schedule only views whose data they may all see.
+
