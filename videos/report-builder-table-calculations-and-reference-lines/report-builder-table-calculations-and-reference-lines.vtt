@@ -1,0 +1,209 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.010
+A total tells you how much.
+
+00:00:03.010 --> 00:00:05.812
+A calculation tells you how it compares:
+
+00:00:05.812 --> 00:00:08.127
+its share, its rank, its change.
+
+00:00:08.127 --> 00:00:12.513
+This video shows how the Report Builder shows a measure as a quick
+
+00:00:12.513 --> 00:00:16.290
+table calculation, and draws reference lines on a chart.
+
+00:00:20.890 --> 00:00:23.676
+A column of totals answers one question:
+
+00:00:23.676 --> 00:00:24.584
+how many.
+
+00:00:24.584 --> 00:00:26.582
+The next questions compare:
+
+00:00:26.582 --> 00:00:31.790
+what share of the whole, which comes first, how much it changed since last week.
+
+00:00:32.540 --> 00:00:35.091
+Each of those would need a formula.
+
+00:00:35.091 --> 00:00:37.394
+Show as gives them from a list:
+
+00:00:37.394 --> 00:00:42.310
+percent of total, running total, difference, percent difference and rank.
+
+00:00:43.060 --> 00:00:46.939
+On a chart, a reference line does the same for the eye:
+
+00:00:46.939 --> 00:00:50.690
+a dashed line at the average, the median or a target.
+
+00:00:54.890 --> 00:00:59.393
+Show as is a setting of a measure, on the Design tab of a report:
+
+00:00:59.393 --> 00:01:02.500
+in the column's menu, and under Properties.
+
+00:01:03.250 --> 00:01:07.439
+A calculation runs over the values in the order the table shows them,
+
+00:01:07.439 --> 00:01:11.070
+so the sort of the report decides how a running total runs.
+
+00:01:11.820 --> 00:01:16.017
+Reference lines are a setting of a chart, in the Visuals card.
+
+00:01:16.017 --> 00:01:18.610
+Bar, line and area charts draw them.
+
+00:01:22.798 --> 00:01:26.025
+This report counts activities by status.
+
+00:01:26.025 --> 00:01:31.988
+Click the arrow on Number of rows, point at Show as, and pick Percent of total.
+
+00:01:32.439 --> 00:01:36.719
+Each status shows its share of all the activities, and the column is
+
+00:01:36.719 --> 00:01:40.479
+named after its calculation, so readers know what they see.
+
+00:01:40.929 --> 00:01:45.849
+To keep the count beside it, drag Number of rows onto Columns a second time:
+
+00:01:45.849 --> 00:01:49.449
+one column shows the value, the other the calculation.
+
+00:01:49.901 --> 00:01:53.357
+Under Properties, Show as holds the same list.
+
+00:01:53.357 --> 00:01:56.945
+Rank numbers the values, with 1 for the largest.
+
+00:01:56.945 --> 00:01:59.071
+Equal values share a rank.
+
+00:01:59.549 --> 00:02:02.570
+Running total adds the values up to each row.
+
+00:02:02.570 --> 00:02:08.019
+This report is sorted from the largest status down, so the last row reaches the total.
+
+00:02:08.477 --> 00:02:13.157
+The Total row keeps the plain total, whatever the column is shown as.
+
+00:02:17.296 --> 00:02:20.954
+This report counts activities per week, sorted by week.
+
+00:02:20.954 --> 00:02:24.311
+Show the second count as Difference from previous:
+
+00:02:24.311 --> 00:02:27.549
+each week shows its change from the week before.
+
+00:02:27.549 --> 00:02:31.026
+A rise has a plus sign, and the first week is empty.
+
+00:02:31.478 --> 00:02:36.898
+Percent difference from previous gives the same change as a percentage of the week before.
+
+00:02:37.376 --> 00:02:41.316
+Type a Header of your own, such as Change, and the column's pill
+
+00:02:41.316 --> 00:02:43.906
+shows a small badge for its calculation.
+
+00:02:44.392 --> 00:02:47.321
+Percentages show with one decimal.
+
+00:02:47.321 --> 00:02:53.032
+To change that, set the column's Format to a percent format, such as P0.
+
+00:02:57.222 --> 00:03:00.729
+In a cross-tab, a calculation can run three ways.
+
+00:03:00.729 --> 00:03:05.575
+This one has statuses down the side and channels across the top, shown
+
+00:03:05.575 --> 00:03:07.232
+as Percent of total.
+
+00:03:07.684 --> 00:03:10.357
+Compute along starts on Down the rows:
+
+00:03:10.357 --> 00:03:15.944
+each cell is its share of its column, so a status's share of the channel's activities.
+
+00:03:16.395 --> 00:03:20.444
+Pick Across the columns, and each cell is its share of its row:
+
+00:03:20.444 --> 00:03:22.850
+the channel's share of that status.
+
+00:03:22.850 --> 00:03:26.665
+Over the whole table gives each cell's share of everything.
+
+00:03:30.874 --> 00:03:34.192
+This report has a bar chart of activities per week.
+
+00:03:34.192 --> 00:03:38.384
+Click the chart in the Visuals card, and click Add reference line.
+
+00:03:38.840 --> 00:03:42.496
+A line starts as the Average of the chart's first value.
+
+00:03:42.496 --> 00:03:46.447
+Line at can also be the Median, and Of picks the value column
+
+00:03:46.447 --> 00:03:47.980
+it is computed from.
+
+00:03:48.430 --> 00:03:53.085
+Add another line, and set Line at to Constant, for a target.
+
+00:03:53.085 --> 00:03:56.470
+Type its Value, 40, and its Label, Target.
+
+00:04:01.595 --> 00:04:06.599
+The chart draws both as dashed lines, each with its label and its
+
+00:04:06.599 --> 00:04:10.545
+value, and stretches its axis so every line shows.
+
+00:04:10.996 --> 00:04:15.088
+Reference lines are drawn on screen and in PDF exports.
+
+00:04:15.088 --> 00:04:20.186
+Pie and doughnut charts draw none, so the setting disappears for them.
+
+00:04:24.386 --> 00:04:26.276
+The biggest causes first:
+
+00:04:26.276 --> 00:04:30.606
+counts sorted from the largest, with a running total beside them.
+
+00:04:31.356 --> 00:04:32.735
+A weekly review:
+
+00:04:32.735 --> 00:04:37.186
+the change from the week before, as a number and as a percentage.
+
+00:04:37.936 --> 00:04:39.492
+A goal on a chart:
+
+00:04:39.492 --> 00:04:44.226
+a constant line at the target, and an average line to compare with.
+
+00:04:46.226 --> 00:04:50.683
+Show as compares each value with the others, and a reference line gives
+
+00:04:50.683 --> 00:04:53.171
+a chart something to measure against.
+
+00:04:53.171 --> 00:04:54.676
+Thanks for watching.
+

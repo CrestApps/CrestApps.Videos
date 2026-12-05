@@ -1,0 +1,189 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "Reports": [
+        {
+          "displayText": "Activities by status",
+          "description": "How many activities each status has.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "Activities",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "Activities.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [
+                  "90"
+                ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              }
+            ],
+            "columns": [
+              {
+                "id": "status",
+                "field": "Activities.Status",
+                "label": "Status"
+              },
+              {
+                "id": "n",
+                "field": "$count"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "n",
+                "descending": true
+              }
+            ]
+          },
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "activities-by-status",
+          "group": "Operations"
+        },
+        {
+          "displayText": "Activities per week",
+          "description": "Activities created each week.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "Activities",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "Activities.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [
+                  "90"
+                ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              }
+            ],
+            "columns": [
+              {
+                "id": "week",
+                "field": "Activities.CreatedUtc",
+                "label": "Week",
+                "transform": "Week"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "label": "Activities"
+              },
+              {
+                "id": "n2",
+                "field": "$count"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "week"
+              }
+            ]
+          },
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "activities-per-week",
+          "group": "Operations",
+          "visuals": [
+            {
+              "id": "v-chart",
+              "type": "Chart",
+              "title": "Activities per week",
+              "width": 6,
+              "chartType": "Bar",
+              "categoryColumnId": "week",
+              "valueColumnIds": [
+                "n"
+              ],
+              "showLegend": false
+            },
+            {
+              "id": "v-table",
+              "type": "Table",
+              "title": "Weeks",
+              "width": 6,
+              "showTotals": true
+            }
+          ]
+        },
+        {
+          "displayText": "Statuses by channel",
+          "description": "The share of activities each status has, by channel.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "Activities",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "Activities.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [
+                  "90"
+                ],
+                "exposed": true,
+                "label": "Created",
+                "control": "RelativeDate"
+              }
+            ],
+            "columns": [
+              {
+                "id": "status",
+                "field": "Activities.Status",
+                "label": "Status",
+                "shelf": "Rows"
+              },
+              {
+                "id": "channel",
+                "field": "Activities.Channel",
+                "label": "Channel"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "showAs": "PercentOfTotal",
+                "showAsDirection": "Down"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "status"
+              }
+            ]
+          },
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "itemId": "statuses-by-channel",
+          "group": "Operations"
+        }
+      ]
+    }
+  ]
+}
