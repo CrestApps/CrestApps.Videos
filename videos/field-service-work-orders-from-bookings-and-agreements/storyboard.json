@@ -1,0 +1,208 @@
+{
+  "title": "Work Orders from Bookings, Calls and Service Agreements",
+  "output": "field-service-work-orders-from-bookings-and-agreements",
+  "spoken": {
+    "CRM": "C.R.M.",
+    "iCalendar": "eye calendar"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Work Orders from Bookings, Calls and Service Agreements",
+      "subtitle": "Work that arrives by itself",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Not every work order is typed in by hand. This video shows work orders made from a customer's booking, from a call, and from a contact's page, then sets up a service agreement that makes the work orders of recurring visits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why work orders make themselves",
+      "subtitle": "No visit depends on someone remembering it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Work reaches a service company in many ways. A customer books a visit online, an agent takes a call, or a contract promises a service visit every six months."
+            },
+            {
+              "id": "why-2",
+              "text": "If each of those has to be typed in again as a work order, some are late and some are forgotten. The recurring visit is the easiest one to miss."
+            },
+            {
+              "id": "why-3",
+              "text": "Here the booking, the call and the agreement each make their own work order, for the right customer, with the right type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Four places a work order can come from",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A work order type lists the appointment types whose bookings make a work order of that type."
+            },
+            {
+              "id": "how-2",
+              "text": "In the Interaction Center, the Create Work Order action makes one for the contact when an agent chooses a disposition."
+            },
+            {
+              "id": "how-3",
+              "text": "A contact's page and an account's page list their work orders, and start one for them."
+            },
+            {
+              "id": "how-4",
+              "text": "Service agreements are agreements with an account that carry visits. They open from Field Service, Service Agreements, when the Service Agreements feature is on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "From bookings",
+      "subtitle": "A confirmed booking makes the work order",
+      "short": "bookings",
+      "clips": [
+        {
+          "id": "03-bookings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "book-1",
+              "text": "Open Field Service, Work Order Types, and edit Furnace repair. With Scheduling on, the Bookings card lists your appointment types under Made from bookings of. Tick the ones whose bookings should make a work order of this type, and click Save."
+            },
+            {
+              "id": "book-2",
+              "text": "Each confirmed booking then makes a work order for the customer who booked. Its summary is the appointment type's name, the contact is the person who booked, and Not before is the booked time, when the technician arrives."
+            },
+            {
+              "id": "book-3",
+              "text": "Rescheduling the booking moves the work order, and canceling the booking cancels it. With Dispatch on, those appointment types offer only the times a technician who can do the job is on shift and free."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "From contacts, accounts and calls",
+      "subtitle": "Start a work order where the customer is",
+      "short": "contacts",
+      "clips": [
+        {
+          "id": "04-contacts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "con-1",
+              "text": "Open a contact in the CRM. The Work Orders card lists the contact's work orders with their status. Click New Work Order and choose a type, and the form opens with the contact and their name filled in."
+            },
+            {
+              "id": "con-2",
+              "text": "An account's page has the same card on its Service tab, with the account's assets and its agreements, and New Agreement to start one for the account."
+            },
+            {
+              "id": "con-3",
+              "text": "For calls and messages, open Interaction Center, Management, Subject Flows, and add the Create Work Order action to a disposition. On its Work Order card, choose the Work order type, and the Priority, or leave The type's."
+            },
+            {
+              "id": "con-4",
+              "text": "When an agent chooses that disposition, a work order is made for the contact, with the agent's notes as its description. An activity makes one work order, however often its disposition is saved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Recurring visits with a service agreement",
+      "subtitle": "Visits on an agreement with an account",
+      "short": "agreements",
+      "clips": [
+        {
+          "id": "05-agreement",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "agr-1",
+              "text": "Open Field Service, Service Agreements. It opens the Agreements list, which holds every agreement with an account. Click Add Agreement. On the General card, enter a Name, such as Furnace care plan, and choose the Account the agreement is with."
+            },
+            {
+              "id": "agr-1b",
+              "text": "Status starts as Draft, and only an active agreement makes work orders, so choose Active. Starts and Ends are the days it runs, and Notice before the end is the number of days of warning you want."
+            },
+            {
+              "id": "agr-2",
+              "text": "Field Service adds three cards. On Visits, each row is one recurring visit: its Name, the Work order type, how often it Repeats, and Made ahead, the number of days before the visit that its work order is made."
+            },
+            {
+              "id": "agr-3",
+              "text": "Repeats goes from Every week to Every year. For anything else, choose Custom rule and enter an iCalendar rule in the box below it. Under Assets, a row can cover only some of the agreement's assets."
+            },
+            {
+              "id": "agr-4",
+              "text": "On Pricing, the visits are either Included, so their work orders aren't invoiced, or Invoiced at a price per visit, with the Price per visit."
+            },
+            {
+              "id": "agr-5",
+              "text": "On Who and Where, enter the Contact, the address, Access notes and the Assets covered. Leave the address empty, and the visits are at the account's location. Then click Save."
+            },
+            {
+              "id": "agr-6",
+              "text": "Edit the agreement, and the Visits card has a link, Next visits and work orders. That page shows each schedule's next visits and the work orders made so far. They are made each hour, and Make Due Work Orders Now makes them at once."
+            },
+            {
+              "id": "agr-7",
+              "text": "Each visit gets one work order, named after the visit and the agreement. Its About card links back with View the agreement, and says Included, or the price of the visit."
+            },
+            {
+              "id": "agr-9",
+              "text": "When the agreement also covers hours of work, on its Covered Hours card, the billable labor of these work orders counts against those hours."
+            },
+            {
+              "id": "agr-8",
+              "text": "In the Agreements list, Edit changes an agreement, and only a draft can be deleted. To stop the visits of any other, set its Status to Paused or Canceled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Bookings, calls and agreements each make their own work order, so no visit depends on someone remembering it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

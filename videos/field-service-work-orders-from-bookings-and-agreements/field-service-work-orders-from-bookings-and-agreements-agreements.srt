@@ -1,0 +1,120 @@
+1
+00:00:03,216 --> 00:00:05,762
+Open Field Service, Service Agreements.
+
+2
+00:00:05,762 --> 00:00:10,288
+It opens the Agreements list, which holds every agreement with an account.
+
+3
+00:00:10,288 --> 00:00:11,759
+Click Add Agreement.
+
+4
+00:00:11,759 --> 00:00:15,776
+On the General card, enter a Name, such as Furnace care plan, and
+
+5
+00:00:15,776 --> 00:00:18,436
+choose the Account the agreement is with.
+
+6
+00:00:18,888 --> 00:00:24,749
+Status starts as Draft, and only an active agreement makes work orders, so choose Active.
+
+7
+00:00:24,749 --> 00:00:29,006
+Starts and Ends are the days it runs, and Notice before the end
+
+8
+00:00:29,006 --> 00:00:31,968
+is the number of days of warning you want.
+
+9
+00:00:32,418 --> 00:00:34,650
+Field Service adds three cards.
+
+10
+00:00:34,650 --> 00:00:37,605
+On Visits, each row is one recurring visit:
+
+11
+00:00:37,605 --> 00:00:42,067
+its Name, the Work order type, how often it Repeats, and Made ahead,
+
+12
+00:00:42,067 --> 00:00:46,288
+the number of days before the visit that its work order is made.
+
+13
+00:00:46,747 --> 00:00:49,906
+Repeats goes from Every week to Every year.
+
+14
+00:00:49,906 --> 00:00:55,836
+For anything else, choose Custom rule and enter an iCalendar rule in the box below it.
+
+15
+00:00:55,836 --> 00:01:00,477
+Under Assets, a row can cover only some of the agreement's assets.
+
+16
+00:01:00,929 --> 00:01:06,160
+On Pricing, the visits are either Included, so their work orders aren't invoiced,
+
+17
+00:01:06,160 --> 00:01:10,069
+or Invoiced at a price per visit, with the Price per visit.
+
+18
+00:01:10,519 --> 00:01:16,504
+On Who and Where, enter the Contact, the address, Access notes and the Assets covered.
+
+19
+00:01:16,504 --> 00:01:21,448
+Leave the address empty, and the visits are at the account's location.
+
+20
+00:01:21,448 --> 00:01:22,879
+Then click Save.
+
+21
+00:01:27,414 --> 00:01:32,696
+Edit the agreement, and the Visits card has a link, Next visits and work orders.
+
+22
+00:01:32,696 --> 00:01:37,732
+That page shows each schedule's next visits and the work orders made so far.
+
+23
+00:01:37,732 --> 00:01:42,584
+They are made each hour, and Make Due Work Orders Now makes them at once.
+
+24
+00:01:43,034 --> 00:01:47,630
+Each visit gets one work order, named after the visit and the agreement.
+
+25
+00:01:47,630 --> 00:01:52,226
+Its About card links back with View the agreement, and says Included, or
+
+26
+00:01:52,226 --> 00:01:53,934
+the price of the visit.
+
+27
+00:01:54,385 --> 00:01:58,900
+When the agreement also covers hours of work, on its Covered Hours card,
+
+28
+00:01:58,900 --> 00:02:03,125
+the billable labor of these work orders counts against those hours.
+
+29
+00:02:03,575 --> 00:02:09,282
+In the Agreements list, Edit changes an agreement, and only a draft can be deleted.
+
+30
+00:02:09,282 --> 00:02:14,155
+To stop the visits of any other, set its Status to Paused or Canceled.
+
