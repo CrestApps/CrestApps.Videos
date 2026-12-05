@@ -16,6 +16,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Advanced SEO: AI Assistant, Permissions and Deployment](videos/advanced-seo-assistant-and-administration) | 5:25 | [https://youtu.be/AnmQJE5NXeU](https://youtu.be/AnmQJE5NXeU) | CrestApps/CrestApps.OrchardCore |
 | [Agent-to-Agent (A2A): Specialist AI Agents Across Systems](videos/ai-a2a) | 5:16 | [https://youtu.be/Yf0FfborI2o](https://youtu.be/Yf0FfborI2o) | CrestApps/CrestApps.OrchardCore |
 | [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
+| [AI API Keys: Let Programs and Web Pages Use Your AI](videos/ai-api-keys) | 5:17 | [https://youtu.be/l4hJI6NkMLw](https://youtu.be/l4hJI6NkMLw) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat: Talk to Your Assistants in the Admin and on Your Website](videos/ai-chat) | 8:05 | [https://youtu.be/a2S4QqdEbLc](https://youtu.be/a2S4QqdEbLc) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat Analytics: Resolution, Ratings, Extracted Data and Conversion Goals](videos/ai-chat-analytics) | 4:34 | [https://youtu.be/9E3qt3gbGuQ](https://youtu.be/9E3qt3gbGuQ) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat: Tool Cards, Approvals and Page Context in the Admin Widget](videos/ai-chat-approvals-and-page-context) | 5:03 | [https://youtu.be/_pv9AIl5BxE](https://youtu.be/_pv9AIl5BxE) | CrestApps/CrestApps.OrchardCore |
