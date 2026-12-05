@@ -1,0 +1,101 @@
+{
+  "title": "AI Deployment Pricing: Estimated Cost in the AI Usage Reports | CrestApps for Orchard Core",
+  "description": "Your AI provider bills in tokens, minutes of audio, characters and images, and every model has its own prices. In CrestApps for Orchard Core each AI deployment carries its prices on a Pricing card, one price per billed unit. The AI Usage Analytics report then shows an estimated cost for every row and a total per currency, and automated phone calls add what your carrier charges per minute.\n\nIn this video:\n• Why prices belong on a deployment\n• The Pricing card, the report column and the Costs tab\n• Set a model's prices: currency, input, output and cached tokens\n• Prices for audio, characters, requests and long requests\n• Read the estimated cost in the AI Usage Analytics report\n• Phone calls: the carrier's price per minute\n• An estimate, not an invoice",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI cost",
+    "AI pricing",
+    "tokens",
+    "AI usage",
+    "AI deployments",
+    "AI analytics",
+    "Report Builder",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why prices on a deployment"
+    },
+    {
+      "time": "0:50",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:24",
+      "title": "Set a model's prices"
+    },
+    {
+      "time": "2:14",
+      "title": "Prices for other units"
+    },
+    {
+      "time": "3:05",
+      "title": "Read the estimated cost"
+    },
+    {
+      "time": "3:59",
+      "title": "Phone calls"
+    },
+    {
+      "time": "4:28",
+      "title": "Good to know"
+    },
+    {
+      "time": "5:12",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: connections and deployments",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/connections"
+    },
+    {
+      "label": "User manual: analytics",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/analytics"
+    },
+    {
+      "label": "User manual: telephony settings",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/telephony-settings"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/usage-analytics"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.UsageAnalytics"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/connections.md",
+    "src/CrestApps.Docs/docs/user-manual/ai/analytics.md",
+    "src/CrestApps.Docs/docs/ai/usage-analytics.md",
+    "src/CrestApps.Docs/docs/user-manual/telephony-settings.md"
+  ],
+  "length": "5:22"
+}
