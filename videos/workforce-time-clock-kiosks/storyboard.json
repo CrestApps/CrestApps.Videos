@@ -1,0 +1,214 @@
+{
+  "title": "Time Clock Kiosks",
+  "output": "workforce-time-clock-kiosks",
+  "spoken": {
+    "PIN": "pin",
+    "PINs": "pins"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Time Clock Kiosks",
+      "subtitle": "A shared device to clock in with a badge number and a PIN",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A kiosk is a shared device where workers clock in with a badge number and a PIN, without signing in to the site. This video shows how to give workers a PIN, add a kiosk, clock in on it, and replace its address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why kiosks",
+      "subtitle": "Clocking in without a login",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Not everyone works at a desk. In a warehouse, a shop or a clinic, people have no computer of their own, and often no login."
+            },
+            {
+              "id": "why-2",
+              "text": "They still need to clock in where the work is, in a few seconds, at the start of a shift."
+            },
+            {
+              "id": "why-3",
+              "text": "A kiosk is one page, open on a tablet or a shared computer. A worker types a badge number and a PIN, and chooses what to punch."
+            },
+            {
+              "id": "why-4",
+              "text": "The punches land on the same timesheets as everyone else's, marked as coming from a kiosk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A badge number, a PIN and a private address",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The badge number is the worker's employee number, on their staff profile. The PIN is set on their Time clock page."
+            },
+            {
+              "id": "how-2",
+              "text": "Kiosks are under Workforce, Time Management, Time Clock Kiosks. Each kiosk has a private address, shown once."
+            },
+            {
+              "id": "how-3",
+              "text": "The team's time clock policy must allow kiosks under Workers can punch from, or allow every source."
+            },
+            {
+              "id": "how-4",
+              "text": "A worker with no user account can clock in this way. They have a timesheet like everyone else."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give a worker a PIN",
+      "subtitle": "The Time clock page of a staff member",
+      "short": "pin",
+      "clips": [
+        {
+          "id": "03-pin",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pin-1",
+              "text": "Open Staff, All Staff, and choose Time Clock in a person's actions. The page shows whether they are clocked in, their policy, and under Kiosk PIN, the badge number they enter at a kiosk."
+            },
+            {
+              "id": "pin-2",
+              "text": "Someone without an employee number gets a link to edit the staff member first. Enter a New PIN of 4 to 8 digits and click Set PIN."
+            },
+            {
+              "id": "pin-3",
+              "text": "The page then says They have a PIN, with Change PIN and Remove PIN. After too many wrong PINs the kiosk refuses that PIN for a while, and setting another one unlocks it."
+            },
+            {
+              "id": "pin-4",
+              "text": "A person's staff profile has the same links under Time: Time clock, and Timesheets for the hours they worked by pay period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a kiosk",
+      "subtitle": "A name, a team and a private address",
+      "short": "kiosk",
+      "clips": [
+        {
+          "id": "04-kiosk",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "kiosk-1",
+              "text": "Open Workforce, Time Management, Time Clock Kiosks and click Add Kiosk. The Name says where it stands, such as Warehouse back door."
+            },
+            {
+              "id": "kiosk-2",
+              "text": "For limits the kiosk to the workers of one team and its sub-teams, or stays on Any worker. In use is ticked. Click Save."
+            },
+            {
+              "id": "kiosk-3",
+              "text": "The kiosk's address is shown at the top, only this once. Click Copy, open it on the device, and keep it open there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Clock in on the kiosk",
+      "subtitle": "Badge number, PIN, then the punch",
+      "short": "clock-in",
+      "clips": [
+        {
+          "id": "05-punch",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "punch-1",
+              "text": "On the kiosk, a worker enters their Badge number and PIN, and selects Next."
+            },
+            {
+              "id": "punch-2",
+              "text": "The kiosk greets them by name, says whether they are clocked in, and offers what can come next: Clock In, Start Meal, Start Break, or Clock Out."
+            },
+            {
+              "id": "punch-3",
+              "text": "After the punch, the kiosk confirms the time. Done goes back to the first screen for the next person, and Not You? Start Again does the same without punching."
+            },
+            {
+              "id": "punch-4",
+              "text": "A worker of another team is told the kiosk is for another team, and one whose team has no time clock policy is told their team doesn't clock time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Look after a kiosk",
+      "subtitle": "Last used, a fresh address, and removing it",
+      "short": "manage",
+      "clips": [
+        {
+          "id": "06-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "man-1",
+              "text": "Back in the list, each kiosk shows when it was last used. Edit a kiosk, and the Address card has Give It a New Address."
+            },
+            {
+              "id": "man-2",
+              "text": "Use it when the address is lost, or seen by someone it shouldn't be. The old address stops working at once, and the fresh one is shown once, like the first."
+            },
+            {
+              "id": "man-3",
+              "text": "Untick In use to stop a kiosk for a while, or choose Delete in its actions. On the timesheet, a punch made at a kiosk says so when you point at it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give each worker a badge number and a PIN, open the kiosk's address on a shared device, and everyone can clock in where they work. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
