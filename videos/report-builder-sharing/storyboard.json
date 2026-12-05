@@ -1,0 +1,241 @@
+{
+  "title": "Share Report Builder reports",
+  "output": "report-builder-sharing",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Share Report Builder reports",
+      "subtitle": "People, roles, everyone, and share links",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A report you build is yours until you share it. This video shows every way to share a Report Builder report: with people and roles, with everyone, and with a link for named people, and what each of them sees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why share",
+      "subtitle": "Most readers never build a report",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A report is only useful to the people who can open it, and most of them never build reports."
+            },
+            {
+              "id": "why-2",
+              "text": "Sharing lets them run it, change the filters you allow, and export it when you allow that too."
+            },
+            {
+              "id": "why-3",
+              "text": "A shared report reads data with your access. People see what the report shows, even if they could not open that data themselves, so share only what they should see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Sharing tab, Shared Reports and share links",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Sharing tab of the builder names the people and the roles who may run the report. Publish applies it."
+            },
+            {
+              "id": "how-2",
+              "text": "The people you share with find the report under Reports, Shared Reports, or in the admin menu when it is pinned there."
+            },
+            {
+              "id": "how-3",
+              "text": "A share link is for named users of the site. It expires, it can be limited to a number of uses, and you can revoke it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "People and roles",
+      "subtitle": "The Sharing tab",
+      "short": "people-and-roles",
+      "clips": [
+        {
+          "id": "03-share",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ppl-1",
+              "text": "Open the report in the builder, and click Sharing. Under People, search by user name or email, and pick the people who may run the report."
+            },
+            {
+              "id": "ppl-2",
+              "text": "Under Roles, tick a role, and everyone in it may run the report. Authenticated means everyone who is signed in."
+            },
+            {
+              "id": "ppl-3",
+              "text": "On the Settings tab, Let people the report is shared with export it decides whether they can download it. Click Publish to apply the sharing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "What a viewer sees",
+      "subtitle": "Shared Reports",
+      "short": "viewer",
+      "clips": [
+        {
+          "id": "04-viewer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "vw-1",
+              "text": "This person builds no reports. Their Reports menu has Shared Reports, which lists the reports shared with them, with the name of the owner."
+            },
+            {
+              "id": "vw-2",
+              "text": "Run opens the report. They set its filters and click Show. Export is there because export is allowed, and there is no Edit Design."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Share with everyone",
+      "subtitle": "The Anonymous role and the public page",
+      "short": "public",
+      "clips": [
+        {
+          "id": "05-public",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "The Anonymous role means everyone, including visitors who are not signed in. Ticking it needs the permission to share reports publicly."
+            },
+            {
+              "id": "pub-2",
+              "text": "The report then opens on a page of its own, outside the admin, for anyone who has its address. Search engines are asked not to list it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Share links",
+      "subtitle": "Recipients, expiry, uses and Revoke",
+      "short": "links",
+      "clips": [
+        {
+          "id": "06-links",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "link-1",
+              "text": "Under Share links, pick the Recipients: users of the site. Only they can open the link, once signed in. A Note says what the link is for."
+            },
+            {
+              "id": "link-2",
+              "text": "Expires after is the number of days the link works. Most uses limits how often it is used, and zero means no limit. Opening the report, changing its filters and exporting it each count."
+            },
+            {
+              "id": "link-3",
+              "text": "Allow export lets the recipients download the report. Email the link to the recipients sends it for you, when the site can send email. Click Create link."
+            },
+            {
+              "id": "link-4",
+              "text": "The address shows once: click Copy, and send it yourself. The list shows each link's recipients, expiry, uses and Status: Active, Expired, Used up or Revoked. Revoke stops a link at once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Open a link",
+      "subtitle": "The recipient, and the list of shared links",
+      "short": "open",
+      "clips": [
+        {
+          "id": "07-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "The recipient opens the address, signs in if needed, and gets the report on its own page. Someone else who signs in with it is refused."
+            },
+            {
+              "id": "open-2",
+              "text": "Tools, Shared Links lists the links of every feature, for the people who manage shared links. They can revoke and delete links there too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Where sharing fits",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "08-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A team report: shared with a role, and pinned to the admin menu."
+            },
+            {
+              "id": "use-2",
+              "text": "A figure for one manager: a share link for a week, with export."
+            },
+            {
+              "id": "use-3",
+              "text": "A public scoreboard: shared with Anonymous, on its page outside the admin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "People and roles, everyone, or a link for a few: choose who runs the report, and remember that it shows data with your access. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

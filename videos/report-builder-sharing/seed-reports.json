@@ -1,0 +1,242 @@
+{
+  "steps": [
+    {
+      "name": "Roles",
+      "Roles": [
+        {
+          "Name": "Report viewer",
+          "Description": "Can open the admin and the reports shared with them.",
+          "Permissions": [
+            "AccessAdminPanel"
+          ]
+        },
+        {
+          "Name": "Sales team",
+          "Description": "A team the sales reports are shared with.",
+          "Permissions": []
+        }
+      ]
+    },
+    {
+      "name": "ReportDesigns",
+      "DefaultOwnerUserName": "admin",
+      "Reports": [
+        {
+          "itemId": "rb-sharing-outcomes",
+          "displayText": "Activity outcomes by agent",
+          "description": "Activities joined to Users across two data sources, with a calculated completion rate, an average, viewer filters, a metric strip, a bar chart and a table with totals.",
+          "query": {
+            "dataSets": [
+              {
+                "alias": "A",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              },
+              {
+                "alias": "U",
+                "source": "Users",
+                "dataSet": "Users",
+                "displayName": "Users"
+              }
+            ],
+            "joins": [
+              {
+                "alias": "U",
+                "type": "Left",
+                "conditions": [
+                  {
+                    "leftField": "A.AssignedToId",
+                    "rightField": "U.UserId"
+                  }
+                ]
+              }
+            ],
+            "calculatedFields": [
+              {
+                "name": "Agent",
+                "label": "Agent",
+                "expression": "IFNULL([U.UserName], 'Unassigned')"
+              },
+              {
+                "name": "CompletionRate",
+                "label": "Completion rate",
+                "expression": "SUM(IF([A.Status] = 'Completed', 1, 0)) / COUNT()"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "A.CreatedUtc",
+                "stage": "Rows",
+                "operator": "Between",
+                "exposed": true,
+                "label": "Created",
+                "control": "DateRange"
+              },
+              {
+                "id": "channel",
+                "field": "A.Channel",
+                "stage": "Rows",
+                "operator": "In",
+                "exposed": true,
+                "label": "Channel",
+                "control": "MultiSelect"
+              }
+            ],
+            "columns": [
+              {
+                "id": "agent",
+                "field": "Agent",
+                "label": "Agent"
+              },
+              {
+                "id": "total",
+                "field": "$count",
+                "label": "Activities"
+              },
+              {
+                "id": "rate",
+                "field": "CompletionRate",
+                "label": "Completion rate",
+                "format": "P1"
+              },
+              {
+                "id": "minutes",
+                "field": "A.HandleMinutes",
+                "label": "Avg minutes to complete",
+                "aggregate": "Average",
+                "format": "N1"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "total",
+                "descending": true
+              }
+            ]
+          },
+          "visuals": [
+            {
+              "id": "m",
+              "type": "Metrics",
+              "title": "Totals",
+              "width": 12,
+              "chartType": "Line",
+              "valueColumnIds": [
+                "total",
+                "rate",
+                "minutes"
+              ],
+              "showLegend": true
+            },
+            {
+              "id": "c",
+              "type": "Chart",
+              "title": "Activities by agent",
+              "width": 6,
+              "chartType": "Bar",
+              "categoryColumnId": "agent",
+              "valueColumnIds": [
+                "total"
+              ],
+              "showLegend": true
+            },
+            {
+              "id": "t",
+              "type": "Table",
+              "title": "By agent",
+              "width": 6,
+              "chartType": "Line",
+              "showTotals": true,
+              "showLegend": true
+            }
+          ],
+          "allowExport": true,
+          "refreshIntervalMinutes": 0,
+          "group": "Operations",
+          "isPublished": true
+        },
+        {
+          "itemId": "rb-sharing-scoreboard",
+          "displayText": "Weekly scoreboard",
+          "description": "How many activities each agent handled over the last seven days.",
+          "group": "Operations",
+          "isPublished": true,
+          "query": {
+            "dataSets": [
+              {
+                "alias": "Activities",
+                "source": "Omnichannel",
+                "dataSet": "Activities",
+                "displayName": "Activities"
+              }
+            ],
+            "filters": [
+              {
+                "id": "created",
+                "field": "Activities.CreatedUtc",
+                "stage": "Rows",
+                "operator": "InLastDays",
+                "values": [
+                  "7"
+                ],
+                "exposed": false,
+                "label": "Created"
+              },
+              {
+                "id": "assigned",
+                "field": "Activities.AssignedToUsername",
+                "stage": "Rows",
+                "operator": "IsNotEmpty",
+                "exposed": false,
+                "label": "Assigned to"
+              }
+            ],
+            "columns": [
+              {
+                "id": "agent",
+                "field": "Activities.AssignedToUsername",
+                "label": "Assigned to"
+              },
+              {
+                "id": "n",
+                "field": "$count",
+                "label": "Activities"
+              }
+            ],
+            "sorts": [
+              {
+                "columnId": "n",
+                "descending": true
+              }
+            ]
+          },
+          "visuals": [
+            {
+              "id": "c",
+              "type": "Chart",
+              "title": "Activities by agent",
+              "width": 6,
+              "chartType": "HorizontalBar",
+              "categoryColumnId": "agent",
+              "valueColumnIds": [
+                "n"
+              ],
+              "showLegend": false
+            },
+            {
+              "id": "t",
+              "type": "Table",
+              "title": "By agent",
+              "width": 6,
+              "showTotals": true
+            }
+          ],
+          "allowExport": true,
+          "refreshIntervalMinutes": 0
+        }
+      ]
+    }
+  ]
+}
