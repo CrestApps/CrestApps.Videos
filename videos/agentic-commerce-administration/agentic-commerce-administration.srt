@@ -1,0 +1,328 @@
+1
+00:00:01,000 --> 00:00:05,908
+Selling through AI agents is a family of features, with its own permissions,
+
+2
+00:00:05,908 --> 00:00:08,003
+recipes and background tasks.
+
+3
+00:00:08,003 --> 00:00:10,517
+This video is for the administrator:
+
+4
+00:00:10,517 --> 00:00:14,707
+what to turn on, who may change what, how account linking is set
+
+5
+00:00:14,707 --> 00:00:17,820
+up, and how to move platforms to another site.
+
+6
+00:00:22,420 --> 00:00:26,357
+A store owner adds agent platforms and gives them keys.
+
+7
+00:00:26,357 --> 00:00:32,360
+But a protocol only works once its feature is on, and that is the administrator's part.
+
+8
+00:00:33,110 --> 00:00:37,303
+A platform's key lets its agents place orders in your store.
+
+9
+00:00:37,303 --> 00:00:41,750
+So who may add platforms, and who may change how agents pay, has
+
+10
+00:00:41,750 --> 00:00:43,720
+to be decided on purpose.
+
+11
+00:00:44,470 --> 00:00:48,245
+And a test site and a live site have to stay apart, with
+
+12
+00:00:48,245 --> 00:00:51,290
+test payments on one and never on the other.
+
+13
+00:00:55,490 --> 00:01:00,061
+The features are under Tools, Features, in the Commerce category.
+
+14
+00:01:00,061 --> 00:01:05,470
+Agentic Commerce is the base, and every protocol, feed and extra builds on it.
+
+15
+00:01:06,220 --> 00:01:08,768
+Three permissions guard the screens:
+
+16
+00:01:08,768 --> 00:01:13,560
+one for the platforms, one for the settings, and one for the agent feeds.
+
+17
+00:01:14,310 --> 00:01:19,350
+Two recipes turn on a working setup, a deployment step moves platforms between
+
+18
+00:01:19,350 --> 00:01:22,590
+sites, and background tasks do the housekeeping.
+
+19
+00:01:26,822 --> 00:01:28,755
+Open Tools, Features.
+
+20
+00:01:28,755 --> 00:01:35,200
+Agentic Commerce adds the platforms under Commerce, AI Agents, the settings, and the
+
+21
+00:01:35,200 --> 00:01:37,778
+one checkout every agent uses.
+
+22
+00:01:37,778 --> 00:01:43,722
+It needs the store profile, checkout, orders, products, webhooks and secrets.
+
+23
+00:01:48,485 --> 00:01:53,927
+Universal Commerce Protocol is for agents such as Google AI Mode and Gemini.
+
+24
+00:01:53,927 --> 00:01:57,047
+Agentic Commerce Protocol is for ChatGPT.
+
+25
+00:01:57,047 --> 00:02:00,365
+Turn on the one each of your platforms uses.
+
+26
+00:02:00,816 --> 00:02:05,531
+UCP Catalog and Cart lets agents search your catalog and build a cart.
+
+27
+00:02:05,531 --> 00:02:10,246
+UCP Account Linking lets a buyer link their store account to an agent,
+
+28
+00:02:10,246 --> 00:02:12,356
+and needs the OpenID server.
+
+29
+00:02:12,808 --> 00:02:18,002
+UCP over MCP, UCP over A2A and ACP over MCP serve agents that
+
+30
+00:02:18,002 --> 00:02:20,870
+reach your store in those ways.
+
+31
+00:02:20,870 --> 00:02:25,599
+Agent Product Feeds publishes your products for agents.
+
+32
+00:02:25,599 --> 00:02:30,328
+Agent Payments Protocol (Preview) adds mandates to UCP.
+
+33
+00:02:34,525 --> 00:02:37,861
+Open Tools, Recipes, and search for agentic.
+
+34
+00:02:37,861 --> 00:02:39,396
+Agentic commerce:
+
+35
+00:02:39,396 --> 00:02:44,800
+sample turns on both protocols, the agent feeds and Test payments, and adds
+
+36
+00:02:44,800 --> 00:02:47,536
+a Test agent platform in test mode.
+
+37
+00:02:47,536 --> 00:02:49,405
+Run it on a test site.
+
+38
+00:03:08,226 --> 00:03:12,691
+Test payments confirms a payment without moving money, so it is only active
+
+39
+00:03:12,691 --> 00:03:17,156
+on a development site unless your host's configuration allows it elsewhere.
+
+40
+00:03:17,156 --> 00:03:18,976
+Keep it off your live site.
+
+41
+00:03:23,179 --> 00:03:26,922
+Open Access Control, Roles, and edit a role.
+
+42
+00:03:26,922 --> 00:03:31,263
+Manage AI agent platforms opens Commerce, AI Agents:
+
+43
+00:03:31,263 --> 00:03:35,229
+adding platforms, their keys and their secrets.
+
+44
+00:03:35,681 --> 00:03:41,129
+Manage agentic commerce settings opens Settings, Commerce, Agentic Commerce.
+
+45
+00:03:41,129 --> 00:03:45,846
+Manage agent product feeds opens Settings, Commerce, Agent Feeds.
+
+46
+00:03:45,846 --> 00:03:50,031
+The Administrator and Store manager roles have all three.
+
+47
+00:03:50,482 --> 00:03:53,639
+Agents themselves need no role and no user.
+
+48
+00:03:53,639 --> 00:03:58,150
+A platform signs in with its own key, and its agents buy through
+
+49
+00:03:58,150 --> 00:04:01,952
+the same checkout, with the same rules, as any buyer.
+
+50
+00:04:06,155 --> 00:04:10,167
+For account linking, run the recipe Agentic commerce:
+
+51
+00:04:10,167 --> 00:04:11,935
+UCP account linking.
+
+52
+00:04:11,935 --> 00:04:17,510
+It turns on the OpenID server, token validation and UCP Account Linking, and
+
+53
+00:04:17,510 --> 00:04:20,502
+adds the scopes agents ask buyers for:
+
+54
+00:04:20,502 --> 00:04:24,105
+checking out as them, and reading their orders.
+
+55
+00:04:38,833 --> 00:04:45,983
+Then add an OpenID Connect application for each platform, with the authorization code
+
+56
+00:04:45,983 --> 00:04:50,933
+flow, under Access Control, OpenID Connect, Applications.
+
+57
+00:05:01,334 --> 00:05:05,991
+Give the application's client ID to the store owner, who enters it in
+
+58
+00:05:05,991 --> 00:05:08,288
+the platform's OAuth client ID.
+
+59
+00:05:08,288 --> 00:05:12,324
+A buyer then approves the link on your site's sign-in page.
+
+60
+00:05:16,513 --> 00:05:18,735
+Open Tools, Background Tasks.
+
+61
+00:05:18,735 --> 00:05:22,036
+Agent checkout expiry runs every five minutes.
+
+62
+00:05:22,036 --> 00:05:27,242
+It expires the agent checkouts that were not completed in time, and releases
+
+63
+00:05:27,242 --> 00:05:28,893
+the stock they held.
+
+64
+00:05:30,164 --> 00:05:35,671
+Signing key rotation replaces the store's signing key when it is ninety days old.
+
+65
+00:05:35,671 --> 00:05:39,280
+The keys themselves are kept in the site's secrets.
+
+66
+00:05:39,280 --> 00:05:43,774
+Agent product feeds push sends the daily feed to agent platforms.
+
+67
+00:05:47,983 --> 00:05:53,631
+To copy platforms to another site, open Tools, Deployments, Plans, and add the
+
+68
+00:05:53,631 --> 00:05:56,321
+AI agent platforms step to a plan.
+
+69
+00:05:56,321 --> 00:06:00,153
+It exports every platform, without its credentials.
+
+70
+00:06:16,358 --> 00:06:20,099
+API keys and signing secrets are never exported.
+
+71
+00:06:20,099 --> 00:06:24,948
+On the other site, open each imported platform and give it a new
+
+72
+00:06:24,948 --> 00:06:26,818
+key and a new secret.
+
+73
+00:06:31,025 --> 00:06:35,528
+To follow what agents sell, add a Sales Summary widget to the admin
+
+74
+00:06:35,528 --> 00:06:40,217
+dashboard, and under Orders counted choose Orders placed by AI agents.
+
+75
+00:06:40,217 --> 00:06:44,535
+The widget then counts only the orders of the AI agents channel.
+
+76
+00:06:46,150 --> 00:06:50,995
+An AI assistant for your staff can answer questions about agents too.
+
+77
+00:06:50,995 --> 00:06:56,615
+On an AI profile's Capabilities tab, the Agentic Commerce category has List Agent
+
+78
+00:06:56,615 --> 00:07:00,491
+Checkouts, Get Agent Feed Status and Push Agent Feeds.
+
+79
+00:07:00,491 --> 00:07:03,140
+The AI tools have their own videos.
+
+80
+00:07:05,140 --> 00:07:09,493
+Turn on the protocols your platforms use, give the right roles the right
+
+81
+00:07:09,493 --> 00:07:12,619
+permissions, and keep test payments on test sites.
+
+82
+00:07:12,619 --> 00:07:14,070
+Thanks for watching.
+

@@ -1,0 +1,104 @@
+{
+  "title": "Agentic Commerce for Administrators: Features, Permissions and Recipes | CrestApps for Orchard Core",
+  "description": "Selling through AI agents is a family of features with its own permissions, recipes and background tasks. A store owner adds agent platforms, but a protocol only works once its feature is on, and a platform's key lets agents place orders, so who may add platforms has to be decided on purpose. This video is the administrator's side of CrestApps Agentic Commerce.\n\nIn this video:\n• Why selling through AI agents needs an administrator, and how the pieces are organized\n• Every feature: Agentic Commerce, the two protocols, catalog and cart, account linking, MCP and A2A, agent feeds and the AP2 preview\n• The sample recipe, and where Test payments may run\n• The three permissions, and which roles have them\n• Setting up account linking with the OpenID server\n• The background tasks: checkout expiry, signing key rotation and the feed push\n• Moving platforms to another site without their credentials\n• Agent sales on the dashboard, and the Agentic Commerce tools for your own AI assistant",
+  "hashtags": [
+    "OrchardCore",
+    "AgenticCommerce",
+    "SiteAdmin",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "agentic commerce",
+    "AI agents",
+    "administration",
+    "permissions",
+    "roles",
+    "recipes",
+    "deployment plan",
+    "OpenID Connect",
+    "account linking",
+    "background tasks",
+    "UCP",
+    "ACP",
+    "ASP.NET Core"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Commerce and Store",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why it needs an administrator"
+    },
+    {
+      "time": "0:52",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:23",
+      "title": "The features"
+    },
+    {
+      "time": "2:31",
+      "title": "The recipes"
+    },
+    {
+      "time": "3:20",
+      "title": "Permissions"
+    },
+    {
+      "time": "4:02",
+      "title": "Set up account linking"
+    },
+    {
+      "time": "5:13",
+      "title": "Background tasks"
+    },
+    {
+      "time": "5:44",
+      "title": "Move platforms to another site"
+    },
+    {
+      "time": "6:27",
+      "title": "Follow agent sales"
+    },
+    {
+      "time": "7:04",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Sell through AI agents (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/ai-agents"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/agentic-commerce"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AgenticCommerce"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/agentic-commerce.md",
+    "src/CrestApps.Docs/docs/user-manual/commerce/ai-agents.md"
+  ],
+  "length": "7:15",
+  "produced": "2026-12-05"
+}

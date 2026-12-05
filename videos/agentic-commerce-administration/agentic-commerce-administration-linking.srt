@@ -1,0 +1,40 @@
+1
+00:00:03,204 --> 00:00:07,215
+For account linking, run the recipe Agentic commerce:
+
+2
+00:00:07,215 --> 00:00:08,983
+UCP account linking.
+
+3
+00:00:08,983 --> 00:00:14,558
+It turns on the OpenID server, token validation and UCP Account Linking, and
+
+4
+00:00:14,558 --> 00:00:17,550
+adds the scopes agents ask buyers for:
+
+5
+00:00:17,550 --> 00:00:21,154
+checking out as them, and reading their orders.
+
+6
+00:00:35,881 --> 00:00:43,031
+Then add an OpenID Connect application for each platform, with the authorization code
+
+7
+00:00:43,031 --> 00:00:47,981
+flow, under Access Control, OpenID Connect, Applications.
+
+8
+00:00:58,382 --> 00:01:03,039
+Give the application's client ID to the store owner, who enters it in
+
+9
+00:01:03,039 --> 00:01:05,336
+the platform's OAuth client ID.
+
+10
+00:01:05,336 --> 00:01:09,372
+A buyer then approves the link on your site's sign-in page.
+
