@@ -45,6 +45,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Realtime Voice: Set Up a Spoken Conversation With Your AI Assistant](videos/ai-realtime-voice) | 4:42 | [https://youtu.be/-cuUgCEB_wc](https://youtu.be/-cuUgCEB_wc) | CrestApps/CrestApps.OrchardCore |
 | [AI Roles and Permissions: Who Can Do What With AI](videos/ai-roles-permissions) | 3:31 | [https://youtu.be/M7qNeIcrasU](https://youtu.be/M7qNeIcrasU) | CrestApps/CrestApps.OrchardCore |
 | [AI Site Settings: A Tour of Settings, Artificial Intelligence](videos/ai-site-settings) | 3:40 | [https://youtu.be/MhyG13Wmmuk](https://youtu.be/MhyG13Wmmuk) | CrestApps/CrestApps.OrchardCore |
+| [AI Tool Parameters: What the Assistant Fills In, and What It Never Sees](videos/ai-tool-instance-parameters) | 5:23 | [https://youtu.be/faMkwDek69s](https://youtu.be/faMkwDek69s) | CrestApps/CrestApps.OrchardCore |
 | [AI Tools and Tool Instances: Let an Assistant Take Action](videos/ai-tools-and-tool-instances) | 6:10 | [https://youtu.be/nJI61orbkyM](https://youtu.be/nJI61orbkyM) | CrestApps/CrestApps.OrchardCore |
 | [AI Usage Analytics: Models, Tokens, Voice Calls and Report Builder Data Sets](videos/ai-usage-analytics) | 6:24 | [https://youtu.be/xj8zAkkehKc](https://youtu.be/xj8zAkkehKc) | CrestApps/CrestApps.OrchardCore |
 | [AI Voice Providers: ElevenLabs, Cartesia and the Voice Library](videos/ai-voice-providers-and-voice-library) | 5:18 | [https://youtu.be/hbQti3tTI14](https://youtu.be/hbQti3tTI14) | CrestApps/CrestApps.OrchardCore |
