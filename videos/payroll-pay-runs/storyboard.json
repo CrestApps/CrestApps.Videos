@@ -1,0 +1,261 @@
+{
+  "title": "Payroll Pay Runs",
+  "output": "payroll-pay-runs",
+  "spoken": {
+    "ACH": "A.C.H.",
+    "REG": "reg",
+    "OT": "O.T."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll Pay Runs",
+      "subtitle": "Add a run and enter its hours and amounts",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A pay run pays your staff for one period. This video shows how to try payroll with the sample, add a pay run, choose who it pays, and enter its hours and amounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why pay runs",
+      "subtitle": "One period's pay in one place",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Paying people is the same work every period: collect the hours, add the salaries, take off taxes and deductions, and send each person the right amount on time."
+            },
+            {
+              "id": "why-2",
+              "text": "Done in a spreadsheet, one wrong formula underpays someone or sends the wrong tax, and nobody checks the numbers before the money leaves."
+            },
+            {
+              "id": "why-3",
+              "text": "A pay run gathers one period's pay in one place: who is paid, the hours and amounts of this period, and a statement worked out for each person."
+            },
+            {
+              "id": "why-4",
+              "text": "The run then moves through fixed steps, so pay is calculated, approved by a second person, and only then paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Runs, types, inputs and statuses",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Pay runs are under Payroll, Pay Runs. A run pays everyone on a pay schedule, or the people you choose, and has a period and a pay date."
+            },
+            {
+              "id": "how-2",
+              "text": "A run has a type. A regular run pays salaries, hours and pay items, while supplemental and off-cycle runs pay only what you enter."
+            },
+            {
+              "id": "how-3",
+              "text": "Inputs are the hours and amounts typed for one run. Calculating the run turns them into a statement per person, listed in the run's register."
+            },
+            {
+              "id": "how-4",
+              "text": "A run starts as Draft, becomes Calculated, waits for approval, is Approved, and ends as Paid. The other videos on pay runs cover those steps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Try it with the sample",
+      "subtitle": "The Payroll sample recipe",
+      "short": "sample",
+      "clips": [
+        {
+          "id": "03-sample",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "smp-1",
+              "text": "To try a pay run without setting everything up, open Tools, Recipes, search for Payroll sample, and click Run."
+            },
+            {
+              "id": "smp-2",
+              "text": "The sample adds the company Contoso with its bank account, a pay schedule named Every two weeks, and four staff members with pay profiles. Every tax and account number in it is made up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a pay run",
+      "subtitle": "The schedule, who is paid, the type and the period",
+      "short": "add",
+      "clips": [
+        {
+          "id": "04-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Payroll, Pay Runs. The list shows every run with its number, pay date, type and status. Click Add Pay Run."
+            },
+            {
+              "id": "add-2",
+              "text": "Leave the Name empty, and the run is named from its dates, its schedule and who is paid. Or type a name of your own."
+            },
+            {
+              "id": "add-3",
+              "text": "Choose the Pay schedule. People are paid on the schedule of their pay profile, and the schedule also gives the period and the pay date."
+            },
+            {
+              "id": "add-4",
+              "text": "Under Who is paid, All staff on the pay schedule pays everyone with an active pay profile on it. Only the staff members I choose opens a list to pick people, whatever their schedule."
+            },
+            {
+              "id": "add-5",
+              "text": "Type says what the run pays. Regular pays salaries, hours, pay items and inputs. Bonuses withheld says how tax is taken from bonuses: With regular wages, or At each tax's flat supplemental rate."
+            },
+            {
+              "id": "add-6",
+              "text": "Leave the Period and the Pay date empty to take the schedule's current period and its pay date, or enter them. Click Add."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The run's page",
+      "subtitle": "A password check, then the draft run",
+      "clips": [
+        {
+          "id": "05-page",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "page-1",
+              "text": "A message confirms the run has been added. Pay is private, so the site first asks for your password. Type it under Confirm it's you and click Confirm. It won't ask again for ten minutes."
+            },
+            {
+              "id": "page-2",
+              "text": "The run's page shows its type and number, the status Draft, the period, the pay date and the pay schedule. Below are its inputs and an empty Register."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Enter hours and amounts",
+      "subtitle": "Inputs of this run",
+      "short": "inputs",
+      "clips": [
+        {
+          "id": "06-inputs",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inp-1",
+              "text": "Inputs of this run holds hours and amounts for this run only. Salaries need no input, and hours locked in the time clock are read when the run is calculated."
+            },
+            {
+              "id": "inp-2",
+              "text": "Jordan Smith is paid by the hour. Choose Jordan under Person and REG, Regular, under Pay code, type 80 under Hours, and click Add."
+            },
+            {
+              "id": "inp-3",
+              "text": "Add 4 hours of OT, Overtime, for Jordan the same way. For an amount, choose Riley Chen and the pay code BONUS, type 500 under Amount, add a Note, and click Add."
+            },
+            {
+              "id": "inp-4",
+              "text": "Each input is listed with its person, pay code, hours or amount, and where it came from. Remove deletes one. Nobody enters their own pay, unless the payroll settings allow it."
+            },
+            {
+              "id": "inp-5",
+              "text": "For many inputs at once, such as a file of bonuses, a data pipeline can save them with its Save pay inputs step. The line under the form opens fields for take-home amounts, shown in the video on pay statements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "A bonus run",
+      "subtitle": "Supplemental, off-cycle and the other types",
+      "short": "bonus",
+      "clips": [
+        {
+          "id": "07-bonus",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bon-1",
+              "text": "A bonus is often paid in a run of its own. Click Add Pay Run again, name it Quarterly bonus, and keep the pay schedule."
+            },
+            {
+              "id": "bon-2",
+              "text": "Set Type to Supplemental. It pays bonuses and commissions from inputs only, so only people with an input get a statement. Set Bonuses withheld to the flat supplemental rate."
+            },
+            {
+              "id": "bon-3",
+              "text": "Of the other types, Off-cycle also pays inputs only, Final pay and Correction pay like a regular run, and Contractors withholds nothing. Click Add, and the run waits as a draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Find a run",
+      "subtitle": "Search the list and open a run",
+      "clips": [
+        {
+          "id": "08-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "Back on Pay Runs, both runs are listed as Draft, each with its number, pay date and type. The search box filters by name, number, type or status, and Open returns to a run's page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A pay run gathers one period's pay: who is paid, and the hours and amounts of the period. Next, calculate it and have it approved. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
