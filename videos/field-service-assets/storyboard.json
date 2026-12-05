@@ -1,0 +1,225 @@
+{
+  "title": "Assets: The Equipment You Service and Use",
+  "output": "field-service-assets",
+  "spoken": {
+    "CustomerUnit": "Customer Unit",
+    "InService": "In Service",
+    "OutOfService": "Out Of Service",
+    "YesNo": "Yes No",
+    "VIN": "V.I.N."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Assets: The Equipment You Service and Use",
+      "subtitle": "Types, owners, warranty and meter readings",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Assets are the things you service or use: the units installed at your customers, and your own vans, equipment and tools. This video sets up an asset type, adds an asset with its owner and warranty, finds assets and their history, and records meter readings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why assets",
+      "subtitle": "What is it, whose is it, what was done before",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A technician arrives at a furnace. Which model is it, when was it installed, is it under warranty, and what was done to it last time?"
+            },
+            {
+              "id": "why-2",
+              "text": "When that lives in someone's memory or a filing cabinet, the answer is a guess. Warranty work gets billed, or billable work gets given away."
+            },
+            {
+              "id": "why-3",
+              "text": "An asset keeps the record of one piece of equipment: its type, serial number, owner, place, warranty and readings, and every work order on it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Asset types, assets and owners",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Assets has its own menu, with two lists. Asset Types say what a kind of asset records, and which meters are read on it."
+            },
+            {
+              "id": "how-2",
+              "text": "Assets lists each unit: a customer's furnace, a van, a tool. An asset is owned by the business, a customer, an account or a contact."
+            },
+            {
+              "id": "how-3",
+              "text": "An asset can be part of another asset, and work orders name the assets they are for, which builds each asset's history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add an asset type",
+      "subtitle": "What a kind of asset records",
+      "short": "type",
+      "clips": [
+        {
+          "id": "03-type",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "typ-1",
+              "text": "Open Assets, Asset Types, and click Add Asset Type. In the Details card, enter a Name, such as Furnace, and choose its Category, such as Equipment, Vehicle, Tool, or CustomerUnit for a unit installed at a customer."
+            },
+            {
+              "id": "typ-2",
+              "text": "In the Attributes card, list the values every asset of this type records, each with a Name and a Kind: Text, Number, Date or YesNo."
+            },
+            {
+              "id": "typ-3",
+              "text": "In the Meters card, list the readings taken on it, such as Run hours, with the Unit. Leave Only goes up ticked for a meter that only counts up."
+            },
+            {
+              "id": "typ-4",
+              "text": "Click Save. In the list, each type shows its category, and how many assets, meters and attributes it has. Add Asset, on its row, starts an asset of that type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add an asset",
+      "subtitle": "The unit, its owner, its warranty, and a vehicle's plate",
+      "short": "asset",
+      "clips": [
+        {
+          "id": "04-asset",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ast-1",
+              "text": "Open Assets, Assets, click Add Asset and choose the type. In the Details card, enter its Name, Serial number, Manufacturer and Model. Leave Asset number empty to get the next number."
+            },
+            {
+              "id": "ast-2",
+              "text": "State starts as Active. InService, OutOfService and Retired follow the asset through its life."
+            },
+            {
+              "id": "ast-3",
+              "text": "In the Owner and Place card, Owned by says who owns it: The business, A customer, An account or A contact. Then search for the owner by name."
+            },
+            {
+              "id": "ast-4",
+              "text": "Part of puts the asset inside another one, such as a burner inside a furnace. Below it, enter the address where the asset is."
+            },
+            {
+              "id": "ast-5",
+              "text": "In the Installation and Warranty card, enter when it was Installed, the warranty dates, and who gives the warranty. The Type Details card takes the values its type records, and Documents takes the media paths of manuals and certificates."
+            },
+            {
+              "id": "ast-6",
+              "text": "Click Save, and the asset's page opens. About shows its number, owner and details, and Warranty shows Under warranty or Expired."
+            },
+            {
+              "id": "ast-7",
+              "text": "A vehicle the business owns has one more card in its editor, Vehicle, for its Plate and its VIN. The plate then shows on the vehicle's page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Find assets, owners and history",
+      "subtitle": "The list, the owner's page and the work orders",
+      "short": "owners",
+      "clips": [
+        {
+          "id": "05-owners",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "own-1",
+              "text": "In the list, search by name, number or serial number, and filter by category, type and state. Badges show each asset's type, owner and serial number, and Under warranty."
+            },
+            {
+              "id": "own-2",
+              "text": "A contact's page and an account's page have an Assets card, listing what they own. Add an Asset starts one with them as the owner, and All lists every asset they own."
+            },
+            {
+              "id": "own-3",
+              "text": "On an asset's page, Work Orders opens every work order on this asset, whatever its status. Add a Part starts an asset inside this one, and Parts and Assets Inside It lists them."
+            },
+            {
+              "id": "own-4",
+              "text": "Delete removes an asset, unless other assets are inside it, or records of another feature still point to it. The message says why. Set its State to Retired instead, and the record stays."
+            },
+            {
+              "id": "own-5",
+              "text": "An asset type can be deleted only when no asset uses it. Until then, the list says that assets use it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Record a meter reading",
+      "subtitle": "Hours run, miles driven",
+      "short": "readings",
+      "clips": [
+        {
+          "id": "06-readings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mtr-1",
+              "text": "On an asset's page, under Meter Readings, choose the Meter, enter the Reading and click Record. The readings are listed newest first, with who recorded them."
+            },
+            {
+              "id": "mtr-2",
+              "text": "On a meter that only goes up, a reading lower than the last one is refused, and the message gives the last reading."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Every unit has its record, so the technician at the door knows what it is, whose it is, and what was done before. Booking vehicles and van stock, with Fleet, have their own video. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
