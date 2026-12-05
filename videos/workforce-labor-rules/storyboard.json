@@ -1,0 +1,266 @@
+{
+  "title": "Workforce Labor Rules",
+  "output": "workforce-labor-rules",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Workforce Labor Rules",
+      "subtitle": "Schedules that stay within the limits",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Labor rules keep every schedule within limits such as the most hours a week or the rest between shifts. This video shows how to build a rule set, check a schedule against it, publish with an override, and approve predictability pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why labor rules",
+      "subtitle": "Limits that are checked before the schedule goes out",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A schedule has to follow limits: the most hours in a week, enough rest between shifts, a meal on a long shift. The limits differ from place to place, and from one worker to the next."
+            },
+            {
+              "id": "why-2",
+              "text": "Checked by hand, a broken limit shows up after the schedule is out, when fixing it means changing shifts people already planned around."
+            },
+            {
+              "id": "why-3",
+              "text": "Labor rules check every schedule before it is published, and every claim, trade and late change as it is made."
+            },
+            {
+              "id": "why-4",
+              "text": "Each rule warns, blocks the change, or needs an override with a reason that is recorded. A late change to a published shift records the premium the worker is owed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Rule sets, overrides and predictability pay",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A rule set is a list of rules picked from a catalog. No rule sets come built in, because the law where your teams work decides what you set up."
+            },
+            {
+              "id": "how-2",
+              "text": "A rule set applies to teams and the teams under them, or to single workers. A worker follows the set assigned to them alone, or else the nearest team's."
+            },
+            {
+              "id": "how-3",
+              "text": "Rule sets are under Workforce, Labor Rules, and the overrides under Workforce, Rule Overrides. Predictability Pay is under Workforce, Time Management."
+            },
+            {
+              "id": "how-4",
+              "text": "The broken rules show where schedules are made: above the planner board, under Calendars, Shift Schedules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create a rule set",
+      "subtitle": "A name, its teams and its workers",
+      "short": "rule-set",
+      "clips": [
+        {
+          "id": "03-ruleset",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Workforce, Labor Rules and click Add Rule Set. Enter a Name, here Contoso hourly staff, and a Jurisdiction, a reminder of the place or law it follows. In use is ticked, so the set is checked."
+            },
+            {
+              "id": "set-2",
+              "text": "In the Applies To card, under Teams, choose Customer Support. The set applies to that team and the teams under it. Employment types limits the set to some workers, such as Part time, and stays empty for everyone."
+            },
+            {
+              "id": "set-3",
+              "text": "Workers adds people who follow this set on their own, before any set of their teams, such as a minor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add the rules",
+      "subtitle": "Warn, Block, or Needs an override",
+      "short": "rules",
+      "clips": [
+        {
+          "id": "04-rules",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rules-1",
+              "text": "Under Rules, choose Most hours a week in the list and click Add Rule. The rule appears with its number, 40 Hours, and how it is enforced. Warn shows the problem and lets the change go ahead."
+            },
+            {
+              "id": "rules-2",
+              "text": "Add Rest between shifts with 10 Hours, and choose Block, which stops the change. Add Most hours a day with 10 Hours, and choose Needs an override: someone allowed can go ahead with a reason."
+            },
+            {
+              "id": "rules-3",
+              "text": "The list has more rules about hours and days: Fewest hours a week, Most days in a row, Days off a week, Longest shift and Shortest shift."
+            },
+            {
+              "id": "rules-3b",
+              "text": "Others are Breaks and meals, Young workers, Skills and certificates, No work during time off, Schedule notice and Overtime. Each one says what it checks under its name."
+            },
+            {
+              "id": "rules-4",
+              "text": "Add Predictability pay. It is marked Records only, because it never stops a change. Days of notice is 14, and the other fields set the premium for an added, a moved and a removed shift. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Check a schedule",
+      "subtitle": "What the draft breaks, before it is published",
+      "short": "check",
+      "clips": [
+        {
+          "id": "05-check",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "check-1",
+              "text": "Open Calendars, Shift Schedules and click Plan on a draft. Above the board, a card lists what the draft breaks, as publishing would find it: 3 labor rules broken."
+            },
+            {
+              "id": "check-2",
+              "text": "Each line has a badge. Blocks is on Priya Patel's rest between two shifts. While a rule that blocks is broken, the page has no Publish button, so the shift has to change."
+            },
+            {
+              "id": "check-3",
+              "text": "Click the shift, set its Hours to start at 8, and click Save. Two lines are left: a Warning, and one that Needs an override."
+            },
+            {
+              "id": "check-4",
+              "text": "Enter why it should go ahead, and click Publish With an Override. The schedule is published, and the messages say that one broken rule was overridden and that one warning stays on the board."
+            },
+            {
+              "id": "check-5",
+              "text": "Without the Override labor rules permission, the card says that someone allowed to override must publish. Open shift claims, trades and reassignments are checked too, and refused with the reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Rule overrides",
+      "subtitle": "Who allowed what, and why",
+      "short": "overrides",
+      "clips": [
+        {
+          "id": "06-overrides",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ovr-1",
+              "text": "Open Workforce, Rule Overrides. Every broken rule that went ahead is listed: the rule, the worker and what was broken, then the reason given, who allowed it and when. Schedule opens the schedule it was published in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Predictability pay",
+      "subtitle": "The premium owed for a late change",
+      "short": "predictability-pay",
+      "clips": [
+        {
+          "id": "07-pay",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Predictability pay is recorded when a published shift changes late. On the board, open Priya Patel's shift on Wednesday. The card On the published schedule changes what the worker sees right away."
+            },
+            {
+              "id": "pay-2",
+              "text": "Enter a Reason, set New hours to start at 1 in the afternoon, and click Change the Hours Now. Tick The worker asked for it when it was their request, and nothing is owed."
+            },
+            {
+              "id": "pay-3",
+              "text": "Open Workforce, Time Management, Predictability Pay. The change came inside the 14 days of notice, so there is an entry: Priya Patel, Shift moved, 1 hour, the notice given, and To decide."
+            },
+            {
+              "id": "pay-4",
+              "text": "Click Approve to have it paid, or enter why it isn't owed, such as an emergency closure, and click Waive. The Status filter shows the Approved, Waived and Exported entries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Permissions",
+      "subtitle": "Who manages, overrides and approves",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "A role gets labor rules through its permissions. Manage labor rules opens the rule sets and the Rule Overrides list."
+            },
+            {
+              "id": "perm-2",
+              "text": "Override labor rules allows publishing with a reason when a rule needs an override."
+            },
+            {
+              "id": "perm-3",
+              "text": "Approve predictability pay allows approving and waiving it for the teams you manage. Manage the whole workforce includes all of them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Put your limits in a rule set once, and every schedule, claim, trade and late change is checked against them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
