@@ -1,0 +1,239 @@
+{
+  "title": "Report Builder data sets and joins",
+  "output": "report-builder-data-sets-and-joins",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Report Builder data sets and joins",
+      "subtitle": "Add data sets, match them, and choose the rows to keep",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A report can read several data sets at once, as long as it knows which rows belong together. This video shows how to add data sets in the Report Builder, how they are joined, and how to choose the rows a join keeps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why joins",
+      "subtitle": "Data that lives in two places",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Data lives in separate data sets: activities in one, users in another, contacts in a third."
+            },
+            {
+              "id": "why-2",
+              "text": "A question often needs two of them: the activities of each agent with the agent's email, or of each contact with the contact's name."
+            },
+            {
+              "id": "why-3",
+              "text": "A join matches the rows of two data sets on a column they share, so one report reads both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Add data set, the Joins row and the Data model tab",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Add data set, at the top of the Data pane of a report, opens the list of every data set you may use."
+            },
+            {
+              "id": "how-2",
+              "text": "Data sets that your site already links are joined for you. For the others, the builder suggests the columns to match, and you check them."
+            },
+            {
+              "id": "how-3",
+              "text": "Joins show in three places: the Joins row of the Design tab, Properties, and the Data model tab, which draws them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add data sets",
+      "subtitle": "The Add Data Set window and the Data pane",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Click Add data set. The list on the left shows All, then each data source with its number of data sets. Filter finds a data set by its name or description."
+            },
+            {
+              "id": "add-2",
+              "text": "Add Activities. In the Data pane it is a card marked Base, with its fields in groups and a sign for each type: a hash for numbers, Date for dates, T/F for yes or no."
+            },
+            {
+              "id": "add-3",
+              "text": "Open Add data set again. It starts on Related: the data sets linked to the ones you have. Add Users, and it is joined for you."
+            },
+            {
+              "id": "add-4",
+              "text": "A data set you already have says Added, and its button reads Add again. The cross on a card removes the data set, with its join."
+            },
+            {
+              "id": "add-5",
+              "text": "Search fields, at the top of the pane, finds a field across every data set, and the arrow on a card folds it away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Check a join",
+      "subtitle": "Matching columns",
+      "short": "join",
+      "clips": [
+        {
+          "id": "04-join",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "join-1",
+              "text": "Now add Contact, from Content items. Nothing links it to activities for you, so the builder suggests a pair of matching columns and opens the join under Properties."
+            },
+            {
+              "id": "join-2",
+              "text": "Under Matching columns, the pair must read Contact ID on the side of the data sets before, and Content item id on the joined side. Pick another column when it does not."
+            },
+            {
+              "id": "join-3",
+              "text": "The Joins row lists every join. Click one, or the link icon on a data set's card, to open it. A red join still needs its matching columns."
+            },
+            {
+              "id": "join-4",
+              "text": "Add matching columns adds another pair, and rows match only when every pair is equal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The Data model tab",
+      "subtitle": "Cards, keys and lines",
+      "short": "data-model",
+      "clips": [
+        {
+          "id": "05-model",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "model-1",
+              "text": "The Data model tab shows each data set as a card. Key columns are marked with a key and listed first. Drag a card by its title to move it."
+            },
+            {
+              "id": "model-2",
+              "text": "A line connects the columns of a join. To add a pair here, drag a column of one card onto the matching column of another."
+            },
+            {
+              "id": "model-3",
+              "text": "Click a line or its badge, and the join opens on the right, with its Join type and its matching columns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Which rows to keep",
+      "subtitle": "Inner, left, right and full joins",
+      "short": "join-types",
+      "clips": [
+        {
+          "id": "06-types",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "type-1",
+              "text": "Join type names each join and the rows it keeps. Inner join keeps only the rows that match on both sides."
+            },
+            {
+              "id": "type-2",
+              "text": "Left join keeps all the rows before, with the matching rows of this data set. Right join keeps all the rows of this data set. Full join keeps everything from both sides."
+            },
+            {
+              "id": "type-3",
+              "text": "Before means the data sets added earlier. And a row with an empty value in a matching column never matches."
+            },
+            {
+              "id": "type-4",
+              "text": "A join repeats a row for each match, so count with Count distinct when a total looks too high."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where they fit",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "07-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Activities with the agent's email address: Activities and Users, joined for you."
+            },
+            {
+              "id": "use-2",
+              "text": "Every agent, even without activities: Users first, then Activities with a left join."
+            },
+            {
+              "id": "use-3",
+              "text": "Who created and who completed: Users added twice, each copy joined on its own column."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Add the data sets, let the builder join what it can, check the rest yourself, and choose the rows to keep. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

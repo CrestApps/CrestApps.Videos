@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.655
+Join type names each join and the rows it keeps.
+
+00:00:06.655 --> 00:00:10.620
+Inner join keeps only the rows that match on both sides.
+
+00:00:11.073 --> 00:00:16.197
+Left join keeps all the rows before, with the matching rows of this data set.
+
+00:00:16.197 --> 00:00:19.468
+Right join keeps all the rows of this data set.
+
+00:00:19.468 --> 00:00:22.493
+Full join keeps everything from both sides.
+
+00:00:22.945 --> 00:00:26.044
+Before means the data sets added earlier.
+
+00:00:26.044 --> 00:00:30.725
+And a row with an empty value in a matching column never matches.
+
+00:00:31.177 --> 00:00:35.410
+A join repeats a row for each match, so count with Count distinct
+
+00:00:35.410 --> 00:00:37.437
+when a total looks too high.
+

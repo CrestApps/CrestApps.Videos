@@ -1,0 +1,34 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "DefaultOwnerUserName": "admin",
+      "Reports": [
+        {
+          "itemId": "rb-joins-activities-per-agent",
+          "displayText": "Activities per agent",
+          "description": "How many activities each agent has.",
+          "group": "Operations",
+          "isPublished": true,
+          "query": {
+            "dataSets": [
+              { "alias": "Activities", "source": "Omnichannel", "dataSet": "Activities", "displayName": "Activities" },
+              { "alias": "Users", "source": "Users", "dataSet": "Users", "displayName": "Users" }
+            ],
+            "joins": [
+              { "alias": "Users", "type": "Inner", "conditions": [ { "leftField": "Activities.AssignedToId", "rightField": "Users.UserId" } ] }
+            ],
+            "filters": [
+              { "id": "created", "field": "Activities.CreatedUtc", "stage": "Rows", "operator": "InLastDays", "values": [ "90" ], "exposed": true, "label": "Created", "control": "RelativeDate" }
+            ],
+            "columns": [
+              { "id": "user", "field": "Users.UserName" },
+              { "id": "n", "field": "$count" }
+            ],
+            "sorts": [ { "columnId": "user" } ]
+          }
+        }
+      ]
+    }
+  ]
+}
