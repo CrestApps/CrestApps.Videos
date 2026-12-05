@@ -1,0 +1,259 @@
+{
+  "title": "AI Conversation Scoring",
+  "output": "ai-conversation-scoring",
+  "spoken": {
+    "QA": "Q.A."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI Conversation Scoring",
+      "subtitle": "QA cohorts, a dashboard and alert rules",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Once an AI assistant is live, you need to know how its conversations go. This video shows how to score a sample of real conversations, read the QA dashboard, and get alerted when a number slips."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why score conversations",
+      "subtitle": "Quality you can see every day",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An assistant answers far more conversations than anyone can read. Problems hide in the ones nobody opens."
+            },
+            {
+              "id": "why-2",
+              "text": "Thumbs up and thumbs down tell you little. Most customers never rate, and a rating does not say what went wrong."
+            },
+            {
+              "id": "why-3",
+              "text": "A judge model reads a finished conversation with the profile's instructions. It gives a score out of 100, each of your criteria met or not, and the issues it found."
+            },
+            {
+              "id": "why-4",
+              "text": "The scores feed a dashboard and alert rules, so a drop in quality reaches you the same day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Cohorts, the dashboard, alert rules and workflow tasks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the AI Quality feature on, Artificial Intelligence, QA holds the QA cohorts. A cohort scores a share of the closed conversations of the profiles you choose."
+            },
+            {
+              "id": "how-2",
+              "text": "The AI QA Dashboard is a report, so it needs the Reports feature. It opens from the cohorts list."
+            },
+            {
+              "id": "how-3",
+              "text": "Artificial Intelligence, Alert Rules holds rules that each watch one metric and tell you when it crosses a threshold."
+            },
+            {
+              "id": "how-4",
+              "text": "In workflows, the tasks under AI Conversations score, measure and analyze as steps of your own process. Scoring calls a model, so the site needs a working AI deployment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a QA cohort",
+      "subtitle": "Score a sample of real conversations",
+      "short": "cohort",
+      "clips": [
+        {
+          "id": "03-cohort",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "coh-1",
+              "text": "Open Artificial Intelligence, QA, and click Add Cohort. Give it a Name. Score conversations is ticked: clear it later to pause the cohort without losing its settings."
+            },
+            {
+              "id": "coh-2",
+              "text": "Under Sampling, AI profiles chooses whose conversations are sampled. Sample is the share that is scored, here 20 percent. A conversation is in or out of the sample for good, so it is never scored twice."
+            },
+            {
+              "id": "coh-3",
+              "text": "Under Scoring, Success criteria are your own conditions, one per line. The judge also scores resolution, sentiment, tool failures, transfers and tone on every conversation. Passing score is the lowest score that passes."
+            },
+            {
+              "id": "coh-4",
+              "text": "Check answers against the knowledge base searches the profile's knowledge for what the customer asked, and flags any fact the AI stated that it does not support."
+            },
+            {
+              "id": "coh-5",
+              "text": "Judge model chooses the model that scores. Click Save. The cohort shows a Scoring badge, and every ten minutes it scores the conversations that have closed."
+            },
+            {
+              "id": "coh-6",
+              "text": "On the list, a cohort shows Scoring or Paused, its sample, its profiles, and Knowledge check when answers are checked. Delete, in its actions menu, removes the cohort and keeps its evaluations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The QA dashboard",
+      "subtitle": "Scores, issues and the conversations to read first",
+      "short": "dashboard",
+      "clips": [
+        {
+          "id": "04-dashboard",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dash-1",
+              "text": "Click QA Dashboard above the list, or Dashboard on a cohort to see only that cohort. The report opens on the last 7 days."
+            },
+            {
+              "id": "dash-2",
+              "text": "Summary shows how many conversations were Scored, the Average score, and the share that Passed and were Resolved. Scored by day shows the trend, and By day lists the same numbers in a table."
+            },
+            {
+              "id": "dash-3",
+              "text": "Issues found counts the problems by kind, such as a failed tool or an answer the knowledge does not support. Sentiment at the end shows how customers felt when they left."
+            },
+            {
+              "id": "dash-4",
+              "text": "Top questions lists the most frequent opening questions, with the share resolved. Lowest scores lists the conversations to read first: click a Session to open it."
+            },
+            {
+              "id": "dash-5",
+              "text": "The QA cohort filter switches between one cohort and Every scored conversation. For your own tables, the Report Builder has a Conversation evaluations data set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Alert rules",
+      "subtitle": "Hear about it when a number slips",
+      "short": "alerts",
+      "clips": [
+        {
+          "id": "05-alerts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "alert-1",
+              "text": "Open Artificial Intelligence, Alert Rules, and click Add Alert Rule. Give it a Name, and leave Check this rule ticked. Under Condition, choose the Metric to watch, here the share of scored conversations that failed."
+            },
+            {
+              "id": "alert-2",
+              "text": "AI profile limits the rule to one profile, or stays on Every profile. Alert when the value compares it with the Threshold: above it, below it, or a rise or fall from the window before."
+            },
+            {
+              "id": "alert-3",
+              "text": "Window is how far back the rule measures. Minimum samples is the fewest a window needs, so two bad conversations in a quiet hour raise no alarm. Check every sets how often the rule looks."
+            },
+            {
+              "id": "alert-4",
+              "text": "Under Notifications, Email takes the addresses to tell when the rule triggers and when it resolves. Click Save."
+            },
+            {
+              "id": "alert-5",
+              "text": "The list shows each rule as OK, Alerting or Paused, with its latest value. A rule tells you once when it triggers and once when it resolves, not at every check. Delete is in its actions menu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Scoring in a workflow",
+      "subtitle": "The same scoring, in your own process",
+      "short": "workflow",
+      "clips": [
+        {
+          "id": "06-workflow",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "A workflow does the same with more control. This one starts with AI Chat Session Closed, and Split Traffic sends one conversation in five on to be scored."
+            },
+            {
+              "id": "wf-2",
+              "text": "Evaluate AI Conversation takes the Criteria, the Passing score and a Label, such as Weekly QA. Conversation is already set to the conversation that closed. The task ends on Passed, Failed or Not evaluated: connect Failed to a notification for a supervisor."
+            },
+            {
+              "id": "wf-3",
+              "text": "The AI Conversation Evaluated event starts a workflow after every score, for one Profile or Any profile. Tick Only conversations that failed to react to the failures only."
+            },
+            {
+              "id": "wf-4",
+              "text": "Watching a metric from a workflow, and reacting to an alert rule, are in the AI quality workflows video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Analyze a conversation again",
+      "subtitle": "Rerun AI Conversation Analysis",
+      "short": "rerun",
+      "clips": [
+        {
+          "id": "07-rerun",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "re-1",
+              "text": "After you add a post-session task or a conversion goal to a profile, older conversations lack its results. The Rerun AI Conversation Analysis task analyzes a finished conversation again with the profile's current settings."
+            },
+            {
+              "id": "re-2",
+              "text": "Conversation takes the session to analyze. The task ends on Done, Nothing to analyze or Not found, and a For Each loop runs it over a list of sessions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Score a sample, watch the dashboard, and let alert rules tell you when quality slips. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

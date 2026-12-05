@@ -50,5 +50,5 @@ the deployment names if a page shows them (the test case editor's Customer model
 - Searching the Tests list by name returns an error page on this build (the catalog queries a table named after the
   `INameAwareIndex` interface), so the `run-5` narration does not mention Search; the same happens in QA cohorts.
 - Each finished run is saved twice by this build, leaving a copy at **Running**; the recorder removes such copies
-  off camera when `FIXRUNS_CMD` names a command for it. Fixes for both bugs are open as pull requests of CrestApps.OrchardCore.
+  off camera when `FIXRUNS_CMD` names a command for it. Fixes for both bugs are open as pull requests of CrestApps.OrchardCore (the search error: CrestApps/CrestApps.OrchardCore#1453, the duplicate runs: CrestApps/CrestApps.OrchardCore#1454).
 - Possible bugs left as they are are listed in `shots.md`.

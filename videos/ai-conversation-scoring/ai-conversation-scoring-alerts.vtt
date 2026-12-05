@@ -1,0 +1,50 @@
+WEBVTT
+
+00:00:03.198 --> 00:00:07.805
+Open Artificial Intelligence, Alert Rules, and click Add Alert Rule.
+
+00:00:07.805 --> 00:00:11.229
+Give it a Name, and leave Check this rule ticked.
+
+00:00:11.229 --> 00:00:17.578
+Under Condition, choose the Metric to watch, here the share of scored conversations that failed.
+
+00:00:18.029 --> 00:00:23.302
+AI profile limits the rule to one profile, or stays on Every profile.
+
+00:00:23.302 --> 00:00:27.379
+Alert when the value compares it with the Threshold:
+
+00:00:27.379 --> 00:00:32.089
+above it, below it, or a rise or fall from the window before.
+
+00:00:32.545 --> 00:00:35.625
+Window is how far back the rule measures.
+
+00:00:35.625 --> 00:00:40.802
+Minimum samples is the fewest a window needs, so two bad conversations in
+
+00:00:40.802 --> 00:00:43.030
+a quiet hour raise no alarm.
+
+00:00:43.030 --> 00:00:46.175
+Check every sets how often the rule looks.
+
+00:00:46.626 --> 00:00:53.218
+Under Notifications, Email takes the addresses to tell when the rule triggers and when it resolves.
+
+00:00:53.218 --> 00:00:54.286
+Click Save.
+
+00:00:57.676 --> 00:01:02.929
+The list shows each rule as OK, Alerting or Paused, with its latest value.
+
+00:01:02.929 --> 00:01:07.590
+A rule tells you once when it triggers and once when it resolves,
+
+00:01:07.590 --> 00:01:09.232
+not at every check.
+
+00:01:09.232 --> 00:01:11.596
+Delete is in its actions menu.
+

@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.284
+A workflow does the same with more control.
+
+00:00:06.284 --> 00:00:11.193
+This one starts with AI Chat Session Closed, and Split Traffic sends one
+
+00:00:11.193 --> 00:00:13.900
+conversation in five on to be scored.
+
+00:00:21.626 --> 00:00:28.348
+Evaluate AI Conversation takes the Criteria, the Passing score and a Label, such as Weekly QA.
+
+00:00:28.348 --> 00:00:32.785
+Conversation is already set to the conversation that closed.
+
+00:00:32.785 --> 00:00:36.482
+The task ends on Passed, Failed or Not evaluated:
+
+00:00:36.482 --> 00:00:40.246
+connect Failed to a notification for a supervisor.
+
+00:00:43.151 --> 00:00:48.569
+The AI Conversation Evaluated event starts a workflow after every score, for one
+
+00:00:48.569 --> 00:00:50.396
+Profile or Any profile.
+
+00:00:50.396 --> 00:00:54.931
+Tick Only conversations that failed to react to the failures only.
+
+00:00:59.828 --> 00:01:04.354
+Watching a metric from a workflow, and reacting to an alert rule, are
+
+00:01:04.354 --> 00:01:06.768
+in the AI quality workflows video.
+
