@@ -1,0 +1,379 @@
+{
+ "name": "fs-seed",
+ "steps": [
+  {
+   "name": "feature",
+   "enable": [
+    "CrestApps.OrchardCore.Geo",
+    "CrestApps.OrchardCore.Assets",
+    "CrestApps.OrchardCore.Assets.Fleet",
+    "CrestApps.OrchardCore.WorkOrders",
+    "CrestApps.OrchardCore.Workforce",
+    "CrestApps.OrchardCore.Workforce.ShiftPlanning",
+    "CrestApps.OrchardCore.Dispatch",
+    "CrestApps.OrchardCore.Skills"
+   ]
+  },
+  {
+   "name": "Workforce",
+   "Teams": [
+    {
+     "itemId": "k72333esrjf7n3955y7hfnh3p3",
+     "name": "Field Service",
+     "kind": "Team",
+     "timeZoneId": "America/New_York",
+     "description": "Technicians who visit customers.",
+     "address": {
+      "addressLine1": "1 Depot Way",
+      "city": "Boston",
+      "region": "MA",
+      "postalCode": "02118",
+      "country": "US"
+     },
+     "location": {
+      "latitude": 42.3389,
+      "longitude": -71.07
+     }
+    }
+   ],
+   "ActivityCodes": [
+    {
+     "itemId": "g20stv0s9ak3kkmmx1jz46m9d1",
+     "name": "Meal",
+     "code": "MEAL",
+     "kind": "Meal",
+     "color": "#868e96",
+     "isPaid": false,
+     "countsAsWork": false,
+     "countsTowardCoverage": false
+    }
+   ]
+  },
+  {
+   "name": "Staff",
+   "Staff": [
+    {
+     "itemId": "q9ypt5j2hp3ntpxvzskv5gdht6",
+     "displayName": "Morgan Lee",
+     "employeeNumber": "3001",
+     "jobTitle": "Dispatcher",
+     "employmentType": "FullTime",
+     "teams": [
+      {
+       "teamName": "Field Service",
+       "role": "Manager"
+      }
+     ]
+    },
+    {
+     "itemId": "j1t5bdv037qtdz7eekfzbcr9v4",
+     "displayName": "Jamie Chen",
+     "employeeNumber": "3002",
+     "jobTitle": "Service technician",
+     "employmentType": "FullTime",
+     "userName": "jamie",
+     "email": "jamie@example.com",
+     "contractedHoursPerWeek": 40,
+     "teams": [
+      {
+       "teamName": "Field Service"
+      }
+     ]
+    },
+    {
+     "itemId": "13eh9emrj2varqgv9zpd80zxc5",
+     "displayName": "Marcus Hill",
+     "employeeNumber": "3003",
+     "jobTitle": "Service technician",
+     "employmentType": "FullTime",
+     "userName": "marcus",
+     "email": "marcus@example.com",
+     "contractedHoursPerWeek": 40,
+     "capabilities": [
+      "Technician"
+     ],
+     "teams": [
+      {
+       "teamName": "Field Service"
+      }
+     ]
+    },
+    {
+     "itemId": "ptwthas06syrbf48a7qa5ysbx0",
+     "displayName": "Dana Brooks",
+     "employeeNumber": "3004",
+     "jobTitle": "Service technician",
+     "employmentType": "FullTime",
+     "contractedHoursPerWeek": 40,
+     "capabilities": [
+      "Technician"
+     ],
+     "teams": [
+      {
+       "teamName": "Field Service"
+      }
+     ]
+    },
+    {
+     "itemId": "axy1kn6npync58q0v6q8tneyj0",
+     "displayName": "Sam Rivera",
+     "employeeNumber": "3005",
+     "jobTitle": "Apprentice technician",
+     "employmentType": "FullTime",
+     "contractedHoursPerWeek": 40,
+     "capabilities": [
+      "Technician"
+     ],
+     "teams": [
+      {
+       "teamName": "Field Service"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WorkforceShiftPlanning",
+   "Templates": [
+    {
+     "itemId": "gbvzbnyev7wr87kp0nhfng3t54",
+     "name": "Field day",
+     "color": "#0c8599",
+     "start": "08:00:00",
+     "lengthMinutes": 540,
+     "teamNames": [
+      "Field Service"
+     ],
+     "segments": [
+      {
+       "activityName": "Meal",
+       "offsetMinutes": 240,
+       "lengthMinutes": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skills",
+   "Certifications": [
+    {
+     "itemId": "jmmgh7gh9v479njjvew099tkf7",
+     "name": "Gas safety",
+     "issuer": "Contoso Heating and Air",
+     "validityMonths": 12,
+     "enabled": true
+    }
+   ],
+   "Skills": [
+    {
+     "itemId": "6dhpwe0dqp729s70jv3vmwarm2",
+     "name": "Gas heating",
+     "category": "Heating",
+     "description": "Installing and repairing gas furnaces.",
+     "enabled": true
+    }
+   ],
+   "Assignments": [
+    {
+     "subjectKind": "Worker",
+     "subjectId": "j1t5bdv037qtdz7eekfzbcr9v4",
+     "skillId": "6dhpwe0dqp729s70jv3vmwarm2",
+     "proficiency": 3
+    },
+    {
+     "subjectKind": "Worker",
+     "subjectId": "13eh9emrj2varqgv9zpd80zxc5",
+     "skillId": "6dhpwe0dqp729s70jv3vmwarm2",
+     "proficiency": 2
+    },
+    {
+     "subjectKind": "Worker",
+     "subjectId": "ptwthas06syrbf48a7qa5ysbx0",
+     "skillId": "6dhpwe0dqp729s70jv3vmwarm2",
+     "proficiency": 2
+    }
+   ],
+   "CertificationRecords": [
+    {
+     "subjectKind": "Worker",
+     "subjectId": "j1t5bdv037qtdz7eekfzbcr9v4",
+     "subjectName": "Jamie Chen",
+     "certificationId": "jmmgh7gh9v479njjvew099tkf7",
+     "issuedOn": "2026-06-01",
+     "expiresOn": "2027-06-01"
+    },
+    {
+     "subjectKind": "Worker",
+     "subjectId": "13eh9emrj2varqgv9zpd80zxc5",
+     "subjectName": "Marcus Hill",
+     "certificationId": "jmmgh7gh9v479njjvew099tkf7",
+     "issuedOn": "2026-06-01",
+     "expiresOn": "2027-06-01"
+    },
+    {
+     "subjectKind": "Worker",
+     "subjectId": "ptwthas06syrbf48a7qa5ysbx0",
+     "subjectName": "Dana Brooks",
+     "certificationId": "jmmgh7gh9v479njjvew099tkf7",
+     "issuedOn": "2026-06-01",
+     "expiresOn": "2027-06-01"
+    }
+   ]
+  },
+  {
+   "name": "Geo",
+   "Territories": [
+    {
+     "ItemId": "6knjnd3ra0vrca75abzfhgbsx7",
+     "Name": "Boston",
+     "PostalCodes": [
+      "021*"
+     ],
+     "TimeZoneId": "America/New_York",
+     "TravelSpeedKmh": 35,
+     "Members": [
+      {
+       "Kind": "Team",
+       "Id": "k72333esrjf7n3955y7hfnh3p3",
+       "Role": "Primary"
+      }
+     ]
+    },
+    {
+     "ItemId": "2hv1fdsjqsdcdda8g07r5c36p1",
+     "Name": "Cambridge",
+     "ParentId": "6knjnd3ra0vrca75abzfhgbsx7",
+     "PostalCodes": [
+      "02138",
+      "02139",
+      "02140",
+      "02141",
+      "02142"
+     ],
+     "TimeZoneId": "America/New_York",
+     "Shape": "{\"type\": \"Polygon\", \"coordinates\": [[[-71.16, 42.35], [-71.07, 42.35], [-71.07, 42.41], [-71.16, 42.41], [-71.16, 42.35]]]}",
+     "Members": [
+      {
+       "Kind": "Worker",
+       "Id": "j1t5bdv037qtdz7eekfzbcr9v4",
+       "Role": "Primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Assets",
+   "Types": [
+    {
+     "ItemId": "yd7h097srtzsexdrb5bc1f9yh6",
+     "Name": "Lift",
+     "Category": "Equipment",
+     "Description": "A scissor lift the crew books for installations."
+    }
+   ],
+   "Assets": [
+    {
+     "ItemId": "deqmwyv6p70r4w16196b5s8z37",
+     "Name": "Lift 1",
+     "AssetTypeId": "yd7h097srtzsexdrb5bc1f9yh6",
+     "Status": "Active",
+     "OwnerKind": "Internal",
+     "Fleet": {
+      "Schedulable": true
+     }
+    }
+   ]
+  },
+  {
+   "name": "WorkOrders",
+   "Checklists": [
+    {
+     "ItemId": "07qhjf9g28qzs6j7t4hhk74ra2",
+     "Name": "Furnace safety check",
+     "Questions": [
+      {
+       "Id": "gas-smell",
+       "Section": "Before",
+       "Text": "Gas smell on arrival?",
+       "Kind": "YesNo",
+       "Required": true
+      },
+      {
+       "Id": "flue-co",
+       "Section": "After",
+       "Text": "Flue gas CO reading",
+       "Kind": "Number",
+       "Required": true,
+       "Min": 0,
+       "Max": 1000,
+       "Unit": "ppm"
+      },
+      {
+       "Id": "heat-exchanger",
+       "Section": "After",
+       "Text": "Heat exchanger",
+       "Kind": "PassFailNA",
+       "Required": true
+      },
+      {
+       "Id": "photo",
+       "Section": "After",
+       "Text": "Photo of the damage",
+       "Kind": "Photo",
+       "MinPhotos": 1,
+       "ShowWhen": {
+        "QuestionId": "heat-exchanger",
+        "EqualsValue": "Fail"
+       }
+      }
+     ]
+    }
+   ],
+   "Types": [
+    {
+     "ItemId": "fbac6a9ztp16a90dv1fqp3ffw6",
+     "Name": "Furnace repair",
+     "Color": "#c92a2a",
+     "DefaultDurationMinutes": 60,
+     "CrewSize": 1,
+     "DefaultPriority": "High",
+     "RequiredSkills": [
+      {
+       "SkillId": "6dhpwe0dqp729s70jv3vmwarm2",
+       "MinProficiency": 2
+      }
+     ],
+     "RequiredCertificationIds": [
+      "jmmgh7gh9v479njjvew099tkf7"
+     ],
+     "ChecklistTemplateIds": [
+      "07qhjf9g28qzs6j7t4hhk74ra2"
+     ],
+     "RequiresSignature": true,
+     "RequiredPhotos": 2
+    },
+    {
+     "ItemId": "mndqny8znraca6fxd3tr904zd4",
+     "Name": "Furnace service",
+     "Color": "#0c8599",
+     "DefaultDurationMinutes": 90,
+     "CrewSize": 1,
+     "DefaultPriority": "Normal"
+    },
+    {
+     "ItemId": "apebahqgexv5sjwsh2k1brfcp5",
+     "Name": "Furnace installation",
+     "Color": "#5f3dc4",
+     "DefaultDurationMinutes": 240,
+     "CrewSize": 2,
+     "DefaultPriority": "Normal",
+     "RequiredEquipmentTypeIds": [
+      "yd7h097srtzsexdrb5bc1f9yh6"
+     ]
+    }
+   ]
+  }
+ ]
+}
