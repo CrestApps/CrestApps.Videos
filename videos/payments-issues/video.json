@@ -1,0 +1,88 @@
+{
+  "title": "Payment Issues: Finish Failed Refunds and Subscription Changes by Hand | CrestApps for Orchard Core",
+  "description": "A store asks its payment provider to move money all day, and now and then the provider refuses or cannot be reached. In CrestApps for Orchard Core every money operation that failed and must be finished by hand is kept on the Payment Issues page: a refund the checkout could not issue, a subscription the provider did not cancel, pause or resume, and a promotion code whose use was not recorded. Each row says what to do, why it failed and the provider's reference, and Mark Resolved records what you did.\n\nIn this video:\n• Why payment issues\n• One list, a row for each issue\n• Read the list: what failed, what to do, and why\n• Finish it at the provider and mark it resolved\n• The kinds, and what to do for each\n• Three habits",
+  "hashtags": [
+    "OrchardCore",
+    "Ecommerce",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payments",
+    "refunds",
+    "failed refund",
+    "subscriptions",
+    "payment provider",
+    "Stripe",
+    "ecommerce",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Commerce and Store"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why payment issues"
+    },
+    {
+      "time": "0:51",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:29",
+      "title": "Read the list"
+    },
+    {
+      "time": "2:09",
+      "title": "Finish it and mark it resolved"
+    },
+    {
+      "time": "2:45",
+      "title": "The kinds of issue"
+    },
+    {
+      "time": "3:37",
+      "title": "Good to know"
+    },
+    {
+      "time": "4:04",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Payments and refunds (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/payments-and-refunds"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/transactions"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Transactions"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/payments-and-refunds.md",
+    "src/CrestApps.Docs/docs/modules/transactions.md"
+  ],
+  "length": "4:14"
+}

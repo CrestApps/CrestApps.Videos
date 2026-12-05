@@ -1,0 +1,188 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.078
+Sometimes a refund or a subscription change fails at the payment provider, and
+
+00:00:06.078 --> 00:00:08.436
+someone has to finish it by hand.
+
+00:00:08.436 --> 00:00:11.278
+This video shows the Payment Issues page:
+
+00:00:11.278 --> 00:00:15.570
+what lands there, how to read a row, and how to mark it resolved.
+
+00:00:20.170 --> 00:00:24.234
+A store asks its payment provider to move money all day:
+
+00:00:24.234 --> 00:00:27.117
+charge, refund, cancel a subscription.
+
+00:00:27.117 --> 00:00:29.870
+Almost always, the provider does it.
+
+00:00:30.620 --> 00:00:34.098
+Now and then it refuses, or cannot be reached.
+
+00:00:34.098 --> 00:00:39.247
+If nobody notices, a customer waits for a refund, or keeps being billed
+
+00:00:39.247 --> 00:00:41.320
+for a plan they canceled.
+
+00:00:42.070 --> 00:00:47.001
+So every money operation that failed, and must be finished by hand, is
+
+00:00:47.001 --> 00:00:50.570
+kept in one list until someone marks it resolved.
+
+00:00:54.770 --> 00:00:59.913
+The list is under Commerce, Payment Issues, next to Payments and Refunds.
+
+00:00:59.913 --> 00:01:04.080
+It needs the same permission, Manage payments and refunds.
+
+00:01:04.830 --> 00:01:07.353
+Three kinds have a title of their own:
+
+00:01:07.353 --> 00:01:12.113
+a refund that failed, a subscription the payment provider did not change, and
+
+00:01:12.113 --> 00:01:14.980
+a promotion code whose use was not recorded.
+
+00:01:14.980 --> 00:01:17.790
+Any other reads A payment operation failed.
+
+00:01:18.540 --> 00:01:20.968
+An issue has no page of its own.
+
+00:01:20.968 --> 00:01:22.950
+Everything is on its row:
+
+00:01:22.950 --> 00:01:28.190
+what to do, why it failed, the payment method, and the provider's reference.
+
+00:01:32.368 --> 00:01:34.606
+Open Commerce, Payment Issues.
+
+00:01:34.606 --> 00:01:38.586
+Open issues come first, each with a Needs attention badge.
+
+00:01:38.586 --> 00:01:42.068
+The text above the list says what the page is for.
+
+00:01:42.519 --> 00:01:47.332
+The title of a row says what failed, here A refund failed, with the amount.
+
+00:01:47.332 --> 00:01:51.134
+Under it, the first line says what to do, and the red line
+
+00:01:51.134 --> 00:01:52.619
+says why it failed.
+
+00:01:53.070 --> 00:01:57.742
+The badges show when it was recorded, the payment method, the provider's reference
+
+00:01:57.742 --> 00:02:02.840
+to search for in the provider's dashboard, and the checkout or subscription it belongs to.
+
+00:02:03.290 --> 00:02:08.400
+Filter by status narrows the list to the Open or the Resolved issues.
+
+00:02:12.583 --> 00:02:14.907
+The site cannot finish these for you.
+
+00:02:14.907 --> 00:02:19.770
+Open your payment provider's dashboard, find the payment by its reference, and issue
+
+00:02:19.770 --> 00:02:22.473
+the refund or cancel the subscription there.
+
+00:02:22.925 --> 00:02:26.598
+Back on the row, type What you did, such as refunded in the
+
+00:02:26.598 --> 00:02:28.915
+dashboard, and click Mark Resolved.
+
+00:02:28.915 --> 00:02:32.305
+You are asked to confirm, because it cannot be undone.
+
+00:02:33.866 --> 00:02:38.007
+The row now carries a Resolved badge, with your note, and a check
+
+00:02:38.007 --> 00:02:39.465
+mark with the time.
+
+00:02:39.465 --> 00:02:41.740
+Its tooltip says who resolved it.
+
+00:02:41.740 --> 00:02:44.306
+The row stays in the list as a record.
+
+00:02:48.506 --> 00:02:49.790
+A refund failed:
+
+00:02:49.790 --> 00:02:54.109
+the checkout could not complete an order and tried to give the money
+
+00:02:54.109 --> 00:02:56.269
+back, and the provider refused.
+
+00:02:56.269 --> 00:03:00.646
+The customer was charged, so refund them in the provider's dashboard.
+
+00:03:01.396 --> 00:03:04.976
+The payment provider did not change a subscription:
+
+00:03:04.976 --> 00:03:07.991
+a cancel, a pause or a resume was refused.
+
+00:03:07.991 --> 00:03:13.016
+The customer may still be billed, so make the same change at the provider.
+
+00:03:13.766 --> 00:03:16.499
+A promotion code's use was not recorded:
+
+00:03:16.499 --> 00:03:20.717
+the payment went through, but the count of the code is one short.
+
+00:03:20.717 --> 00:03:23.866
+Check the code's limit before it is used again.
+
+00:03:24.616 --> 00:03:28.882
+A payment operation failed covers the rest, such as a saved card that
+
+00:03:28.882 --> 00:03:33.773
+could not be charged on its schedule, or customer credit that could not be kept.
+
+00:03:33.773 --> 00:03:36.446
+The line under the title says what to do.
+
+00:03:40.646 --> 00:03:42.594
+Look at this list every day.
+
+00:03:42.594 --> 00:03:46.548
+An open issue is a customer who is waiting for money, or paying
+
+00:03:46.548 --> 00:03:48.496
+for something they canceled.
+
+00:03:49.246 --> 00:03:52.813
+Marking an issue resolved only records what you did.
+
+00:03:52.813 --> 00:03:56.256
+It moves no money, and it changes no subscription.
+
+00:03:57.006 --> 00:04:00.879
+The Payments and Refunds lists next to it show what did go through.
+
+00:04:00.879 --> 00:04:03.266
+They are covered in the Payments video.
+
+00:04:05.266 --> 00:04:10.984
+Every money operation that failed is on one list, until someone finishes it and says so.
+
+00:04:10.984 --> 00:04:12.566
+Thanks for watching.
+
