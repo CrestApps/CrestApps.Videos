@@ -1,0 +1,205 @@
+{
+  "title": "Telnyx Numbers",
+  "output": "telephony-telnyx-numbers",
+  "spoken": {
+    "Telnyx": "Tel nix",
+    "API": "A.P.I.",
+    "ID": "I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Telnyx Numbers",
+      "subtitle": "Buy, name, watch and release phone numbers from the admin",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A phone number is where every call and text starts. This video shows the Telnyx Numbers page: the numbers on your account, how to buy one, set its caller name, release it, and spot a number that carriers flag as spam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why manage numbers here",
+      "subtitle": "One place for the numbers you call from",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A campaign needs a number, another office needs a number, and a number that people stopped answering needs to be replaced."
+            },
+            {
+              "id": "why-2",
+              "text": "Doing that in the provider's portal means another sign-in, and then typing the number into your site by hand."
+            },
+            {
+              "id": "why-3",
+              "text": "The Telnyx Numbers page does it in one place. A number you buy is ordered on your Telnyx account, and added to your site as a phone address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A list, a search and your Telnyx account",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The page is under Settings, Communication, Telnyx Numbers. It needs the Telnyx feature, a stored API key, and the permission to manage the telephony settings."
+            },
+            {
+              "id": "how-2",
+              "text": "The list shows the numbers on the Telnyx account. Buy a Number opens a search of the numbers for sale."
+            },
+            {
+              "id": "how-3",
+              "text": "Buying and keeping numbers is billed by Telnyx, on your Telnyx account. The site only places the order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The numbers on your account",
+      "subtitle": "Settings, Communication, Telnyx Numbers",
+      "short": "list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "Open Settings, Communication, Telnyx Numbers. The page lists the phone numbers on the Telnyx account, each with its Status, and has a Buy a Number button."
+            },
+            {
+              "id": "lst-2",
+              "text": "This demo site has no Telnyx account, so the list says Nothing here: the account has no numbers yet, or the API key in the Telnyx settings is missing."
+            },
+            {
+              "id": "lst-3",
+              "text": "A message at the top says that Telnyx did not list the numbers, and to check the API key in the Telnyx settings. That is where to look first when the list is empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Buy a Number",
+      "subtitle": "Search the numbers for sale",
+      "short": "buy",
+      "clips": [
+        {
+          "id": "04-buy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "buy-1",
+              "text": "Click Buy a Number. Search the numbers for sale by Country, Area code, City or State. Contains finds numbers with the digits you type."
+            },
+            {
+              "id": "buy-2",
+              "text": "Tick Can text to list only numbers that can send and receive text messages. Then click Search."
+            },
+            {
+              "id": "buy-3",
+              "text": "With an account, each result shows the Number, its region, the monthly and upfront Cost, and what it can do. Buy orders it, and is not clicked in this video."
+            },
+            {
+              "id": "buy-4",
+              "text": "The number is ordered on the voice connection of your Telnyx settings, and added to your site as a phone address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Caller name, release and badges",
+      "subtitle": "What each row of the list offers",
+      "clips": [
+        {
+          "id": "05-own",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "own-1",
+              "text": "On the list, each number has a Caller name box. Type the name it should show on the phones it calls, up to fifteen characters, and click Set. Carriers can take a few days to show it."
+            },
+            {
+              "id": "own-2",
+              "text": "Release, in the menu of the row, gives a number back to Telnyx. You are asked to confirm, because it stops working at once, and anyone can buy it."
+            },
+            {
+              "id": "own-3",
+              "text": "A Texts badge marks a number that can send and receive text messages."
+            },
+            {
+              "id": "own-4",
+              "text": "A yellow badge counts the spam rejections: calls from this number that carriers refused as spam in the last thirty days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "When a number is flagged as spam",
+      "subtitle": "What to do about the yellow badge",
+      "clips": [
+        {
+          "id": "06-spam",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "spam-1",
+              "text": "Carriers label numbers that make many unwanted calls. A labeled number is refused by some phones, and it reaches fewer people with every call."
+            },
+            {
+              "id": "spam-2",
+              "text": "When the badge appears, register the number with the carriers' call analytics. That is done with the carriers, outside your site."
+            },
+            {
+              "id": "spam-3",
+              "text": "Or buy another number, use it as the caller ID of your campaign, and stop calling from the flagged one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Buy, name, watch and release the numbers of your Telnyx account from one page. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
