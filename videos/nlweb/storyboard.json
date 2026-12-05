@@ -1,0 +1,279 @@
+{
+  "title": "NLWeb",
+  "output": "nlweb",
+  "spoken": {
+    "NLWeb": "N.L. Web",
+    "MCP": "M.C.P.",
+    "AI": "A.I.",
+    "Schema.org": "schema dot org"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "NLWeb",
+      "subtitle": "Let people and AI agents ask your site questions",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "NLWeb lets people, apps and AI agents ask your site questions in plain language, and get answers from your own content. This video shows what it needs, how to choose what it answers from, how AI improves the answers, and who can ask."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why NLWeb",
+      "subtitle": "Questions in plain language, answers from your content",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People ask questions the way they talk, such as, which plans include phone support? A search box wants keywords."
+            },
+            {
+              "id": "why-2",
+              "text": "NLWeb is an open standard for asking a web site questions in plain language. Assistants and search tools that support it can use your site without any custom work."
+            },
+            {
+              "id": "why-3",
+              "text": "The site answers with the content items that match, each described with the same structured data its page publishes."
+            },
+            {
+              "id": "why-4",
+              "text": "When AI is on, it can add a short summary, or an answer written only from those results. Answers only ever include published content the person asking may see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "What NLWeb needs before you start",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "NLWeb finds content with the site's search. So the site needs the Search feature, a search provider such as Lucene or Elasticsearch, and a search index of your content."
+            },
+            {
+              "id": "how-2",
+              "text": "When AI is on, an AI data source of your content can be searched as well. It finds content by meaning, rather than by words."
+            },
+            {
+              "id": "how-3",
+              "text": "The settings are under Settings, Search, NLWeb. Turning the NLWeb feature on turns Advanced SEO on too, because the answers use its structured data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Choose what NLWeb answers from",
+      "subtitle": "Settings, Search, NLWeb",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "With the NLWeb feature on, open Settings, Search, NLWeb. The Search card starts with the address where the site answers questions. It warns you when no search provider is on."
+            },
+            {
+              "id": "set-2",
+              "text": "Under Search indexes, tick the indexes to answer from. The first one you tick is used, unless a question names another one."
+            },
+            {
+              "id": "set-3",
+              "text": "Content types limits what answers can include. Leave them all unticked to include every content type. Here, tick Article and Event."
+            },
+            {
+              "id": "set-4",
+              "text": "Number of results is the most results an answer has, from 1 to 50."
+            },
+            {
+              "id": "set-5",
+              "text": "Default mode is what a question gets when it does not ask for something else. List gives the results only, Summarize adds a summary of them, and Generate writes an answer from them. Summaries and answers need AI."
+            },
+            {
+              "id": "set-6",
+              "text": "In the Protocol card, Allow calls from other sites lets pages and assistants on other sites ask from the browser. They always get what a visitor who is not signed in would get."
+            },
+            {
+              "id": "set-7",
+              "text": "Accept the original protocol also answers apps that use the first version of NLWeb. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Use AI to improve the answers",
+      "subtitle": "The Artificial Intelligence card",
+      "short": "ai",
+      "clips": [
+        {
+          "id": "04-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "When AI is on, the page has an Artificial Intelligence card. Each question then costs one or more calls to the AI model. AI deployment chooses the model, and Default utility deployment uses the site's default small model."
+            },
+            {
+              "id": "ai-2",
+              "text": "Understand follow-up questions is on at first. A short follow-up, asked after an earlier question, is completed with what the earlier question was about, before the site searches for it."
+            },
+            {
+              "id": "ai-3",
+              "text": "Rank the results is off at first. When it is on, the AI orders the results by how well they answer the question, and drops the ones that do not."
+            },
+            {
+              "id": "ai-4",
+              "text": "Allow summaries lets a question ask for a summary of the results. Allow answers lets it ask for an answer written only from the results, with links to them. Click Save."
+            },
+            {
+              "id": "ai-5",
+              "text": "With the AI Data Sources feature on, the page also has a Data Source card. In AI data source, choose a data source of your content, and its results are merged with those of the search indexes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Let AI assistants ask",
+      "subtitle": "The Ask the Site (NLWeb) tool",
+      "short": "mcp",
+      "clips": [
+        {
+          "id": "05-mcp",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mcp-1",
+              "text": "With the Orchard Core AI Agent feature on, assistants that connect to the site with MCP can ask too. Open Settings, Artificial Intelligence, and in the Exposed Tools card, tick Ask the Site (NLWeb), and save."
+            },
+            {
+              "id": "mcp-2",
+              "text": "You can also offer the tool to the site's own chat. Edit an AI profile, and on the Capabilities tab, tick Ask the Site (NLWeb), in the Content Management group. Click Save."
+            },
+            {
+              "id": "mcp-3",
+              "text": "Then ask the chat a question about your content. The assistant asks the site through NLWeb, and answers from the content items that match."
+            },
+            {
+              "id": "mcp-4",
+              "text": "The tool answers as the person or app that uses it, so it only finds content that person may see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Who can ask",
+      "subtitle": "One permission, given to everyone at first",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "06-who",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "Everyone can ask at first, including visitors who are not signed in, because the answers only hold content they could already see on the site."
+            },
+            {
+              "id": "who-2",
+              "text": "To limit it, open Access Control, Roles, and edit the Anonymous role. Clear the permission Ask the site questions with NLWeb, and do the same for the Authenticated role. Then give it to the roles that may ask."
+            },
+            {
+              "id": "who-3",
+              "text": "Manage the NLWeb settings, in the same list, decides which roles can open the NLWeb settings page. Administrators have both permissions."
+            },
+            {
+              "id": "who-4",
+              "text": "On a public site, also turn on the Rate Limits feature, under Tools, Features. It limits how often each visitor can ask."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move the settings to another site",
+      "subtitle": "A deployment plan step",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "07-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy these settings to another site, open Tools, Deployments, Plans, and open a plan, or add one. Click Add Step, and choose NLWeb settings."
+            },
+            {
+              "id": "dep-2",
+              "text": "The step carries what NLWeb searches and returns, with the AI choices. Run the plan, and import its file on the other site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Tips",
+      "subtitle": "Better answers and fresh indexes",
+      "clips": [
+        {
+          "id": "08-tips",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "tip-1",
+              "text": "What NLWeb returns about each content item is its structured data. To improve the answers, add the Schema.org part to your content types, and describe them well."
+            },
+            {
+              "id": "tip-2",
+              "text": "When a search index changes, for example when you add a content type to it, rebuild the index, so NLWeb finds the content."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose the indexes, decide how much AI helps, and people and AI agents can ask your site in their own words. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

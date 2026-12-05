@@ -1,0 +1,360 @@
+1
+00:00:01,000 --> 00:00:05,760
+NLWeb lets people, apps and AI agents ask your site questions in plain
+
+2
+00:00:05,760 --> 00:00:09,143
+language, and get answers from your own content.
+
+3
+00:00:09,143 --> 00:00:13,715
+This video shows what it needs, how to choose what it answers from,
+
+4
+00:00:13,715 --> 00:00:16,910
+how AI improves the answers, and who can ask.
+
+5
+00:00:21,510 --> 00:00:26,843
+People ask questions the way they talk, such as, which plans include phone support?
+
+6
+00:00:26,843 --> 00:00:28,880
+A search box wants keywords.
+
+7
+00:00:29,630 --> 00:00:34,541
+NLWeb is an open standard for asking a web site questions in plain language.
+
+8
+00:00:34,541 --> 00:00:40,050
+Assistants and search tools that support it can use your site without any custom work.
+
+9
+00:00:40,800 --> 00:00:45,622
+The site answers with the content items that match, each described with the
+
+10
+00:00:45,622 --> 00:00:48,360
+same structured data its page publishes.
+
+11
+00:00:49,110 --> 00:00:52,965
+When AI is on, it can add a short summary, or an answer
+
+12
+00:00:52,965 --> 00:00:55,367
+written only from those results.
+
+13
+00:00:55,367 --> 00:01:00,170
+Answers only ever include published content the person asking may see.
+
+14
+00:01:04,370 --> 00:01:07,374
+NLWeb finds content with the site's search.
+
+15
+00:01:07,374 --> 00:01:12,033
+So the site needs the Search feature, a search provider such as Lucene
+
+16
+00:01:12,033 --> 00:01:15,650
+or Elasticsearch, and a search index of your content.
+
+17
+00:01:16,400 --> 00:01:22,076
+When AI is on, an AI data source of your content can be searched as well.
+
+18
+00:01:22,076 --> 00:01:26,100
+It finds content by meaning, rather than by words.
+
+19
+00:01:26,850 --> 00:01:30,247
+The settings are under Settings, Search, NLWeb.
+
+20
+00:01:30,247 --> 00:01:35,437
+Turning the NLWeb feature on turns Advanced SEO on too, because the answers
+
+21
+00:01:35,437 --> 00:01:37,360
+use its structured data.
+
+22
+00:01:41,543 --> 00:01:45,750
+With the NLWeb feature on, open Settings, Search, NLWeb.
+
+23
+00:01:45,750 --> 00:01:51,109
+The Search card starts with the address where the site answers questions.
+
+24
+00:01:51,109 --> 00:01:54,433
+It warns you when no search provider is on.
+
+25
+00:01:56,206 --> 00:01:59,797
+Under Search indexes, tick the indexes to answer from.
+
+26
+00:01:59,797 --> 00:02:04,226
+The first one you tick is used, unless a question names another one.
+
+27
+00:02:04,679 --> 00:02:08,305
+Content types limits what answers can include.
+
+28
+00:02:08,305 --> 00:02:12,488
+Leave them all unticked to include every content type.
+
+29
+00:02:12,488 --> 00:02:14,929
+Here, tick Article and Event.
+
+30
+00:02:15,380 --> 00:02:20,180
+Number of results is the most results an answer has, from 1 to 50.
+
+31
+00:02:20,631 --> 00:02:25,608
+Default mode is what a question gets when it does not ask for something else.
+
+32
+00:02:25,608 --> 00:02:30,464
+List gives the results only, Summarize adds a summary of them, and Generate
+
+33
+00:02:30,464 --> 00:02:32,443
+writes an answer from them.
+
+34
+00:02:32,443 --> 00:02:34,601
+Summaries and answers need AI.
+
+35
+00:02:35,052 --> 00:02:39,869
+In the Protocol card, Allow calls from other sites lets pages and assistants
+
+36
+00:02:39,869 --> 00:02:42,337
+on other sites ask from the browser.
+
+37
+00:02:42,337 --> 00:02:46,332
+They always get what a visitor who is not signed in would get.
+
+38
+00:02:46,782 --> 00:02:52,609
+Accept the original protocol also answers apps that use the first version of NLWeb.
+
+39
+00:02:52,609 --> 00:02:53,722
+Click Save.
+
+40
+00:02:57,909 --> 00:03:02,047
+When AI is on, the page has an Artificial Intelligence card.
+
+41
+00:03:02,047 --> 00:03:06,123
+Each question then costs one or more calls to the AI model.
+
+42
+00:03:06,123 --> 00:03:12,769
+AI deployment chooses the model, and Default utility deployment uses the site's default small model.
+
+43
+00:03:13,238 --> 00:03:16,247
+Understand follow-up questions is on at first.
+
+44
+00:03:16,247 --> 00:03:21,109
+A short follow-up, asked after an earlier question, is completed with what the
+
+45
+00:03:21,109 --> 00:03:24,928
+earlier question was about, before the site searches for it.
+
+46
+00:03:25,380 --> 00:03:27,644
+Rank the results is off at first.
+
+47
+00:03:27,644 --> 00:03:31,302
+When it is on, the AI orders the results by how well they
+
+48
+00:03:31,302 --> 00:03:34,670
+answer the question, and drops the ones that do not.
+
+49
+00:03:35,126 --> 00:03:39,146
+Allow summaries lets a question ask for a summary of the results.
+
+50
+00:03:39,146 --> 00:03:43,448
+Allow answers lets it ask for an answer written only from the results,
+
+51
+00:03:43,448 --> 00:03:44,864
+with links to them.
+
+52
+00:03:44,864 --> 00:03:45,826
+Click Save.
+
+53
+00:03:46,291 --> 00:03:51,145
+With the AI Data Sources feature on, the page also has a Data Source card.
+
+54
+00:03:51,145 --> 00:03:55,392
+In AI data source, choose a data source of your content, and its
+
+55
+00:03:55,392 --> 00:03:58,911
+results are merged with those of the search indexes.
+
+56
+00:04:03,093 --> 00:04:08,327
+With the Orchard Core AI Agent feature on, assistants that connect to the
+
+57
+00:04:08,327 --> 00:04:10,447
+site with MCP can ask too.
+
+58
+00:04:10,447 --> 00:04:16,342
+Open Settings, Artificial Intelligence, and in the Exposed Tools card, tick Ask the
+
+59
+00:04:16,342 --> 00:04:18,263
+Site (NLWeb), and save.
+
+60
+00:04:22,133 --> 00:04:25,606
+You can also offer the tool to the site's own chat.
+
+61
+00:04:25,606 --> 00:04:29,993
+Edit an AI profile, and on the Capabilities tab, tick Ask the Site
+
+62
+00:04:29,993 --> 00:04:32,857
+(NLWeb), in the Content Management group.
+
+63
+00:04:32,857 --> 00:04:33,893
+Click Save.
+
+64
+00:04:42,055 --> 00:04:45,222
+Then ask the chat a question about your content.
+
+65
+00:04:45,222 --> 00:04:50,795
+The assistant asks the site through NLWeb, and answers from the content items that match.
+
+66
+00:04:52,548 --> 00:04:56,340
+The tool answers as the person or app that uses it, so it
+
+67
+00:04:56,340 --> 00:04:59,048
+only finds content that person may see.
+
+68
+00:05:03,220 --> 00:05:07,669
+Everyone can ask at first, including visitors who are not signed in, because
+
+69
+00:05:07,669 --> 00:05:11,520
+the answers only hold content they could already see on the site.
+
+70
+00:05:11,972 --> 00:05:16,739
+To limit it, open Access Control, Roles, and edit the Anonymous role.
+
+71
+00:05:16,739 --> 00:05:21,633
+Clear the permission Ask the site questions with NLWeb, and do the same
+
+72
+00:05:21,633 --> 00:05:23,731
+for the Authenticated role.
+
+73
+00:05:23,731 --> 00:05:26,592
+Then give it to the roles that may ask.
+
+74
+00:05:27,042 --> 00:05:32,094
+Manage the NLWeb settings, in the same list, decides which roles can open
+
+75
+00:05:32,094 --> 00:05:34,012
+the NLWeb settings page.
+
+76
+00:05:34,012 --> 00:05:36,762
+Administrators have both permissions.
+
+77
+00:05:37,212 --> 00:05:42,522
+On a public site, also turn on the Rate Limits feature, under Tools, Features.
+
+78
+00:05:42,522 --> 00:05:45,492
+It limits how often each visitor can ask.
+
+79
+00:05:49,680 --> 00:05:55,689
+To copy these settings to another site, open Tools, Deployments, Plans, and open
+
+80
+00:05:55,689 --> 00:05:57,436
+a plan, or add one.
+
+81
+00:05:57,436 --> 00:06:00,790
+Click Add Step, and choose NLWeb settings.
+
+82
+00:06:08,431 --> 00:06:13,400
+The step carries what NLWeb searches and returns, with the AI choices.
+
+83
+00:06:13,400 --> 00:06:17,191
+Run the plan, and import its file on the other site.
+
+84
+00:06:21,391 --> 00:06:26,055
+What NLWeb returns about each content item is its structured data.
+
+85
+00:06:26,055 --> 00:06:32,531
+To improve the answers, add the Schema.org part to your content types, and describe them well.
+
+86
+00:06:33,281 --> 00:06:38,022
+When a search index changes, for example when you add a content type
+
+87
+00:06:38,022 --> 00:06:41,801
+to it, rebuild the index, so NLWeb finds the content.
+
+88
+00:06:43,801 --> 00:06:48,068
+Choose the indexes, decide how much AI helps, and people and AI agents
+
+89
+00:06:48,068 --> 00:06:50,482
+can ask your site in their own words.
+
+90
+00:06:50,482 --> 00:06:51,941
+Thanks for watching.
+
