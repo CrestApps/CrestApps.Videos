@@ -1,0 +1,277 @@
+{
+  "title": "The Workforce Time Clock",
+  "output": "workforce-time-clock",
+  "spoken": {
+    "PIN": "pin"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The Workforce Time Clock",
+      "subtitle": "From a punch to an approved timesheet",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The time clock records when people start and stop work, and turns their punches into timesheets. This video shows how to set up a time clock policy, give it to a team, clock in and out, and approve and correct timesheets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a time clock",
+      "subtitle": "Hours that are recorded as they are worked",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Paying people by the hour starts with knowing the hours. Written down at the end of the week, they are a guess."
+            },
+            {
+              "id": "why-2",
+              "text": "Every team has its own rules for rounding, late starts, meals and overtime, which someone applies to each line by hand."
+            },
+            {
+              "id": "why-3",
+              "text": "With the time clock, workers punch as they start, break and stop, and a policy applies the team's rules to every punch."
+            },
+            {
+              "id": "why-4",
+              "text": "The result is a timesheet for each pay period that the worker submits and the manager approves, with every correction kept in its history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A pay schedule, a policy, a team, then punches",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A pay schedule says how often people are paid. A time clock policy says how punches are rounded and paid, and each team gets one policy."
+            },
+            {
+              "id": "how-2",
+              "text": "Workers punch on the Time clock card in My Work. A team with no policy, and no parent team with one, doesn't clock time."
+            },
+            {
+              "id": "how-3",
+              "text": "Every worker has a timesheet for each pay period. Managers find them under Workforce, Time Management, Timesheets."
+            },
+            {
+              "id": "how-4",
+              "text": "The same menu holds Attendance, Time Clock Policies and Time Clock Kiosks. Pay schedules and pay codes are under Payroll, Management."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Set up a policy",
+      "subtitle": "A pay schedule, rounding, grace, meals and overtime",
+      "short": "policy",
+      "clips": [
+        {
+          "id": "03-policy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pol-1",
+              "text": "Open Payroll, Management, Pay Schedules and click Add Pay Schedule. Enter a Name, choose the Periods, here Every two weeks, and the day a period starts on. Click Save."
+            },
+            {
+              "id": "pol-2",
+              "text": "Open Workforce, Time Management, Time Clock Policies and click Add Policy. Enter a Name and choose the Pay schedule. Round punch times to 5 minutes rounds each punch to the nearest step."
+            },
+            {
+              "id": "pol-3",
+              "text": "Early grace pays someone who clocks in a little early from the shift's start. Late grace pays someone a little late as on time, with no exception."
+            },
+            {
+              "id": "pol-4",
+              "text": "Under Clocking In, Workers can punch from limits where punches come from; tick none to allow all. A forgotten clock-out is either unpaid until a manager fixes it, or paid to the end of the shift."
+            },
+            {
+              "id": "pol-4b",
+              "text": "Earliest clock-in refuses a punch made too long before a shift. Leave it empty to allow any time."
+            },
+            {
+              "id": "pol-5",
+              "text": "Under Meals, Take a meal off after takes the meal off a long day with no meal punched. Under Overtime, set Overtime after to 40 hours a week. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Give the team its policy",
+      "subtitle": "The policy and the work site",
+      "short": "team",
+      "clips": [
+        {
+          "id": "04-team",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "team-1",
+              "text": "Open Content, Teams and edit Customer Support. On the Time Clock card, choose the Time clock policy. Teams under it use the same one, unless they have their own."
+            },
+            {
+              "id": "team-2",
+              "text": "On the Work Site card, Site coordinates are the latitude and longitude of the place the team works. They matter when the policy has Workers clock in at the work site ticked."
+            },
+            {
+              "id": "team-3",
+              "text": "Punches from the browser then share a location. One farther away than the policy's Site radius is still recorded, flagged as away from the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Clock in and out",
+      "subtitle": "The Time clock card in My Work",
+      "short": "clock-in",
+      "clips": [
+        {
+          "id": "05-clock",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "clock-1",
+              "text": "Jamie Chen opens My Work, Home. The Time clock card says You're clocked out. Click Clock In, and it says You're clocked in, with the time since."
+            },
+            {
+              "id": "clock-2",
+              "text": "The buttons are what can come next. Start Break, then End Break, for a paid break. Start Meal, then End Meal, for an unpaid meal."
+            },
+            {
+              "id": "clock-3",
+              "text": "Click Clock Out at the end of the day. Punches follow each other, so nobody clocks in twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The worker's timesheet",
+      "subtitle": "Check the hours and ask for a missed punch",
+      "short": "timesheet",
+      "clips": [
+        {
+          "id": "06-timesheet",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ts-1",
+              "text": "Open My Work, Timesheet. It shows the pay period, its status and the total hours, then each day with its punches and hours. The arrows move between periods."
+            },
+            {
+              "id": "ts-2",
+              "text": "A day with something wrong says so, such as a missed punch. Under Forgot to punch?, choose the punch, here Clocked out, the Day and the Time, and say what happened."
+            },
+            {
+              "id": "ts-3",
+              "text": "Click Ask for the Punch. It is listed under Punches You Asked For, waiting for your manager."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Correct punches",
+      "subtitle": "Add, change or remove, with a reason",
+      "short": "corrections",
+      "clips": [
+        {
+          "id": "07-corrections",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cor-1",
+              "text": "As a manager, open Workforce, Time Management, Timesheets and choose the pay period. Each row shows the worker, the hours and the status. Open Jamie Chen's timesheet."
+            },
+            {
+              "id": "cor-2",
+              "text": "It shows the totals by pay code, then each day with its punches, hours and anything that looks off. Punches the Worker Asked For lists the missed clock-out. Click Add It, or Decline."
+            },
+            {
+              "id": "cor-3",
+              "text": "Under Add a Punch, choose the punch, the Day and the Time, say why, and click Add Punch. Under Change or Remove a Punch, open a punch to change its time or remove it, with a reason."
+            },
+            {
+              "id": "cor-4",
+              "text": "A changed punch is marked with a pen, and the original stays in the history. Add Hours by Hand is for hours with no punches, such as a holiday: a Day, a Pay code and the Hours. A cross removes an added line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Submit and approve",
+      "subtitle": "The worker confirms, the manager decides",
+      "short": "approve",
+      "clips": [
+        {
+          "id": "08-approve",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "apr-1",
+              "text": "At the end of the period, the worker opens Submit Your Timesheet, ticks the box that confirms the hours are complete and correct, and clicks Submit."
+            },
+            {
+              "id": "apr-2",
+              "text": "In the Timesheets list the status is Submitted, and the button reads Review. The worker's confirmation is under their name. Click Approve."
+            },
+            {
+              "id": "apr-3",
+              "text": "To return it, click Send back and say what to fix. From the list, tick several timesheets and approve them together. Reopen makes an approved timesheet editable."
+            },
+            {
+              "id": "apr-4",
+              "text": "Once the period has ended, the list offers to lock its approved timesheets, with the Lock timesheets for payroll permission. Locked timesheets go to payroll and can't change, so a later change goes on the next period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set the rules in a policy once, and every punch becomes hours on a timesheet that the worker confirms and the manager approves. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
