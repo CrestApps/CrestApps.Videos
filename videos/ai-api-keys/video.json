@@ -1,0 +1,87 @@
+{
+  "title": "AI API Keys: Let Programs and Web Pages Use Your AI | CrestApps for Orchard Core",
+  "description": "A CRM that starts an AI call, a build pipeline that runs your tests, a web page that chats with an assistant: none of them is a person who can sign in. In CrestApps for Orchard Core, an API key lets a program use the site's AI with only the access you choose. A server key is secret and acts with the roles and areas you give it; a browser key is public and can only chat with the profiles you choose, from the web sites you list.\n\nIn this video:\n• Why API keys, and the difference between a server key and a browser key\n• Make a server key: name, areas, roles, an end date, and the one time the key is shown\n• Make a browser key: web sites and profiles\n• Manage your keys: last used, badges, disabling and deleting, and the AI API Keys tools for an assistant\n• Tips: one key per program, and as little access as it needs",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "API",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI API",
+    "API keys",
+    "AI assistant",
+    "AI voice agent",
+    "integrations",
+    "security",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why API keys"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:21",
+      "title": "Make a server key"
+    },
+    {
+      "time": "2:46",
+      "title": "Make a browser key"
+    },
+    {
+      "time": "3:32",
+      "title": "Manage your keys"
+    },
+    {
+      "time": "4:41",
+      "title": "Tips"
+    },
+    {
+      "time": "5:07",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "AI API: authentication and API keys (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/ai/conversations-api"
+    },
+    {
+      "label": "Contact memory and integrations (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/contact-memory-and-integrations"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Chat.Api"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/ai/conversations-api.md",
+    "src/CrestApps.Docs/docs/user-manual/ai/contact-memory-and-integrations.md"
+  ],
+  "length": "5:17"
+}
