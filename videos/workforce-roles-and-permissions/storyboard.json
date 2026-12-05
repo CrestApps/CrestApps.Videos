@@ -1,0 +1,225 @@
+{
+  "title": "Workforce Roles and Permissions",
+  "output": "workforce-roles-and-permissions",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Workforce Roles and Permissions",
+      "subtitle": "Who can clock, approve, plan and export",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Permissions decide who sees which Workforce and Time Tracker screen. This video shows what every worker has from the start, and how to build roles for team managers, payroll and planners, including the time clock, labor rules, adherence and forecasting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why roles for Workforce",
+      "subtitle": "Each person sees what fits the job",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A worker clocks in and asks for a day off. A team manager approves timesheets. Payroll locks the hours and exports them. A planner sets the rules."
+            },
+            {
+              "id": "why-2",
+              "text": "Give everyone the administrator's rights, and anyone can change a punch or read a pay rate."
+            },
+            {
+              "id": "why-3",
+              "text": "Workforce has a permission for each of these jobs, and a manager's permissions apply to the teams they manage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Permissions, roles and teams",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A permission allows one thing, a role is a set of permissions, and a user gets every permission of each of their roles. Roles are under Access Control, Roles."
+            },
+            {
+              "id": "how-2",
+              "text": "Each Workforce feature brings its own permissions, and they are listed on a role only while the feature is on."
+            },
+            {
+              "id": "how-3",
+              "text": "Being the manager of a team, on the team itself, decides which teams those permissions cover."
+            },
+            {
+              "id": "how-4",
+              "text": "Manage the whole workforce lifts that limit: it covers every team, and includes every other managing permission of Workforce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "What every worker has",
+      "subtitle": "The Authenticated role",
+      "short": "workers",
+      "clips": [
+        {
+          "id": "03-workers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wkr-1",
+              "text": "Open Access Control, Roles and edit Authenticated, the role of everyone who is signed in. Type my work in Search permissions: Use the My Work portal is allowed."
+            },
+            {
+              "id": "wkr-2",
+              "text": "So are Request time off and Clock in and out. A worker needs no other role: linking their user account to their staff member is what gives them My Work."
+            },
+            {
+              "id": "wkr-3",
+              "text": "Untick one here to take it from everyone, and tick it on a role of your own instead, for example when only some people clock time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A role for team managers",
+      "subtitle": "Approve and correct for their own teams",
+      "short": "managers",
+      "clips": [
+        {
+          "id": "04-managers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mgr-1",
+              "text": "Go back to Roles, click Add Role, name it Team Manager, and click Create. Edit it and search for timesheets: tick Approve timesheets, and Edit punches to let them correct punches."
+            },
+            {
+              "id": "mgr-2",
+              "text": "Tick Approve time off, Approve shift trades and Manage open shifts for the requests of their team, and Publish team schedules, which includes Plan team schedules."
+            },
+            {
+              "id": "mgr-3",
+              "text": "For labor rules, tick Override labor rules, to publish with a reason, and Approve predictability pay. For a contact center, tick View adherence for the real-time board. Click Save."
+            },
+            {
+              "id": "mgr-4",
+              "text": "The role alone shows no team. Make the person the manager of their team, and these permissions cover that team and the teams under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Payroll and planners",
+      "subtitle": "Two more roles",
+      "short": "payroll",
+      "clips": [
+        {
+          "id": "05-payroll",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Add a role named Payroll. Tick Lock timesheets for payroll, to lock a period's approved timesheets, and Export payroll data, which opens Past Payroll Exports and shows pay rates."
+            },
+            {
+              "id": "pay-1b",
+              "text": "Manage pay setup is for pay schedules and pay codes, under Payroll, Management. Manage time clock policies is for the policies and the kiosks. Click Save."
+            },
+            {
+              "id": "pay-2",
+              "text": "Add a role named Workforce Planner. Tick Manage labor rules for rule sets and the overrides list, and Manage forecasts for planning groups, forecasts, the intraday page and capacity plans."
+            },
+            {
+              "id": "pay-3",
+              "text": "Manage adherence rules and exceptions is for adherence rule sets and exceptions, and it includes View adherence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Time Tracker",
+      "subtitle": "Four permissions, each including the one before",
+      "short": "time-tracker",
+      "clips": [
+        {
+          "id": "06-tracker",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tt-1",
+              "text": "Search for time. Track one's own time gives a person My Time. View anyone's time and the time report opens Time Entries and the hours by category report."
+            },
+            {
+              "id": "tt-2",
+              "text": "Edit anyone's time allows corrections, and Manage time stages and categories is for the setup. Each includes the ones before it, and no role but Administrator has them from the start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Give people their roles",
+      "subtitle": "On the user",
+      "short": "users",
+      "clips": [
+        {
+          "id": "07-users",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "usr-1",
+              "text": "Open Access Control, Users and edit a user. Under Roles, tick Team Manager for a manager, and click Save. A person with several roles gets the permissions of all of them."
+            },
+            {
+              "id": "usr-2",
+              "text": "For someone who runs Workforce for the whole company, tick Manage the whole workforce on their role instead: every team, and every managing permission, without being a manager of each team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Workers keep what they have from the start, managers decide for their own teams, and payroll and planning each get a role of their own. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
