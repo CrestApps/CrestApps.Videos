@@ -1,0 +1,286 @@
+{
+  "title": "Contact Center Forecasting",
+  "output": "workforce-contact-center-forecasting",
+  "spoken": {
+    "Holt-Winters": "Holt Winters"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Center Forecasting",
+      "subtitle": "The right number of agents, every 15 minutes",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Forecasting works out how much work your queues will get, and how many agents each quarter hour needs. This video covers planning groups, forecast events, making and adjusting a forecast, and using it for scheduling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why forecasting",
+      "subtitle": "Schedule to the work you expect",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A contact center scheduled by feel has too few agents on Monday morning and too many on Friday afternoon. Customers wait, or agents sit idle."
+            },
+            {
+              "id": "why-2",
+              "text": "The work follows a pattern: the same weekday and the same time of day look alike from week to week. The history of your queues already holds that pattern."
+            },
+            {
+              "id": "why-3",
+              "text": "Forecasting reads that history, predicts the coming weeks in 15-minute intervals, and works out the agents each interval needs to meet your service goal."
+            },
+            {
+              "id": "why-4",
+              "text": "Make the forecast the team's coverage, and the schedule planner shows where the schedule falls short of it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Planning groups, events and forecasts",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A planning group is the queues you forecast and staff together, with a service goal and the team that staffs them."
+            },
+            {
+              "id": "how-2",
+              "text": "Forecast events are the days whose work differs from the usual, such as holidays, closures and promotions."
+            },
+            {
+              "id": "how-3",
+              "text": "A forecast covers a number of weeks for one planning group. It starts as a draft, and the active one is the team's coverage."
+            },
+            {
+              "id": "how-4",
+              "text": "Everything is under Workforce, Forecasting, for people with the Manage forecasts permission. The history comes from the Contact Center Interval Statistics feature, so turn that on a few weeks ahead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Planning groups",
+      "subtitle": "Queues, a service goal and a team",
+      "short": "planning-groups",
+      "clips": [
+        {
+          "id": "03-planning-group",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pg-1",
+              "text": "Open Workforce, Forecasting, Planning Groups and click Add Planning Group. Enter a Name, here Support voice, and choose the Queues whose work is forecast together."
+            },
+            {
+              "id": "pg-2",
+              "text": "Channel limits the group to one channel, such as Voice, or stays on Every channel. Team that staffs it is the team whose schedule the forecast feeds, in that team's time zone."
+            },
+            {
+              "id": "pg-3",
+              "text": "Under Service Goal, enter the share of contacts to answer, and within how many seconds, here 80 percent within 20. Average answer sets a goal on the average wait, and Highest occupancy caps how busy agents are planned."
+            },
+            {
+              "id": "pg-4",
+              "text": "Under Staffing, Shrinkage is the share of paid time agents can't answer, such as breaks, meetings and absence. Contacts at once is for chats and messages, where an agent handles several."
+            },
+            {
+              "id": "pg-5",
+              "text": "Customer patience is how long customers wait before they give up. Leave it empty if nobody does. Weeks of history is how far back the forecast looks. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Holidays and promotions",
+      "subtitle": "Days whose work differs",
+      "short": "events",
+      "clips": [
+        {
+          "id": "04-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "Open Workforce, Forecasting, Forecast Events and click Add Event. Enter a Name, choose the Kind, such as Holiday, Closure or Promotion, and set the First day and the Last day."
+            },
+            {
+              "id": "ev-2",
+              "text": "Change in work is a percentage: minus 70 for a quiet holiday, minus 100 for a closure with no work at all, or 50 for half as much again during a promotion."
+            },
+            {
+              "id": "ev-3",
+              "text": "Tick Every year on the same dates for a fixed holiday. Planning groups limits the event to some groups; choose none for all of them. Click Save. Forecasts made after that use the event."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Make a forecast",
+      "subtitle": "From history to agents needed",
+      "short": "make-forecast",
+      "clips": [
+        {
+          "id": "05-forecast",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fc-1",
+              "text": "Open Workforce, Forecasting, Forecasts and click Make a Forecast, or click Forecast on a planning group. Choose the Planning group, the First day, and how many Weeks."
+            },
+            {
+              "id": "fc-2",
+              "text": "Model is how the daily work is predicted. Weighted history repeats the same weekday of the last weeks, Holt-Winters follows a trend, and The best on the last two weeks tries both and keeps the closer one. Click Make Forecast."
+            },
+            {
+              "id": "fc-3",
+              "text": "The forecast opens as a Draft. The cards show the Contacts expected, the Most agents at once, the Agent hours, and the Error on the last two weeks for each model."
+            },
+            {
+              "id": "fc-4",
+              "text": "Under Days, each bar is a day. Select one to see its intervals: the Contacts, the Handle time, and the Agents it needs. Scheduled adds shrinkage, and Service level and Occupancy are what those agents give."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Adjust a forecast",
+      "subtitle": "What the history doesn't know",
+      "short": "adjust",
+      "clips": [
+        {
+          "id": "06-adjust",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "adj-1",
+              "text": "When you know something the history doesn't, such as a mailing, use Adjust. Enter the days From and To, the Change in work, here 10 for a tenth more, and Why."
+            },
+            {
+              "id": "adj-2",
+              "text": "Click Adjust. Those days are staffed again, and the adjustment is listed under the form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Use it for scheduling",
+      "subtitle": "The forecast becomes the team's coverage",
+      "short": "coverage",
+      "clips": [
+        {
+          "id": "07-coverage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cov-1",
+              "text": "When the draft looks right, click Make It the Team's Coverage. The forecast becomes Active, and the forecast that was active before it is marked Superseded."
+            },
+            {
+              "id": "cov-2",
+              "text": "Under Calendars, Coverage, the team has a requirement named Forecast, then the name of the group, for the days of the forecast."
+            },
+            {
+              "id": "cov-3",
+              "text": "Under Calendars, Shift Schedules, click Plan on the team's schedule. The Coverage row shows where each day falls short, and Auto-Schedule adds shifts to fill the gaps. Shift planning has a video of its own."
+            },
+            {
+              "id": "cov-4",
+              "text": "Adjusting an active forecast updates the team's coverage, so the planner always works from the latest numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Try it with the sample",
+      "subtitle": "A recipe that sets everything up",
+      "short": "sample",
+      "clips": [
+        {
+          "id": "08-sample",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "To try forecasting on a test site, open Tools, Recipes and find Workforce for Contact Center sample. Click Run, and confirm."
+            },
+            {
+              "id": "rec-2",
+              "text": "It sets up a Customer Care team, a Support queue, the Support voice planning group, a holiday, a promotion, a capacity plan and adherence rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Reports and the AI assistant",
+      "subtitle": "Two more ways to read a forecast",
+      "clips": [
+        {
+          "id": "09-more",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "more-1",
+              "text": "In the Report Builder, the Workforce data source has a Forecast intervals data set: one row per forecast and quarter hour, with the contacts, the handle time and the agents needed."
+            },
+            {
+              "id": "more-2",
+              "text": "An AI profile with the Forecast summary tool lets planners ask the assistant for a day's forecast, such as what to expect for Support voice tomorrow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Group the queues, record the days that differ, make a forecast, and the team's schedule is planned against the work you expect. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
