@@ -1,0 +1,94 @@
+{
+  "title": "Disbursements: Record, Batch and Release Outgoing Payments | CrestApps for Orchard Core",
+  "description": "A business pays out in many ways: pay deposits, vendor payments, refunds. Without one record, nobody can say what was sent, what is waiting and what came back. The Disbursements feature of the CrestApps Banking module records each payment once, sends payments in batches that a person releases, and follows every payment until it is paid, returned or cancelled.\n\nIn this video:\n• Why disbursements, and how payments, batches and ways to send fit together\n• Record a disbursement by hand: how it is sent, the account it leaves from, the amount and the payee\n• The list: statuses, search, the Method and Status filters, and cancelling a pending payment\n• Batch payments with an arrival date\n• Release, cancel and inspect a batch on the Disbursement Batches page\n• What to do when a release is refused or a batch is left being sent\n• The permissions, and who sees which payments",
+  "hashtags": [
+    "OrchardCore",
+    "Banking",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "banking",
+    "disbursements",
+    "payment batches",
+    "vendor payments",
+    "accounts payable",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why disbursements"
+    },
+    {
+      "time": "0:52",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:36",
+      "title": "Record a disbursement"
+    },
+    {
+      "time": "2:26",
+      "title": "The list of disbursements"
+    },
+    {
+      "time": "2:53",
+      "title": "Batch the payments"
+    },
+    {
+      "time": "3:32",
+      "title": "Release the batch"
+    },
+    {
+      "time": "4:19",
+      "title": "When a release fails"
+    },
+    {
+      "time": "4:52",
+      "title": "Who can do what"
+    },
+    {
+      "time": "5:28",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Disbursements (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/disbursements"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/banking"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Banking.Disbursements"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/disbursements.md",
+    "src/CrestApps.Docs/docs/modules/banking.md"
+  ],
+  "length": "5:38"
+}
