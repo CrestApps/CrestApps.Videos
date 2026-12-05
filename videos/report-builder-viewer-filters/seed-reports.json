@@ -1,0 +1,30 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "DefaultOwnerUserName": "admin",
+      "Reports": [
+        {
+          "itemId": "rb-viewer-filters",
+          "displayText": "Activities by agent and channel",
+          "description": "How many activities each agent has on each channel.",
+          "group": "Operations",
+          "query": {
+            "dataSets": [
+              { "alias": "Activities", "source": "Omnichannel", "dataSet": "Activities", "displayName": "Activities" }
+            ],
+            "filters": [
+              { "id": "created", "field": "Activities.CreatedUtc", "stage": "Rows", "operator": "InLastDays", "values": [ "30" ], "exposed": true, "label": "Created", "control": "RelativeDate" }
+            ],
+            "columns": [
+              { "id": "agent", "field": "Activities.AssignedToUsername" },
+              { "id": "channel", "field": "Activities.Channel" },
+              { "id": "n", "field": "$count" }
+            ],
+            "sorts": [ { "columnId": "agent" } ]
+          }
+        }
+      ]
+    }
+  ]
+}

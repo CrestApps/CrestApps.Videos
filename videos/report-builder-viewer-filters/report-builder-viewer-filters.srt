@@ -1,0 +1,288 @@
+1
+00:00:01,000 --> 00:00:05,111
+A filter that viewers can change is only as good as its choices.
+
+2
+00:00:05,111 --> 00:00:09,985
+This video shows how the Report Builder offers calendar periods, fills a list
+
+3
+00:00:09,985 --> 00:00:14,037
+from another data set or from a list you type, and lets viewers
+
+4
+00:00:14,037 --> 00:00:15,740
+exclude what they pick.
+
+5
+00:00:20,340 --> 00:00:24,220
+A list of the values found in the data works for a status.
+
+6
+00:00:24,220 --> 00:00:26,888
+It fails for a field that holds an id:
+
+7
+00:00:26,888 --> 00:00:30,040
+nobody can pick a person from a list of codes.
+
+8
+00:00:30,790 --> 00:00:32,737
+Dates have the same problem.
+
+9
+00:00:32,737 --> 00:00:36,690
+People ask for this month or last quarter, and a number of days
+
+10
+00:00:36,690 --> 00:00:39,210
+never lands on the first of the month.
+
+11
+00:00:39,960 --> 00:00:42,847
+And sometimes the question is turned around:
+
+12
+00:00:42,847 --> 00:00:44,810
+everything except these two.
+
+13
+00:00:49,010 --> 00:00:52,800
+All of it is under Properties, on the Design tab of a report,
+
+14
+00:00:52,800 --> 00:00:56,590
+for a filter that has Let viewers change this filter checked.
+
+15
+00:00:57,340 --> 00:01:01,741
+Default period belongs to a date with the Recent period control.
+
+16
+00:01:01,741 --> 00:01:05,450
+Choices and the exclude box belong to a list control.
+
+17
+00:01:06,200 --> 00:01:09,380
+Viewers meet the result above the report:
+
+18
+00:01:09,380 --> 00:01:13,710
+a list of periods, a list of names, and an Exclude switch.
+
+19
+00:01:17,913 --> 00:01:19,860
+Click the Created filter.
+
+20
+00:01:19,860 --> 00:01:25,573
+Its Control is Recent period, and Default period is the period the report opens with.
+
+21
+00:01:26,027 --> 00:01:28,919
+The list goes beyond a number of days:
+
+22
+00:01:28,919 --> 00:01:33,390
+This week, Last month, Quarter to date, Year to date and more.
+
+23
+00:01:33,390 --> 00:01:34,837
+Pick This month.
+
+24
+00:01:35,287 --> 00:01:37,857
+This month covers the whole month.
+
+25
+00:01:37,857 --> 00:01:42,417
+Month to date stops at today, and Last month is the month before.
+
+26
+00:01:42,868 --> 00:01:46,539
+Last 3 months counts the current month and the two before it.
+
+27
+00:01:46,539 --> 00:01:50,319
+Weeks start on the first day of the week of the site's culture,
+
+28
+00:01:50,319 --> 00:01:53,168
+and every period follows the site's time zone.
+
+29
+00:01:57,304 --> 00:02:00,343
+Drag Assigned to, user ID, onto Filters.
+
+30
+00:02:00,343 --> 00:02:05,695
+Check Let viewers change this filter, type Assigned to as its Filter label,
+
+31
+00:02:05,695 --> 00:02:09,064
+and set Control to List with several choices.
+
+32
+00:02:09,515 --> 00:02:12,570
+The list shows the values found in the data.
+
+33
+00:02:12,570 --> 00:02:15,442
+Here they are ids, which nobody can read.
+
+34
+00:02:15,442 --> 00:02:18,375
+Choices decides where the list comes from.
+
+35
+00:02:18,827 --> 00:02:21,391
+Pick The rows of another data set.
+
+36
+00:02:21,391 --> 00:02:26,327
+Data set lists every data set you may read, grouped by its data source.
+
+37
+00:02:26,327 --> 00:02:27,417
+Pick Users.
+
+38
+00:02:27,869 --> 00:02:31,330
+Value field is the value the filter compares:
+
+39
+00:02:31,330 --> 00:02:32,281
+User id.
+
+40
+00:02:32,281 --> 00:02:34,724
+Text field is what people see:
+
+41
+00:02:34,724 --> 00:02:35,809
+User name.
+
+42
+00:02:36,260 --> 00:02:41,796
+The Preview lists every user by name, in order, while the filter compares ids.
+
+43
+00:02:41,796 --> 00:02:46,080
+The data set is read with the access of the report's owner.
+
+44
+00:02:50,263 --> 00:02:52,809
+For a short, fixed list, type it.
+
+45
+00:02:52,809 --> 00:02:57,641
+Add Channel to Filters as a list viewers can change, and set Choices
+
+46
+00:02:57,641 --> 00:02:59,143
+to A list I type.
+
+47
+00:02:59,596 --> 00:03:01,896
+Enter one choice per line:
+
+48
+00:03:01,896 --> 00:03:07,716
+the value the filter compares, then an equals sign and the text people see.
+
+49
+00:03:07,716 --> 00:03:11,956
+Phone shows as Phone calls, and SMS as Text messages.
+
+50
+00:03:12,407 --> 00:03:17,137
+The list shows your choices in your order, whether the data holds them or not.
+
+51
+00:03:21,338 --> 00:03:26,039
+A list with several choices keeps the rows that have the picked values.
+
+52
+00:03:26,039 --> 00:03:31,108
+To let viewers turn that around, check Let viewers exclude the picked values.
+
+53
+00:03:31,558 --> 00:03:35,692
+The switch it adds shows on the report page, not in the Preview.
+
+54
+00:03:35,692 --> 00:03:37,818
+Publish, and click Run report.
+
+55
+00:03:42,009 --> 00:03:44,920
+Created lists the periods in groups:
+
+56
+00:03:44,920 --> 00:03:49,909
+Days, Weeks, Months, Quarters and Years, with All time at the top.
+
+57
+00:03:50,360 --> 00:03:55,357
+Assigned to lists the users by name, with Select All and Deselect All.
+
+58
+00:03:55,357 --> 00:03:59,500
+A list of more than eight choices also gets a search box.
+
+59
+00:03:59,950 --> 00:04:03,484
+Channel has an Exclude switch next to its label.
+
+60
+00:04:03,484 --> 00:04:07,279
+Pick Text messages, turn Exclude on, and click Show:
+
+61
+00:04:07,279 --> 00:04:10,290
+the report keeps every row except those.
+
+62
+00:04:10,742 --> 00:04:14,752
+Reset Filters goes back to the report as it was designed:
+
+63
+00:04:14,752 --> 00:04:17,362
+its default filters, with no picks.
+
+64
+00:04:21,562 --> 00:04:23,008
+A monthly review:
+
+65
+00:04:23,008 --> 00:04:27,032
+the main date as a recent period that opens on Last month.
+
+66
+00:04:27,782 --> 00:04:29,570
+A report per person:
+
+67
+00:04:29,570 --> 00:04:34,522
+a field that holds user ids, with choices from the Users data set.
+
+68
+00:04:35,272 --> 00:04:37,186
+Everything but the noise:
+
+69
+00:04:37,186 --> 00:04:41,942
+a status list with the Exclude switch, to leave out the cancelled ones.
+
+70
+00:04:43,942 --> 00:04:49,060
+Calendar periods, lists that read like names, and an Exclude switch give viewers
+
+71
+00:04:49,060 --> 00:04:50,964
+the choices they think in.
+
+72
+00:04:50,964 --> 00:04:52,512
+Thanks for watching.
+

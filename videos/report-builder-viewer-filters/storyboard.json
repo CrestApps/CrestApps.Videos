@@ -1,0 +1,260 @@
+{
+  "title": "Report Builder viewer filters",
+  "output": "report-builder-viewer-filters",
+  "spoken": {
+    "SMS": "S.M.S."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Report Builder viewer filters",
+      "subtitle": "Calendar periods, choice lists and Exclude",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A filter that viewers can change is only as good as its choices. This video shows how the Report Builder offers calendar periods, fills a list from another data set or from a list you type, and lets viewers exclude what they pick."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why choices matter",
+      "subtitle": "Filters people can read",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A list of the values found in the data works for a status. It fails for a field that holds an id: nobody can pick a person from a list of codes."
+            },
+            {
+              "id": "why-2",
+              "text": "Dates have the same problem. People ask for this month or last quarter, and a number of days never lands on the first of the month."
+            },
+            {
+              "id": "why-3",
+              "text": "And sometimes the question is turned around: everything except these two."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Default period, Choices and the exclude box",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "All of it is under Properties, on the Design tab of a report, for a filter that has Let viewers change this filter checked."
+            },
+            {
+              "id": "how-2",
+              "text": "Default period belongs to a date with the Recent period control. Choices and the exclude box belong to a list control."
+            },
+            {
+              "id": "how-3",
+              "text": "Viewers meet the result above the report: a list of periods, a list of names, and an Exclude switch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Calendar periods",
+      "subtitle": "This month, last quarter, year to date",
+      "short": "periods",
+      "clips": [
+        {
+          "id": "03-periods",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "per-1",
+              "text": "Click the Created filter. Its Control is Recent period, and Default period is the period the report opens with."
+            },
+            {
+              "id": "per-2",
+              "text": "The list goes beyond a number of days: This week, Last month, Quarter to date, Year to date and more. Pick This month."
+            },
+            {
+              "id": "per-3",
+              "text": "This month covers the whole month. Month to date stops at today, and Last month is the month before."
+            },
+            {
+              "id": "per-4",
+              "text": "Last 3 months counts the current month and the two before it. Weeks start on the first day of the week of the site's culture, and every period follows the site's time zone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Choices from another data set",
+      "subtitle": "Show names, compare ids",
+      "short": "choices",
+      "clips": [
+        {
+          "id": "04-choices",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ch-1",
+              "text": "Drag Assigned to, user ID, onto Filters. Check Let viewers change this filter, type Assigned to as its Filter label, and set Control to List with several choices."
+            },
+            {
+              "id": "ch-2",
+              "text": "The list shows the values found in the data. Here they are ids, which nobody can read. Choices decides where the list comes from."
+            },
+            {
+              "id": "ch-3",
+              "text": "Pick The rows of another data set. Data set lists every data set you may read, grouped by its data source. Pick Users."
+            },
+            {
+              "id": "ch-4",
+              "text": "Value field is the value the filter compares: User id. Text field is what people see: User name."
+            },
+            {
+              "id": "ch-5",
+              "text": "The Preview lists every user by name, in order, while the filter compares ids. The data set is read with the access of the report's owner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "A list you type",
+      "subtitle": "Your choices, your words",
+      "short": "typed-list",
+      "clips": [
+        {
+          "id": "05-typed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ty-1",
+              "text": "For a short, fixed list, type it. Add Channel to Filters as a list viewers can change, and set Choices to A list I type."
+            },
+            {
+              "id": "ty-2",
+              "text": "Enter one choice per line: the value the filter compares, then an equals sign and the text people see. Phone shows as Phone calls, and SMS as Text messages."
+            },
+            {
+              "id": "ty-3",
+              "text": "The list shows your choices in your order, whether the data holds them or not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Let viewers exclude",
+      "subtitle": "Everything except what they pick",
+      "short": "exclude",
+      "clips": [
+        {
+          "id": "06-exclude",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ex-1",
+              "text": "A list with several choices keeps the rows that have the picked values. To let viewers turn that around, check Let viewers exclude the picked values."
+            },
+            {
+              "id": "ex-2",
+              "text": "The switch it adds shows on the report page, not in the Preview. Publish, and click Run report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "On the report page",
+      "subtitle": "Periods, names, Exclude and Reset Filters",
+      "short": "report-page",
+      "clips": [
+        {
+          "id": "07-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Created lists the periods in groups: Days, Weeks, Months, Quarters and Years, with All time at the top."
+            },
+            {
+              "id": "run-2",
+              "text": "Assigned to lists the users by name, with Select All and Deselect All. A list of more than eight choices also gets a search box."
+            },
+            {
+              "id": "run-3",
+              "text": "Channel has an Exclude switch next to its label. Pick Text messages, turn Exclude on, and click Show: the report keeps every row except those."
+            },
+            {
+              "id": "run-4",
+              "text": "Reset Filters goes back to the report as it was designed: its default filters, with no picks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Where they fit",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "08-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A monthly review: the main date as a recent period that opens on Last month."
+            },
+            {
+              "id": "use-2",
+              "text": "A report per person: a field that holds user ids, with choices from the Users data set."
+            },
+            {
+              "id": "use-3",
+              "text": "Everything but the noise: a status list with the Exclude switch, to leave out the cancelled ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Calendar periods, lists that read like names, and an Exclude switch give viewers the choices they think in. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
