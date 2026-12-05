@@ -1,0 +1,243 @@
+{
+  "title": "Report Builder links, header sorting and run on request",
+  "output": "report-builder-links-sorting-and-run-on-request",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Links, header sorting and run on request",
+      "subtitle": "What viewers can do with a running report",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A report is more useful when its readers can act on it. This video shows three settings of the Report Builder: columns whose cells are links, tables that viewers sort by clicking a header, and reports that wait until the viewer runs them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these settings",
+      "subtitle": "From a table to a working page",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A table shows a name or an email address, and the next step is somewhere else: open the record, or write to the person."
+            },
+            {
+              "id": "why-2",
+              "text": "Each reader also wants the rows in another order, and nobody wants to ask the builder for a second report."
+            },
+            {
+              "id": "why-3",
+              "text": "And a report over a lot of data should not read everything before the viewer has picked a filter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A column, a table and the report",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A link is a setting of a column: Link, at the bottom of its Properties, on the Design tab."
+            },
+            {
+              "id": "how-2",
+              "text": "Header sorting is a setting of a Table, in the Visuals card."
+            },
+            {
+              "id": "how-3",
+              "text": "Waiting for the viewer is a setting of the whole report, on the Settings tab. All three show on the report page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Link a column",
+      "subtitle": "Email, phone and web addresses",
+      "short": "links",
+      "clips": [
+        {
+          "id": "03-links",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "link-1",
+              "text": "This report lists agents with their email address and their activities. Click the Email column, and scroll Properties down to Link."
+            },
+            {
+              "id": "link-2",
+              "text": "Cells link to offers the web address in the cell, an email to the address in the cell, a call to the number in the cell, or an address you write. Pick the email."
+            },
+            {
+              "id": "link-3",
+              "text": "The Preview shows each address as a link that starts an email. The column's menu has Link too, checked once a link is set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "An address you write",
+      "subtitle": "Open the record behind a row",
+      "short": "custom-address",
+      "clips": [
+        {
+          "id": "04-address",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "addr-1",
+              "text": "To open a page for each row, click the Agent column and pick An address I write."
+            },
+            {
+              "id": "addr-2",
+              "text": "In Address, a placeholder stands for the cell's value. Each button under the box adds the value of another column of the same row."
+            },
+            {
+              "id": "addr-3",
+              "text": "Here the address is the user's page in the admin, followed by the User id column. That column is hidden from tables, and still feeds the link."
+            },
+            {
+              "id": "addr-4",
+              "text": "Link text changes what the link shows, and Open in a new tab keeps the report open."
+            },
+            {
+              "id": "addr-5",
+              "text": "Only addresses on the site, web addresses, and email and phone links become links. Anything else stays plain text, and exports write the text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Header sorting",
+      "subtitle": "Let viewers order a table",
+      "short": "header-sorting",
+      "clips": [
+        {
+          "id": "05-sorting",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sort-1",
+              "text": "A report shows its rows in the order you set under Sort. To let viewers choose their own, add a Table visual, and check Let viewers sort by clicking a column header."
+            },
+            {
+              "id": "sort-2",
+              "text": "The Preview keeps plain headers. Publish, and run the report: each header has a sort button."
+            },
+            {
+              "id": "sort-3",
+              "text": "Click once for smallest to largest, again for largest to smallest, and a third time for the report's own order. Only the table reloads."
+            },
+            {
+              "id": "sort-4",
+              "text": "The sort stays when viewers change a filter and click Show, and an export follows it. Cross-tabs keep their own order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Run on request",
+      "subtitle": "A report that waits for its viewer",
+      "short": "run-on-request",
+      "clips": [
+        {
+          "id": "06-wait",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wait-1",
+              "text": "A report reads its data as soon as it opens. On the Settings tab, Wait for viewers to run the report changes that."
+            },
+            {
+              "id": "wait-2",
+              "text": "Publish, and run it. The report opens with its filters only, and their lists of choices are already filled."
+            },
+            {
+              "id": "wait-3",
+              "text": "Viewers pick their filters and click Run Report. Only then does the report read its data."
+            },
+            {
+              "id": "wait-4",
+              "text": "Reset Filters goes back to the filters the report opens with, and waits again."
+            },
+            {
+              "id": "wait-5",
+              "text": "Use it for a report over a lot of data, or when everyone should choose filters first. Exports, workflows, share links and dashboard widgets always run the report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where they fit",
+      "subtitle": "Use cases",
+      "clips": [
+        {
+          "id": "07-uses",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A contact list: the email column starts an email, and the phone column starts a call."
+            },
+            {
+              "id": "use-2",
+              "text": "A work list: each name opens its record, in a new tab."
+            },
+            {
+              "id": "use-3",
+              "text": "A yearly detail report: it waits for a period, and its viewers sort it their own way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Links take readers to the next step, header sorting gives them their own order, and run on request reads the data only when they ask. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

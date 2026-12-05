@@ -1,0 +1,37 @@
+{
+  "steps": [
+    {
+      "name": "ReportDesigns",
+      "DefaultOwnerUserName": "admin",
+      "Reports": [
+        {
+          "itemId": "rb-agent-activity",
+          "displayText": "Agent activity",
+          "description": "Each agent with their email address and the activities assigned to them.",
+          "group": "Operations",
+          "query": {
+            "dataSets": [
+              { "alias": "Activities", "source": "Omnichannel", "dataSet": "Activities", "displayName": "Activities" },
+              { "alias": "Users", "source": "Users", "dataSet": "Users", "displayName": "Users" }
+            ],
+            "joins": [
+              { "alias": "Users", "type": "Inner", "conditions": [ { "leftField": "Activities.AssignedToId", "rightField": "Users.UserId" } ] }
+            ],
+            "filters": [
+              { "id": "created", "field": "Activities.CreatedUtc", "stage": "Rows", "operator": "InLastDays", "values": [ "90" ], "exposed": true, "label": "Created", "control": "RelativeDate" },
+              { "id": "channel", "field": "Activities.Channel", "stage": "Rows", "operator": "In", "values": [], "exposed": true, "label": "Channel", "control": "MultiSelect" }
+            ],
+            "columns": [
+              { "id": "agent", "field": "Users.UserName", "label": "Agent" },
+              { "id": "userId", "field": "Users.UserId", "label": "User id", "hidden": true },
+              { "id": "email", "field": "Users.Email", "label": "Email" },
+              { "id": "activities", "field": "$count", "label": "Activities" },
+              { "id": "attempts", "field": "Activities.Attempts", "label": "Attempts", "aggregate": "Sum" }
+            ],
+            "sorts": [ { "columnId": "agent" } ]
+          }
+        }
+      ]
+    }
+  ]
+}
