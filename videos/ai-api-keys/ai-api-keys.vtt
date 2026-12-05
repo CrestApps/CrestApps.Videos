@@ -1,0 +1,227 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.100
+Other programs can use your AI through the site's AI API:
+
+00:00:05.100 --> 00:00:10.892
+start calls, read conversations, run tests, or chat with a profile from a web page.
+
+00:00:10.892 --> 00:00:15.188
+This video shows the two kinds of key, how to make each one,
+
+00:00:15.188 --> 00:00:17.010
+and how to stop a key.
+
+00:00:21.610 --> 00:00:23.978
+A CRM wants to start an AI call.
+
+00:00:23.978 --> 00:00:26.907
+A build pipeline wants to run your tests.
+
+00:00:26.907 --> 00:00:29.961
+A web page wants to chat with an assistant.
+
+00:00:29.961 --> 00:00:32.890
+None of them is a person who can sign in.
+
+00:00:33.640 --> 00:00:38.042
+An API key lets a program in, with only the access you choose,
+
+00:00:38.042 --> 00:00:40.890
+and without sharing anyone's password.
+
+00:00:41.640 --> 00:00:44.777
+You can see when each key was last used, give it an end
+
+00:00:44.777 --> 00:00:47.760
+date, and switch it off the moment it is not needed.
+
+00:00:51.960 --> 00:00:55.102
+A server key is secret, for a program on a server.
+
+00:00:55.102 --> 00:00:59.760
+It acts with the permissions of the roles you give it, in the areas you tick.
+
+00:01:00.510 --> 00:01:03.188
+A browser key is public, for a web page.
+
+00:01:03.188 --> 00:01:07.264
+It can only chat with the profiles you choose, and only from the
+
+00:01:07.264 --> 00:01:08.720
+web sites you list.
+
+00:01:09.470 --> 00:01:15.950
+Keys are under Artificial Intelligence, API Keys, once the AI Chat WebAPI feature
+
+00:01:15.950 --> 00:01:20.940
+is on, for people who have the Manage AI API keys permission.
+
+00:01:25.191 --> 00:01:29.519
+Open Tools, Features, and enable AI Chat WebAPI.
+
+00:01:29.519 --> 00:01:35.371
+Then open Artificial Intelligence, API Keys, and click Add API Key.
+
+00:01:46.157 --> 00:01:52.262
+In the General card, enter a Name that says who uses the key, here Contoso CRM.
+
+00:01:52.262 --> 00:01:54.847
+Under Kind, choose Server key.
+
+00:01:55.299 --> 00:01:59.571
+In the Access card, Areas limits what the key can reach.
+
+00:01:59.571 --> 00:02:02.396
+Each box is one part of the AI API:
+
+00:02:02.396 --> 00:02:10.526
+profiles, conversations, tests, calls and texts, phone numbers, knowledge, contact memory, chat, and recordings.
+
+00:02:10.526 --> 00:02:14.039
+Tick only what the program needs, here calls.
+
+00:02:14.490 --> 00:02:16.923
+Roles gives the key its permissions:
+
+00:02:16.923 --> 00:02:19.646
+it acts as a user with those roles would.
+
+00:02:19.646 --> 00:02:22.890
+Choose a role made for the job, not Administrator.
+
+00:02:23.340 --> 00:02:28.680
+In the Availability card, Expires sets an end date, or stays empty for
+
+00:02:28.680 --> 00:02:30.999
+a key that does not expire.
+
+00:02:30.999 --> 00:02:34.020
+Leave Enabled ticked, and click Save.
+
+00:02:34.471 --> 00:02:36.987
+The next page shows the key once.
+
+00:02:36.987 --> 00:02:39.117
+Copy it and keep it secret:
+
+00:02:39.117 --> 00:02:40.924
+it is not shown again.
+
+00:02:40.924 --> 00:02:44.344
+If it is lost, delete the key and make another.
+
+00:02:44.344 --> 00:02:45.441
+Click Done.
+
+00:02:49.633 --> 00:02:54.191
+Click Add API Key again, name it, and choose Browser key.
+
+00:02:54.191 --> 00:02:55.855
+The form changes:
+
+00:02:55.855 --> 00:02:59.183
+a browser key has no areas and no roles.
+
+00:02:59.666 --> 00:03:03.840
+In Web sites, enter the addresses of the sites that may use the
+
+00:03:03.840 --> 00:03:05.292
+key, one per line.
+
+00:03:05.292 --> 00:03:08.136
+A request from any other site is refused.
+
+00:03:08.586 --> 00:03:12.583
+In Profiles, choose the profiles the key may chat with.
+
+00:03:12.583 --> 00:03:14.482
+It can do nothing else.
+
+00:03:14.482 --> 00:03:15.596
+Click Save.
+
+00:03:20.358 --> 00:03:23.331
+A browser key is public, so it stays visible:
+
+00:03:23.331 --> 00:03:25.779
+edit the key later to copy it again.
+
+00:03:25.779 --> 00:03:29.918
+Your developer puts it in the web page, and allows the same sites
+
+00:03:29.918 --> 00:03:31.258
+in a CORS policy.
+
+00:03:35.438 --> 00:03:39.841
+The list shows each key's name, the first characters of the key, and
+
+00:03:39.841 --> 00:03:42.398
+when it was last used, or Never used.
+
+00:03:45.192 --> 00:03:50.153
+Badges show Server key or Browser key, how many areas a server key
+
+00:03:50.153 --> 00:03:52.772
+has, its end date, and Disabled.
+
+00:03:54.153 --> 00:03:58.709
+To stop a key for a while, click Edit, clear Enabled, and save.
+
+00:03:58.709 --> 00:04:02.539
+A disabled key is refused until you enable it again.
+
+00:04:02.539 --> 00:04:05.313
+The kind of a key cannot be changed.
+
+00:04:05.765 --> 00:04:10.574
+To remove a key for good, choose Delete in its actions and confirm.
+
+00:04:10.574 --> 00:04:13.735
+Programs that use it stop working at once.
+
+00:04:14.186 --> 00:04:20.427
+To let someone else make keys, open Access Control, Roles, edit their role,
+
+00:04:20.427 --> 00:04:23.046
+and tick Manage AI API keys.
+
+00:04:25.029 --> 00:04:27.768
+An AI assistant can help as well.
+
+00:04:27.768 --> 00:04:32.754
+On an AI profile's Capabilities tab, the AI API Keys tools let it
+
+00:04:32.754 --> 00:04:37.319
+list the keys, disable one, set an end date, or delete one.
+
+00:04:37.319 --> 00:04:40.269
+It can never make a key or show one.
+
+00:04:44.469 --> 00:04:46.171
+Make one key per program.
+
+00:04:46.171 --> 00:04:51.169
+Then the list shows who is calling, and you can stop one without breaking the others.
+
+00:04:51.919 --> 00:04:55.801
+Give a server key the fewest areas and the smallest role that does
+
+00:04:55.801 --> 00:04:58.929
+the job, and an end date when the work is temporary.
+
+00:04:59.679 --> 00:05:04.118
+Never put a server key in a web page or in an app that people download.
+
+00:05:04.118 --> 00:05:06.539
+That is what the browser key is for.
+
+00:05:08.539 --> 00:05:12.476
+Make a key for each program, limit what it can reach, and switch
+
+00:05:12.476 --> 00:05:14.106
+it off when it is done.
+
+00:05:14.106 --> 00:05:15.569
+Thanks for watching.
+

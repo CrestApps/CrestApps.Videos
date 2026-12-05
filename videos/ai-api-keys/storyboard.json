@@ -1,0 +1,226 @@
+{
+  "title": "AI API Keys",
+  "output": "ai-api-keys",
+  "spoken": {
+    "API": "A.P.I.",
+    "CRM": "C.R.M.",
+    "CORS": "cors"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI API Keys",
+      "subtitle": "Let a program or a web page use your AI, safely",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Other programs can use your AI through the site's AI API: start calls, read conversations, run tests, or chat with a profile from a web page. This video shows the two kinds of key, how to make each one, and how to stop a key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why API keys",
+      "subtitle": "Access for a program, not a person",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A CRM wants to start an AI call. A build pipeline wants to run your tests. A web page wants to chat with an assistant. None of them is a person who can sign in."
+            },
+            {
+              "id": "why-2",
+              "text": "An API key lets a program in, with only the access you choose, and without sharing anyone's password."
+            },
+            {
+              "id": "why-3",
+              "text": "You can see when each key was last used, give it an end date, and switch it off the moment it is not needed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Server keys, browser keys, one list",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A server key is secret, for a program on a server. It acts with the permissions of the roles you give it, in the areas you tick."
+            },
+            {
+              "id": "how-2",
+              "text": "A browser key is public, for a web page. It can only chat with the profiles you choose, and only from the web sites you list."
+            },
+            {
+              "id": "how-3",
+              "text": "Keys are under Artificial Intelligence, API Keys, once the AI Chat WebAPI feature is on, for people who have the Manage AI API keys permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Make a server key",
+      "subtitle": "Areas, roles and an end date",
+      "short": "server-key",
+      "clips": [
+        {
+          "id": "03-server",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "srv-1",
+              "text": "Open Tools, Features, and enable AI Chat WebAPI. Then open Artificial Intelligence, API Keys, and click Add API Key."
+            },
+            {
+              "id": "srv-2",
+              "text": "In the General card, enter a Name that says who uses the key, here Contoso CRM. Under Kind, choose Server key."
+            },
+            {
+              "id": "srv-3",
+              "text": "In the Access card, Areas limits what the key can reach. Each box is one part of the AI API: profiles, conversations, tests, calls and texts, phone numbers, knowledge, contact memory, chat, and recordings. Tick only what the program needs, here calls."
+            },
+            {
+              "id": "srv-4",
+              "text": "Roles gives the key its permissions: it acts as a user with those roles would. Choose a role made for the job, not Administrator."
+            },
+            {
+              "id": "srv-5",
+              "text": "In the Availability card, Expires sets an end date, or stays empty for a key that does not expire. Leave Enabled ticked, and click Save."
+            },
+            {
+              "id": "srv-6",
+              "text": "The next page shows the key once. Copy it and keep it secret: it is not shown again. If it is lost, delete the key and make another. Click Done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Make a browser key",
+      "subtitle": "Web sites and profiles",
+      "short": "browser-key",
+      "clips": [
+        {
+          "id": "04-browser",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "brw-1",
+              "text": "Click Add API Key again, name it, and choose Browser key. The form changes: a browser key has no areas and no roles."
+            },
+            {
+              "id": "brw-2",
+              "text": "In Web sites, enter the addresses of the sites that may use the key, one per line. A request from any other site is refused."
+            },
+            {
+              "id": "brw-3",
+              "text": "In Profiles, choose the profiles the key may chat with. It can do nothing else. Click Save."
+            },
+            {
+              "id": "brw-4",
+              "text": "A browser key is public, so it stays visible: edit the key later to copy it again. Your developer puts it in the web page, and allows the same sites in a CORS policy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Manage your keys",
+      "subtitle": "Last used, disable and delete",
+      "short": "manage",
+      "clips": [
+        {
+          "id": "05-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mng-1",
+              "text": "The list shows each key's name, the first characters of the key, and when it was last used, or Never used."
+            },
+            {
+              "id": "mng-2",
+              "text": "Badges show Server key or Browser key, how many areas a server key has, its end date, and Disabled."
+            },
+            {
+              "id": "mng-3",
+              "text": "To stop a key for a while, click Edit, clear Enabled, and save. A disabled key is refused until you enable it again. The kind of a key cannot be changed."
+            },
+            {
+              "id": "mng-4",
+              "text": "To remove a key for good, choose Delete in its actions and confirm. Programs that use it stop working at once."
+            },
+            {
+              "id": "mng-5",
+              "text": "To let someone else make keys, open Access Control, Roles, edit their role, and tick Manage AI API keys."
+            },
+            {
+              "id": "mng-6",
+              "text": "An AI assistant can help as well. On an AI profile's Capabilities tab, the AI API Keys tools let it list the keys, disable one, set an end date, or delete one. It can never make a key or show one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Tips",
+      "subtitle": "One key per program, and as little access as it needs",
+      "clips": [
+        {
+          "id": "06-tips",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "tip-1",
+              "text": "Make one key per program. Then the list shows who is calling, and you can stop one without breaking the others."
+            },
+            {
+              "id": "tip-2",
+              "text": "Give a server key the fewest areas and the smallest role that does the job, and an end date when the work is temporary."
+            },
+            {
+              "id": "tip-3",
+              "text": "Never put a server key in a web page or in an app that people download. That is what the browser key is for."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Make a key for each program, limit what it can reach, and switch it off when it is done. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
