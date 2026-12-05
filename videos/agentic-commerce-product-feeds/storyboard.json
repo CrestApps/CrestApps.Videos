@@ -1,0 +1,257 @@
+{
+  "title": "AI agents: product feeds and your own assistant",
+  "output": "agentic-commerce-product-feeds",
+  "spoken": {
+    "ACP": "A.C.P.",
+    "API": "A.P.I.",
+    "APIs": "A.P.I.s",
+    "SFTP": "S.F.T.P.",
+    "CSV": "C.S.V.",
+    "ID": "I.D.",
+    "OpenAI": "Open A.I.",
+    "ChatGPT": "Chat G.P.T.",
+    "WebMCP": "Web M.C.P.",
+    "url": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Product feeds for AI agents",
+      "subtitle": "How agents learn what you sell",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Before an agent can sell your products, it has to know them. This video shows which products agents may show and buy, the feed your store publishes for ChatGPT, how to push it to agent platforms, and how your own AI assistant can sell."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why feeds for agents",
+      "subtitle": "An agent recommends what it knows",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An AI agent recommends what it knows. It learns your catalog from a feed: a file with every product, its price, its photo, and whether it is in stock."
+            },
+            {
+              "id": "why-2",
+              "text": "A feed that is out of date sells products you do not have, at prices you do not charge."
+            },
+            {
+              "id": "why-3",
+              "text": "Your store builds the feed from your catalog, keeps it current, and sends it to the platforms that ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two settings pages and the product",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The feed uses the products, prices, photos and stock of your shopping feed, and the name, website and policy links of your store profile."
+            },
+            {
+              "id": "how-2",
+              "text": "Settings, Commerce, Product Feeds decides whether agents may show and buy your products. A product can decide for itself."
+            },
+            {
+              "id": "how-3",
+              "text": "Settings, Commerce, Agent Feeds publishes the feed in OpenAI's format, and pushes it over SFTP or to a platform's feed API."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Which products agents may show",
+      "subtitle": "The store's default, and each product",
+      "short": "products",
+      "clips": [
+        {
+          "id": "03-products",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "p-1",
+              "text": "Open Settings, Commerce, Product Feeds. Show products to AI agents lets agents show your products to buyers. Let AI agents check products out lets them buy for a buyer. Agents can only buy products they may show."
+            },
+            {
+              "id": "p-2",
+              "text": "A product can say otherwise. On a product with the Product Feed part, Show to AI agents and Let AI agents check out are each The store's default, Yes or No."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The OpenAI Product Feed",
+      "subtitle": "Settings, Commerce, Agent Feeds",
+      "short": "feed",
+      "clips": [
+        {
+          "id": "04-feed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "f-1",
+              "text": "Open Settings, Commerce, Agent Feeds. The OpenAI Product Feed card shows the feed's two addresses for ChatGPT, one for each file format the feed comes in."
+            },
+            {
+              "id": "f-2",
+              "text": "It says how many items are in the feed, and how many are left out because they would be refused, with the reason for each, such as a product with no brand."
+            },
+            {
+              "id": "f-3",
+              "text": "Target countries are the two-letter codes of the countries you sell to through agents, apart by commas. Leave it empty for your store's own country."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Push the feed over SFTP",
+      "subtitle": "Every day, to the server OpenAI gives you",
+      "short": "sftp",
+      "clips": [
+        {
+          "id": "05-sftp",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "s-1",
+              "text": "OpenAI reads the feed from an SFTP server it gives the stores it approves. In the Daily SFTP Push card, tick Push the full feed over SFTP every day."
+            },
+            {
+              "id": "s-2",
+              "text": "Enter the Host, the Port and the User name, and a Password, or a Private key with its Key passphrase."
+            },
+            {
+              "id": "s-2b",
+              "text": "A saved password or key is not shown again. Leave the field empty to keep it, or tick Remove the saved password or Remove the saved key to clear it."
+            },
+            {
+              "id": "s-3",
+              "text": "Host key fingerprint is optional: the push stops when the server shows another key. Folder is where the files go. File format has two choices, both gzipped, and Currency prices the whole feed in one currency."
+            },
+            {
+              "id": "s-4",
+              "text": "Each push writes the whole catalog and replaces the files of the last one. The card shows when the last push ran, and whether it was Pushed or Failed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Push products to a feed API",
+      "subtitle": "For platforms that host a feed",
+      "short": "feed-api",
+      "clips": [
+        {
+          "id": "06-api",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "a-1",
+              "text": "Some platforms host a feed that you push your products to. In the ACP Feed APIs card, under Add a feed API, enter a Name, the platform's Address, and its API key."
+            },
+            {
+              "id": "a-2",
+              "text": "Feed ID, Target country and Currency are optional. Leave Feed ID empty, and your store creates the feed on the first push. After you save, Push products to this platform turns the feed API on or off, and Remove this feed API takes it away."
+            },
+            {
+              "id": "a-3",
+              "text": "Your store pushes every product once a day, and pushes a product again when it is published or its stock changes. Under each saved feed API, the card shows when the last push ran, and whether it was Pushed or Failed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Your own AI assistant",
+      "subtitle": "Store tools on an AI profile",
+      "short": "assistant",
+      "clips": [
+        {
+          "id": "07-assistant",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "o-1",
+              "text": "Your own AI assistant can sell too. Open an AI profile, and its Capabilities tab. Under Tools, the Commerce category has Search store products, Get store product, Start store checkout, Add to store cart and Get store cart."
+            },
+            {
+              "id": "o-2",
+              "text": "With them, the assistant finds products for a visitor, fills the visitor's own cart, and gives them a link to your checkout. It never pays for them."
+            },
+            {
+              "id": "o-4",
+              "text": "Under Agents, on the same tab, the Shop Agent brings these five tools with it, and knows how to help a shopper. Tick it instead of the tools, and the assistant hands shopping requests to it."
+            },
+            {
+              "id": "o-3",
+              "text": "A shopper's own browser assistant can use the same tools. Under Settings, Artificial Intelligence, on the WebMCP card, tick Offer storefront tools to visitors, and tick the tools to offer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may change the feeds",
+      "subtitle": "The feature and its permission",
+      "clips": [
+        {
+          "id": "08-access",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "The feature is Agent Product Feeds, under Tools, Features. It turns on Agentic Commerce and Product Feeds with it. The Agent Feeds page needs the Manage agent product feeds permission, which the Administrator and Store manager roles have."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose what agents may show, check the feed, and push it where your platforms read it, and agents always sell what you really have. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
