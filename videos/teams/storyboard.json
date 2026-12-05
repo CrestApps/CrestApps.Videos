@@ -1,0 +1,247 @@
+{
+  "title": "Teams",
+  "output": "teams",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Teams",
+      "subtitle": "One team tree for the whole site",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Teams describe how your organization is built, from regions and sites down to teams and crews. This video shows how to build the team tree, what each field does, how people join teams as members and managers, and how other features use the same teams."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why teams",
+      "subtitle": "One team tree for the whole site",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People work in groups: a region, a site, a department, a crew. Who manages whom, and who sees what, follows from those groups."
+            },
+            {
+              "id": "why-2",
+              "text": "When each feature keeps its own groups, the scheduling teams, the call center teams and the field crews stop matching, and every change is made several times."
+            },
+            {
+              "id": "why-3",
+              "text": "The Teams feature keeps one team tree for the site. You build it once, and every feature that organizes people uses the same teams."
+            },
+            {
+              "id": "why-4",
+              "text": "Because teams sit inside other teams, the managers of a team also manage the teams under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Kinds, the tree, members and other features",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Content, Teams holds the tree. Each team has a kind: Organization, Region, Site, Department, Team or Crew."
+            },
+            {
+              "id": "how-2",
+              "text": "A team is part of another team, or sits at the top level. That one field builds the whole tree."
+            },
+            {
+              "id": "how-3",
+              "text": "Members are not added on the team. Each staff member's Teams card lists the teams they belong to, with a role and optional dates."
+            },
+            {
+              "id": "how-4",
+              "text": "Other features add their own cards to the team editor and their own actions to the team list, as Workforce does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Build the team tree",
+      "subtitle": "From the top down",
+      "short": "tree",
+      "clips": [
+        {
+          "id": "03-tree",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tree-1",
+              "text": "Open Content, Teams. The list shows each team followed by the teams under it. Click Add Team."
+            },
+            {
+              "id": "tree-2",
+              "text": "Enter a Name and choose the Kind, here a Region. Part of places the team inside another team. Leave it on Nothing, top level, for a team at the top of the tree."
+            },
+            {
+              "id": "tree-3",
+              "text": "Click Save. The message says the team has been created, and the list shows it under the team it is part of."
+            },
+            {
+              "id": "tree-4",
+              "text": "To go one level down, open the Actions menu of a team and choose Add a Team Under It. The editor opens with that team already chosen in Part of."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A team's fields",
+      "subtitle": "Description, time zone, linked role, In use and address",
+      "short": "fields",
+      "clips": [
+        {
+          "id": "04-fields",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "field-1",
+              "text": "Description says what the team does, and shows under its name in the list."
+            },
+            {
+              "id": "field-2",
+              "text": "Time zone is where the team works. Its days start and end at midnight in that time zone. Leave it on The site's time zone to use the site's."
+            },
+            {
+              "id": "field-3",
+              "text": "Linked role is optional. Users in that role are treated as part of the team, for example to read its Workforce calendar."
+            },
+            {
+              "id": "field-4",
+              "text": "In use is ticked for a working team. Untick it to stop using a team without deleting it."
+            },
+            {
+              "id": "field-4b",
+              "text": "With the Addresses feature on, the Address card holds where the team works, such as a site's street address. It is optional, and other features read it, for example to place a work site on the map."
+            },
+            {
+              "id": "field-5",
+              "text": "Add one more team under the site, with the kind Crew. A crew is sent out as one unit for field work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Members and managers",
+      "subtitle": "People join from their staff record",
+      "short": "members",
+      "clips": [
+        {
+          "id": "05-members",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mem-1",
+              "text": "People join a team from their staff record. Open Staff, All Staff, edit a person, and find the Teams card."
+            },
+            {
+              "id": "mem-2",
+              "text": "Each row is one team. Choose the Team and a Role: Member, Lead, Scheduler or Manager. The first row is the person's main team."
+            },
+            {
+              "id": "mem-3",
+              "text": "From and Until are optional dates for when the membership starts and ends, so a move can be entered ahead of time. Save to get more empty rows."
+            },
+            {
+              "id": "mem-4",
+              "text": "Managers and schedulers of a team manage its members, and those of the teams under it. In the staff directory, the team filter lists a team together with the teams under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Find, turn off and delete",
+      "subtitle": "Keeping the tree tidy",
+      "short": "manage",
+      "clips": [
+        {
+          "id": "06-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "man-1",
+              "text": "Back in Content, Teams, badges show each team's kind, the team it is part of and its time zone. A team that is turned off shows Not in use, and the search box finds a team by name."
+            },
+            {
+              "id": "man-2",
+              "text": "Delete is in a team's Actions menu. A team that still has teams under it cannot be deleted, and a feature can keep a team it still uses. The message says why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Teams in other features",
+      "subtitle": "The same tree everywhere",
+      "short": "features",
+      "clips": [
+        {
+          "id": "07-features",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "Features build on the same teams. With Workforce on, the team editor gains a Work Site card and a Members list, and each team gets a calendar of its own."
+            },
+            {
+              "id": "feat-2",
+              "text": "The Actions menu of a team gains Staff, Add a Staff Member and Calendar. Add a Staff Member opens the staff editor with the team already chosen."
+            },
+            {
+              "id": "feat-3",
+              "text": "The Manage teams permission opens the team list, the editor and Delete. Administrators have it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Build the team tree once, and scheduling, time off and every other feature that organizes people follow it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

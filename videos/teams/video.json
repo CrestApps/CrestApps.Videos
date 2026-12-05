@@ -1,0 +1,93 @@
+{
+  "title": "Teams: Build One Team Tree for Regions, Sites and Crews | CrestApps for Orchard Core",
+  "description": "People work in groups, and who manages whom follows from those groups. When every feature keeps its own, they stop matching. The CrestApps Teams feature keeps one team tree for the site, from the organization and its regions down to sites, departments, teams and crews. You build it once, people join teams from their staff record with a role, and Workforce and the other features that organize people use the same teams.\n\nIn this video:\n• Why one team tree, and how kinds, the tree, members and other features fit together\n• Building the tree with Add Team and Add a Team Under It\n• A team's fields: description, time zone, linked role, In use and the address\n• Members and managers: the Teams card of a staff member, roles and dates\n• Finding, turning off and deleting teams\n• What Workforce adds to a team, and the Manage teams permission",
+  "hashtags": [
+    "OrchardCore",
+    "Workforce",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "teams",
+    "team hierarchy",
+    "organization structure",
+    "departments",
+    "crews",
+    "workforce management",
+    "managers",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Calendars, Scheduling and Workforce",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why teams"
+    },
+    {
+      "time": "1:00",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:38",
+      "title": "Build the team tree"
+    },
+    {
+      "time": "2:18",
+      "title": "A team's fields"
+    },
+    {
+      "time": "3:12",
+      "title": "Members and managers"
+    },
+    {
+      "time": "3:56",
+      "title": "Find, turn off and delete"
+    },
+    {
+      "time": "4:24",
+      "title": "Teams in other features"
+    },
+    {
+      "time": "4:56",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Teams (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/workforce/teams"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/teams"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Teams"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/workforce/teams.md",
+    "src/CrestApps.Docs/docs/modules/teams.md",
+    "src/CrestApps.Docs/docs/user-manual/workforce/workers-and-teams.md"
+  ],
+  "length": "5:07"
+}
