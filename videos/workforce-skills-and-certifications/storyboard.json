@@ -1,0 +1,277 @@
+{
+  "title": "Skills and Certifications",
+  "output": "workforce-skills-and-certifications",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Skills and Certifications",
+      "subtitle": "Who can do what, and until when",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Skills and certifications tell the site who can do what. This video shows how to list skills, give them to people at a level, record certificates that expire, and where scheduling uses them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why skills and certifications",
+      "subtitle": "Who can do what, and until when",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some work needs the right person: someone who speaks Spanish, someone trained on a machine, someone licensed for gas work."
+            },
+            {
+              "id": "why-2",
+              "text": "That knowledge usually lives in a spreadsheet or in a manager's head, and a licence can run out without anyone noticing."
+            },
+            {
+              "id": "why-3",
+              "text": "The Skills feature keeps one list of skills for the site, and records how well each person holds each one, from level 1 to level 5."
+            },
+            {
+              "id": "why-4",
+              "text": "Certificates carry an expiry date. The site raises reminders before they run out, and stops counting a skill when its certificate has expired."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Skills, certification types and certificates",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A skill is something a person can do. Skills are under Content, Skills."
+            },
+            {
+              "id": "how-2",
+              "text": "A certification type is a licence people can hold, with how long it lasts. Certification types are under Content, Certification Types."
+            },
+            {
+              "id": "how-3",
+              "text": "A certificate is one person holding one certification type, with a number and dates. Certificates are under Content, Certificates, and on each staff profile."
+            },
+            {
+              "id": "how-4",
+              "text": "A skill can require a certification type. It then counts only on the days the person holds a valid certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a skill",
+      "subtitle": "The list of what people can do",
+      "short": "skill",
+      "clips": [
+        {
+          "id": "03-skill",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "skill-1",
+              "text": "Open Content, Skills and click Add Skill. Enter a Name. Two skills cannot share a name."
+            },
+            {
+              "id": "skill-2",
+              "text": "Category groups skills, such as Languages or Heating, and the Description shows under the name in the list."
+            },
+            {
+              "id": "skill-3",
+              "text": "Leave Required certification on None for a skill that needs no licence, keep Enabled ticked, and click Save."
+            },
+            {
+              "id": "skill-4",
+              "text": "Delete, in a skill's Actions menu, takes the skill away from everyone who held it. To stop using a skill and keep the record, untick Enabled instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a certification type",
+      "subtitle": "A licence that expires",
+      "short": "certification-type",
+      "clips": [
+        {
+          "id": "04-certification",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cert-1",
+              "text": "Open Content, Certification Types and click Add Certification Type. Enter the Name and who it is Issued by."
+            },
+            {
+              "id": "cert-2",
+              "text": "Valid for, in months, is how long a certificate lasts after it is issued. Leave it empty for one that never expires."
+            },
+            {
+              "id": "cert-3",
+              "text": "Reminders lists the days before expiry on which a reminder is raised, such as 60, 30 and 7. Needs a copy of the certificate keeps a certificate from being marked valid until a copy is attached. Click Save."
+            },
+            {
+              "id": "cert-4",
+              "text": "Then tie a skill to it. Edit the skill, choose the certification type under Required certification, and save. The list marks the skill Certified."
+            },
+            {
+              "id": "cert-5",
+              "text": "In a certification type's Actions menu, Certificates lists the certificates of that type. Delete keeps the certificates people hold, but they stop counting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Give a person their skills",
+      "subtitle": "A level from 1 to 5",
+      "short": "assign",
+      "clips": [
+        {
+          "id": "05-assign",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "assign-1",
+              "text": "Open Staff, All Staff and edit a person. The Skills card has one line for each enabled skill."
+            },
+            {
+              "id": "assign-2",
+              "text": "Choose a level for each skill they hold, from 1 for Trainee to 5 for Expert, or leave it on Doesn't hold it. Click Save."
+            },
+            {
+              "id": "assign-3",
+              "text": "The Skills section of the profile lists what they hold. For someone with a user account, the user editor has the same Skills list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Record a certificate",
+      "subtitle": "A number, an issue date and an expiry date",
+      "short": "certificate",
+      "clips": [
+        {
+          "id": "06-certificate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Certificates are recorded on the profile too. In the Skills section, under Certificates, choose the Certification and enter its Number."
+            },
+            {
+              "id": "rec-2",
+              "text": "Enter Issued on, and leave Valid until empty to work it out from the certification type. Tick Checked when you have seen the certificate, and click Add."
+            },
+            {
+              "id": "rec-3",
+              "text": "The certificate is listed with its status and the day it is valid until. It is also in Content, Certificates, where Add Certificate records one for a user."
+            },
+            {
+              "id": "rec-4",
+              "text": "There, Held by picks the user. Copy of the certificate is the path of a file in the media library, Status stays on Pending check until someone has checked it, and Notes keeps anything else."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Check, withdraw and expiry",
+      "subtitle": "Keeping certificates up to date",
+      "short": "check",
+      "clips": [
+        {
+          "id": "07-check",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "Open Content, Certificates. Each row shows who holds the certificate, its status and its Valid until date. One that has not been checked shows Pending check, and only Valid ones count."
+            },
+            {
+              "id": "chk-2",
+              "text": "The Actions menu has Mark as Checked for one waiting to be checked, Withdraw for a valid one that should stop counting, and Delete."
+            },
+            {
+              "id": "chk-3",
+              "text": "The filters show one certification, one status, or Expiring in 60 days, which lists the valid certificates that run out soonest."
+            },
+            {
+              "id": "chk-4",
+              "text": "Once a day the site checks every valid certificate. It raises each reminder once, which a workflow can turn into an email, and the day after Valid until it marks the certificate Expired."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Where skills are used",
+      "subtitle": "Shifts, coverage, routing and permissions",
+      "short": "used",
+      "clips": [
+        {
+          "id": "08-used",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "used-1",
+              "text": "Scheduling reads the same skills. A shift template lists the Skills needed to work the shift. Auto-schedule and open shifts give it only to people who hold them."
+            },
+            {
+              "id": "used-2",
+              "text": "A coverage requirement can ask for a Skill, so only people who hold it that day count toward it. Contact Center routing uses the same list for its agents."
+            },
+            {
+              "id": "used-3",
+              "text": "Three permissions go with this. Manage skills and certifications covers the two lists, Assign skills and record certifications covers people's skills and certificates, and View skills and certifications only reads them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "List your skills once, record who holds them and until when, and scheduling picks the right people. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
