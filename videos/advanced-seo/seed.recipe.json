@@ -1,0 +1,321 @@
+{
+  "name": "AdvancedSeoVideoSeed",
+  "displayName": "Advanced SEO video seed",
+  "description": "Fake content for the Advanced SEO videos.",
+  "author": "CrestApps",
+  "website": "https://orchardcore.crestapps.com",
+  "version": "1.0.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "ContentDefinition",
+      "ContentTypes": [
+        {
+          "Name": "Event",
+          "DisplayName": "Event",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": true,
+              "Versionable": true,
+              "Securable": false
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "0"
+                },
+                "TitlePartSettings": {
+                  "RenderTitle": true
+                }
+              }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "1"
+                },
+                "AutoroutePartSettings": {
+                  "AllowCustomPath": true,
+                  "Pattern": "{{ Model.ContentItem | display_text | slugify }}",
+                  "ShowHomepageOption": false
+                }
+              }
+            },
+            {
+              "PartName": "HtmlBodyPart",
+              "Name": "HtmlBodyPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "2"
+                },
+                "HtmlBodyPartSettings": {
+                  "SanitizeHtml": true
+                }
+              }
+            },
+            {
+              "PartName": "Event",
+              "Name": "Event",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Article",
+          "DisplayName": "Article",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": true,
+              "Versionable": true,
+              "Securable": false
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "0"
+                },
+                "TitlePartSettings": {
+                  "RenderTitle": true
+                }
+              }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "1"
+                },
+                "AutoroutePartSettings": {
+                  "AllowCustomPath": true,
+                  "Pattern": "{{ Model.ContentItem | display_text | slugify }}",
+                  "ShowHomepageOption": false
+                }
+              }
+            },
+            {
+              "PartName": "HtmlBodyPart",
+              "Name": "HtmlBodyPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "2"
+                },
+                "HtmlBodyPartSettings": {
+                  "SanitizeHtml": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Recipe",
+          "DisplayName": "Recipe",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": false,
+              "Versionable": false,
+              "Securable": false
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "0"
+                },
+                "TitlePartSettings": {
+                  "RenderTitle": true
+                }
+              }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "1"
+                },
+                "AutoroutePartSettings": {
+                  "AllowCustomPath": true,
+                  "Pattern": "{{ Model.ContentItem | display_text | slugify }}",
+                  "ShowHomepageOption": false
+                }
+              }
+            },
+            {
+              "PartName": "HtmlBodyPart",
+              "Name": "HtmlBodyPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "2"
+                },
+                "HtmlBodyPartSettings": {
+                  "SanitizeHtml": true
+                }
+              }
+            },
+            {
+              "PartName": "SchemaOrgPart",
+              "Name": "SchemaOrgPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "6"
+                },
+                "SchemaOrgPartSettings": {
+                  "SchemaType": "Recipe",
+                  "Properties": [
+                    {
+                      "Name": "totalTime",
+                      "Source": "Content",
+                      "Value": "Field:Recipe.CookingTime"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "ContentParts": [
+        {
+          "Name": "Event",
+          "Settings": {},
+          "ContentPartFieldDefinitionRecords": [
+            {
+              "FieldName": "DateTimeField",
+              "Name": "StartDate",
+              "Settings": {
+                "ContentPartFieldSettings": {
+                  "DisplayName": "Start date",
+                  "Position": "0"
+                },
+                "DateTimeFieldSettings": {
+                  "Hint": "",
+                  "Required": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "content",
+      "data": [
+        {
+          "ContentItemId": "4seo01vid00000000000000000",
+          "ContentItemVersionId": "4seov01vid0000000000000000",
+          "ContentType": "Event",
+          "DisplayText": "Spring Open House",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Spring Open House"
+          },
+          "AutoroutePart": {
+            "Path": "spring-open-house",
+            "SetHomepage": false
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>Meet the Contoso team, try the spring range and bring your questions.</p>"
+          },
+          "Event": {
+            "StartDate": {
+              "Value": "2027-04-17T14:00:00Z"
+            }
+          }
+        },
+        {
+          "ContentItemId": "4seo02vid00000000000000000",
+          "ContentItemVersionId": "4seov02vid0000000000000000",
+          "ContentType": "Recipe",
+          "DisplayText": "Lemon cake",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Lemon cake"
+          },
+          "AutoroutePart": {
+            "Path": "lemon-cake",
+            "SetHomepage": false
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>A light lemon cake with a sugar glaze. Bake it the day before a visit.</p><p>Serve with tea.</p>"
+          },
+          "SchemaOrgPart": {
+            "Disabled": false,
+            "Values": {}
+          }
+        },
+        {
+          "ContentItemId": "4seo03vid00000000000000000",
+          "ContentItemVersionId": "4seov03vid0000000000000000",
+          "ContentType": "Article",
+          "DisplayText": "Returns policy",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Returns policy"
+          },
+          "AutoroutePart": {
+            "Path": "returns-policy",
+            "SetHomepage": false
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>You can return any item within 30 days of delivery.</p><p>Keep the receipt with the item.</p>"
+          }
+        },
+        {
+          "ContentItemId": "4seo04vid00000000000000000",
+          "ContentItemVersionId": "4seov04vid0000000000000000",
+          "ContentType": "Article",
+          "DisplayText": "Opening hours",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Opening hours"
+          },
+          "AutoroutePart": {
+            "Path": "opening-hours",
+            "SetHomepage": false
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>The Contoso store is open every day from 9 to 5.</p><p>Closed on public holidays.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}

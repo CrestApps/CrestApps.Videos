@@ -1,0 +1,215 @@
+{
+  "title": "Advanced SEO",
+  "output": "advanced-seo",
+  "spoken": {
+    "schema.org": "schema dot org",
+    "Schema.org": "schema dot org",
+    "SEO": "S.E.O.",
+    "AI": "A.I.",
+    "URL": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Advanced SEO",
+      "subtitle": "Describe your site to search engines and AI",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Structured data describes your site and its pages to search engines and AI agents. This video shows how Advanced SEO sets it up: who publishes the site, what a content type is and where each property comes from, and an item's own details."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why Advanced SEO",
+      "subtitle": "Stop search engines from guessing",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A search engine or an AI agent reads your page as text. It has to guess which number is the price, which date is the event, and who published it."
+            },
+            {
+              "id": "why-2",
+              "text": "Structured data removes the guessing. It describes the site and each page in a standard vocabulary, schema.org, that search engines and AI agents read."
+            },
+            {
+              "id": "why-3",
+              "text": "Search engines use it for rich results, such as prices, dates and star ratings in the search results. AI agents use it to answer questions about your content."
+            },
+            {
+              "id": "why-4",
+              "text": "Advanced SEO adds it to every page for you. In an editor, you choose what each content type is and where each value comes from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The site, the content type, the item",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Once the feature is on, every page describes the site and who publishes it. You set that under Settings, Search, Search Engine Optimization, Advanced SEO."
+            },
+            {
+              "id": "how-2",
+              "text": "To describe a content type's items, such as events or blog posts, you add the Schema.org part to the content type, then choose a type and its properties."
+            },
+            {
+              "id": "how-3",
+              "text": "Each item's editor then has a Schema.org tab, for the details only an editor knows. Products describe themselves, with their price and stock, without the part."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Describe who publishes the site",
+      "subtitle": "Settings, Search, Search Engine Optimization, Advanced SEO",
+      "short": "publisher",
+      "clips": [
+        {
+          "id": "03-publisher",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "With the Advanced SEO feature on, open Settings, Search, Search Engine Optimization, Advanced SEO. The page has two cards, Structured Data and Publisher."
+            },
+            {
+              "id": "pub-2",
+              "text": "Add structured data to pages turns it on for every public page. Describe the web site names the site and its publisher on each page. Both are on at first."
+            },
+            {
+              "id": "pub-3",
+              "text": "Describe the site search tells search engines how to search your site, so they can show a search box for it. It needs the site's search to be on."
+            },
+            {
+              "id": "pub-4",
+              "text": "Under Publisher, choose who publishes the site: an Organization, such as a company, or a Person. None leaves it out. Enter the Publisher name, or leave it empty to use the site name."
+            },
+            {
+              "id": "pub-5",
+              "text": "Logo URL is the organization's logo, or the person's photo. Profiles on other sites takes one web address per line, such as your social network pages. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Describe a content type",
+      "subtitle": "The Schema.org part, a type and its properties",
+      "short": "content-type",
+      "clips": [
+        {
+          "id": "04-content-type",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "type-1",
+              "text": "Open Design, Content Definition, Content Types, and click Edit next to Event. Click Add Parts, tick Schema.org, and save. Then click Edit next to the Schema.org part."
+            },
+            {
+              "id": "type-2",
+              "text": "In Schema.org type, choose what the items are. The types are grouped, such as Articles and Events, and Another schema.org type lets you type any other name. Choose Event. Links under the list open the type on schema.org, and Google's guide."
+            },
+            {
+              "id": "type-3",
+              "text": "The Properties list fills in with the properties the type needs. Each one is a card. Its header shows the property, a Required or Recommended badge, and after the arrow, where its value comes from."
+            },
+            {
+              "id": "type-4",
+              "text": "Click a card to open it. Property is the schema.org property. Value from is where its value comes from: one of the content type's fields, or a value every item has, such as the title. A star marks the suggested source."
+            },
+            {
+              "id": "type-5",
+              "text": "Under Other, A fixed value is the same for every item, Editors enter it on each item adds a box to the item's editor, and Liquid template builds a value from several fields."
+            },
+            {
+              "id": "type-6",
+              "text": "For a fixed value, the Value box under it takes the value, or one choice of a list. For a Liquid template, it takes a template that builds the value from the item."
+            },
+            {
+              "id": "type-7",
+              "text": "The arrows reorder the cards, and the trash button removes one. A warning lists the required properties no card gives. Add property picks another property, and Add suggested properties adds the suggested ones still missing."
+            },
+            {
+              "id": "type-8",
+              "text": "Add property ends with Another property, for a name that is not in the list."
+            },
+            {
+              "id": "type-9",
+              "text": "You need no cards for the name, the page address, the description, the dates and the language: every item gets them. Preview shows the shape of what each page publishes. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Fill in an item's details",
+      "subtitle": "The Schema.org tab of a content item",
+      "short": "item",
+      "clips": [
+        {
+          "id": "05-item",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "item-1",
+              "text": "Edit an event and open the Schema.org tab. It has a box for each property set to Editors enter it on each item, such as End date, Event status and the address of the location."
+            },
+            {
+              "id": "item-2",
+              "text": "A Required or Recommended badge shows how much each value matters. When the content type leaves nothing to editors, the tab says that everything comes from the item's content."
+            },
+            {
+              "id": "item-3",
+              "text": "Fill them in: a box can be text, a date, a choice, or a list with one entry per line. Publish no structured data about this item leaves this one item out. Click Publish."
+            },
+            {
+              "id": "item-4",
+              "text": "Open the item again, and the preview at the bottom of the tab shows what its page publishes, as it was last saved. This is what search engines read."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Say who publishes the site, describe each content type once, and every page tells search engines and AI agents what it is. A second video covers the AI assistant, permissions and moving the settings. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
