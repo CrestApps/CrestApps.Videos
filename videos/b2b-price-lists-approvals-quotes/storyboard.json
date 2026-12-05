@@ -1,0 +1,272 @@
+{
+  "title": "B2B price lists, approvals and punchout",
+  "output": "b2b-price-lists-approvals-quotes",
+  "spoken": {
+    "B2B": "B to B",
+    "SKU": "S.K.U.",
+    "SKUs": "S.K.U.s",
+    "OCI": "O.C.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "B2B price lists, approvals and punchout",
+      "subtitle": "Their own prices, and a say in what is bought",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A business that buys from you expects its own prices, and wants a say in what its people order. This video shows price lists, order limits and monthly budgets, how an order is approved, quotes for an account, and punchout."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why prices and approvals",
+      "subtitle": "What a business expects from a supplier",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A business you sell to has negotiated its prices. Its buyers should see those prices in your store, not the prices everyone else pays."
+            },
+            {
+              "id": "why-2",
+              "text": "Its buyers spend the company's money, so the company wants a manager to approve the bigger orders, and to keep each month within a budget."
+            },
+            {
+              "id": "why-3",
+              "text": "Some businesses order only through their own procurement system, and want your store to open inside it."
+            },
+            {
+              "id": "why-4",
+              "text": "All of this is set on the account that buys as a business, and its buyers shop and check out as usual."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Where each setting is",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Price lists are under Commerce, Price Lists. You choose an account's list on the Business tab of its editor."
+            },
+            {
+              "id": "how-2",
+              "text": "On the same tab, the Buyers card holds each buyer's Order limit, and the Payment terms card holds the account's Monthly budget."
+            },
+            {
+              "id": "how-3",
+              "text": "An order that needs approval waits on the Business account page of the account's admins, in their own account on your store."
+            },
+            {
+              "id": "how-4",
+              "text": "Punchout has its own card on the Business tab, with a key and an address for the account's procurement system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Price lists",
+      "subtitle": "Their own prices for an account",
+      "short": "price-lists",
+      "clips": [
+        {
+          "id": "03-pricelist",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pl-1",
+              "text": "Open Commerce, Price Lists, and click Add Price List. In the General card, give it a Name, such as Wholesale. Only staff see the name."
+            },
+            {
+              "id": "pl-2",
+              "text": "In the Prices card, Percentage off everything else comes off your price of every product that has no price on the list. Here it is ten percent."
+            },
+            {
+              "id": "pl-3",
+              "text": "Under Prices by SKU, enter a SKU and its price for each unit on each line, apart by a comma. Paste them from a spreadsheet if you have many. A variant's own SKU prices that variant. Click Save."
+            },
+            {
+              "id": "pl-4",
+              "text": "Then open the account's editor. On the Business tab, choose the list under Price list, and click Publish."
+            },
+            {
+              "id": "pl-5",
+              "text": "Signed in, a buyer of the account adds the helmet and the vest to the cart. The cart shows the helmet at its price on the list, and the vest at ten percent off. A buyer always pays the lower of the list's price and yours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Order limits and budgets",
+      "subtitle": "What sends an order for approval",
+      "short": "limits",
+      "clips": [
+        {
+          "id": "04-limits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lim-1",
+              "text": "Two settings send a buyer's order to the account's admins before it can be paid. The first is on the Buyers card of the Business tab. Give a buyer an Order limit, and an order over it needs approval."
+            },
+            {
+              "id": "lim-2",
+              "text": "The second is Monthly budget, in the Payment terms card. An order that takes the account's paid orders this month past the budget needs approval too. An admin's own orders never need approval."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "A buyer asks for approval",
+      "subtitle": "The Business account step of the checkout",
+      "short": "ask",
+      "clips": [
+        {
+          "id": "05-ask",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ask-1",
+              "text": "Priya Patel's order is over her limit of three hundred dollars. At checkout, the Business account step says that an account admin has to approve this order first, and why."
+            },
+            {
+              "id": "ask-2",
+              "text": "She enters the Purchase order number, ticks Ask for approval, and continues. The account's admins are emailed."
+            },
+            {
+              "id": "ask-3",
+              "text": "Under her orders, the order is listed. Open it, and it says it is waiting for approval. It cannot be paid yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "An admin approves",
+      "subtitle": "From the Business account page",
+      "short": "approve",
+      "clips": [
+        {
+          "id": "06-approve",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "appr-1",
+              "text": "Jamie Chen is an admin of the account. On Jamie's Business account page, the order is listed as waiting for approval, with who asked, why, and the items."
+            },
+            {
+              "id": "appr-2",
+              "text": "Jamie can write a note to the buyer, then clicks Approve. Reject cancels the order instead. The buyer is emailed either way. The page also shows the monthly budget and what has been spent this month."
+            },
+            {
+              "id": "appr-3",
+              "text": "Priya's order says that Jamie approved it, with the note, and offers Pay Now. It opens the checkout at the Business account step again, where she enters the purchase order number once more, and then pays."
+            },
+            {
+              "id": "appr-4",
+              "text": "An order that grows past the total that was approved, such as with more items, needs approval again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Quotes for an account",
+      "subtitle": "Ask for a price first",
+      "short": "quotes",
+      "clips": [
+        {
+          "id": "07-quote",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "quote-1",
+              "text": "A buyer can also ask for a price first. When your store takes quote requests, the cart offers Request a quote. The buyer writes a message, gives the Purchase order number, and clicks Send the Request."
+            },
+            {
+              "id": "quote-2",
+              "text": "The quote is placed for the account, and shows under the buyer's orders. You price and send it as the Orders, quotes and disputes video shows, and the buyer accepts it by paying."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Punchout",
+      "subtitle": "Let a procurement system shop at your store",
+      "short": "punchout",
+      "clips": [
+        {
+          "id": "08-punchout",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "punch-1",
+              "text": "Punchout lets an account's procurement system open your store. The buyer fills a cart, and it goes back to their system, where the order is approved and placed."
+            },
+            {
+              "id": "punch-2",
+              "text": "On the Business tab, under Punchout (OCI), tick Its procurement system shops here by punchout. Choose the Punchout buyer: one of the account's members who only buys, never a site administrator."
+            },
+            {
+              "id": "punch-3",
+              "text": "Click Publish. A message shows the account's punchout key and its punchout address. Copy the key for the business now, because it is not shown again. The address stays on the card."
+            },
+            {
+              "id": "punch-4",
+              "text": "A buyer who arrives by punchout shops at the account's prices. On the cart, Transfer to your procurement system sends the items, quantities, prices and SKUs back."
+            },
+            {
+              "id": "punch-5",
+              "text": "To stop a key working, tick Make a new key and publish, or turn punchout off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give each business account its prices, its limits and its budget, and its buyers order the way their company wants them to. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
