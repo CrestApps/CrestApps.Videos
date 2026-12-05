@@ -1,0 +1,264 @@
+1
+00:00:01,000 --> 00:00:04,970
+When an AI voice agent is on the phone, a supervisor can read
+
+2
+00:00:04,970 --> 00:00:08,407
+the call, listen in, guide the AI, or take the call.
+
+3
+00:00:08,407 --> 00:00:12,791
+This video shows the Live AI calls panel, what each action does, and
+
+4
+00:00:12,791 --> 00:00:15,280
+how an assistant can watch with you.
+
+5
+00:00:19,880 --> 00:00:24,280
+An AI voice agent can hold many calls at once, and nobody sits next to it.
+
+6
+00:00:24,280 --> 00:00:28,020
+When a call goes wrong, you want to know while the customer is
+
+7
+00:00:28,020 --> 00:00:29,340
+still on the line.
+
+8
+00:00:30,090 --> 00:00:34,126
+The live dashboard lists every call the AI is on right now, so
+
+9
+00:00:34,126 --> 00:00:37,390
+a supervisor can read along, listen, and step in.
+
+10
+00:00:38,140 --> 00:00:42,562
+Stepping in can be light, such as a note to the AI, or complete:
+
+11
+00:00:42,562 --> 00:00:44,520
+taking the call yourself.
+
+12
+00:00:48,720 --> 00:00:55,490
+The panel is on the live dashboard, under Interaction Center, Live Dashboard, above the agent board.
+
+13
+00:00:56,240 --> 00:00:59,408
+Each row is one call, with its actions.
+
+14
+00:00:59,408 --> 00:01:04,900
+Follow opens the transcript, and Message the AI is under the transcript.
+
+15
+00:01:05,650 --> 00:01:08,843
+Two permissions decide what a supervisor can do:
+
+16
+00:01:08,843 --> 00:01:12,154
+one to watch and listen, and one to act on a call.
+
+17
+00:01:12,154 --> 00:01:16,470
+An AI assistant with the Contact Center tools follows the same two.
+
+18
+00:01:20,651 --> 00:01:25,924
+Open Interaction Center, Live Dashboard, and scroll to Live AI calls.
+
+19
+00:01:25,924 --> 00:01:29,721
+The panel refreshes by itself every few seconds.
+
+20
+00:01:30,171 --> 00:01:34,299
+For each call it shows the Customer, the AI profile that is answering,
+
+21
+00:01:34,299 --> 00:01:38,590
+the Direction, which says whether the customer called in or the AI called
+
+22
+00:01:38,590 --> 00:01:40,111
+out, and the Duration.
+
+23
+00:01:40,561 --> 00:01:44,395
+When the AI is not on any call, the panel says so.
+
+24
+00:01:44,395 --> 00:01:49,461
+A call leaves the list when it ends, or when a person takes it over.
+
+25
+00:01:53,661 --> 00:01:58,687
+The actions appear on the row of a call in progress, so they are described here.
+
+26
+00:01:58,687 --> 00:02:01,960
+Follow opens the call's transcript under the list.
+
+27
+00:02:01,960 --> 00:02:06,401
+New lines appear as the customer and the AI speak, and Close hides it.
+
+28
+00:02:07,151 --> 00:02:10,903
+Listen rings your own soft phone with a listen-only line.
+
+29
+00:02:10,903 --> 00:02:15,250
+You hear both sides, and neither the customer nor the AI hears you.
+
+30
+00:02:15,250 --> 00:02:17,691
+Hang up on your soft phone to stop.
+
+31
+00:02:21,891 --> 00:02:26,716
+Under the transcript, type a note in the box and click Message the AI.
+
+32
+00:02:26,716 --> 00:02:27,858
+For example:
+
+33
+00:02:27,858 --> 00:02:30,841
+offer the ten percent retention discount.
+
+34
+00:02:31,591 --> 00:02:35,121
+The AI acts on the note at the next quiet moment, in its
+
+35
+00:02:35,121 --> 00:02:38,651
+own words, and never tells the customer that it got one.
+
+36
+00:02:42,851 --> 00:02:46,389
+Take over stops the AI and rings your soft phone.
+
+37
+00:02:46,389 --> 00:02:51,471
+The AI finishes its sentence, the customer hears music or a ringing tone,
+
+38
+00:02:51,471 --> 00:02:54,301
+and the call is yours once you answer.
+
+39
+00:02:55,051 --> 00:02:58,391
+You need to be a signed-in agent to take a call over.
+
+40
+00:02:58,391 --> 00:03:02,410
+End call hangs up on the customer, and the call is concluded like
+
+41
+00:03:02,410 --> 00:03:04,391
+any other AI call that ended.
+
+42
+00:03:05,141 --> 00:03:10,128
+On a site that runs on several servers, an administrator enables the Redis
+
+43
+00:03:10,128 --> 00:03:14,491
+feature, so that a note, a takeover or an end reaches the server
+
+44
+00:03:14,491 --> 00:03:16,111
+that holds the call.
+
+45
+00:03:20,297 --> 00:03:23,450
+An assistant can watch the calls with you.
+
+46
+00:03:23,450 --> 00:03:28,180
+With the Orchard Core AI Agent feature on, edit an AI profile your
+
+47
+00:03:28,180 --> 00:03:34,027
+supervisors use, open the Capabilities tab, and search the tools for live AI voice.
+
+48
+00:03:34,479 --> 00:03:38,986
+List Live AI Voice Calls and Get Live AI Voice Call Transcript let
+
+49
+00:03:38,986 --> 00:03:43,243
+the assistant say which calls the AI is on, and read one back.
+
+50
+00:03:43,243 --> 00:03:47,374
+Send Note to Live AI Voice Call passes your own words to the
+
+51
+00:03:47,374 --> 00:03:48,689
+AI on the call.
+
+52
+00:03:49,139 --> 00:03:51,026
+Tick them and click Save.
+
+53
+00:03:51,026 --> 00:03:54,678
+Then ask in a chat which calls the AI is on right now.
+
+54
+00:03:54,678 --> 00:03:58,329
+The assistant answers from the same list as the panel.
+
+55
+00:04:03,546 --> 00:04:06,031
+The tools check the person who is chatting:
+
+56
+00:04:06,031 --> 00:04:10,190
+listing and reading need the permission to monitor, and sending a note needs
+
+57
+00:04:10,190 --> 00:04:12,066
+the permission to act on calls.
+
+58
+00:04:16,259 --> 00:04:21,074
+Open Access Control, Roles, and edit the role of your supervisors.
+
+59
+00:04:21,074 --> 00:04:26,224
+Monitor the Contact Center in real time lets them see the panel, follow
+
+60
+00:04:26,224 --> 00:04:27,829
+a call and listen.
+
+61
+00:04:31,152 --> 00:04:36,895
+Take over, end, transfer and record live Contact Center calls, and set agents'
+
+62
+00:04:36,895 --> 00:04:40,929
+state, covers Message the AI, Take over and End call.
+
+63
+00:04:40,929 --> 00:04:43,322
+The Supervisor role has both.
+
+64
+00:04:45,322 --> 00:04:48,994
+Watch the calls your AI is on, guide it with a note, take
+
+65
+00:04:48,994 --> 00:04:53,306
+the call when a person is needed, or ask an assistant to keep watch.
+
+66
+00:04:53,306 --> 00:04:54,822
+Thanks for watching.
+
