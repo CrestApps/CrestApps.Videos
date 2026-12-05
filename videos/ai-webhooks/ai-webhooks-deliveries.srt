@@ -1,0 +1,52 @@
+1
+00:00:03,186 --> 00:00:08,274
+On the list, each webhook shows On or Off, and how many events it sends.
+
+2
+00:00:08,274 --> 00:00:11,536
+Click Deliveries to see what was sent to it.
+
+3
+00:00:18,334 --> 00:00:20,311
+Each row is one message:
+
+4
+00:00:20,311 --> 00:00:25,581
+the event, whether it is Pending, Delivered or Failed, when it was raised,
+
+5
+00:00:25,581 --> 00:00:29,599
+the number of attempts, and the receiver's last answer.
+
+6
+00:00:29,599 --> 00:00:32,234
+Filter by status narrows the list.
+
+7
+00:00:33,656 --> 00:00:37,647
+Send a Test Event sends a ping to this webhook only, signed like
+
+8
+00:00:37,647 --> 00:00:39,871
+any other, to check the receiver.
+
+9
+00:00:39,871 --> 00:00:44,148
+Here the site cannot reach the address, so the page says the receiver
+
+10
+00:00:44,148 --> 00:00:45,916
+did not take it, and why.
+
+11
+00:00:46,366 --> 00:00:51,771
+Send Again sends a message once more, for example after you fix the receiver.
+
+12
+00:00:51,771 --> 00:00:56,590
+A message that gets no success answer is also tried again by itself,
+
+13
+00:00:56,590 --> 00:00:59,586
+less and less often, for about two days.
+

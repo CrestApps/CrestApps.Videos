@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:03.191 --> 00:00:08.487
+AI conversation started is sent when a conversation starts, on any channel, and
+
+00:00:08.487 --> 00:00:11.041
+AI conversation ended when it ends.
+
+00:00:11.493 --> 00:00:17.201
+AI conversation analyzed is sent when the analysis after a conversation finishes, with
+
+00:00:17.201 --> 00:00:19.187
+the details it picked out.
+
+00:00:19.187 --> 00:00:23.965
+AI conversation scored is sent each time a conversation is scored, by a
+
+00:00:23.965 --> 00:00:26.323
+QA cohort, a test or a workflow.
+
+00:00:26.773 --> 00:00:30.779
+AI call handed to a person or transferred is sent when an AI
+
+00:00:30.779 --> 00:00:33.753
+call goes to an agent or to a phone number.
+
+00:00:34.203 --> 00:00:38.457
+AI alert triggered is sent when an alert rule crosses its threshold, and
+
+00:00:38.457 --> 00:00:41.183
+AI alert resolved when it is back within it.
+
+00:00:41.634 --> 00:00:46.367
+Events are sent once the conversation's work is saved, so a slow receiver
+
+00:00:46.367 --> 00:00:48.524
+never holds up a conversation.
+

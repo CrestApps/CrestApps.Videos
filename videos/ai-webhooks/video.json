@@ -1,0 +1,91 @@
+{
+  "title": "AI Webhooks: Tell Other Systems About Every AI Conversation | CrestApps for Orchard Core",
+  "description": "When an AI conversation starts, ends, is scored or raises an alert, another system often needs to know: a help desk, a quality tool, an on-call channel. With the AI Webhooks feature of CrestApps for Orchard Core, you subscribe an address to the AI events it needs. Each message is signed with the webhook's secret, tried again until the receiver answers, and listed in a log of deliveries.\n\nIn this video:\n• Why AI webhooks, and how the Webhooks and AI Webhooks features work together\n• Add a webhook: name, address, the On switch, events and the signing secret\n• The AI events: conversation started, ended, analyzed, scored, handed over, and alert triggered and resolved\n• Read the deliveries: status, attempts, the receiver's answer, a test event and Send again\n• A new secret, the Webhook subscriptions deployment step, deleting a webhook, and the Webhooks Agent for an AI assistant\n• Tips for receivers and for who may add webhooks",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "Webhooks",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI webhooks",
+    "webhooks",
+    "signed webhooks",
+    "AI conversations",
+    "AI voice agent",
+    "integrations",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why AI webhooks"
+    },
+    {
+      "time": "0:51",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Add a webhook"
+    },
+    {
+      "time": "2:14",
+      "title": "The AI events"
+    },
+    {
+      "time": "3:04",
+      "title": "Read the deliveries"
+    },
+    {
+      "time": "4:04",
+      "title": "Change, move or remove a webhook"
+    },
+    {
+      "time": "5:32",
+      "title": "Tips"
+    },
+    {
+      "time": "6:06",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Contact memory and integrations: webhook subscriptions (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/contact-memory-and-integrations"
+    },
+    {
+      "label": "Webhooks (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/webhooks"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Webhooks"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/contact-memory-and-integrations.md",
+    "src/CrestApps.Docs/docs/modules/webhooks.md"
+  ],
+  "length": "6:19"
+}
