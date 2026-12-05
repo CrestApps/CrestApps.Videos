@@ -1,0 +1,264 @@
+{
+  "title": "B2B Accounts",
+  "output": "b2b-accounts",
+  "spoken": {
+    "B2B": "B to B",
+    "VAT": "VAT"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "B2B Accounts",
+      "subtitle": "Let an account buy as a business",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A business buys differently from a shopper: several people buy for it, and it pays on an invoice. This video shows how to let an account buy as a business, set its payment terms and locations, and what its buyers see at checkout."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why business accounts",
+      "subtitle": "Sell to a business the way it buys",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A business is not one shopper. Several people buy for it, and each of them signs in as themselves."
+            },
+            {
+              "id": "why-2",
+              "text": "It pays the way businesses pay: a deposit at checkout, the rest on an invoice, against its own purchase order number."
+            },
+            {
+              "id": "why-3",
+              "text": "And its orders go to its own places, such as a head office or a warehouse, not to each buyer's home."
+            },
+            {
+              "id": "why-4",
+              "text": "Business buying puts all of that on the account, the same account your sales team keeps its contacts and deals in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The account, its buyers, its terms and its places",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A business you sell to is an account. On its editor, the Business tab turns business buying on and holds its payment terms."
+            },
+            {
+              "id": "how-2",
+              "text": "The account's Members are its buyers. A Member buys for it. An Admin also sees all of the account's orders and approves orders."
+            },
+            {
+              "id": "how-3",
+              "text": "Its Locations are the places it has orders shipped to. Its buyers pick one at checkout."
+            },
+            {
+              "id": "how-4",
+              "text": "Commerce, B2B Accounts lists the accounts that buy as a business. A buyer finds theirs on the Business account page of their own account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn on business buying",
+      "subtitle": "The Business tab of the account",
+      "short": "enable",
+      "clips": [
+        {
+          "id": "03-enable",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "en-1",
+              "text": "Open Accounts in the admin menu, edit the account, here Fabrikam Supply, and click the Business tab."
+            },
+            {
+              "id": "en-2",
+              "text": "Under Business buying, switch on This account buys as a business. Its buyers then order for it, on its terms and prices. While it is off, they buy for themselves, like anyone else."
+            },
+            {
+              "id": "en-3",
+              "text": "Tax or VAT number is printed on its invoices, and Billing email gets its invoices too. Both are optional."
+            },
+            {
+              "id": "en-4",
+              "text": "The Buyers card lists the account's members with their role. You add and remove them on the Members tab, by user name or email, and they show here once the account is saved."
+            },
+            {
+              "id": "en-5",
+              "text": "Click Publish. The account is listed under Commerce, B2B Accounts, with the other accounts that buy as a business."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Payment terms and locations",
+      "subtitle": "What it pays at checkout, and where its orders go",
+      "short": "terms",
+      "clips": [
+        {
+          "id": "04-terms",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "terms-1",
+              "text": "On the Business tab, Payment terms says how the account pays. With Net days set, such as 30, what it does not pay at checkout is invoiced, due in that many days. Leave it blank and the account pays at checkout."
+            },
+            {
+              "id": "terms-2",
+              "text": "Deposit is the percentage paid at checkout, such as 20. The rest goes on the invoice."
+            },
+            {
+              "id": "terms-3",
+              "text": "Credit limit is the most the account may owe at once. An order goes on account only as far as the limit allows, and the rest is paid at checkout."
+            },
+            {
+              "id": "terms-4",
+              "text": "Tick Buyers give a purchase order number, and a buyer cannot place an order without one. The number is printed on the invoice."
+            },
+            {
+              "id": "terms-5",
+              "text": "The Locations tab holds the places the account has orders shipped to, each with a name, such as Head office, and an address. Click Publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The buyer's checkout",
+      "subtitle": "Ship to a location, give a purchase order, pay on account",
+      "short": "checkout",
+      "clips": [
+        {
+          "id": "05-checkout",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "Priya Patel buys for Fabrikam Supply. She signs in as herself, fills her cart and starts the checkout."
+            },
+            {
+              "id": "chk-2",
+              "text": "On the Shipping step, under Ship to, the account's locations are offered next to her own saved addresses, each marked with the account's name. A buyer with no address of their own starts with the account's first location."
+            },
+            {
+              "id": "chk-3",
+              "text": "After shipping comes a Business account step. It says she is ordering for Fabrikam Supply, and asks for the Purchase order number, which this account requires."
+            },
+            {
+              "id": "chk-4",
+              "text": "The payment step has a Pay on account box. It says she pays a twenty percent deposit, and how much goes on Fabrikam Supply's account, due in thirty days. She clicks Pay on Account. Remove would take it off again."
+            },
+            {
+              "id": "chk-5",
+              "text": "The summary shows the amount on account, and Due now is the deposit alone. She picks Bank transfer for it and clicks Place order, and the order is placed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Business account page",
+      "subtitle": "What a buyer sees in their own account",
+      "short": "page",
+      "clips": [
+        {
+          "id": "06-buyer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "buyer-1",
+              "text": "In her account, Priya opens Business account. You buy as says she is a buyer, and Payment terms shows net thirty, the deposit, what is owed on account, and the credit limit."
+            },
+            {
+              "id": "buyer-2",
+              "text": "Below are the account's locations, and Your Orders for the Account, each with its purchase order number, status and total."
+            },
+            {
+              "id": "buyer-3",
+              "text": "Jamie Chen is an admin of the account. The same page shows Jamie every buyer, and The Account's Orders, whoever placed them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "What the account owes",
+      "subtitle": "The account's page, the ledger, and recording a payment",
+      "short": "owed",
+      "clips": [
+        {
+          "id": "07-owed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "owed-1",
+              "text": "Back in the admin, open the page of Fabrikam Supply. Business buying shows its terms as badges, what it owes on its terms, and its buyers. Orders lists the orders placed for it."
+            },
+            {
+              "id": "owed-2",
+              "text": "What the account bought on its terms is on the ledger. Open Commerce, Transactions. The order is listed with its purchase order number and the account's name, its status, the amount, and when it is due. Open it."
+            },
+            {
+              "id": "owed-3",
+              "text": "When the account pays, go to Record an offline payment. Amount starts at what is owed. Pick a Payment method, say when it was Received, add a Reference, click Record Payment, and confirm."
+            },
+            {
+              "id": "owed-4",
+              "text": "Back on the account's page, the list of sections grows with your site. With the Invoicing feature on, an Invoices section shows what the account owes and each invoice. Invoicing has its own videos."
+            },
+            {
+              "id": "owed-5",
+              "text": "To stop an account buying as a business, switch This account buys as a business off. Its buyers buy for themselves again, and its past orders keep the account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Turn on business buying for an account, and its people buy for it on its terms, to its own places, with every invoice on its page. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
