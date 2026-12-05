@@ -1,0 +1,215 @@
+{
+  "title": "Work Orders: Create a Job and Work It to Completion",
+  "output": "field-service-work-orders",
+  "spoken": {
+    "CRM": "C.R.M."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Work Orders: Create a Job and Work It to Completion",
+      "subtitle": "From the customer's call to the signature",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A work order is a job done for a customer, such as a repair. This video creates one, moves it through its statuses, records what was used, answers its checklist, takes a signature and completes it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why work orders",
+      "subtitle": "The whole job on one page",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A customer calls: there is no heat upstairs. From that moment, someone has to know what the job is, where it is, how urgent it is, and what was promised."
+            },
+            {
+              "id": "why-2",
+              "text": "On paper or in a spreadsheet, the job is easy to lose. Nobody sees what was used, whether the checks were done, or whether the customer signed."
+            },
+            {
+              "id": "why-3",
+              "text": "A work order keeps the whole job on one page: who and where, the lines, the checklists, the signature, the notes, and the service level clock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Types, statuses and one list",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Work orders are under Field Service, Work Orders. Each one is made from a work order type, which gives it its priority, minutes, lines, checklists and service level."
+            },
+            {
+              "id": "how-2",
+              "text": "A work order moves through statuses: New, Ready, Scheduled, In progress, Completed, then Closed. On hold and Canceled are there when a job waits or is called off."
+            },
+            {
+              "id": "how-3",
+              "text": "The list shows the work orders still open. You search it by number or summary, and filter it by status, type and priority."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create a work order",
+      "subtitle": "What, who, where and when",
+      "short": "create",
+      "clips": [
+        {
+          "id": "03-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "create-1",
+              "text": "Open Field Service, Work Orders, click Add Work Order and choose the type, Furnace repair. Enter a Summary, such as No heat upstairs. Priority and Minutes come from the type, and Description takes the details."
+            },
+            {
+              "id": "create-2",
+              "text": "The Who card says who the job is for. Which pickers show depends on your site: a Customer, an Account, or a CRM contact. A contact chosen here fills in an empty Contact name. Then enter the Phone and Email."
+            },
+            {
+              "id": "create-3",
+              "text": "The Where card takes the address. Click the map to place the job, or drag the pin. Access notes tell the technician how to get in."
+            },
+            {
+              "id": "create-4",
+              "text": "Under When, Not before and Not after say when the visit can be. The Assets card names the equipment the job is on, and Lines holds the planned parts and labor, filled in from the type."
+            },
+            {
+              "id": "create-5",
+              "text": "Click Create. The work order's page opens with its number, and the Service Level card shows when it must be responded to and resolved by."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Work a work order",
+      "subtitle": "Statuses, parts, checklist, signature",
+      "short": "work",
+      "clips": [
+        {
+          "id": "04-work",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "work-1",
+              "text": "Under Move, choose the next Status, such as In progress, add a Note if you like, and click Move. The badge at the top changes, and Notes and history, at the bottom of the page, records it."
+            },
+            {
+              "id": "work-2",
+              "text": "To make the job wait, move it to On hold with the Sub-status Waiting for parts, and back to In progress when the part arrives. Canceling always needs a note saying why."
+            },
+            {
+              "id": "work-2b",
+              "text": "Edit, at the top, reopens the form, to change the details, the address, the times or the lines, and Save brings you back."
+            },
+            {
+              "id": "work-3",
+              "text": "Under Lines, each line shows what was Planned and what was Used. Enter how many were used and click Use. With Inventory on, a counted part also asks where it was taken from, such as the van."
+            },
+            {
+              "id": "work-4",
+              "text": "A work order in progress has a Complete button. Click it too early, and the page says what is missing, such as a required answer or the signature. The work order stays open."
+            },
+            {
+              "id": "work-5",
+              "text": "Answer the checklist and click Save Answers. A star marks a required question, and the heading counts how many are answered."
+            },
+            {
+              "id": "work-6",
+              "text": "Under Signatures, type the name of who signed and click Record Signature. Under Notes and history, write a note for the team and click Add note. Every change is listed there, newest first, marked Internal."
+            },
+            {
+              "id": "work-7",
+              "text": "Click Complete again, and the work order is Completed. Under Lines, Billed on completion shows the amount. With Invoicing or Transactions on, a billed work order gets its invoice, and About links to it with View the invoice."
+            },
+            {
+              "id": "work-8",
+              "text": "To come back for more work, type what it is for under Follow-up and click Create Follow-up. The new work order is for the same customer, place and assets, and links back to this one."
+            },
+            {
+              "id": "work-9",
+              "text": "A completed work order can still move to Closed when nothing more is to be done, or back to In progress. Canceled, with its note, ends a job that won't be done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Service levels on the page",
+      "subtitle": "Due soon, Late, Met or Missed",
+      "short": "service-levels",
+      "clips": [
+        {
+          "id": "05-service-levels",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "slp-1",
+              "text": "The Service Level card names the work order's policy, with Respond by and Resolve by. After the warning, a target shows Due soon."
+            },
+            {
+              "id": "slp-2",
+              "text": "Once a target is missed, it shows Late. When the work is done, it shows Met or Missed."
+            },
+            {
+              "id": "slp-3",
+              "text": "While a work order waits in a status or a sub-status that pauses its timers, the card shows Clock, Stopped since. When the work order moves on, its open targets move by the time it waited."
+            },
+            {
+              "id": "slp-4",
+              "text": "In the list, each open work order shows its Resolve by time, or Past its resolution target in red, so the late ones stand out."
+            },
+            {
+              "id": "slp-5",
+              "text": "Search the list by number or summary, and filter it by status, type and priority. It starts on Still open, and Every status brings back the completed ones. View and Edit are on each row."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "From the call to the signature, the whole job is on one page, and nothing is completed until it is really done. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
