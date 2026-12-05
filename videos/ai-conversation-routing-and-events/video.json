@@ -1,0 +1,100 @@
+{
+  "title": "Route, Decline and Follow AI Conversations with Workflows | CrestApps for Orchard Core",
+  "description": "Not every AI conversation should get the same assistant, and some should not start at all. That decision needs facts the assistant does not have, such as the customer's tier or a block list, and it has to be made before the first word. With CrestApps for Orchard Core, a workflow that runs as a conversation starts chooses which AI profile answers, or declines the conversation, and other workflows hear about every step of an AI call: answered, who answered, handed off, ended.\n\nIn this video:\n• Why route and decline, and where the tasks and events are\n• Before you start: the features behind the conversation workflow activities\n• Choose who answers: Use AI Profile, with a profile and a version\n• Decline a conversation, with a reason kept on the record\n• Outcomes worth connecting: Not starting, No conversation, Not in a conversation\n• Give a call its contact and subject: the optional fields of Create AI Activity\n• Follow an AI call with events: the AI entries of the Contact Center Event\n• Use cases",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "Workflows",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI assistant",
+    "AI voice agent",
+    "AI workflows",
+    "call routing",
+    "contact center",
+    "workflow events",
+    "AI calls",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Contact Center"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why route and decline"
+    },
+    {
+      "time": "0:51",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:27",
+      "title": "Before you start"
+    },
+    {
+      "time": "2:08",
+      "title": "Choose who answers"
+    },
+    {
+      "time": "2:58",
+      "title": "Decline a conversation"
+    },
+    {
+      "time": "3:34",
+      "title": "Outcomes worth connecting"
+    },
+    {
+      "time": "4:10",
+      "title": "Give a call its contact and subject"
+    },
+    {
+      "time": "4:52",
+      "title": "Follow an AI call with events"
+    },
+    {
+      "time": "5:44",
+      "title": "Use cases"
+    },
+    {
+      "time": "6:11",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Automate AI Conversations with Workflows (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/conversation-workflows"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/conversation-workflows"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/conversation-workflows.md",
+    "src/CrestApps.Docs/docs/ai/conversation-workflows.md"
+  ],
+  "length": "6:22"
+}

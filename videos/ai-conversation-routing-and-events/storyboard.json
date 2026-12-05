@@ -1,0 +1,286 @@
+{
+  "title": "Route, Decline and Follow AI Conversations",
+  "output": "ai-conversation-routing-and-events",
+  "spoken": {
+    "VIP": "V.I.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Route, Decline and Follow AI Conversations",
+      "subtitle": "Choose who answers, stop what should not start, and hear how it went",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A workflow that runs as an AI conversation starts can choose which assistant answers, or stop the conversation. This video shows those two tasks, the outcomes to connect, how a call gets its contact and subject, and the events that follow an AI call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why route and decline",
+      "subtitle": "A decision made before the first word",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Not every conversation should get the same assistant. A gold customer deserves the VIP assistant, and a number that asked not to be called should get no call at all."
+            },
+            {
+              "id": "why-2",
+              "text": "That decision needs facts the assistant does not have, such as the customer's tier or a block list, and it has to be made before the first word."
+            },
+            {
+              "id": "why-3",
+              "text": "A workflow makes it at the moment the conversation starts, and other workflows hear about every step of the call that follows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two tasks at the start, events along the call",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A workflow that starts with AI Conversation Starting runs before the assistant answers. The AI Conversation Workflows video builds one."
+            },
+            {
+              "id": "how-2",
+              "text": "In it, Use AI Profile changes who answers, and Decline Conversation stops the conversation. Both are under AI Conversations in the workflow editor."
+            },
+            {
+              "id": "how-3",
+              "text": "For calls, the Contact Center Event starts a workflow when the call is answered, when the AI learns who answered, when it hands off, and when the conversation ends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Before you start",
+      "subtitle": "The features behind these activities",
+      "short": "features",
+      "clips": [
+        {
+          "id": "03-features",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "The activities of the conversation workflows come from several features. Open Tools, Features. Workflows adds the workflow editor, and AI Chat brings in the AI services that add the tasks that run as a conversation starts."
+            },
+            {
+              "id": "feat-2",
+              "text": "The same AI chat services add conversation variables and conversation flows, and AI Tool Instances lets the assistant run a workflow as a tool."
+            },
+            {
+              "id": "feat-3",
+              "text": "Contact Center adds AI Call Action, Transfer AI Call and the Contact Center Event. It turns on Omnichannel Activities, which adds Create AI Activity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Choose who answers",
+      "subtitle": "The Use AI Profile task",
+      "short": "use-profile",
+      "clips": [
+        {
+          "id": "04-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Open Design, Workflows, and edit a workflow that starts with AI Conversation Starting. Under AI Conversations in the activity list, drag Use AI Profile onto the canvas."
+            },
+            {
+              "id": "use-2",
+              "text": "Profile is the AI profile that answers this conversation, in place of the one it was going to get. Here, the VIP assistant."
+            },
+            {
+              "id": "use-3",
+              "text": "Version answers with one saved version of that profile, by its number on the profile's Versions page. Leave it empty to answer with the profile as it is."
+            },
+            {
+              "id": "use-4",
+              "text": "Click Apply. The task ends on Done, or on Not starting when the workflow was not started by a conversation about to begin. Place it after the step that decides, such as a condition on the customer's tier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Decline a conversation",
+      "subtitle": "The Decline Conversation task",
+      "short": "decline",
+      "clips": [
+        {
+          "id": "05-decline",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dec-1",
+              "text": "Drag Decline Conversation onto the canvas to stop a conversation before it starts. A call or text you were about to send is not sent, and an incoming call is refused. A website chat cannot be declined."
+            },
+            {
+              "id": "dec-2",
+              "text": "Reason is optional. It says why the conversation was declined, and it is kept on the record."
+            },
+            {
+              "id": "dec-3",
+              "text": "Click Apply. Like Use AI Profile, the task ends on Done or Not starting. Connect it to one branch only, so every other conversation goes ahead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Outcomes worth connecting",
+      "subtitle": "Where a run can end",
+      "short": "outcomes",
+      "clips": [
+        {
+          "id": "06-outcomes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "out-1",
+              "text": "Set Conversation Variables ends on Done, or on No conversation when the workflow has no conversation to set them on. In its Variables box, a name with no value clears that variable."
+            },
+            {
+              "id": "out-2",
+              "text": "An AI Conversation Stage has one outcome for each way out you wrote, plus Not in a conversation, for a flow that runs outside a conversation."
+            },
+            {
+              "id": "out-3",
+              "text": "Connect these extra outcomes to a notification, or leave them unconnected on purpose. Either way, you know where a run can end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Give a call its contact and subject",
+      "subtitle": "Three optional fields of Create AI Activity",
+      "short": "activity",
+      "clips": [
+        {
+          "id": "07-activity",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ca-1",
+              "text": "Create AI Activity starts an AI call or text from a workflow, as the Live AI Call Actions video shows. Three optional fields tie it to your records."
+            },
+            {
+              "id": "ca-2",
+              "text": "Contact takes the contact the conversation is with, so the AI knows who it is talking to."
+            },
+            {
+              "id": "ca-3",
+              "text": "Subject type is the technical name of the subject content type. It gives the conversation its dispositions and its hand-off to a person. Campaign is the identifier of the campaign the activity belongs to."
+            },
+            {
+              "id": "ca-4",
+              "text": "The task ends on Done or Failed. Connect Failed, so a call that could not be created does not go unnoticed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Follow an AI call with events",
+      "subtitle": "The AI entries of the Contact Center Event",
+      "short": "events",
+      "clips": [
+        {
+          "id": "08-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "evt-1",
+              "text": "To react to what happens on an AI call, start a workflow with Contact Center Event, and open Event type. The Call group holds four entries for AI calls."
+            },
+            {
+              "id": "evt-2",
+              "text": "AI call answered starts the workflow when the call is picked up. AI answerer detected starts it when the AI learns whether a person or a machine answered."
+            },
+            {
+              "id": "evt-3",
+              "text": "AI handoff requested starts it when the AI hands the caller to a live agent, and AI conversation ended starts it at the end, with the outcome of the conversation."
+            },
+            {
+              "id": "evt-4",
+              "text": "Under Recording, AI voice agent did not give the recording disclosure starts it when the AI's opening line left out your recording notice. Under Secure capture, three entries follow a capture as it starts, completes or is cancelled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Use cases",
+      "subtitle": "Three workflows to build",
+      "clips": [
+        {
+          "id": "09-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "uc-1",
+              "text": "Route by tier: gold customers get the VIP assistant, and everyone else gets the standard one."
+            },
+            {
+              "id": "uc-2",
+              "text": "Respect a block list: decline calls and texts to numbers that your own system marks as closed."
+            },
+            {
+              "id": "uc-3",
+              "text": "Watch compliance: notify a supervisor whenever the recording notice was missed, so someone reviews that call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose who answers, stop what should not start, connect every outcome, and let events tell you how each AI call went. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

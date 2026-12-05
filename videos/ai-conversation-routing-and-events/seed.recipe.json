@@ -1,0 +1,216 @@
+{
+  "name": "routing-seed",
+  "displayName": "Seed for ai-conversation-routing-and-events",
+  "description": "",
+  "author": "",
+  "website": "",
+  "version": "1.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "settings",
+      "DefaultAIDeploymentSettings": {
+        "DefaultChatDeploymentName": "gpt-4.1-mini",
+        "DefaultUtilityDeploymentName": "gpt-4.1-mini"
+      }
+    },
+    {
+      "name": "AIProfile",
+      "Profiles": [
+        {
+          "Source": "Azure",
+          "Name": "contoso-assistant",
+          "DisplayText": "Contoso assistant",
+          "WelcomeMessage": "Hello, how can I help you today?",
+          "Type": "Chat",
+          "TitleType": "InitialPrompt",
+          "Properties": {
+            "AIProfileMetadata": {
+              "SystemMessage": "You are the assistant of Contoso, a clinic. You help customers book, move and cancel appointments. Keep answers short."
+            }
+          }
+        },
+        {
+          "Source": "Azure",
+          "Name": "contoso-vip-assistant",
+          "DisplayText": "Contoso VIP assistant",
+          "WelcomeMessage": "Hello, how can I help you today?",
+          "Type": "Chat",
+          "TitleType": "InitialPrompt",
+          "Properties": {
+            "AIProfileMetadata": {
+              "SystemMessage": "You are the VIP assistant of Contoso. You take extra care of gold-tier customers. Keep answers short."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "WorkflowType",
+      "data": [
+        {
+          "WorkflowTypeId": "4route0gold0customers00",
+          "Name": "Route gold customers",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4route0start000000000000",
+              "Name": "AIConversationStartingEvent",
+              "X": 60,
+              "Y": 60,
+              "IsStart": true,
+              "Properties": {}
+            }
+          ],
+          "Transitions": []
+        },
+        {
+          "WorkflowTypeId": "4greet0known0customers0",
+          "Name": "Greet known customers",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4greet0start000000000000",
+              "Name": "AIConversationStartingEvent",
+              "X": 60,
+              "Y": 60,
+              "IsStart": true,
+              "Properties": {}
+            },
+            {
+              "ActivityId": "4greet0variables00000000",
+              "Name": "SetConversationVariablesTask",
+              "X": 330,
+              "Y": 60,
+              "IsStart": false,
+              "Properties": {
+                "Variables": "first_name: Jamie\ntier: gold"
+              }
+            }
+          ],
+          "Transitions": [
+            {
+              "Id": 1,
+              "SourceActivityId": "4greet0start000000000000",
+              "SourceOutcomeName": "Done",
+              "DestinationActivityId": "4greet0variables00000000"
+            }
+          ]
+        },
+        {
+          "WorkflowTypeId": "4booking0flow00000000000",
+          "Name": "Booking flow",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4booking0started00000000",
+              "Name": "AIConversationFlowStartedEvent",
+              "X": 60,
+              "Y": 60,
+              "IsStart": true,
+              "Properties": {}
+            },
+            {
+              "ActivityId": "4booking0verify000000000",
+              "Name": "AIConversationStageTask",
+              "X": 330,
+              "Y": 60,
+              "IsStart": false,
+              "Properties": {
+                "StageName": "Verify identity",
+                "Instructions": "Ask for the customer's date of birth and compare it with the one on file before you discuss any appointment.",
+                "WaysOut": "Verified: the date of birth matches\nFailed: the customer cannot confirm it after two tries"
+              }
+            },
+            {
+              "ActivityId": "4booking0book00000000000",
+              "Name": "AIConversationStageTask",
+              "X": 600,
+              "Y": 60,
+              "IsStart": false,
+              "Properties": {
+                "StageName": "Book appointment",
+                "Instructions": "Offer the free times from your tool and book the one the customer picks.",
+                "WaysOut": "Booked: the customer confirmed a time\nAgent: the customer asks for a person"
+              }
+            }
+          ],
+          "Transitions": [
+            {
+              "Id": 1,
+              "SourceActivityId": "4booking0started00000000",
+              "SourceOutcomeName": "Done",
+              "DestinationActivityId": "4booking0verify000000000"
+            },
+            {
+              "Id": 2,
+              "SourceActivityId": "4booking0verify000000000",
+              "SourceOutcomeName": "Verified",
+              "DestinationActivityId": "4booking0book00000000000"
+            }
+          ]
+        },
+        {
+          "WorkflowTypeId": "4callback0web0leads00000",
+          "Name": "Call back web leads",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4callback0http0event000",
+              "Name": "HttpRequestEvent",
+              "X": 60,
+              "Y": 60,
+              "IsStart": true,
+              "Properties": {}
+            },
+            {
+              "ActivityId": "4callback0create00000000",
+              "Name": "CreateAIActivityTask",
+              "X": 330,
+              "Y": 60,
+              "IsStart": false,
+              "Properties": {}
+            }
+          ],
+          "Transitions": [
+            {
+              "Id": 1,
+              "SourceActivityId": "4callback0http0event000",
+              "SourceOutcomeName": "Done",
+              "DestinationActivityId": "4callback0create00000000"
+            }
+          ]
+        },
+        {
+          "WorkflowTypeId": "4follow0ai0calls0000000",
+          "Name": "Follow AI calls",
+          "IsEnabled": false,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [],
+          "Transitions": []
+        }
+      ]
+    }
+  ]
+}

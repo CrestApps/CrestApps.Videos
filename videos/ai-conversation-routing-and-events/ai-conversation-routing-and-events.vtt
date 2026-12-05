@@ -1,0 +1,251 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.859
+A workflow that runs as an AI conversation starts can choose which assistant
+
+00:00:05.859 --> 00:00:08.230
+answers, or stop the conversation.
+
+00:00:08.230 --> 00:00:12.675
+This video shows those two tasks, the outcomes to connect, how a call
+
+00:00:12.675 --> 00:00:17.060
+gets its contact and subject, and the events that follow an AI call.
+
+00:00:21.660 --> 00:00:25.187
+Not every conversation should get the same assistant.
+
+00:00:25.187 --> 00:00:29.790
+A gold customer deserves the VIP assistant, and a number that asked not
+
+00:00:29.790 --> 00:00:32.480
+to be called should get no call at all.
+
+00:00:33.230 --> 00:00:37.867
+That decision needs facts the assistant does not have, such as the customer's
+
+00:00:37.867 --> 00:00:41.890
+tier or a block list, and it has to be made before the first word.
+
+00:00:42.640 --> 00:00:47.422
+A workflow makes it at the moment the conversation starts, and other workflows
+
+00:00:47.422 --> 00:00:50.440
+hear about every step of the call that follows.
+
+00:00:54.640 --> 00:01:00.494
+A workflow that starts with AI Conversation Starting runs before the assistant answers.
+
+00:01:00.494 --> 00:01:03.830
+The AI Conversation Workflows video builds one.
+
+00:01:04.580 --> 00:01:11.032
+In it, Use AI Profile changes who answers, and Decline Conversation stops the conversation.
+
+00:01:11.032 --> 00:01:15.090
+Both are under AI Conversations in the workflow editor.
+
+00:01:15.840 --> 00:01:20.396
+For calls, the Contact Center Event starts a workflow when the call is
+
+00:01:20.396 --> 00:01:26.330
+answered, when the AI learns who answered, when it hands off, and when the conversation ends.
+
+00:01:30.510 --> 00:01:35.171
+The activities of the conversation workflows come from several features.
+
+00:01:35.171 --> 00:01:36.784
+Open Tools, Features.
+
+00:01:36.784 --> 00:01:41.505
+Workflows adds the workflow editor, and AI Chat brings in the AI services
+
+00:01:41.505 --> 00:01:45.030
+that add the tasks that run as a conversation starts.
+
+00:01:45.484 --> 00:01:51.142
+The same AI chat services add conversation variables and conversation flows, and AI
+
+00:01:51.142 --> 00:01:55.274
+Tool Instances lets the assistant run a workflow as a tool.
+
+00:01:55.727 --> 00:02:02.008
+Contact Center adds AI Call Action, Transfer AI Call and the Contact Center Event.
+
+00:02:02.008 --> 00:02:07.147
+It turns on Omnichannel Activities, which adds Create AI Activity.
+
+00:02:11.337 --> 00:02:17.972
+Open Design, Workflows, and edit a workflow that starts with AI Conversation Starting.
+
+00:02:17.972 --> 00:02:24.247
+Under AI Conversations in the activity list, drag Use AI Profile onto the canvas.
+
+00:02:24.698 --> 00:02:29.511
+Profile is the AI profile that answers this conversation, in place of the
+
+00:02:29.511 --> 00:02:31.340
+one it was going to get.
+
+00:02:31.340 --> 00:02:33.168
+Here, the VIP assistant.
+
+00:02:33.618 --> 00:02:38.206
+Version answers with one saved version of that profile, by its number on
+
+00:02:38.206 --> 00:02:40.206
+the profile's Versions page.
+
+00:02:40.206 --> 00:02:43.558
+Leave it empty to answer with the profile as it is.
+
+00:02:44.010 --> 00:02:45.052
+Click Apply.
+
+00:02:45.052 --> 00:02:49.048
+The task ends on Done, or on Not starting when the workflow was
+
+00:02:49.048 --> 00:02:52.002
+not started by a conversation about to begin.
+
+00:02:52.002 --> 00:02:57.040
+Place it after the step that decides, such as a condition on the customer's tier.
+
+00:03:01.234 --> 00:03:06.855
+Drag Decline Conversation onto the canvas to stop a conversation before it starts.
+
+00:03:06.855 --> 00:03:10.687
+A call or text you were about to send is not sent, and
+
+00:03:10.687 --> 00:03:12.859
+an incoming call is refused.
+
+00:03:12.859 --> 00:03:15.414
+A website chat cannot be declined.
+
+00:03:15.866 --> 00:03:17.410
+Reason is optional.
+
+00:03:17.410 --> 00:03:22.226
+It says why the conversation was declined, and it is kept on the record.
+
+00:03:22.676 --> 00:03:23.901
+Click Apply.
+
+00:03:23.901 --> 00:03:28.324
+Like Use AI Profile, the task ends on Done or Not starting.
+
+00:03:28.324 --> 00:03:33.496
+Connect it to one branch only, so every other conversation goes ahead.
+
+00:03:37.698 --> 00:03:43.364
+Set Conversation Variables ends on Done, or on No conversation when the workflow
+
+00:03:43.364 --> 00:03:46.066
+has no conversation to set them on.
+
+00:03:46.066 --> 00:03:50.678
+In its Variables box, a name with no value clears that variable.
+
+00:03:51.130 --> 00:03:55.536
+An AI Conversation Stage has one outcome for each way out you wrote,
+
+00:03:55.536 --> 00:04:00.180
+plus Not in a conversation, for a flow that runs outside a conversation.
+
+00:04:00.632 --> 00:04:06.264
+Connect these extra outcomes to a notification, or leave them unconnected on purpose.
+
+00:04:06.264 --> 00:04:09.172
+Either way, you know where a run can end.
+
+00:04:13.374 --> 00:04:17.697
+Create AI Activity starts an AI call or text from a workflow, as
+
+00:04:17.697 --> 00:04:20.353
+the Live AI Call Actions video shows.
+
+00:04:20.353 --> 00:04:23.504
+Three optional fields tie it to your records.
+
+00:04:23.956 --> 00:04:27.929
+Contact takes the contact the conversation is with, so the AI knows who
+
+00:04:27.929 --> 00:04:29.116
+it is talking to.
+
+00:04:29.568 --> 00:04:33.858
+Subject type is the technical name of the subject content type.
+
+00:04:33.858 --> 00:04:38.709
+It gives the conversation its dispositions and its hand-off to a person.
+
+00:04:38.709 --> 00:04:43.248
+Campaign is the identifier of the campaign the activity belongs to.
+
+00:04:43.698 --> 00:04:46.294
+The task ends on Done or Failed.
+
+00:04:46.294 --> 00:04:51.758
+Connect Failed, so a call that could not be created does not go unnoticed.
+
+00:04:55.953 --> 00:05:00.069
+To react to what happens on an AI call, start a workflow with
+
+00:05:00.069 --> 00:05:03.017
+Contact Center Event, and open Event type.
+
+00:05:03.017 --> 00:05:06.273
+The Call group holds four entries for AI calls.
+
+00:05:06.724 --> 00:05:10.979
+AI call answered starts the workflow when the call is picked up.
+
+00:05:10.979 --> 00:05:16.754
+AI answerer detected starts it when the AI learns whether a person or a machine answered.
+
+00:05:17.205 --> 00:05:21.177
+AI handoff requested starts it when the AI hands the caller to a
+
+00:05:21.177 --> 00:05:25.376
+live agent, and AI conversation ended starts it at the end, with the
+
+00:05:25.376 --> 00:05:27.305
+outcome of the conversation.
+
+00:05:27.757 --> 00:05:33.261
+Under Recording, AI voice agent did not give the recording disclosure starts it
+
+00:05:33.261 --> 00:05:37.406
+when the AI's opening line left out your recording notice.
+
+00:05:37.406 --> 00:05:43.817
+Under Secure capture, three entries follow a capture as it starts, completes or is cancelled.
+
+00:05:48.017 --> 00:05:49.286
+Route by tier:
+
+00:05:49.286 --> 00:05:54.617
+gold customers get the VIP assistant, and everyone else gets the standard one.
+
+00:05:55.367 --> 00:05:57.069
+Respect a block list:
+
+00:05:57.069 --> 00:06:01.987
+decline calls and texts to numbers that your own system marks as closed.
+
+00:06:02.737 --> 00:06:04.167
+Watch compliance:
+
+00:06:04.167 --> 00:06:10.197
+notify a supervisor whenever the recording notice was missed, so someone reviews that call.
+
+00:06:12.197 --> 00:06:17.226
+Choose who answers, stop what should not start, connect every outcome, and let
+
+00:06:17.226 --> 00:06:19.860
+events tell you how each AI call went.
+
+00:06:19.860 --> 00:06:21.417
+Thanks for watching.
+
