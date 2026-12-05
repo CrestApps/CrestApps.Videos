@@ -1,0 +1,191 @@
+{
+  "title": "Workforce Reports: Time and Attendance",
+  "output": "workforce-time-and-attendance-reports",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Workforce Reports: Time and Attendance",
+      "subtitle": "Punches, timesheet lines, exceptions and predictability pay",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The time clock and the labor rules record punches, timesheet lines, attendance exceptions and predictability pay. This video shows the four Report Builder data sets that hold them, what each row contains, and one report to build from each."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these reports",
+      "subtitle": "Questions a timesheet can't answer",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A timesheet answers for one person and one pay period. It doesn't say which team works the most overtime, or which site has the most late starts."
+            },
+            {
+              "id": "why-2",
+              "text": "Those answers need every row side by side: every punch, every line of every timesheet, every exception."
+            },
+            {
+              "id": "why-3",
+              "text": "The Workforce data source of the Report Builder has a data set for each, so you design the report you need."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Four data sets under Workforce",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Report Builder on, its data set list has a Workforce group. Punches, Timesheet lines and Attendance exceptions come with the time clock."
+            },
+            {
+              "id": "how-2",
+              "text": "Predictability pay comes with the labor rules. Every row names its Worker and its Team, so any report can be grouped by either."
+            },
+            {
+              "id": "how-3",
+              "text": "A reader sees only the rows of the teams they manage, or every team with the Manage the whole workforce permission. Building a report has a video of its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Punches",
+      "subtitle": "One row per punch",
+      "short": "punches",
+      "clips": [
+        {
+          "id": "03-punches",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pun-1",
+              "text": "Open Reports, Report Builder, click New Report, and add the Punches data set, under Workforce. It has one row for each punch."
+            },
+            {
+              "id": "pun-2",
+              "text": "Punch is what happened, such as clocked in, and When is its time. From says where it came from, such as the browser or a kiosk, and At the site whether it was inside the work site."
+            },
+            {
+              "id": "pun-3",
+              "text": "Corrects a punch and Removes a punch mark a manager's corrections, with the Reason. Count the rows by Team and From to see how each team clocks in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Timesheet lines",
+      "subtitle": "One row per line of a timesheet",
+      "short": "timesheet-lines",
+      "clips": [
+        {
+          "id": "04-lines",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "line-1",
+              "text": "Timesheet lines has one row for each line of a timesheet: the Day, the pay code, the Hours, and From, which says whether the hours came from punches, from time off, or were added by hand."
+            },
+            {
+              "id": "line-2",
+              "text": "Period start and Status belong to the timesheet, so you can keep one pay period, and only approved or locked timesheets."
+            },
+            {
+              "id": "line-3",
+              "text": "Put Team on the report with the sum of Hours, and you see the hours each team worked in the period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Attendance exceptions",
+      "subtitle": "One row per exception",
+      "short": "attendance",
+      "clips": [
+        {
+          "id": "05-exceptions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "exc-1",
+              "text": "Attendance exceptions has one row for each exception. Exception is its kind, such as a late start or a no-show, with the Day, the Minutes, the Points it earns and its Status."
+            },
+            {
+              "id": "exc-2",
+              "text": "Count the rows by Team and Exception to see where late starts and no-shows pile up, or sum the Points by Worker."
+            },
+            {
+              "id": "exc-3",
+              "text": "Raised is the moment the exception was found, so a report by week shows whether attendance improves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Predictability pay",
+      "subtitle": "One row per late change",
+      "short": "predictability-pay",
+      "clips": [
+        {
+          "id": "06-pay",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pp-1",
+              "text": "Predictability pay has one row for each premium recorded for a late change to a published shift: the Change, the Shift start, the Notice in hours and the Premium in hours."
+            },
+            {
+              "id": "pp-2",
+              "text": "Status says whether it waits for a decision, was approved, waived or exported. Sum the Premium by Team to see what late changes cost each team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Four data sets turn what the time clock records into reports of hours, corrections, exceptions and premiums, for the teams each reader manages. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

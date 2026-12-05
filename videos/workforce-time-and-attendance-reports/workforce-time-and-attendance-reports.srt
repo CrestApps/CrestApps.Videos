@@ -1,0 +1,184 @@
+1
+00:00:01,000 --> 00:00:08,089
+The time clock and the labor rules record punches, timesheet lines, attendance exceptions and predictability pay.
+
+2
+00:00:08,089 --> 00:00:12,675
+This video shows the four Report Builder data sets that hold them, what
+
+3
+00:00:12,675 --> 00:00:16,190
+each row contains, and one report to build from each.
+
+4
+00:00:20,790 --> 00:00:24,673
+A timesheet answers for one person and one pay period.
+
+5
+00:00:24,673 --> 00:00:29,463
+It doesn't say which team works the most overtime, or which site has
+
+6
+00:00:29,463 --> 00:00:31,210
+the most late starts.
+
+7
+00:00:31,960 --> 00:00:35,669
+Those answers need every row side by side:
+
+8
+00:00:35,669 --> 00:00:40,770
+every punch, every line of every timesheet, every exception.
+
+9
+00:00:41,520 --> 00:00:45,193
+The Workforce data source of the Report Builder has a data set for
+
+10
+00:00:45,193 --> 00:00:47,540
+each, so you design the report you need.
+
+11
+00:00:51,740 --> 00:00:56,147
+With the Report Builder on, its data set list has a Workforce group.
+
+12
+00:00:56,147 --> 00:01:01,030
+Punches, Timesheet lines and Attendance exceptions come with the time clock.
+
+13
+00:01:01,780 --> 00:01:05,134
+Predictability pay comes with the labor rules.
+
+14
+00:01:05,134 --> 00:01:10,680
+Every row names its Worker and its Team, so any report can be grouped by either.
+
+15
+00:01:11,430 --> 00:01:15,372
+A reader sees only the rows of the teams they manage, or every
+
+16
+00:01:15,372 --> 00:01:18,735
+team with the Manage the whole workforce permission.
+
+17
+00:01:18,735 --> 00:01:21,460
+Building a report has a video of its own.
+
+18
+00:01:25,649 --> 00:01:32,193
+Open Reports, Report Builder, click New Report, and add the Punches data set, under Workforce.
+
+19
+00:01:32,193 --> 00:01:34,549
+It has one row for each punch.
+
+20
+00:01:40,477 --> 00:01:44,495
+Punch is what happened, such as clocked in, and When is its time.
+
+21
+00:01:44,495 --> 00:01:48,286
+From says where it came from, such as the browser or a kiosk,
+
+22
+00:01:48,286 --> 00:01:51,567
+and At the site whether it was inside the work site.
+
+23
+00:01:52,020 --> 00:01:57,821
+Corrects a punch and Removes a punch mark a manager's corrections, with the Reason.
+
+24
+00:01:57,821 --> 00:02:02,320
+Count the rows by Team and From to see how each team clocks in.
+
+25
+00:02:06,500 --> 00:02:10,702
+Timesheet lines has one row for each line of a timesheet:
+
+26
+00:02:10,702 --> 00:02:15,504
+the Day, the pay code, the Hours, and From, which says whether the
+
+27
+00:02:15,504 --> 00:02:20,040
+hours came from punches, from time off, or were added by hand.
+
+28
+00:02:24,335 --> 00:02:28,820
+Period start and Status belong to the timesheet, so you can keep one
+
+29
+00:02:28,820 --> 00:02:32,275
+pay period, and only approved or locked timesheets.
+
+30
+00:02:39,549 --> 00:02:42,699
+Put Team on the report with the sum of Hours, and you see
+
+31
+00:02:42,699 --> 00:02:45,049
+the hours each team worked in the period.
+
+32
+00:02:49,249 --> 00:02:52,953
+Attendance exceptions has one row for each exception.
+
+33
+00:02:52,953 --> 00:02:57,223
+Exception is its kind, such as a late start or a no-show, with
+
+34
+00:02:57,223 --> 00:03:01,179
+the Day, the Minutes, the Points it earns and its Status.
+
+35
+00:03:07,235 --> 00:03:11,420
+Count the rows by Team and Exception to see where late starts and
+
+36
+00:03:11,420 --> 00:03:14,485
+no-shows pile up, or sum the Points by Worker.
+
+37
+00:03:18,101 --> 00:03:22,278
+Raised is the moment the exception was found, so a report by week
+
+38
+00:03:22,278 --> 00:03:24,631
+shows whether attendance improves.
+
+39
+00:03:28,814 --> 00:03:33,699
+Predictability pay has one row for each premium recorded for a late change
+
+40
+00:03:33,699 --> 00:03:35,348
+to a published shift:
+
+41
+00:03:35,348 --> 00:03:40,234
+the Change, the Shift start, the Notice in hours and the Premium in hours.
+
+42
+00:03:45,948 --> 00:03:51,435
+Status says whether it waits for a decision, was approved, waived or exported.
+
+43
+00:03:51,435 --> 00:03:56,008
+Sum the Premium by Team to see what late changes cost each team.
+
+44
+00:03:58,008 --> 00:04:02,779
+Four data sets turn what the time clock records into reports of hours,
+
+45
+00:04:02,779 --> 00:04:07,676
+corrections, exceptions and premiums, for the teams each reader manages.
+
+46
+00:04:07,676 --> 00:04:09,308
+Thanks for watching.
+
