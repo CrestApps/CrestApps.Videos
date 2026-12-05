@@ -3,7 +3,8 @@
   "output": "contact-center-live-dashboard",
   "spoken": {
     "SMS": "S.M.S.",
-    "SLA": "S.L.A."
+    "SLA": "S.L.A.",
+    "AI": "A.I."
   },
   "chapters": [
     {
@@ -34,7 +35,7 @@
           "steps": [
             {
               "id": "why-1",
-              "text": "A queue that is backing up, an agent stuck on one long call, a service level about to break. A supervisor needs to see these now, not in tomorrow's report."
+              "text": "A queue that is backing up, an agent stuck on one long call, a service level about to break. A supervisor needs to see these as they happen, not in tomorrow's report."
             },
             {
               "id": "why-2",
@@ -69,6 +70,7 @@
       "id": "03",
       "title": "Reading the dashboard",
       "subtitle": "Summary, queues and the dialer",
+      "short": "reading",
       "clips": [
         {
           "id": "03-reading",
@@ -76,7 +78,7 @@
           "steps": [
             {
               "id": "rd-1",
-              "text": "Open Interaction Center, Live dashboard. The status at the top says Connected while live updates work. The page refreshes by itself every ten seconds."
+              "text": "Open Interaction Center, Live Dashboard. The status at the top says Connected while live updates work. The page also refreshes by itself every ten seconds."
             },
             {
               "id": "rd-2",
@@ -88,17 +90,21 @@
             },
             {
               "id": "rd-4",
-              "text": "When the dialer is on, a banner above the summary says what it is doing. The Why isn't this dialing panel explains why work is not being dispatched. Here, no work is waiting."
+              "text": "The Why isn't this dialing panel explains why work is not being dispatched. Here, no work is waiting. When paced dialing is on, a banner above the summary says what the dialer is doing."
+            },
+            {
+              "id": "rd-5",
+              "text": "Live AI calls lists the calls an A.I. voice agent is on. Here, the A.I. is not on any call. That panel has a video of its own."
             }
           ]
         }
-      ],
-      "short": "reading"
+      ]
     },
     {
       "id": "04",
       "title": "The agent board",
       "subtitle": "One card per agent, with filters",
+      "short": "board",
       "clips": [
         {
           "id": "04-board",
@@ -110,21 +116,35 @@
             },
             {
               "id": "brd-2",
-              "text": "Filter by Agent name, by Signed-in queue, and by Status: Available, Busy, On a call, Not ready or Offline. Busy groups everyone at work: Reserved, On a call and Wrap-up."
+              "text": "Filter by Agent name, by Signed-in queue, and by Status: Available, Busy, On a call, Not ready or Offline. A Signed-in campaign filter joins them when the site has campaigns. Busy groups everyone at work: Reserved, On a call and Wrap-up."
             },
             {
               "id": "brd-3",
               "text": "The header counts the agents that match. The browser remembers your filters for next time."
             }
           ]
+        },
+        {
+          "id": "04-activity",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "act-1",
+              "text": "An agent who is reserved, on a call or wrapping up also shows Open activity. It opens the activity they are working on, on its Complete page."
+            },
+            {
+              "id": "act-2",
+              "text": "When an agent is stuck on dialer work, pick a disposition and save it for them. Their work ends, the dialer can give them the next activity, and you return to the dashboard."
+            }
+          ]
         }
-      ],
-      "short": "board"
+      ]
     },
     {
       "id": "05",
       "title": "Listen, whisper or barge",
       "subtitle": "Step into a live call",
+      "short": "listen",
       "clips": [
         {
           "id": "05-listen",
@@ -144,13 +164,13 @@
             }
           ]
         }
-      ],
-      "short": "listen"
+      ]
     },
     {
       "id": "06",
       "title": "Take over and intervene",
       "subtitle": "Take over, end, transfer, record",
+      "short": "takeover",
       "clips": [
         {
           "id": "06-takeover",
@@ -162,7 +182,7 @@
             },
             {
               "id": "tko-2",
-              "text": "The more actions menu on an agent's card offers End call, Transfer, and Start recording or Stop recording, under your company's rules. A transfer goes to a queue, an available agent, or a phone number."
+              "text": "The More menu on an agent's card offers End call, Transfer, and Start recording or Stop recording, under your company's rules. A transfer goes to a queue, an available agent, or a phone number."
             },
             {
               "id": "tko-3",
@@ -170,13 +190,12 @@
             }
           ]
         }
-      ],
-      "short": "takeover"
+      ]
     },
     {
       "id": "07",
       "title": "Who can do what",
-      "subtitle": "Two permissions",
+      "subtitle": "Three permissions",
       "clips": [
         {
           "id": "07-who",
@@ -189,6 +208,10 @@
             {
               "id": "who-2",
               "text": "Take over, end, transfer and record live Contact Center calls, and set agents' state, covers the other actions. The Supervisor role has both. Every action is recorded in the audit trail under your name."
+            },
+            {
+              "id": "who-3",
+              "text": "Open activity shows only to people who have the Complete activity permission, which lets them complete other users' activities."
             }
           ]
         }
@@ -213,7 +236,7 @@
             },
             {
               "id": "use-3",
-              "text": "Coaching a new agent on a hard call, by whispering."
+              "text": "Coaching an agent on a hard call, by whispering."
             },
             {
               "id": "use-4",

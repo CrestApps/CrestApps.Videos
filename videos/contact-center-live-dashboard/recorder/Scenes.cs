@@ -85,6 +85,14 @@ public static class Scenes
         });
 
         await scene.ClearHighlightsAsync();
+
+        await scene.StepAsync("rd-5", async () =>
+        {
+            await ScrollToAsync(scene, Panel(scene, "Live AI calls"), 140);
+            await scene.HighlightAsync(Panel(scene, "Live AI calls"), "Live AI calls");
+        });
+
+        await scene.ClearHighlightsAsync();
     }
 
     private static async Task BoardAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
@@ -105,16 +113,24 @@ public static class Scenes
 
         await scene.StepAsync("brd-2", async () =>
         {
-            await scene.TypeAsync(scene.Page.Locator("input[placeholder='Search by name']").First, "adm", delay: 80);
-            await scene.PauseAsync(1200);
-            await scene.SelectAsync(scene.Page.Locator("select").Filter(new() { HasTextString = "Any queue" }).First, "Support", pauseAfter: 1200);
-            await scene.SelectAsync(scene.Page.Locator("select").Filter(new() { HasTextString = "Any status" }).First, "Available", pauseAfter: 1200);
+            await scene.HighlightAsync(scene.Page.Locator("input[placeholder='Search by name']").First, "Agent");
+            await scene.PauseAsync(1800);
+            await scene.ClearHighlightsAsync();
+            await scene.HighlightAsync(scene.Page.Locator("select").Filter(new() { HasTextString = "Any queue" }).First, "Signed-in queue");
+            await scene.PauseAsync(1800);
+            await scene.ClearHighlightsAsync();
+            await scene.HighlightAsync(scene.Page.Locator("select").Filter(new() { HasTextString = "Any status" }).First, "Status");
+            await scene.PauseAsync(1500);
+            await scene.ClearHighlightsAsync();
+            await scene.SelectAsync(scene.Page.Locator("select").Filter(new() { HasTextString = "Any status" }).First, "Busy", pauseAfter: 1500);
         });
 
         await scene.StepAsync("brd-3", async () =>
         {
             await scene.HighlightAsync(scene.Page.Locator(".cc-panel").Filter(new() { Has = scene.Page.Locator("input[placeholder='Search by name']") }).First.Locator(".cc-panel__header").First, "Agents that match");
-            await scene.PauseAsync(2500);
+            await scene.PauseAsync(3000);
+            await scene.ClearHighlightsAsync();
+            await scene.SelectAsync(scene.Page.Locator("select").Filter(new() { HasTextString = "Any status" }).First, "Any status", pauseAfter: 1000);
         });
 
         await scene.ClearHighlightsAsync();

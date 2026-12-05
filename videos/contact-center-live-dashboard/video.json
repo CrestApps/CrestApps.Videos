@@ -1,6 +1,6 @@
 {
   "title": "The Live Dashboard: Watch Queues and Agents in Real Time | CrestApps for Orchard Core",
-  "description": "A queue backing up, an agent stuck on one long call, a service level about to break: a supervisor needs to see these now. The CrestApps Contact Center live dashboard shows how many people are waiting, which agents are free and who is on a call, and lets a supervisor listen, whisper, barge, take over, transfer or end a live call.\n\nIn this video:\n• Why a live dashboard, and why you see only your own queues\n• Reading the summary, the queue tiles and the dialer banner\n• The agent board and its filters\n• Listen, whisper and barge\n• Take over, end, transfer and record a call, set an agent's state, and message an agent\n• The two permissions, and use cases",
+  "description": "A queue backing up, an agent stuck on one long call, a service level about to break: a supervisor needs to see these as they happen. The CrestApps Contact Center live dashboard shows how many people are waiting, which agents are free and who is on a call, and lets a supervisor listen, whisper, barge, take over, transfer or end a live call, or complete the activity an agent is stuck on.\n\nIn this video:\nâ€¢ Why a live dashboard, and why you see only your own queues\nâ€¢ Reading the summary, the queue tiles, the dialer panel and the Live AI calls panel\nâ€¢ The agent board, its filters, and Open activity\nâ€¢ Listen, whisper and barge\nâ€¢ Take over, end, transfer and record a call, set an agent's state, and message an agent\nâ€¢ The permissions, and use cases",
   "hashtags": [
     "OrchardCore",
     "ContactCenter",
@@ -17,6 +17,7 @@
     "queues",
     "agents",
     "contact center",
+    "wallboard",
     "ASP.NET Core",
     ".NET",
     "CMS"
@@ -42,28 +43,32 @@
       "title": "You see your own queues"
     },
     {
-      "time": "1:07",
+      "time": "1:08",
       "title": "Reading the dashboard"
     },
     {
-      "time": "1:59",
+      "time": "2:11",
       "title": "The agent board"
     },
     {
-      "time": "2:36",
+      "time": "3:15",
       "title": "Listen, whisper or barge"
     },
     {
-      "time": "3:16",
+      "time": "3:56",
       "title": "Take over and intervene"
     },
     {
-      "time": "3:56",
+      "time": "4:35",
       "title": "Who can do what"
     },
     {
-      "time": "4:23",
+      "time": "5:10",
       "title": "Use cases"
+    },
+    {
+      "time": "5:33",
+      "title": "Wrap-up"
     }
   ],
   "links": [
@@ -80,11 +85,6 @@
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {
-    "id": "ROep295X9Rs",
-    "url": "https://youtu.be/ROep295X9Rs",
-    "version": "v1"
-  },
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.ContactCenter (Supervision & Live Dashboard)"
@@ -93,5 +93,10 @@
     "src/CrestApps.Docs/docs/user-manual/live-dashboard.md",
     "src/CrestApps.Docs/docs/contact-center/agent-desktop.md"
   ],
-  "length": "4:55"
+  "youtube": {
+    "id": "ROep295X9Rs",
+    "url": "https://youtu.be/ROep295X9Rs",
+    "version": "v1"
+  },
+  "length": "5:42"
 }
