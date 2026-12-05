@@ -1,0 +1,244 @@
+1
+00:00:01,000 --> 00:00:06,923
+Telnyx can send and receive your text messages, not only your calls.
+
+2
+00:00:06,923 --> 00:00:12,526
+This video shows the Telnyx tab of the SMS settings, how to make
+
+3
+00:00:12,526 --> 00:00:19,170
+Telnyx the default SMS provider, and how to give one number its own provider.
+
+4
+00:00:23,770 --> 00:00:29,119
+The messaging inbox needs a provider that carries the texts.
+
+5
+00:00:29,119 --> 00:00:36,250
+Many teams already use Telnyx for their calls, and want one provider and one bill.
+
+6
+00:00:37,000 --> 00:00:40,196
+A text provider needs three things from you:
+
+7
+00:00:40,196 --> 00:00:44,351
+a key to send with, an address to deliver replies to, and a
+
+8
+00:00:44,351 --> 00:00:48,570
+way to prove that a delivery really comes from the provider.
+
+9
+00:00:49,320 --> 00:00:54,658
+The Telnyx tab holds all three, with a short guide to where each
+
+10
+00:00:54,658 --> 00:00:57,860
+value is found in the Telnyx portal.
+
+11
+00:01:02,060 --> 00:01:04,933
+Turn on the Telnyx SMS feature.
+
+12
+00:01:04,933 --> 00:01:12,000
+It adds a Telnyx tab under Settings, Communication, SMS, next to the other providers.
+
+13
+00:01:12,750 --> 00:01:19,218
+The default SMS provider sends for every number that does not name its own.
+
+14
+00:01:19,218 --> 00:01:23,770
+A number can also name its provider on its address.
+
+15
+00:01:24,520 --> 00:01:31,991
+Setting up the inbox, the numbers and the queues is covered in the messaging setup video.
+
+16
+00:01:31,991 --> 00:01:34,980
+This video is only about Telnyx.
+
+17
+00:01:39,155 --> 00:01:45,623
+Open Tools, Features, search for Telnyx, and enable Telnyx SMS.
+
+18
+00:01:45,623 --> 00:01:51,155
+It adds the Telnyx text provider to the SMS settings.
+
+19
+00:01:54,012 --> 00:02:00,194
+Open Settings, Communication, SMS, and choose the Telnyx tab.
+
+20
+00:02:00,194 --> 00:02:06,099
+In the Provider card, tick Enable the Telnyx SMS provider.
+
+21
+00:02:06,099 --> 00:02:11,912
+Telnyx then becomes a choice for the site's SMS provider.
+
+22
+00:02:12,363 --> 00:02:16,575
+The panel Where to find these values in Telnyx lists three things to
+
+23
+00:02:16,575 --> 00:02:21,073
+get from the Telnyx portal, each with a button that opens the right page.
+
+24
+00:02:21,525 --> 00:02:24,673
+API key is the key of your Telnyx account.
+
+25
+00:02:24,673 --> 00:02:28,806
+It is stored, and the box stays empty when you come back.
+
+26
+00:02:28,806 --> 00:02:31,365
+Enter a value only to replace it.
+
+27
+00:02:31,815 --> 00:02:34,494
+Messaging profile id is optional.
+
+28
+00:02:34,494 --> 00:02:38,066
+It sends through one Telnyx messaging profile.
+
+29
+00:02:38,066 --> 00:02:42,805
+Left empty, texts are sent with only the number they come from.
+
+30
+00:02:46,996 --> 00:02:49,193
+The Webhook card comes next.
+
+31
+00:02:49,193 --> 00:02:53,716
+Webhook URL is the address of your site that Telnyx delivers to.
+
+32
+00:02:53,716 --> 00:02:57,916
+Copy it, and set it as both the Webhook URL and the Webhook
+
+33
+00:02:57,916 --> 00:03:01,276
+Failover URL of your Telnyx messaging profile.
+
+34
+00:03:01,729 --> 00:03:05,350
+Public Key, in the same card, is the key that proves a delivery comes from Telnyx.
+
+35
+00:03:05,350 --> 00:03:08,189
+Copy it from the Public Keys tab of the portal's API Keys page.
+
+36
+00:03:08,641 --> 00:03:13,094
+Customers' texts and delivery receipts then reach your inbox.
+
+37
+00:03:13,094 --> 00:03:16,484
+The site must be reachable from the internet.
+
+38
+00:03:16,484 --> 00:03:22,201
+In the Advanced card, API base URL is an optional override that you leave empty.
+
+39
+00:03:22,201 --> 00:03:23,331
+Click Save.
+
+40
+00:03:27,567 --> 00:03:34,462
+On the Providers tab, choose Telnyx as the Default SMS provider, and save.
+
+41
+00:03:34,462 --> 00:03:40,237
+Every number that names no provider now texts through Telnyx.
+
+42
+00:03:40,717 --> 00:03:48,548
+To use Telnyx for one number only, open Interaction Center, Management, Omnichannel Addresses,
+
+43
+00:03:48,548 --> 00:03:50,584
+and edit the number.
+
+44
+00:03:50,584 --> 00:03:53,403
+Under Provider, choose Telnyx.
+
+45
+00:03:53,403 --> 00:03:58,337
+Use the tenant-default provider keeps the site's default.
+
+46
+00:04:02,566 --> 00:04:08,339
+To copy these settings to another site, open Tools, Deployments, Plans, add a
+
+47
+00:04:08,339 --> 00:04:12,026
+step to a plan, and choose Telnyx SMS Settings.
+
+48
+00:04:20,132 --> 00:04:25,921
+The step exports the provider's settings without its secrets, so enter the API
+
+49
+00:04:25,921 --> 00:04:29,574
+key and the Public Key again on the other site.
+
+50
+00:04:29,574 --> 00:04:33,502
+Telnyx Settings is the same kind of step for calls.
+
+51
+00:04:37,702 --> 00:04:40,558
+This demo site has no Telnyx account, so no text is sent in this video.
+
+52
+00:04:40,558 --> 00:04:42,932
+With a real key, send yourself a test text from the inbox.
+
+53
+00:04:43,682 --> 00:04:49,121
+Without the Public Key, your site cannot check that a delivery comes from Telnyx.
+
+54
+00:04:49,121 --> 00:04:51,122
+Set it before you go live.
+
+55
+00:04:51,872 --> 00:04:56,520
+The Telnyx tab of the telephony settings is for calls, and has a
+
+56
+00:04:56,520 --> 00:04:57,914
+key of its own.
+
+57
+00:04:57,914 --> 00:05:01,301
+Buying numbers is on the Telnyx Numbers page.
+
+58
+00:05:01,301 --> 00:05:03,492
+Both have their own videos.
+
+59
+00:05:05,492 --> 00:05:11,056
+Enable Telnyx SMS, enter the key, the public key and the webhook, and
+
+60
+00:05:11,056 --> 00:05:13,503
+choose it as your provider.
+
+61
+00:05:13,503 --> 00:05:15,432
+Thanks for watching.
+

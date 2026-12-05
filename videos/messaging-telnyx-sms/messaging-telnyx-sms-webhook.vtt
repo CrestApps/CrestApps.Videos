@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:03.190 --> 00:00:05.387
+The Webhook card comes next.
+
+00:00:05.387 --> 00:00:09.910
+Webhook URL is the address of your site that Telnyx delivers to.
+
+00:00:09.910 --> 00:00:14.110
+Copy it, and set it as both the Webhook URL and the Webhook
+
+00:00:14.110 --> 00:00:17.470
+Failover URL of your Telnyx messaging profile.
+
+00:00:17.924 --> 00:00:21.545
+Public Key, in the same card, is the key that proves a delivery comes from Telnyx.
+
+00:00:21.545 --> 00:00:24.384
+Copy it from the Public Keys tab of the portal's API Keys page.
+
+00:00:24.835 --> 00:00:29.289
+Customers' texts and delivery receipts then reach your inbox.
+
+00:00:29.289 --> 00:00:32.679
+The site must be reachable from the internet.
+
+00:00:32.679 --> 00:00:38.395
+In the Advanced card, API base URL is an optional override that you leave empty.
+
+00:00:38.395 --> 00:00:39.525
+Click Save.
+

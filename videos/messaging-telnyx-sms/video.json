@@ -1,0 +1,92 @@
+{
+  "title": "Text Messages with Telnyx: Set Up the Telnyx SMS Provider | CrestApps for Orchard Core",
+  "description": "Telnyx can carry your text messages as well as your calls. In CrestApps for Orchard Core the Telnyx SMS feature adds a Telnyx tab to the SMS settings: enable the provider, store the API key, optionally name a messaging profile, paste the public key that proves a delivery comes from Telnyx, and give Telnyx your site's webhook address. Then choose Telnyx as the default SMS provider, or as the provider of one number.\n\nIn this video:\n• Why Telnyx for texts\n• A feature, a tab and a default\n• The Telnyx tab: enable it, and enter the key\n• The webhook and the public key, where Telnyx delivers replies\n• Make Telnyx the provider for the site, or for one number\n• Before you go live",
+  "hashtags": [
+    "OrchardCore",
+    "Telnyx",
+    "SMS",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "Telnyx",
+    "SMS",
+    "text messaging",
+    "SMS provider",
+    "webhook",
+    "messaging inbox",
+    "contact center",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Messaging and SMS",
+    "Phones and Telephony"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:20",
+      "title": "Why Telnyx for texts"
+    },
+    {
+      "time": "0:58",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:36",
+      "title": "The Telnyx tab"
+    },
+    {
+      "time": "2:43",
+      "title": "The webhook and the public key"
+    },
+    {
+      "time": "3:24",
+      "title": "Make Telnyx the provider"
+    },
+    {
+      "time": "3:59",
+      "title": "Copy the settings to another site"
+    },
+    {
+      "time": "4:34",
+      "title": "Good to know"
+    },
+    {
+      "time": "5:04",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Phone and SMS provider setup (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/telephony-settings"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/telephony/telnyx"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Telnyx.Sms"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/telephony-settings.md",
+    "src/CrestApps.Docs/docs/telephony/telnyx.md"
+  ],
+  "length": "5:16"
+}
