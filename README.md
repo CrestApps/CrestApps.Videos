@@ -244,6 +244,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Skills and Certifications: Who Can Do What, and Until When](videos/workforce-skills-and-certifications) | 6:18 | [https://youtu.be/BLeuSLqD1eY](https://youtu.be/BLeuSLqD1eY) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Time Clock: Punches, Timesheets and Approvals](videos/workforce-time-clock) | 6:41 | [https://youtu.be/XWjXC_PCiAc](https://youtu.be/XWjXC_PCiAc) | CrestApps/CrestApps.OrchardCore |
 | [Time Clock Kiosks: Clock In With a Badge Number and a PIN](videos/workforce-time-clock-kiosks) | 4:23 | [https://youtu.be/d6yKyQe7GJw](https://youtu.be/d6yKyQe7GJw) | CrestApps/CrestApps.OrchardCore |
+| [Time Off: Types, Accrual Policies and Balances](videos/workforce-time-off) | 6:02 | [https://youtu.be/FQpqOiP4Kg8](https://youtu.be/FQpqOiP4Kg8) | CrestApps/CrestApps.OrchardCore |
 | [Workforce: Workers, Teams, Activity Codes and the Team Calendar](videos/workforce-workers) | 5:28 | [https://youtu.be/j-sWgj6Cabg](https://youtu.be/j-sWgj6Cabg) | CrestApps/CrestApps.OrchardCore |
 <!-- videos:end -->
 
