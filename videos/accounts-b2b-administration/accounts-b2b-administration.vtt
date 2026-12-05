@@ -1,0 +1,221 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.091
+Accounts and business buying come as several features, each with its own permission.
+
+00:00:06.091 --> 00:00:08.467
+This video is for the administrator:
+
+00:00:08.467 --> 00:00:12.370
+what to turn on, who may change what, how to report on business
+
+00:00:12.370 --> 00:00:16.500
+accounts, and how to move accounts and price lists to another site.
+
+00:00:21.100 --> 00:00:26.042
+Adding someone to an account lets them act for it, such as buying on its terms.
+
+00:00:26.042 --> 00:00:29.880
+So choosing an account's members is a permission of its own.
+
+00:00:30.630 --> 00:00:35.479
+Payment terms, credit limits and price lists decide what a business pays, and when.
+
+00:00:35.479 --> 00:00:39.510
+Only the people who agree those terms should be able to change them.
+
+00:00:40.260 --> 00:00:43.509
+And the accounts you set up on a test site should not have
+
+00:00:43.509 --> 00:00:45.540
+to be typed again on the live one.
+
+00:00:49.740 --> 00:00:51.930
+Accounts is the base feature.
+
+00:00:51.930 --> 00:00:57.687
+Account Members, Account Locations, Account Team and Account E-mail Domains add to it,
+
+00:00:57.687 --> 00:01:00.440
+and Accounts B2B adds business buying.
+
+00:01:01.190 --> 00:01:06.268
+Accounts are content items, so the content permissions of the Account type decide
+
+00:01:06.268 --> 00:01:08.136
+who may see and edit them.
+
+00:01:08.136 --> 00:01:12.280
+Two more permissions guard the members and the business settings.
+
+00:01:13.030 --> 00:01:18.123
+A report data source reads the business accounts, and deployment steps move accounts
+
+00:01:18.123 --> 00:01:20.160
+and price lists between sites.
+
+00:01:24.330 --> 00:01:27.689
+Open Tools, Features, and search for Account.
+
+00:01:27.689 --> 00:01:33.550
+Accounts adds the Account type, its list in the admin menu, and the account's page.
+
+00:01:41.490 --> 00:01:44.755
+Account Members lets users sign in for an account.
+
+00:01:44.755 --> 00:01:48.021
+Account Locations keeps the places an account has.
+
+00:01:48.021 --> 00:01:53.560
+Account Team, which needs the Staff feature, keeps the staff who look after each account.
+
+00:01:54.012 --> 00:01:59.088
+Account E-mail Domains keeps the e-mail domains an account's people write from, so
+
+00:01:59.088 --> 00:02:03.182
+a request from one of those addresses is filed under the account.
+
+00:02:03.633 --> 00:02:06.851
+Accounts B2B lets an account buy as a business.
+
+00:02:06.851 --> 00:02:12.254
+It turns on Account Members and Account Locations, because an account's members are
+
+00:02:12.254 --> 00:02:15.533
+its buyers and its locations are where it ships.
+
+00:02:19.833 --> 00:02:22.937
+Open Access Control, Roles, and edit a role.
+
+00:02:22.937 --> 00:02:24.488
+Search for Account.
+
+00:02:24.488 --> 00:02:29.702
+The Account type has its own content permissions, such as viewing, editing and
+
+00:02:29.702 --> 00:02:33.613
+deleting accounts, so a role can be given accounts alone.
+
+00:02:39.663 --> 00:02:44.966
+Manage the users who sign in for accounts shows the Members tab of an account's editor.
+
+00:02:44.966 --> 00:02:49.243
+Without it, a person can edit the account but not choose its members.
+
+00:02:52.763 --> 00:02:57.728
+Manage B2B accounts shows the Business tab, the Business buying section of the
+
+00:02:57.728 --> 00:03:02.752
+account's page, and the menus Commerce, B2B Accounts and Commerce, Price Lists.
+
+00:03:02.752 --> 00:03:05.293
+Administrators have both permissions.
+
+00:03:09.553 --> 00:03:14.298
+Commerce, B2B Accounts is the accounts list, narrowed by a search term to
+
+00:03:14.298 --> 00:03:16.821
+the accounts that buy as a business.
+
+00:03:16.821 --> 00:03:18.983
+The term is in the search box.
+
+00:03:25.220 --> 00:03:29.403
+Change true to false, and the list shows the accounts that do not
+
+00:03:29.403 --> 00:03:30.817
+buy as a business.
+
+00:03:30.817 --> 00:03:33.880
+Add a name after the term to find one account.
+
+00:03:38.144 --> 00:03:40.379
+Open Commerce, Price Lists.
+
+00:03:40.379 --> 00:03:44.780
+Each row shows how many prices by SKU the list has, and its
+
+00:03:44.780 --> 00:03:47.286
+percentage off everything else.
+
+00:03:47.286 --> 00:03:51.484
+Search price lists finds one by name, and Edit opens it.
+
+00:04:00.343 --> 00:04:02.092
+Delete removes a price list.
+
+00:04:02.092 --> 00:04:05.847
+The accounts that were on it pay the store's prices again, so check
+
+00:04:05.847 --> 00:04:08.573
+which accounts use a list before you delete it.
+
+00:04:12.867 --> 00:04:17.280
+When an account's buyer asks for approval, the order's page in the admin
+
+00:04:17.280 --> 00:04:20.675
+keeps a note of who asked, for which account, and why.
+
+00:04:20.675 --> 00:04:24.127
+A second note says which admin approved or rejected it.
+
+00:04:35.034 --> 00:04:37.046
+A rejected order is canceled.
+
+00:04:37.046 --> 00:04:41.184
+An approved one stays unpaid until the buyer pays it, and an order
+
+00:04:41.184 --> 00:04:45.954
+placed for an account is listed in the Orders section of that account's page.
+
+00:04:50.175 --> 00:04:54.972
+In the Report Builder, the B2B accounts source offers four data sets.
+
+00:04:54.972 --> 00:04:59.770
+B2B accounts has a row per account, with its terms, its credit limit,
+
+00:04:59.770 --> 00:05:02.585
+its budget and how many buyers it has.
+
+00:05:31.152 --> 00:05:36.035
+B2B buyers has a row per buyer, with the role and the order limit.
+
+00:05:36.035 --> 00:05:41.392
+Price lists and Price list entries hold each list and each price it sets.
+
+00:05:41.392 --> 00:05:45.122
+All four need the Manage B2B accounts permission.
+
+00:05:49.324 --> 00:05:52.610
+Open Tools, Deployments, Plans, and open a plan.
+
+00:05:52.610 --> 00:05:56.747
+The Price Lists step exports every price list with its prices.
+
+00:05:56.747 --> 00:06:02.284
+Importing the file again on the other site updates the lists instead of copying them.
+
+00:06:11.778 --> 00:06:16.308
+The Accounts step exports every account with its members, its locations and its
+
+00:06:16.308 --> 00:06:20.518
+business settings, and the records it holds if you leave that box ticked.
+
+00:06:26.549 --> 00:06:31.806
+For a spreadsheet instead, open Content, Export, and choose a type that belongs
+
+00:06:31.806 --> 00:06:33.970
+to accounts, such as Contact.
+
+00:06:33.970 --> 00:06:37.929
+The file has an Account column with each record's account.
+
+00:06:39.929 --> 00:06:43.910
+Turn on the features you need, give the right roles the two permissions,
+
+00:06:43.910 --> 00:06:47.841
+and move accounts and price lists between sites with a deployment plan.
+
+00:06:47.841 --> 00:06:49.169
+Thanks for watching.
+
