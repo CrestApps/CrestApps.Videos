@@ -1,0 +1,247 @@
+{
+  "title": "AI Webhooks",
+  "output": "ai-webhooks",
+  "spoken": {
+    "QA": "Q.A.",
+    "URL": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI Webhooks",
+      "subtitle": "Tell other systems what your AI conversations did",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "When an AI conversation starts, ends, is scored or raises an alert, another system often needs to know. This video shows how to subscribe an address to AI events, what each event means, and how to read the deliveries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why AI webhooks",
+      "subtitle": "The moment it happens, to the system that needs it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A help desk wants every finished AI conversation. A quality tool wants the scores. An on-call channel wants to hear when an alert triggers."
+            },
+            {
+              "id": "why-2",
+              "text": "Asking the site again and again for what changed is slow and wasteful. A webhook sends each event to an address you choose, the moment it happens."
+            },
+            {
+              "id": "why-3",
+              "text": "Each message is signed with a secret only you and the receiver know, and tried again until the receiver answers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two features, one page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Two features work together. Webhooks keeps the addresses, the secrets and the log of deliveries. AI Webhooks adds the AI events to choose from."
+            },
+            {
+              "id": "how-2",
+              "text": "Everything is on one page, Settings, Webhooks, for people who have the Manage webhooks permission."
+            },
+            {
+              "id": "how-3",
+              "text": "A webhook is a name, an address, and the events it receives. Each one has its own secret and its own list of deliveries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a webhook",
+      "subtitle": "Name, address and events",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Tools, Features, and enable AI Webhooks. It turns Webhooks on with it. Then open Settings, Webhooks, and click Add Webhook."
+            },
+            {
+              "id": "add-2",
+              "text": "In the General card, enter a Name, such as the system it feeds, and the URL of the receiver, which must start with https. The On switch stops a webhook sending without losing it."
+            },
+            {
+              "id": "add-3",
+              "text": "In the Events card, Every event, those added later too sends them all. Or tick only the ones the receiver needs, in the AI group."
+            },
+            {
+              "id": "add-4",
+              "text": "Click Save. The webhook's page opens with its Signing secret. Copy it into the receiving system, which uses it to check that each message came from your site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The AI events",
+      "subtitle": "What each one tells the receiver",
+      "short": "events",
+      "clips": [
+        {
+          "id": "04-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "AI conversation started is sent when a conversation starts, on any channel, and AI conversation ended when it ends."
+            },
+            {
+              "id": "ev-2",
+              "text": "AI conversation analyzed is sent when the analysis after a conversation finishes, with the details it picked out. AI conversation scored is sent each time a conversation is scored, by a QA cohort, a test or a workflow."
+            },
+            {
+              "id": "ev-3",
+              "text": "AI call handed to a person or transferred is sent when an AI call goes to an agent or to a phone number."
+            },
+            {
+              "id": "ev-4",
+              "text": "AI alert triggered is sent when an alert rule crosses its threshold, and AI alert resolved when it is back within it."
+            },
+            {
+              "id": "ev-5",
+              "text": "Events are sent once the conversation's work is saved, so a slow receiver never holds up a conversation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Read the deliveries",
+      "subtitle": "Every message, and whether it arrived",
+      "short": "deliveries",
+      "clips": [
+        {
+          "id": "05-deliveries",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "del-1",
+              "text": "On the list, each webhook shows On or Off, and how many events it sends. Click Deliveries to see what was sent to it."
+            },
+            {
+              "id": "del-2",
+              "text": "Each row is one message: the event, whether it is Pending, Delivered or Failed, when it was raised, the number of attempts, and the receiver's last answer. Filter by status narrows the list."
+            },
+            {
+              "id": "del-3",
+              "text": "Send a Test Event sends a ping to this webhook only, signed like any other, to check the receiver. Here the site cannot reach the address, so the page says the receiver did not take it, and why."
+            },
+            {
+              "id": "del-4",
+              "text": "Send Again sends a message once more, for example after you fix the receiver. A message that gets no success answer is also tried again by itself, less and less often, for about two days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Change, move or remove a webhook",
+      "subtitle": "New Secret, Delete, deployment plans and who may manage",
+      "short": "manage",
+      "clips": [
+        {
+          "id": "06-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "man-1",
+              "text": "If the secret may have leaked, edit the webhook and click New Secret. Deliveries are signed with the new secret from then on, so put it in the receiver straight away."
+            },
+            {
+              "id": "man-2",
+              "text": "Delete removes the webhook, and nothing more is sent to it. To pause it instead, turn off the On switch and save."
+            },
+            {
+              "id": "man-3",
+              "text": "To copy your webhooks to another site, add the Webhook subscriptions step to a deployment plan. The secret stays behind, so check each webhook's signing secret on the other site."
+            },
+            {
+              "id": "man-4",
+              "text": "To let someone else manage webhooks, open Access Control, Roles, edit their role, and tick Manage webhooks."
+            },
+            {
+              "id": "man-5",
+              "text": "An AI assistant can manage them too. With the Orchard Core AI Agent feature on, tick Webhooks Agent on an AI profile's Capabilities tab. It lists webhooks and their deliveries, adds or changes one, and sends a test."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Tips",
+      "subtitle": "Quick receivers, rules, and who may add webhooks",
+      "clips": [
+        {
+          "id": "07-tips",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "tip-1",
+              "text": "The receiver should answer quickly, and treat a message it has already seen as a repeat: every attempt of a delivery carries the same id."
+            },
+            {
+              "id": "tip-2",
+              "text": "When a rule decides what is sent, such as only the conversations that failed, use the Send Signed Webhook task in a workflow. The contact memory and integrations video shows it."
+            },
+            {
+              "id": "tip-3",
+              "text": "Give Manage webhooks only to the people who connect systems, because a webhook sends conversation data outside the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Subscribe an address, tick the AI events it needs, and the right system hears about every conversation, signed, and tried again until it answers. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

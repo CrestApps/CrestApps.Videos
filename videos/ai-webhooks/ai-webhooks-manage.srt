@@ -1,0 +1,52 @@
+1
+00:00:03,300 --> 00:00:07,326
+If the secret may have leaked, edit the webhook and click New Secret.
+
+2
+00:00:07,326 --> 00:00:11,137
+Deliveries are signed with the new secret from then on, so put it
+
+3
+00:00:11,137 --> 00:00:13,070
+in the receiver straight away.
+
+4
+00:00:23,620 --> 00:00:27,745
+Delete removes the webhook, and nothing more is sent to it.
+
+5
+00:00:27,745 --> 00:00:31,490
+To pause it instead, turn off the On switch and save.
+
+6
+00:00:37,204 --> 00:00:43,552
+To copy your webhooks to another site, add the Webhook subscriptions step to a deployment plan.
+
+7
+00:00:43,552 --> 00:00:49,084
+The secret stays behind, so check each webhook's signing secret on the other site.
+
+8
+00:00:58,257 --> 00:01:04,310
+To let someone else manage webhooks, open Access Control, Roles, edit their role,
+
+9
+00:01:04,310 --> 00:01:06,467
+and tick Manage webhooks.
+
+10
+00:01:10,655 --> 00:01:13,474
+An AI assistant can manage them too.
+
+11
+00:01:13,474 --> 00:01:18,441
+With the Orchard Core AI Agent feature on, tick Webhooks Agent on an
+
+12
+00:01:18,441 --> 00:01:20,857
+AI profile's Capabilities tab.
+
+13
+00:01:20,857 --> 00:01:26,495
+It lists webhooks and their deliveries, adds or changes one, and sends a test.
+

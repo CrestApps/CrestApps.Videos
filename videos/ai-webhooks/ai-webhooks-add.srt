@@ -1,0 +1,48 @@
+1
+00:00:03,193 --> 00:00:06,671
+Open Tools, Features, and enable AI Webhooks.
+
+2
+00:00:06,671 --> 00:00:09,058
+It turns Webhooks on with it.
+
+3
+00:00:09,058 --> 00:00:13,013
+Then open Settings, Webhooks, and click Add Webhook.
+
+4
+00:00:18,491 --> 00:00:22,766
+In the General card, enter a Name, such as the system it feeds,
+
+5
+00:00:22,766 --> 00:00:26,670
+and the URL of the receiver, which must start with https.
+
+6
+00:00:26,670 --> 00:00:30,511
+The On switch stops a webhook sending without losing it.
+
+7
+00:00:30,962 --> 00:00:35,837
+In the Events card, Every event, those added later too sends them all.
+
+8
+00:00:35,837 --> 00:00:39,942
+Or tick only the ones the receiver needs, in the AI group.
+
+9
+00:00:40,392 --> 00:00:41,374
+Click Save.
+
+10
+00:00:41,374 --> 00:00:44,551
+The webhook's page opens with its Signing secret.
+
+11
+00:00:44,551 --> 00:00:48,768
+Copy it into the receiving system, which uses it to check that each
+
+12
+00:00:48,768 --> 00:00:50,732
+message came from your site.
+
