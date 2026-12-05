@@ -11,6 +11,10 @@ on:
       tag:
         description: 'The release tag to publish, such as ai-profile-builder/v1'
         required: true
+      video_id:
+        description: 'Only when an earlier run uploaded the video and then failed (quota): its YouTube id, to finish it without uploading again'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -24,6 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      VIDEO_ID: ${{ inputs.video_id }}
       GH_TOKEN: ${{ github.token }}
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -79,7 +84,11 @@ jobs:
             echo "::error::$slug $version is already on YouTube. Publish a new version (youtube.py release) or edit video.json for metadata."
             exit 1
           fi
-          python tools/youtube/youtube.py publish "$slug" --file '${{ steps.file.outputs.path }}' --version "$version"
+          if [ -n "$VIDEO_ID" ]; then
+            python tools/youtube/youtube.py publish "$slug" --file '${{ steps.file.outputs.path }}' --version "$version" --video-id "$VIDEO_ID"
+          else
+            python tools/youtube/youtube.py publish "$slug" --file '${{ steps.file.outputs.path }}' --version "$version"
+          fi
 
       - name: Record the YouTube id
         run: |

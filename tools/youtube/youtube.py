@@ -10,6 +10,7 @@ Commands:
   python tools/youtube/youtube.py release <slug> --file <mp4>  create the draft GitHub release of the next version
   python tools/youtube/youtube.py publish <slug> --file <mp4>  upload with metadata, captions, thumbnail, playlists
          [--version vN] [--captions <srt>] [--thumbnail <jpg>] [--privacy private|unlisted|public] [--keep-previous]
+         [--video-id <id>]  finish a video already uploaded (when a run stopped after the upload): no new upload
   python tools/youtube/youtube.py update <slug>... | --all     push video.json's title, description, tags to YouTube
   python tools/youtube/youtube.py chapters <slug> --build <dir> compute chapter times from an assembled build
   python tools/youtube/youtube.py description <slug>           print the description exactly as YouTube gets it
@@ -280,21 +281,32 @@ def cmd_publish(args):
         status["publishAt"] = video["publishAt"]
 
     youtube = service()
-    request = youtube.videos().insert(
-        part="snippet,status",
-        body={"snippet": snippet(video), "status": status},
-        media_body=MediaFileUpload(args.file, chunksize=8 * 1024 * 1024, resumable=True),
-    )
 
-    response = None
-    while response is None:
-        progress, response = request.next_chunk()
-        if progress:
-            print(f"  uploaded {int(progress.progress() * 100)}%")
+    if args.video_id:
+        # The upload went through but the run stopped before the rest (the daily quota ran out on the captions, for
+        # example): finish that video instead of uploading it again.
+        video_id = args.video_id
+        youtube.videos().update(part="snippet,status", body={"id": video_id, "snippet": snippet(video), "status": status}).execute()
+        print(f"Finishing {args.slug} {version}, already uploaded: https://youtu.be/{video_id}")
+    else:
+        request = youtube.videos().insert(
+            part="snippet,status",
+            body={"snippet": snippet(video), "status": status},
+            media_body=MediaFileUpload(args.file, chunksize=8 * 1024 * 1024, resumable=True),
+        )
 
-    video_id = response["id"]
+        response = None
+        while response is None:
+            progress, response = request.next_chunk()
+            if progress:
+                print(f"  uploaded {int(progress.progress() * 100)}%")
+
+        video_id = response["id"]
+        print(f"Uploaded {args.slug} {version}: https://youtu.be/{video_id}")
+        # If anything below fails, this is the id to finish it with (publish --video-id), not a second upload.
+        print(f"  to finish it after a failure: publish {args.slug} --version {version} --video-id {video_id}")
+
     url = f"https://youtu.be/{video_id}"
-    print(f"Uploaded {args.slug} {version}: {url}")
 
     if captions:
         youtube.captions().insert(
@@ -538,6 +550,7 @@ def main():
         publish.add_argument("--privacy", choices=["private", "unlisted", "public"], help="default: video.json's privacyStatus")
         publish.add_argument("--keep-previous", action="store_true", help="leave the previous version as it is")
         publish.add_argument("--force", action="store_true")
+        publish.add_argument("--video-id", help="finish this already uploaded video instead of uploading the file again")
         publish.set_defaults(run=cmd_publish)
 
     release = commands.add_parser("release")
