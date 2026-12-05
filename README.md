@@ -121,6 +121,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Do Not Call Lists: Never Call a Number You Must Not Call](videos/do-not-call-lists) | 7:56 | [https://youtu.be/_TpY5tEpzBc](https://youtu.be/_TpY5tEpzBc) | CrestApps/CrestApps.OrchardCore |
 | [Digital Downloads: Sell Files and Deliver Them Safely](videos/downloads) | 5:11 | [https://youtu.be/Nq_HJ8uxs8k](https://youtu.be/Nq_HJ8uxs8k) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Schedule Visits and Run the Dispatch Board](videos/field-service-dispatch-board) | 6:23 | [https://youtu.be/9HlXZUkrnLY](https://youtu.be/9HlXZUkrnLY) | CrestApps/CrestApps.OrchardCore |
+| [Dispatch: Customer Notices, Visits at Risk, KPIs and Settings](videos/field-service-dispatch-in-the-field) | 6:09 | [https://youtu.be/xA-T3hNH4p0](https://youtu.be/xA-T3hNH4p0) | CrestApps/CrestApps.OrchardCore |
 | [Fundraising: Run a Donation Campaign With Tax Receipts](videos/fundraising) | 5:14 | [https://youtu.be/cadjonCpk1k](https://youtu.be/cadjonCpk1k) | CrestApps/CrestApps.OrchardCore |
 | [Gift Cards: Sell, Issue and Pay with a Code](videos/gift-cards) | 6:21 | [https://youtu.be/eXgOhLnrcYg](https://youtu.be/eXgOhLnrcYg) | CrestApps/CrestApps.OrchardCore |
 | [Headless Commerce API: Admin Setup for Your Own Storefront, App or Integration](videos/headless-api) | 6:42 | [https://youtu.be/_bFQhJF-o7Q](https://youtu.be/_bFQhJF-o7Q) | CrestApps/CrestApps.OrchardCore |
