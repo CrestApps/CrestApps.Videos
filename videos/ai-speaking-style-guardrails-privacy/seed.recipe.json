@@ -1,0 +1,54 @@
+{
+  "name": "ai-speaking-style-guardrails-privacy-seed",
+  "displayName": "Speaking style, guardrails and privacy demo",
+  "description": "One AI profile and an empty workflow for the Speaking Style, Guardrails and Privacy video.",
+  "author": "",
+  "website": "",
+  "version": "1.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "settings",
+      "DefaultAIDeploymentSettings": {
+        "DefaultChatDeploymentName": "gpt-4.1-mini",
+        "DefaultUtilityDeploymentName": "gpt-4.1-mini"
+      }
+    },
+    {
+      "name": "AIProfile",
+      "Profiles": [
+        {
+          "Source": "Azure",
+          "Name": "contoso-support",
+          "DisplayText": "Contoso support",
+          "WelcomeMessage": "Hello, how can I help you today?",
+          "Type": "Chat",
+          "TitleType": "InitialPrompt",
+          "Properties": {
+            "AIProfileMetadata": {
+              "SystemMessage": "You are the support assistant of Contoso, a bicycle shop. Opening hours are 9 to 6, Monday to Saturday. Returns are accepted within 30 days with the receipt."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "WorkflowType",
+      "data": [
+        {
+          "WorkflowTypeId": "4tell0a0supervisor0000000",
+          "Name": "Tell a supervisor",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [],
+          "Transitions": []
+        }
+      ]
+    }
+  ]
+}

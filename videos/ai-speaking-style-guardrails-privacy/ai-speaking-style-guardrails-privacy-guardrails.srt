@@ -1,0 +1,52 @@
+1
+00:00:03,216 --> 00:00:08,363
+On the profile's Content tab, the Guardrails card comes after Prompt Security.
+
+2
+00:00:08,363 --> 00:00:12,836
+Tick Check what the customer says, Check the AI's replies, or both.
+
+3
+00:00:13,316 --> 00:00:19,202
+Under Topics to refuse, tick the topics, such as Self-harm, Illegal activity, and
+
+4
+00:00:19,202 --> 00:00:21,976
+Medical, legal or financial advice.
+
+5
+00:00:22,429 --> 00:00:27,812
+Other topics to refuse describes topics of this profile alone, in a sentence
+
+6
+00:00:27,812 --> 00:00:30,569
+or two, such as competitors' prices.
+
+7
+00:00:31,020 --> 00:00:34,522
+Placeholder reply is what the AI says instead.
+
+8
+00:00:34,522 --> 00:00:38,226
+Left empty, it uses the default shown in the box.
+
+9
+00:00:38,226 --> 00:00:39,370
+Click Save.
+
+10
+00:00:39,821 --> 00:00:44,482
+Each check is one more request to the utility model, which judges what
+
+11
+00:00:44,482 --> 00:00:47,119
+a message asks for, not single words.
+
+12
+00:00:47,119 --> 00:00:51,841
+A refused message never reaches the model or the profile's tools, and a
+
+13
+00:00:51,841 --> 00:00:55,521
+refused reply is replaced before it is sent or spoken.
+
