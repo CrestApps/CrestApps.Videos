@@ -1,0 +1,265 @@
+{
+  "title": "Accounts and B2B for administrators",
+  "output": "accounts-b2b-administration",
+  "spoken": {
+    "B2B": "B to B",
+    "CRM": "C.R.M.",
+    "SKU": "S.K.U."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Accounts and B2B for administrators",
+      "subtitle": "Features, permissions, reports and deployment",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Accounts and business buying come as several features, each with its own permission. This video is for the administrator: what to turn on, who may change what, how to report on business accounts, and how to move accounts and price lists to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why it needs an administrator",
+      "subtitle": "Accounts touch money and sign-ins",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Adding someone to an account lets them act for it, such as buying on its terms. So choosing an account's members is a permission of its own."
+            },
+            {
+              "id": "why-2",
+              "text": "Payment terms, credit limits and price lists decide what a business pays, and when. Only the people who agree those terms should be able to change them."
+            },
+            {
+              "id": "why-3",
+              "text": "And the accounts you set up on a test site should not have to be typed again on the live one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Six features, two permissions, two deployment steps",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Accounts is the base feature. Account Members, Account Locations, Account Team and Account E-mail Domains add to it, and Accounts B2B adds business buying."
+            },
+            {
+              "id": "how-2",
+              "text": "Accounts are content items, so the content permissions of the Account type decide who may see and edit them. Two more permissions guard the members and the business settings."
+            },
+            {
+              "id": "how-3",
+              "text": "A report data source reads the business accounts, and deployment steps move accounts and price lists between sites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The features",
+      "subtitle": "What each one adds",
+      "short": "features",
+      "clips": [
+        {
+          "id": "03-features",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "Open Tools, Features, and search for Account. Accounts adds the Account type, its list in the admin menu, and the account's page."
+            },
+            {
+              "id": "feat-2",
+              "text": "Account Members lets users sign in for an account. Account Locations keeps the places an account has. Account Team, which needs the Staff feature, keeps the staff who look after each account."
+            },
+            {
+              "id": "feat-dom",
+              "text": "Account E-mail Domains keeps the e-mail domains an account's people write from, so a request from one of those addresses is filed under the account."
+            },
+            {
+              "id": "feat-3",
+              "text": "Accounts B2B lets an account buy as a business. It turns on Account Members and Account Locations, because an account's members are its buyers and its locations are where it ships."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Permissions",
+      "subtitle": "Who may see, edit and manage accounts",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "04-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Search for Account. The Account type has its own content permissions, such as viewing, editing and deleting accounts, so a role can be given accounts alone."
+            },
+            {
+              "id": "perm-2",
+              "text": "Manage the users who sign in for accounts shows the Members tab of an account's editor. Without it, a person can edit the account but not choose its members."
+            },
+            {
+              "id": "perm-3",
+              "text": "Manage B2B accounts shows the Business tab, the Business buying section of the account's page, and the menus Commerce, B2B Accounts and Commerce, Price Lists. Administrators have both permissions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Find the business accounts",
+      "subtitle": "The B2B Accounts list and its search term",
+      "short": "find",
+      "clips": [
+        {
+          "id": "05-find",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "find-1",
+              "text": "Commerce, B2B Accounts is the accounts list, narrowed by a search term to the accounts that buy as a business. The term is in the search box."
+            },
+            {
+              "id": "find-2",
+              "text": "Change true to false, and the list shows the accounts that do not buy as a business. Add a name after the term to find one account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Keep price lists tidy",
+      "subtitle": "Search, edit and delete",
+      "short": "price-lists",
+      "clips": [
+        {
+          "id": "06-pricelists",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Commerce, Price Lists. Each row shows how many prices by SKU the list has, and its percentage off everything else. Search price lists finds one by name, and Edit opens it."
+            },
+            {
+              "id": "list-2",
+              "text": "Delete removes a price list. The accounts that were on it pay the store's prices again, so check which accounts use a list before you delete it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "An order's approval trail",
+      "subtitle": "Who asked, and who decided",
+      "short": "trail",
+      "clips": [
+        {
+          "id": "07-trail",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "trail-1",
+              "text": "When an account's buyer asks for approval, the order's page in the admin keeps a note of who asked, for which account, and why. A second note says which admin approved or rejected it."
+            },
+            {
+              "id": "trail-2",
+              "text": "A rejected order is canceled. An approved one stays unpaid until the buyer pays it, and an order placed for an account is listed in the Orders section of that account's page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Report on business accounts",
+      "subtitle": "The B2B accounts data source",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "08-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "In the Report Builder, the B2B accounts source offers four data sets. B2B accounts has a row per account, with its terms, its credit limit, its budget and how many buyers it has."
+            },
+            {
+              "id": "rep-2",
+              "text": "B2B buyers has a row per buyer, with the role and the order limit. Price lists and Price list entries hold each list and each price it sets. All four need the Manage B2B accounts permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Move accounts and price lists",
+      "subtitle": "Deployment steps, and the spreadsheet export",
+      "short": "move",
+      "clips": [
+        {
+          "id": "09-move",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "move-1",
+              "text": "Open Tools, Deployments, Plans, and open a plan. The Price Lists step exports every price list with its prices. Importing the file again on the other site updates the lists instead of copying them."
+            },
+            {
+              "id": "move-2",
+              "text": "The Accounts step exports every account with its members, its locations and its business settings, and the records it holds if you leave that box ticked."
+            },
+            {
+              "id": "move-3",
+              "text": "For a spreadsheet instead, open Content, Export, and choose a type that belongs to accounts, such as Contact. The file has an Account column with each record's account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Turn on the features you need, give the right roles the two permissions, and move accounts and price lists between sites with a deployment plan. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

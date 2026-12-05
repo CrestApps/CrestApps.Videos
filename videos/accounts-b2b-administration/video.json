@@ -1,0 +1,111 @@
+{
+  "title": "Accounts and B2B for Administrators: Permissions, Reports, Deployment | CrestApps for Orchard Core",
+  "description": "Accounts and business buying come as several features, each with its own permission. Adding someone to an account lets them act for it, and payment terms and price lists decide what a business pays, so who may change them has to be decided on purpose. This video is the administrator's side of CrestApps Accounts and Accounts B2B.\n\nIn this video:\n• Why accounts need an administrator, and how the features, permissions and deployment steps are organized\n• The six features and what each adds\n• The permissions: the Account type's content permissions, the members permission and the B2B permission\n• The B2B Accounts list and its search term\n• Keeping price lists tidy: search, edit and delete\n• An order's approval trail in the admin\n• The B2B accounts data source of the Report Builder\n• Moving accounts and price lists to another site, and the Account column of the export",
+  "hashtags": [
+    "OrchardCore",
+    "B2B",
+    "SiteAdmin",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "accounts",
+    "B2B",
+    "administration",
+    "permissions",
+    "roles",
+    "price lists",
+    "Report Builder",
+    "deployment plan",
+    "business accounts",
+    "ecommerce",
+    "ASP.NET Core",
+    ".NET"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Commerce and Store",
+    "Site Administration and Setup",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why it needs an administrator"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:21",
+      "title": "The features"
+    },
+    {
+      "time": "2:16",
+      "title": "Permissions"
+    },
+    {
+      "time": "3:06",
+      "title": "Find the business accounts"
+    },
+    {
+      "time": "3:34",
+      "title": "Keep price lists tidy"
+    },
+    {
+      "time": "4:09",
+      "title": "An order's approval trail"
+    },
+    {
+      "time": "4:46",
+      "title": "Report on business accounts"
+    },
+    {
+      "time": "5:46",
+      "title": "Move accounts and price lists"
+    },
+    {
+      "time": "6:38",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Accounts (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/accounts"
+    },
+    {
+      "label": "B2B Accounts (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/b2b-accounts"
+    },
+    {
+      "label": "Technical guide: Accounts",
+      "url": "https://orchardcore.crestapps.com/docs/modules/accounts"
+    },
+    {
+      "label": "Technical guide: Accounts B2B",
+      "url": "https://orchardcore.crestapps.com/docs/modules/accounts-b2b"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Accounts.B2B"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/accounts.md",
+    "src/CrestApps.Docs/docs/modules/accounts-b2b.md"
+  ],
+  "length": "6:50"
+}
