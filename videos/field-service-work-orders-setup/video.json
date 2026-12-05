@@ -1,0 +1,95 @@
+{
+  "title": "Work Orders: Set Up Service Levels, Checklists and Job Types | CrestApps for Orchard Core",
+  "description": "A field service company does the same kinds of job again and again, and typing the details in by hand on every job lets them drift: a safety check is skipped, a promise to the customer is forgotten, a part never reaches the invoice. In CrestApps Work Orders, a work order type holds what a kind of job needs, so every work order made from it starts with the same duration, priority, checklists, lines and service level.\n\nIn this video:\n• Why work order types, and how the lists under Field Service and the service levels fit together\n• Service levels: a policy for work orders, counted in business hours, the warning, minutes to respond and resolve by priority, and the statuses that pause the timers\n• Checklists: sections, kinds of answer, required questions, and questions shown only after a given answer\n• Work order types: duration, crew, priority, billing, skills and certifications, signature, photos, checklists and lines\n• Sub-statuses, such as Waiting for parts under On hold, and what can't be deleted while it is in use\n• How a work order starts from its type",
+  "hashtags": [
+    "OrchardCore",
+    "FieldService",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "field service",
+    "work orders",
+    "work order types",
+    "service level agreement",
+    "SLA",
+    "checklists",
+    "field service management",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Field Service"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why set up work order types"
+    },
+    {
+      "time": "0:52",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:35",
+      "title": "Set up a service level"
+    },
+    {
+      "time": "2:46",
+      "title": "Make a checklist"
+    },
+    {
+      "time": "3:46",
+      "title": "Add a work order type"
+    },
+    {
+      "time": "5:09",
+      "title": "Add a sub-status"
+    },
+    {
+      "time": "5:54",
+      "title": "How they fit together"
+    },
+    {
+      "time": "6:22",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Work Orders (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/field-service/work-orders"
+    },
+    {
+      "label": "Service Levels (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/administration/service-levels"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/work-orders"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.WorkOrders"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/field-service/work-orders.md",
+    "src/CrestApps.Docs/docs/modules/work-orders.md"
+  ],
+  "length": "6:31"
+}

@@ -1,0 +1,259 @@
+{
+  "title": "Work Orders: Set Up the Jobs You Do",
+  "output": "field-service-work-orders-setup",
+  "spoken": {
+    "ppm": "P.P.M.",
+    "N/A": "N.A."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Work Orders: Set Up the Jobs You Do",
+      "subtitle": "Service levels, checklists, sub-statuses and work order types",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Before the first work order, you describe the jobs you do. This video sets up a service level, a checklist, a work order type and a sub-status, and shows how every work order gets them from its type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why set up work order types",
+      "subtitle": "The same job, done the same way every time",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A field service company does the same kinds of job again and again: a repair, an installation, a yearly service. Each kind takes the same time, checks and parts."
+            },
+            {
+              "id": "why-2",
+              "text": "Typed in by hand on every job, those details drift. A safety check is skipped, and a part never reaches the invoice."
+            },
+            {
+              "id": "why-3",
+              "text": "A work order type holds what a kind of job needs. Every work order made from it starts with the same duration, priority, checklists, lines and service level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three lists under Field Service, and service levels",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Service level policies say how fast work orders are responded to and resolved, by priority. They are kept with the policies of every other kind of work, under Content, Service Levels."
+            },
+            {
+              "id": "how-2",
+              "text": "The rest is under Field Service. Checklists hold the questions answered on the job, such as safety checks and readings."
+            },
+            {
+              "id": "how-3",
+              "text": "Sub-Statuses are finer statuses inside a status, such as waiting for parts while on hold."
+            },
+            {
+              "id": "how-4",
+              "text": "Work Order Types bring them together, with billing and what finishing the job takes. Add the service level and the checklists first, so the type can pick them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Set up a service level",
+      "subtitle": "How fast you respond and resolve",
+      "short": "service-level",
+      "clips": [
+        {
+          "id": "03-service-level",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sl-1",
+              "text": "Open Content, Service Levels, and click Add Policy. Available Policy Types lists each kind of work. Click Add on Work orders."
+            },
+            {
+              "id": "sl-2",
+              "text": "Enter a Name, such as Standard service. For shows Work orders, and it can't be changed. Counted on picks the business hours the targets are counted in, or Around the clock."
+            },
+            {
+              "id": "sl-3",
+              "text": "Warn at is a percentage of a target. At 80, the warning comes when four fifths of the time is gone."
+            },
+            {
+              "id": "sl-4",
+              "text": "Under Targets, each priority has a row, with the minutes allowed for Response and for Resolution. Responding means making the work order ready, scheduling it or starting it, and resolving means completing it. An empty cell means no target."
+            },
+            {
+              "id": "sl-5",
+              "text": "The Work Orders card is what Field Service adds to a policy. Under Pause in, tick the statuses that stop the timers, such as On hold."
+            },
+            {
+              "id": "sl-6",
+              "text": "Click Save, and the list shows the policy with what it is for, its targets, its hours and its warning. Service Levels has its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Make a checklist",
+      "subtitle": "The questions answered on the job",
+      "short": "checklist",
+      "clips": [
+        {
+          "id": "04-checklist",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cl-1",
+              "text": "Open Field Service, Checklists, and click Add checklist. Enter a Name, such as Furnace safety check. Each row under Questions is one question."
+            },
+            {
+              "id": "cl-2",
+              "text": "Section groups questions under a heading, such as Before or After. Question is what the technician reads, with an optional line of help under it, and Answer is the kind of answer: Yes or no, Pass, fail or N/A, Number, Photo and more."
+            },
+            {
+              "id": "cl-3",
+              "text": "Tick Required for a question that must be answered before the work order is completed. For a Number, From and To set the range, and Unit or meter holds the unit, such as ppm. For a list of answers, Choices takes one per line."
+            },
+            {
+              "id": "cl-4",
+              "text": "Click Save, then open the checklist again. Shown when lists the saved questions. Choose Heat exchanger and type Fail, and the photo is asked for only when that check fails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Add a work order type",
+      "subtitle": "What every job of a kind starts with",
+      "short": "type",
+      "clips": [
+        {
+          "id": "05-type",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "type-1",
+              "text": "Open Field Service, Work Order Types, and click Add work order type. Enter a Name, such as Furnace repair, and pick the Color it has on the dispatch board."
+            },
+            {
+              "id": "type-2",
+              "text": "Usual duration is in minutes, People needed is the size of the crew, and Usual priority is what each work order starts with. Under Service level, choose Standard service."
+            },
+            {
+              "id": "type-3",
+              "text": "Under Billing, Billed has three choices: Not billed, At a fixed price, or For the time and materials used. A fixed price needs the Fixed price and its Currency."
+            },
+            {
+              "id": "type-4",
+              "text": "The Who Can Do It card shows when your site has skills or certifications. Choose a skill with its lowest Level, and tick a certification, and dispatch offers only technicians who have them."
+            },
+            {
+              "id": "type-5",
+              "text": "Under Finishing the Job, tick The customer must sign, and enter the Photos needed. The work order can't be completed without them."
+            },
+            {
+              "id": "type-6",
+              "text": "Under Checklists, tick Furnace safety check. Then list the Lines Every Work Order Starts With: a Kind, a Description, a Quantity, a Unit price, and whether the line is Billed."
+            },
+            {
+              "id": "type-7",
+              "text": "Click Save. The list shows the type with its priority, its minutes, its billing and its service level, and Add Work Order on its row starts a job of that type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Add a sub-status",
+      "subtitle": "Finer statuses, and a clock that stops",
+      "short": "sub-status",
+      "clips": [
+        {
+          "id": "06-sub-status",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "Open Field Service, Sub-Statuses, and click Add sub-status. Enter a Name, such as Waiting for parts, choose On hold in the Under list, the status it belongs to, and pick a Color."
+            },
+            {
+              "id": "sub-2",
+              "text": "Tick Stops the service level clock, so the time spent waiting for a part doesn't count against the target, and click Save."
+            },
+            {
+              "id": "sub-3",
+              "text": "In each of these lists, search by name, and use Edit or Delete on a row. A type that work orders use can't be deleted, nor a checklist that a type uses."
+            },
+            {
+              "id": "sub-4",
+              "text": "A service level policy is protected the same way: under Content, Service Levels, the page names the work order types that still use it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "How they fit together",
+      "subtitle": "A work order starts from its type",
+      "clips": [
+        {
+          "id": "07-together",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fit-1",
+              "text": "Open Field Service, Work Orders, click Add Work Order and choose Furnace repair. The form opens with the type's priority, its minutes and its lines already filled in."
+            },
+            {
+              "id": "fit-2",
+              "text": "Once created, the work order carries the checklist, the service level's targets, and the rule that the customer must sign. Working a work order has its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Describe each kind of job once, and every work order starts complete. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
