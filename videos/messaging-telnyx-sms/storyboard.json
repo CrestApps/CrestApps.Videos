@@ -1,0 +1,226 @@
+{
+  "title": "Text messages with Telnyx",
+  "output": "messaging-telnyx-sms",
+  "spoken": {
+    "Telnyx": "Tel nix",
+    "SMS": "S.M.S.",
+    "API": "A.P.I.",
+    "URL": "U.R.L.",
+    "id": "I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Text messages with Telnyx",
+      "subtitle": "The Telnyx tab of the SMS settings",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Telnyx can send and receive your text messages, not only your calls. This video shows the Telnyx tab of the SMS settings, how to make Telnyx the default SMS provider, and how to give one number its own provider."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why Telnyx for texts",
+      "subtitle": "One provider for calls and texts",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The messaging inbox needs a provider that carries the texts. Many teams already use Telnyx for their calls, and want one provider and one bill."
+            },
+            {
+              "id": "why-2",
+              "text": "A text provider needs three things from you: a key to send with, an address to deliver replies to, and a way to prove that a delivery really comes from the provider."
+            },
+            {
+              "id": "why-3",
+              "text": "The Telnyx tab holds all three, with a short guide to where each value is found in the Telnyx portal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A feature, a tab and a default",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on the Telnyx SMS feature. It adds a Telnyx tab under Settings, Communication, SMS, next to the other providers."
+            },
+            {
+              "id": "how-2",
+              "text": "The default SMS provider sends for every number that does not name its own. A number can also name its provider on its address."
+            },
+            {
+              "id": "how-3",
+              "text": "Setting up the inbox, the numbers and the queues is covered in the messaging setup video. This video is only about Telnyx."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The Telnyx tab",
+      "subtitle": "Enable it, and enter the key",
+      "short": "tab",
+      "clips": [
+        {
+          "id": "03-tab",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tab-0",
+              "text": "Open Tools, Features, search for Telnyx, and enable Telnyx SMS. It adds the Telnyx text provider to the SMS settings."
+            },
+            {
+              "id": "tab-1",
+              "text": "Open Settings, Communication, SMS, and choose the Telnyx tab. In the Provider card, tick Enable the Telnyx SMS provider. Telnyx then becomes a choice for the site's SMS provider."
+            },
+            {
+              "id": "tab-2",
+              "text": "The panel Where to find these values in Telnyx lists three things to get from the Telnyx portal, each with a button that opens the right page."
+            },
+            {
+              "id": "tab-3",
+              "text": "API key is the key of your Telnyx account. It is stored, and the box stays empty when you come back. Enter a value only to replace it."
+            },
+            {
+              "id": "tab-4",
+              "text": "Messaging profile id is optional. It sends through one Telnyx messaging profile. Left empty, texts are sent with only the number they come from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The webhook and the public key",
+      "subtitle": "Where Telnyx delivers replies, and how the site trusts them",
+      "short": "webhook",
+      "clips": [
+        {
+          "id": "04-webhook",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "web-1",
+              "text": "The Webhook card comes next. Webhook URL is the address of your site that Telnyx delivers to. Copy it, and set it as both the Webhook URL and the Webhook Failover URL of your Telnyx messaging profile."
+            },
+            {
+              "id": "web-key",
+              "text": "Public Key, in the same card, is the key that proves a delivery comes from Telnyx. Copy it from the Public Keys tab of the portal's API Keys page."
+            },
+            {
+              "id": "web-2",
+              "text": "Customers' texts and delivery receipts then reach your inbox. The site must be reachable from the internet. In the Advanced card, API base URL is an optional override that you leave empty. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Make Telnyx the provider",
+      "subtitle": "For the whole site, or for one number",
+      "short": "default",
+      "clips": [
+        {
+          "id": "05-default",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "def-1",
+              "text": "On the Providers tab, choose Telnyx as the Default SMS provider, and save. Every number that names no provider now texts through Telnyx."
+            },
+            {
+              "id": "def-2",
+              "text": "To use Telnyx for one number only, open Interaction Center, Management, Omnichannel Addresses, and edit the number. Under Provider, choose Telnyx. Use the tenant-default provider keeps the site's default."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Copy the settings to another site",
+      "subtitle": "A deployment plan step",
+      "short": "deploy",
+      "clips": [
+        {
+          "id": "06-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dpl-1",
+              "text": "To copy these settings to another site, open Tools, Deployments, Plans, add a step to a plan, and choose Telnyx SMS Settings."
+            },
+            {
+              "id": "dpl-2",
+              "text": "The step exports the provider's settings without its secrets, so enter the API key and the Public Key again on the other site. Telnyx Settings is the same kind of step for calls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "Before you go live",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "This demo site has no Telnyx account, so no text is sent in this video. With a real key, send yourself a test text from the inbox."
+            },
+            {
+              "id": "know-2",
+              "text": "Without the Public Key, your site cannot check that a delivery comes from Telnyx. Set it before you go live."
+            },
+            {
+              "id": "know-3",
+              "text": "The Telnyx tab of the telephony settings is for calls, and has a key of its own. Buying numbers is on the Telnyx Numbers page. Both have their own videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Enable Telnyx SMS, enter the key, the public key and the webhook, and choose it as your provider. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
