@@ -1,0 +1,52 @@
+1
+00:00:03,205 --> 00:00:09,954
+Open Design, Workflows, and edit a workflow that starts with a Timer, here Release tests.
+
+2
+00:00:09,954 --> 00:00:15,565
+Click Add Task, and under AI Conversations, add Simulate AI Conversation.
+
+3
+00:00:20,693 --> 00:00:23,481
+Profile is the AI profile under test.
+
+4
+00:00:23,481 --> 00:00:29,381
+Customer describes who the simulated customer is, what they want and how they behave.
+
+5
+00:00:29,381 --> 00:00:34,113
+Variables gives the test the conversation variables it starts with.
+
+6
+00:00:34,590 --> 00:00:40,739
+Under Evaluation, Criteria lists the conditions the conversation must meet, one per line.
+
+7
+00:00:40,739 --> 00:00:45,594
+Most customer turns is where the test stops, and Passing score is the
+
+8
+00:00:45,594 --> 00:00:47,600
+lowest score that passes.
+
+9
+00:00:48,052 --> 00:00:52,942
+Label names the run, such as Release tests, so reports can group the results.
+
+10
+00:00:52,942 --> 00:00:58,302
+Customer model and Judge model choose the models that play the customer and score it.
+
+11
+00:00:58,759 --> 00:00:59,943
+Click Save.
+
+12
+00:00:59,943 --> 00:01:03,217
+The task ends on Passed, Failed or Error.
+
+13
+00:01:03,217 --> 00:01:06,629
+Connect Failed and Error to a notification.
+

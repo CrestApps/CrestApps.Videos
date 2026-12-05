@@ -1,0 +1,96 @@
+{
+  "title": "AI Quality in Workflows: Scheduled Tests, Alerts, Tools and Reports | CrestApps for Orchard Core",
+  "description": "Tests that someone has to remember to run stop being run, and an alert that only sends an email is easy to miss. The CrestApps AI Quality feature also works outside its own pages: workflow tasks run a simulated conversation on a schedule and watch a metric, workflow events start when an alert rule triggers or resolves, AI tools let an assistant answer questions about scores, tests, test runs, alerts and conversations, and a Report Builder data set holds one row for every evaluation.\n\nIn this video:\n• Why automate AI quality, and how the tasks, events, tools and data set fit together\n• Run tests on a schedule with the Simulate AI Conversation task\n• Watch a metric from a workflow with Check AI Conversation Metric\n• React to an alert rule with the AI Alert Triggered and AI Alert Resolved events\n• Ask an assistant about quality: the AI Quality and AI Conversations tools\n• Your own quality reports from the Conversation evaluations data set\n• The permission that tests, QA cohorts and alert rules share",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "AIQuality",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI quality",
+    "AI testing",
+    "AI evaluation",
+    "AI alerts",
+    "workflows",
+    "AI tools",
+    "Report Builder",
+    "AI assistant",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why automate AI quality"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:28",
+      "title": "Run tests on a schedule"
+    },
+    {
+      "time": "2:36",
+      "title": "Watch a metric from a workflow"
+    },
+    {
+      "time": "3:58",
+      "title": "React to an alert rule"
+    },
+    {
+      "time": "5:16",
+      "title": "Ask an assistant about quality"
+    },
+    {
+      "time": "6:23",
+      "title": "Your own quality reports"
+    },
+    {
+      "time": "7:25",
+      "title": "Who can manage quality"
+    },
+    {
+      "time": "7:51",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Test and Monitor AI Conversations (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/conversation-quality"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/conversation-quality"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Quality"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/conversation-quality.md"
+  ],
+  "length": "8:04"
+}
