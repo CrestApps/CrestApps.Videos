@@ -1,0 +1,236 @@
+1
+00:00:01,000 --> 00:00:05,200
+The Service Desk comes with reports on how many tickets arrive, how fast
+
+2
+00:00:05,200 --> 00:00:08,700
+they are answered, who solves them and what the work costs.
+
+3
+00:00:08,700 --> 00:00:13,222
+This video goes through every ticket report, and shows the Tickets data source
+
+4
+00:00:13,222 --> 00:00:14,730
+for building your own.
+
+5
+00:00:19,330 --> 00:00:21,939
+The ticket list shows what is open today.
+
+6
+00:00:21,939 --> 00:00:26,270
+It does not show whether this month was busier than the last, or slower.
+
+7
+00:00:27,020 --> 00:00:29,692
+Yet the same questions return every month:
+
+8
+00:00:29,692 --> 00:00:34,034
+how many tickets, how fast were they answered, who solved them, and what
+
+9
+00:00:34,034 --> 00:00:35,370
+did the work cost.
+
+10
+00:00:36,120 --> 00:00:40,137
+The ticket reports answer them from what each ticket recorded:
+
+11
+00:00:40,137 --> 00:00:45,100
+when it was created, answered, solved and reopened, and the time logged on it.
+
+12
+00:00:49,300 --> 00:00:53,643
+With the Reports feature on, the ticket reports are on the Reports page,
+
+13
+00:00:53,643 --> 00:00:56,260
+next to the reports of the other modules.
+
+14
+00:00:57,010 --> 00:00:59,355
+They sit in three categories:
+
+15
+00:00:59,355 --> 00:01:06,390
+Operations for volume and speed, Agent Performance for people and time, and Executive for accounts.
+
+16
+00:01:07,140 --> 00:01:11,384
+You need the View ticket reports permission, and each report counts only the
+
+17
+00:01:11,384 --> 00:01:12,730
+tickets you may see.
+
+18
+00:01:13,480 --> 00:01:17,580
+For anything else, the Report Builder has a Tickets data source.
+
+19
+00:01:21,783 --> 00:01:23,025
+Open Reports.
+
+20
+00:01:23,025 --> 00:01:26,619
+Under Operations, open Ticket Volume and Backlog.
+
+21
+00:01:26,619 --> 00:01:31,129
+Choose the days at the top and click Show; the report starts on
+
+22
+00:01:31,129 --> 00:01:32,893
+the last thirty days.
+
+23
+00:01:33,345 --> 00:01:38,067
+The Summary counts the tickets Created and Solved in those days, and those
+
+24
+00:01:38,067 --> 00:01:43,735
+Open now, Overdue now, which are past their next service-level target, and Unassigned now.
+
+25
+00:01:44,185 --> 00:01:48,097
+Below are the tickets created and solved by day, the age of the
+
+26
+00:01:48,097 --> 00:01:52,179
+open tickets, from under a day to over four weeks, and the backlog
+
+27
+00:01:52,179 --> 00:01:56,715
+at the start of each day, which the site records once a day for each desk.
+
+28
+00:01:57,165 --> 00:02:02,553
+Ticket Distribution splits the tickets created in the period by channel, by desk,
+
+29
+00:02:02,553 --> 00:02:06,455
+by ticket type, by priority, and by where they stand now.
+
+30
+00:02:10,662 --> 00:02:15,847
+Ticket Response and Resolution Times shows how many tickets got a first response
+
+31
+00:02:15,847 --> 00:02:20,490
+from an agent, the median first response, the median time to solve, and
+
+32
+00:02:20,490 --> 00:02:22,902
+the share solved on first contact.
+
+33
+00:02:23,506 --> 00:02:28,486
+By priority gives the median and the average of both times for each priority.
+
+34
+00:02:28,486 --> 00:02:32,866
+These are calendar times, counted from when the ticket was created.
+
+35
+00:02:33,333 --> 00:02:37,124
+Ticket Service Level Compliance counts in business hours.
+
+36
+00:02:37,124 --> 00:02:41,697
+For each target, and for each account, it shows the targets that ended
+
+37
+00:02:41,697 --> 00:02:47,593
+in the period, met or breached, the compliance, and those running now that are already late.
+
+38
+00:02:51,780 --> 00:02:57,250
+Under Agent Performance, Ticket Agent and Team Performance lists, by assignee and by
+
+39
+00:02:57,250 --> 00:03:02,476
+team, the tickets solved, the median times, how many were reopened or escalated,
+
+40
+00:03:02,476 --> 00:03:06,730
+how many were solved on first contact, and the tickets open now.
+
+41
+00:03:08,395 --> 00:03:13,421
+With Time Tracker, Ticket Time adds up the time logged on tickets, Billable
+
+42
+00:03:13,421 --> 00:03:17,889
+and Not billed, by person, by account, by desk and by ticket type,
+
+43
+00:03:17,889 --> 00:03:20,805
+and lists the tickets with the most time.
+
+44
+00:03:21,256 --> 00:03:26,228
+Ticket Resolution and Work Time compares how long solved tickets took with how
+
+45
+00:03:26,228 --> 00:03:28,182
+long people worked on them:
+
+46
+00:03:28,182 --> 00:03:33,806
+the median work time, the effort, which adds up every person's time, and the touch ratio.
+
+47
+00:03:34,258 --> 00:03:38,730
+Under Executive, Account Health puts each account on one line:
+
+48
+00:03:38,730 --> 00:03:45,176
+tickets opened, solved and open now, targets met, satisfaction from the requesters' ratings,
+
+49
+00:03:45,176 --> 00:03:49,188
+time worked, and the share of its agreement hours used.
+
+50
+00:03:53,370 --> 00:03:59,517
+For a question no report answers, open Reports, Report Builder and start a report.
+
+51
+00:03:59,517 --> 00:04:02,870
+The data source Tickets has six data sets.
+
+52
+00:04:03,892 --> 00:04:07,132
+Tickets has one row for each ticket as it is.
+
+53
+00:04:07,132 --> 00:04:13,040
+Ticket replies and notes, Ticket changes and Ticket links have a row for each of those.
+
+54
+00:04:13,040 --> 00:04:19,012
+Ticket backlog holds the open tickets of each day, and Ticket categories the categories.
+
+55
+00:04:19,465 --> 00:04:24,368
+Pick Tickets, add the desk and the status as columns and count the rows:
+
+56
+00:04:24,368 --> 00:04:28,768
+a table of tickets by desk and status, which you can save, chart
+
+57
+00:04:28,768 --> 00:04:31,345
+and share like any designed report.
+
+58
+00:04:33,345 --> 00:04:39,026
+Eight reports answer the everyday questions, and the Tickets data source answers the rest.
+
+59
+00:04:39,026 --> 00:04:40,565
+Thanks for watching.
+
