@@ -1,0 +1,229 @@
+{
+  "title": "Service Desk: Ticket Types and Categories",
+  "output": "service-desk-ticket-types-and-categories",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: Ticket Types and Categories",
+      "subtitle": "The right questions for each request",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A ticket type is a kind of request with its own questions, and categories say what a ticket is about. This video makes a ticket type, sets what its tickets start with, and uses categories to route tickets and choose the questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why ticket types",
+      "subtitle": "One form does not fit every request",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A password reset, a broken laptop and a question about pay need different information. One form for all of them asks too much, or too little."
+            },
+            {
+              "id": "why-2",
+              "text": "A ticket type is a content type with the Ticket part. Each kind of request has its own fields, and its own desk, team, priority and service level to start with."
+            },
+            {
+              "id": "why-3",
+              "text": "Categories sort the tickets of a type, such as Hardware, then Laptop. A category can send a ticket to another desk or team, and a field can show only for the categories it applies to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Content types and a taxonomy",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Ticket types are under Design, Content Definition, Content Types. The Tickets feature makes one, named Ticket, whose title is the Subject."
+            },
+            {
+              "id": "how-2",
+              "text": "The Ticket part's settings on the type say what a ticket of that type starts with, who may send it, and which taxonomy holds its categories."
+            },
+            {
+              "id": "how-3",
+              "text": "Categories are the terms of a taxonomy, edited with your content items. Each term carries the Ticket category part, with routing of its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Make a ticket type",
+      "subtitle": "A content type with the Ticket part",
+      "short": "Make a ticket type",
+      "clips": [
+        {
+          "id": "03-type",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "type-1",
+              "text": "Open Design, Content Definition, Content Types and create a type, such as HR request. Add the Title part and the Ticket part to it, and save."
+            },
+            {
+              "id": "type-2",
+              "text": "Then add the fields the type should ask for. Click Add Field, name it Start date, choose a Date field and save. Agents find the type under the New Ticket button of the ticket list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Ticket part's settings",
+      "subtitle": "What a ticket of the type starts with",
+      "short": "Ticket part settings",
+      "clips": [
+        {
+          "id": "04-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Edit the Ticket part on the type to open its settings. Desk is the desk a ticket of this type goes to when none is chosen, such as one created by a workflow or an e-mail."
+            },
+            {
+              "id": "set-2",
+              "text": "Team sends its tickets to a team before the desk's default team. Priority is the priority they start with, and Service-level policy is used before the desk's policy."
+            },
+            {
+              "id": "set-3",
+              "text": "With the Skills feature on, Required skills limits assignment to team members who hold every one of the skills you choose."
+            },
+            {
+              "id": "set-4",
+              "text": "Customers can submit it offers the type to customers in the portal, on desks that serve customers. Description for customers tells them what the type is for."
+            },
+            {
+              "id": "set-5",
+              "text": "Categories names the taxonomy whose terms are this type's categories. A category is required makes people choose one, and Only the most specific category has them pick Laptop rather than Hardware. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Categories",
+      "subtitle": "Terms that route tickets",
+      "short": "Categories",
+      "clips": [
+        {
+          "id": "05-categories",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cat-1",
+              "text": "Categories live in a taxonomy. Open the IT categories taxonomy from your content items. Its term type is Ticket category, and terms nest: Laptop and Printer are under Hardware."
+            },
+            {
+              "id": "cat-2",
+              "text": "Edit a category, such as Network. Its values are what a ticket of this category starts with: Desk, Team, Priority and Service-level policy. Leave a value empty to take it from the category above, then from the ticket type."
+            },
+            {
+              "id": "cat-3",
+              "text": "Only agents can choose it hides the category, and those under it, from customers. Description for customers shows under the picker, such as what to have ready."
+            },
+            {
+              "id": "cat-4",
+              "text": "Save the category, then publish the taxonomy. Changes to categories take effect once the taxonomy is published."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Questions that follow answers",
+      "subtitle": "Show a field only when it applies",
+      "short": "Conditional questions",
+      "clips": [
+        {
+          "id": "06-conditions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cond-1",
+              "text": "A field can show only when it applies. Edit the IT request type, then its Laptop model field, and find the card Show This Field When."
+            },
+            {
+              "id": "cond-2",
+              "text": "Each condition reads a field or value, such as the ticket category, with a condition such as is or is under, and a value. Here, Laptop model shows only for the Laptop category."
+            },
+            {
+              "id": "cond-3",
+              "text": "A condition can also read another field: Who else is affected shows only when Is this an outage is ticked. Leave the conditions empty to always show the field."
+            },
+            {
+              "id": "cond-4",
+              "text": "When the form is sent, what a hidden field holds is dropped, and its required setting doesn't count."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "On the ticket form",
+      "subtitle": "The questions appear as you answer",
+      "short": "On the ticket form",
+      "clips": [
+        {
+          "id": "07-form",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "see-1",
+              "text": "Open Service Desk, Tickets, then New Ticket, IT request. Choose the category one level at a time: Hardware, then Laptop. The Laptop model question appears."
+            },
+            {
+              "id": "see-2",
+              "text": "Tick Is this an outage, and Who else is affected appears. The same questions follow the answers in the Details card of a ticket, and in the portal and the web form when you use them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Ticket types ask the right questions for each kind of request, and categories send each ticket where it belongs. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Service Desk: Ticket Types, Categories and Conditional Questions | CrestApps for Orchard Core",
+  "description": "A password reset, a broken laptop and a question about pay need different information, and one form for all of them asks too much or too little. In the CrestApps Service Desk a ticket type is a content type with the Ticket part: each kind of request has its own fields and its own desk, team, priority and service level to start with. Categories from a taxonomy sort its tickets, route them, and decide which questions show.\n\nIn this video:\n• Why ticket types and categories, and where they are in the admin\n• Making a ticket type: a content type with the Ticket part and its own fields\n• The Ticket part's settings: desk, team, priority, service-level policy, required skills, customers and categories\n• Categories: a taxonomy of Ticket category terms with their own desk, team, priority and policy\n• Showing a field only when it applies, by category or by another answer\n• The questions on the New Ticket form",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service desk",
+    "help desk",
+    "tickets",
+    "ticket types",
+    "ticket categories",
+    "conditional fields",
+    "taxonomy",
+    "content types",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Contact Center",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why ticket types"
+    },
+    {
+      "time": "0:54",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:28",
+      "title": "Make a ticket type"
+    },
+    {
+      "time": "2:14",
+      "title": "The Ticket part's settings"
+    },
+    {
+      "time": "3:20",
+      "title": "Categories"
+    },
+    {
+      "time": "4:20",
+      "title": "Questions that follow answers"
+    },
+    {
+      "time": "5:11",
+      "title": "On the ticket form"
+    },
+    {
+      "time": "5:52",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Ticket types and categories (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/service-desk/ticket-types-and-categories"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tickets/ticket-types-and-categories"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Tickets"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/service-desk/ticket-types-and-categories.md",
+    "src/CrestApps.Docs/docs/modules/tickets/ticket-types-and-categories.md"
+  ],
+  "length": "6:03"
+}
