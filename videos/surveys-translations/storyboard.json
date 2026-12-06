@@ -1,0 +1,238 @@
+{
+  "title": "Surveys: translations",
+  "output": "surveys-translations",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "fr-FR": "F R dash F R"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: translations",
+      "subtitle": "One survey, every language",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A translated survey lets each respondent read the questions in their own language, while the answers stay in one set of results. This video shows how to translate a survey side by side, publish the translation, use a translation file, and keep translations current."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why translate a survey",
+      "subtitle": "Same questions, one set of results",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Customers and staff answer more often, and more carefully, when the questions are in their own language."
+            },
+            {
+              "id": "why-2",
+              "text": "A separate copy of the survey for each language splits the answers, and every change has to be made in each copy."
+            },
+            {
+              "id": "why-3",
+              "text": "Surveys keeps one survey and stores a translation of every text next to the original."
+            },
+            {
+              "id": "why-4",
+              "text": "Each respondent sees their language, and all the answers land in the same responses and the same results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Cultures, a page of texts, a publish",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The languages come from the site. An administrator adds cultures in the localization settings, and the survey can be translated into each of them."
+            },
+            {
+              "id": "how-2",
+              "text": "Every survey has a Translations page in its side menu. It lists each text with its original on the left and the translation on the right."
+            },
+            {
+              "id": "how-3",
+              "text": "Translations are saved in the draft. Respondents see them after you publish the survey."
+            },
+            {
+              "id": "how-4",
+              "text": "A respondent sees the language of the link when the collector sets one, and the language of their browser otherwise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Open the Translations page",
+      "subtitle": "Pick the language",
+      "clips": [
+        {
+          "id": "03-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Open a survey and click Translations in the side menu. With one culture on the site, the page says so and asks for more cultures in the localization settings."
+            },
+            {
+              "id": "open-2",
+              "text": "With more cultures, the Culture card shows Translate into. Pick the language and click Open."
+            },
+            {
+              "id": "open-3",
+              "text": "The hint under the list counts the work: how many of the survey's texts are translated in this language."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Translate side by side",
+      "subtitle": "Original on the left",
+      "short": "Translate a survey",
+      "clips": [
+        {
+          "id": "04-translate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tr-1",
+              "text": "The texts are grouped in cards. Survey holds the title and the introduction, and Pages holds the page titles and descriptions."
+            },
+            {
+              "id": "tr-2",
+              "text": "Questions holds each question and its help text. Choices and Rows hold the options of choice questions and the rows of grids, and Endings holds the closing messages."
+            },
+            {
+              "id": "tr-3",
+              "text": "Type each translation in the box next to its original. A text you leave empty shows in the original language."
+            },
+            {
+              "id": "tr-4",
+              "text": "Click Save. The translation is saved in the draft, and the counter goes up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Publish and try it",
+      "subtitle": "What respondents see",
+      "clips": [
+        {
+          "id": "05-publish",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "Respondents see a translation only once it is published. Click Publish in the header, then publish the version on the publish page."
+            },
+            {
+              "id": "pub-2",
+              "text": "On Collectors, edit a link. Language takes a culture, such as fr-FR for French. Left empty, each visitor gets the language of their browser."
+            },
+            {
+              "id": "pub-3",
+              "text": "Open the link. The title, the questions, the choices and the ending show in French, and the answers go to the same survey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Use a translation file",
+      "subtitle": "For a translator outside the admin",
+      "short": "Use a translation file",
+      "clips": [
+        {
+          "id": "06-file",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "file-1",
+              "text": "A translator does not need the admin. Under Translation file, Export downloads a file with every original text for the chosen language."
+            },
+            {
+              "id": "file-2",
+              "text": "When the file comes back translated, choose it and click Import. A message says how many texts were imported into the draft."
+            },
+            {
+              "id": "file-3",
+              "text": "If someone reworded a text after the export, its translation is left out and a warning counts them. Export again and translate those texts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Keep translations current",
+      "subtitle": "Out of date, Check and Mark current",
+      "short": "Keep translations current",
+      "clips": [
+        {
+          "id": "07-current",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cur-1",
+              "text": "When someone changes an original text, its translation gets an Out of date badge and stops counting as translated. A warning under Translate into counts them."
+            },
+            {
+              "id": "cur-2",
+              "text": "Change the translation to match. If it still fits the text as it is, tick Mark current under it instead, and click Save."
+            },
+            {
+              "id": "cur-3",
+              "text": "Saving changes only the translations you changed or marked. A Check badge marks an older translation the site cannot vouch for: read it, then fix it or mark it current."
+            },
+            {
+              "id": "cur-4",
+              "text": "Respondents keep seeing the published translation until you publish again. With Surveys AI, Translate with AI writes a first translation for you to review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Translate a survey once, publish it, and every respondent reads it in their own language while the results stay together. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
