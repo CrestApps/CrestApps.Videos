@@ -1,0 +1,257 @@
+{
+  "title": "Chat interactions: your files and connected tools",
+  "output": "ai-chat-interactions-knowledge-and-mcp",
+  "spoken": {
+    "AI": "A.I.",
+    "MCP": "M.C.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Chat interactions: your files and connected tools",
+      "subtitle": "The Knowledge tab and the connections of an interaction",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A chat interaction can answer from more than the general knowledge of a model. This video shows how to add your own files to an interaction, point it at a data source, and let it use the tools of a connected server."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why add knowledge and tools",
+      "subtitle": "What a model does not know",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A model knows general things. It has not read the contract on your desk, or the articles of your site, and it cannot look anything up."
+            },
+            {
+              "id": "why-2",
+              "text": "In a chat interaction, you add that yourself, for one conversation: a file, a knowledge base, or the tools of another system."
+            },
+            {
+              "id": "why-3",
+              "text": "Nothing has to be built first. There is no profile to create, and whatever you add stays inside this one interaction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two tabs beside the chat",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Knowledge tab of an interaction holds your files, and the data source to answer from."
+            },
+            {
+              "id": "how-2",
+              "text": "The Capabilities tab holds what the AI may do: tools, agents, and the connections to Model Context Protocol servers."
+            },
+            {
+              "id": "how-3",
+              "text": "An administrator prepares two things once: the index that stores uploaded documents, and the connections to other servers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Before you start",
+      "subtitle": "The Documents card of the AI settings",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Artificial Intelligence, and find the Documents card. The Index profile is the index that stores every file people upload."
+            },
+            {
+              "id": "set-2",
+              "text": "Allow document uploads in chat interactions must be ticked. Without it, or without an index, the Knowledge tab has no upload area."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about a file",
+      "subtitle": "Upload it on the Knowledge tab",
+      "short": "documents",
+      "clips": [
+        {
+          "id": "04-documents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "doc-1",
+              "text": "Open Artificial Intelligence, Chat Interactions, and click New Chat. In the panel beside the chat, open the Knowledge tab."
+            },
+            {
+              "id": "doc-2",
+              "text": "Drag a file onto Drag and drop files here, or click Browse Files. Supported formats lists the kinds of file you can use. Here it is the return policy of a company."
+            },
+            {
+              "id": "doc-3",
+              "text": "The file is read, split into passages and indexed. When it is ready, it is listed under Attached files."
+            },
+            {
+              "id": "doc-4",
+              "text": "Then ask something that only the file answers: can I return opened software?"
+            },
+            {
+              "id": "doc-5",
+              "text": "The assistant searches the file and answers from it: opened software cannot be returned. The answer cites the file as a numbered source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Manage the files",
+      "subtitle": "Download, remove and how they are searched",
+      "short": "files",
+      "clips": [
+        {
+          "id": "05-files",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "file-1",
+              "text": "Each attached file has two buttons. Download File gives you the file back, and Remove File takes it out of the interaction, after you confirm."
+            },
+            {
+              "id": "file-2",
+              "text": "Document retrieval mode decides what the AI is given. Chunk gives it only the matching passages, and Hierarchical gives it the whole documents they come from. Use site default keeps the choice of your administrator."
+            },
+            {
+              "id": "file-3",
+              "text": "The files belong to this interaction only. Clear History empties the conversation, and keeps your documents and your settings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Answer from a data source",
+      "subtitle": "A knowledge base for one interaction",
+      "short": "datasource",
+      "clips": [
+        {
+          "id": "06-datasource",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ds-1",
+              "text": "The same tab can point the interaction at a knowledge base. In the Data Source card, pick one, here Help articles. No data source turns it off."
+            },
+            {
+              "id": "ds-2",
+              "text": "Tick Restrict answers to retrieved data only, and the model answers only from that data source, never from its general knowledge."
+            },
+            {
+              "id": "ds-3",
+              "text": "Ask how long express shipping takes. The answer comes from an article of the site. Strictness and Retrieved documents fine-tune the search, and their defaults, 3 and 5, work well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Use connected tools",
+      "subtitle": "A Model Context Protocol connection in a chat",
+      "short": "mcp-chat",
+      "clips": [
+        {
+          "id": "07-mcp",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mcp-1",
+              "text": "Open the Capabilities tab. The MCP Connections card lists the Model Context Protocol connections of your site. Each one brings the tools of another server."
+            },
+            {
+              "id": "mcp-2",
+              "text": "Tick a connection, here Contoso site tools. There is no Save button: the choice is saved as you make it."
+            },
+            {
+              "id": "mcp-3",
+              "text": "Ask a question that needs a tool: what is the date today? The assistant calls the tool on the connected server, and answers with what it returns."
+            },
+            {
+              "id": "mcp-4",
+              "text": "The connection is used in this interaction only. Untick it, and the next message goes to the model alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Use cases",
+      "subtitle": "Three ways to use it",
+      "clips": [
+        {
+          "id": "08-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Ask about a contract or a report once, without adding it to any assistant."
+            },
+            {
+              "id": "use-2",
+              "text": "Try a data source on a few questions, before you give it to a public profile."
+            },
+            {
+              "id": "use-3",
+              "text": "Check that the tools of a connected server work, before an assistant relies on them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Add a file, pick a data source, or tick a connection, and one interaction knows more and can do more. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
