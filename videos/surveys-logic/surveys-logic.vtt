@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.706
+Logic shows each respondent only what applies to them.
+
+00:00:04.706 --> 00:00:09.092
+This video builds rules that show a question, a choice or a page,
+
+00:00:09.092 --> 00:00:13.910
+branches that jump ahead, and reads them all back in the Logic Overview.
+
+00:00:18.510 --> 00:00:21.543
+One survey reaches many kinds of people:
+
+00:00:21.543 --> 00:00:24.709
+customers and visitors, happy and unhappy.
+
+00:00:24.709 --> 00:00:27.940
+Not every question applies to each of them.
+
+00:00:28.690 --> 00:00:33.321
+Every question that does not apply makes the survey longer, and long surveys
+
+00:00:33.321 --> 00:00:35.580
+are the ones people leave halfway.
+
+00:00:36.330 --> 00:00:41.077
+With logic, the answers already given decide what shows next:
+
+00:00:41.077 --> 00:00:45.470
+a follow-up question, an extra page, or an early ending.
+
+00:00:46.220 --> 00:00:50.125
+Rules are checked again on the server, so a question that is hidden
+
+00:00:50.125 --> 00:00:52.800
+cannot be answered by going around the page.
+
+00:00:57.000 --> 00:00:59.829
+A question has a Logic card in its editor.
+
+00:00:59.829 --> 00:01:04.426
+It decides when the question shows, when an answer is required, and when
+
+00:01:04.426 --> 00:01:05.900
+it can be answered.
+
+00:01:06.650 --> 00:01:10.436
+A choice can show only when a rule holds, and so can a
+
+00:01:10.436 --> 00:01:12.770
+whole page, in the page editor.
+
+00:01:13.520 --> 00:01:15.621
+A page also has Branches.
+
+00:01:15.621 --> 00:01:20.500
+When respondents leave the page, a branch can send them to a later
+
+00:01:20.500 --> 00:01:22.330
+page or to an ending.
+
+00:01:23.080 --> 00:01:28.061
+The Logic page of the survey, titled Logic Overview, lists every rule of
+
+00:01:28.061 --> 00:01:30.040
+the draft in plain words.
+
+00:01:34.268 --> 00:01:39.105
+Open the designer and click the question that asks what went wrong.
+
+00:01:39.105 --> 00:01:42.286
+In its Logic card, Shows is set to Always.
+
+00:01:42.286 --> 00:01:44.208
+Change it to Only when.
+
+00:01:50.657 --> 00:01:52.400
+Click Add condition.
+
+00:01:52.400 --> 00:01:55.817
+Under Question, pick the satisfaction rating.
+
+00:01:55.817 --> 00:02:00.307
+Under Comparison, pick is at most, and type two as the Value.
+
+00:02:00.773 --> 00:02:03.763
+The comparisons depend on the question:
+
+00:02:03.763 --> 00:02:09.212
+is, is one of, contains, is greater than, is between, is answered, and more.
+
+00:02:09.212 --> 00:02:12.003
+Unless is the opposite of Only when:
+
+00:02:12.003 --> 00:02:15.193
+it hides the question when the rule holds.
+
+00:02:22.461 --> 00:02:27.466
+Add condition adds another line, and Add group nests a set of conditions.
+
+00:02:27.466 --> 00:02:31.394
+All of these or Any of these says how the lines combine.
+
+00:02:31.394 --> 00:02:33.041
+Click Save Question.
+
+00:02:36.292 --> 00:02:40.582
+A rule reads questions on the same page or on earlier pages.
+
+00:02:40.582 --> 00:02:45.912
+When an answer changes and the question hides, the answer it had is removed.
+
+00:02:50.145 --> 00:02:56.059
+And this formula holds adds a formula to the rule, with question codes in square brackets.
+
+00:02:56.059 --> 00:02:59.385
+It is optional, and it is checked on the server.
+
+00:02:59.840 --> 00:03:04.303
+Required when makes an answer required only when its rule holds.
+
+00:03:04.303 --> 00:03:09.722
+Here the e-mail address is required when the respondent agrees to be contacted.
+
+00:03:09.722 --> 00:03:13.420
+For a yes or no question, the Value is true for Yes.
+
+00:03:13.870 --> 00:03:17.344
+Can be answered when works the other way around:
+
+00:03:17.344 --> 00:03:22.170
+when its rule does not hold, the question still shows, but read-only.
+
+00:03:26.346 --> 00:03:29.267
+A single choice can have its own rule.
+
+00:03:29.267 --> 00:03:34.314
+Under the choice, open Show this choice only when and add a condition.
+
+00:03:34.314 --> 00:03:38.896
+Here Waterproof lining shows only to owners of the rain jacket.
+
+00:03:45.557 --> 00:03:47.635
+A page can show by rule too.
+
+00:03:47.635 --> 00:03:50.323
+Click the Support page in the outline.
+
+00:03:50.323 --> 00:03:54.967
+In When the Page Shows, set Shows to Only when, and add the condition.
+
+00:04:00.459 --> 00:04:04.038
+A page rule reads the questions of earlier pages.
+
+00:04:04.038 --> 00:04:08.268
+When it does not hold, the respondent skips the whole page.
+
+00:04:08.268 --> 00:04:09.699
+Click Save Page.
+
+00:04:13.899 --> 00:04:18.370
+A branch sends respondents somewhere else when they leave a page.
+
+00:04:18.370 --> 00:04:22.399
+Click the first page, and under Branches click Add Branch.
+
+00:04:22.999 --> 00:04:24.289
+Build the rule:
+
+00:04:24.289 --> 00:04:26.993
+the respondent does not own a product.
+
+00:04:26.993 --> 00:04:29.881
+In Go to, pick a later page or an ending.
+
+00:04:29.881 --> 00:04:33.629
+Here it is the ending for people who are not customers.
+
+00:04:39.539 --> 00:04:42.220
+A page can have several branches.
+
+00:04:42.220 --> 00:04:47.513
+The first one whose rule holds is used; when none holds, the respondent
+
+00:04:47.513 --> 00:04:49.438
+goes to the next page.
+
+00:04:49.438 --> 00:04:52.119
+Click Save Page, then Save Draft.
+
+00:04:56.301 --> 00:04:59.165
+In the survey's side menu, click Logic.
+
+00:04:59.165 --> 00:05:03.557
+The Logic Overview has a card for each page, with lines for the
+
+00:05:03.557 --> 00:05:07.631
+question rules, the page rule, and where each branch goes.
+
+00:05:08.249 --> 00:05:11.996
+The Endings card lists the endings and the rule of each.
+
+00:05:11.996 --> 00:05:14.171
+The page only reads the draft:
+
+00:05:14.171 --> 00:05:16.769
+you change the rules in the designer.
+
+00:05:19.961 --> 00:05:23.726
+When something is wrong, such as a rule that reads a question of
+
+00:05:23.726 --> 00:05:28.191
+a later page, the card Problems to Fix Before Publishing lists it at the top.
+
+00:05:32.380 --> 00:05:35.786
+Click Preview and answer as an unhappy owner.
+
+00:05:35.786 --> 00:05:41.930
+With a rating of two, the follow-up question appears, and the Support page comes next.
+
+00:05:51.561 --> 00:05:54.499
+Start again and answer that you own no product.
+
+00:05:54.499 --> 00:05:58.601
+The branch skips the rest, and the survey finishes on the ending for
+
+00:05:58.601 --> 00:06:00.541
+people who are not customers.
+
+00:06:02.541 --> 00:06:09.256
+Rules on questions, choices and pages, branches between pages, and one overview to read them back:
+
+00:06:09.256 --> 00:06:12.162
+each respondent sees only what applies.
+
+00:06:12.162 --> 00:06:13.841
+Thanks for watching.
+

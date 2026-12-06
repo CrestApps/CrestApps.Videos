@@ -1,0 +1,95 @@
+{
+  "title": "Surveys: Show Questions, Skip Pages and Branch by Answer with Logic | CrestApps for Orchard Core",
+  "description": "A survey that asks everyone everything is long, and people abandon it. Logic in the CrestApps Surveys module shows each respondent only what applies to them: a question that appears after a certain answer, a choice or a whole page that shows by rule, and a branch that jumps to a later page or straight to an ending. This video builds each kind of rule in the designer, reads them back in the Logic Overview, and tries them in Preview.\n\nIn this video:\n• Why logic, and where rules live\n• Show a question only when an earlier answer calls for it\n• Conditions, groups, and All of these or Any of these\n• A formula, Required when and Can be answered when\n• Show a choice or a page by rule\n• Branches: jump to a later page or an ending\n• The Logic Overview and problems to fix before publishing\n• Try the rules in Preview",
+  "hashtags": [
+    "OrchardCore",
+    "Surveys",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "surveys",
+    "skip logic",
+    "branching",
+    "conditional questions",
+    "display logic",
+    "survey logic",
+    "forms",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why logic"
+    },
+    {
+      "time": "0:53",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:31",
+      "title": "Show a question by rule"
+    },
+    {
+      "time": "2:46",
+      "title": "Formula, required and read-only"
+    },
+    {
+      "time": "3:23",
+      "title": "Show a choice or a page"
+    },
+    {
+      "time": "4:10",
+      "title": "Branches"
+    },
+    {
+      "time": "4:53",
+      "title": "The Logic Overview"
+    },
+    {
+      "time": "5:29",
+      "title": "Try it"
+    },
+    {
+      "time": "6:01",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Logic (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/surveys/logic"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/surveys/logic"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Surveys"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/surveys/logic.md",
+    "src/CrestApps.Docs/docs/modules/surveys/logic.md"
+  ],
+  "length": "6:15"
+}
