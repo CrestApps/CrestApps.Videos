@@ -1,0 +1,280 @@
+{
+  "title": "Surveys: access, anonymity and limits",
+  "output": "surveys-access-and-anonymity",
+  "spoken": {
+    "CAPTCHA": "captcha",
+    "IP": "I.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: access, anonymity and limits",
+      "subtitle": "Who may respond, when, and how often",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Before a survey goes out, decide who may answer it, whether answers carry a name, when it is open, and how many times one person may respond. This video walks through the Access and Settings page of a survey, card by card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why access rules",
+      "subtitle": "Answers you can trust",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A staff survey answered by strangers, or a poll one person fills in twenty times, gives you numbers you cannot trust."
+            },
+            {
+              "id": "why-2",
+              "text": "People answer honestly about their manager or their visit only when they know nobody can trace the answer back to them."
+            },
+            {
+              "id": "why-3",
+              "text": "Each survey has its own rules: an audience, identified or anonymous responses, opening dates, limits per person, and how long responses are kept."
+            },
+            {
+              "id": "why-4",
+              "text": "The rules are checked every time someone starts, whichever link they came through."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Six cards on one page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Open Surveys, Surveys, then Access and Settings in the survey's menu, or in the side menu of any page of that survey."
+            },
+            {
+              "id": "how-2",
+              "text": "The cards are Survey, Who May Respond, Anonymity, When, Limits and Retention. One Save button saves them all."
+            },
+            {
+              "id": "how-3",
+              "text": "Settings, Surveys holds what every survey on the site starts with, and limits no survey can go under."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The Survey card",
+      "subtitle": "Title, technical name, notes and tags",
+      "short": "The Survey card",
+      "clips": [
+        {
+          "id": "03-survey",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sur-1",
+              "text": "Open Surveys, Surveys, and choose Access and Settings in the menu of the Customer satisfaction survey."
+            },
+            {
+              "id": "sur-2",
+              "text": "The Survey card holds the Title staff see, a Technical name, Notes that only staff see, and Tags. The survey list filters by tag. Everything on this page applies as soon as you save, without publishing again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Who may respond",
+      "subtitle": "Audience, CAPTCHA and a statement",
+      "short": "Who may respond",
+      "clips": [
+        {
+          "id": "04-audience",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "aud-1",
+              "text": "Audience has four choices. Anyone with the link needs no account. Signed-in users must sign in first."
+            },
+            {
+              "id": "aud-2",
+              "text": "Members of chosen audiences limits the survey to the user audiences ticked under Audiences. Only invited people accepts personal invitations and nothing else."
+            },
+            {
+              "id": "aud-3",
+              "text": "CAPTCHA asks respondents who are not signed in to pass a check before they start. It needs the reCAPTCHA feature."
+            },
+            {
+              "id": "aud-4",
+              "text": "Statement is a text respondents must accept before they start, such as a consent or an honor statement. Leave it empty to ask for none."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Anonymity",
+      "subtitle": "Identified or anonymous responses",
+      "short": "Anonymity",
+      "clips": [
+        {
+          "id": "05-anonymity",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ano-1",
+              "text": "Under Anonymity, Responses is either Identified, record who responded, or Anonymous, record nobody. Choose before the first response: once the survey has responses, this cannot change."
+            },
+            {
+              "id": "ano-2",
+              "text": "Record the IP address of identified responses is off unless you tick it, and never applies to an anonymous survey."
+            },
+            {
+              "id": "ano-3",
+              "text": "Minimum group size protects small groups. Lists, reports and exports of an anonymous survey hide any group with fewer responses than this, so five answers from one team cannot be singled out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "When the survey is open",
+      "subtitle": "Dates, a weekly schedule and idle responses",
+      "short": "When the survey is open",
+      "clips": [
+        {
+          "id": "06-when",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "whe-1",
+              "text": "On the When card, Opens and Closes set the first and last moment a response can start. Leave both empty for a survey with no dates."
+            },
+            {
+              "id": "whe-2",
+              "text": "Tick Allow responses to start only on some days and hours for a weekly schedule. Each day is All day, Closed, or Between two times, in the site time zone."
+            },
+            {
+              "id": "whe-3",
+              "text": "Abandon after sets how many idle hours an unfinished response may wait. After that it is marked abandoned and left out of the results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Limits",
+      "subtitle": "How many responses, and from whom",
+      "short": "Limits",
+      "clips": [
+        {
+          "id": "07-limits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lim-1",
+              "text": "Limits count Completed responses or Started responses per person: In total, A day, A week and A month. For a quiz, In total is the number of attempts."
+            },
+            {
+              "id": "lim-2",
+              "text": "Wait between responses makes a person wait some minutes before they respond again."
+            },
+            {
+              "id": "lim-3",
+              "text": "Recognize respondents by says how the survey knows a person: Their user account, Their invitation, A browser cookie, or Not at all. A cookie stops honest repeats only, because a respondent can clear it."
+            },
+            {
+              "id": "lim-4",
+              "text": "Most responses is for the whole survey: it stops accepting responses once that many are completed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Retention",
+      "subtitle": "How long responses are kept",
+      "short": "Retention",
+      "clips": [
+        {
+          "id": "08-retention",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ret-1",
+              "text": "On the Retention card, Keep responses for is a number of days. Leave it empty to keep responses."
+            },
+            {
+              "id": "ret-2",
+              "text": "Then decides what happens after those days: Delete them, or Remove who responded and keep the answers. Click Save to save every card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Defaults for every survey",
+      "subtitle": "Settings, Surveys",
+      "short": "Defaults for every survey",
+      "clips": [
+        {
+          "id": "09-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Surveys. The New Surveys card holds what a survey starts with: Keep responses for, Abandon after, and the Minimum group size of anonymous surveys."
+            },
+            {
+              "id": "set-2",
+              "text": "Smallest group size allowed is a floor for the whole site. No anonymous survey can show a smaller group, even when its owner asks for less."
+            },
+            {
+              "id": "set-3",
+              "text": "The Responding card sets the Largest upload of a file question, the Allowed redirect hosts an ending may send people to, and Invitation e-mails a day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One page decides who may respond, whether they are named, when, how often, and for how long the answers stay. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
