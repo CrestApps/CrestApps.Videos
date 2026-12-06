@@ -1,0 +1,191 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.546
+The learner pages are what people see when they take a course.
+
+00:00:04.546 --> 00:00:08.613
+This video follows a learner from the course catalog to the course page,
+
+00:00:08.613 --> 00:00:12.420
+through each kind of lesson in the player, to the completed course.
+
+00:00:17.020 --> 00:00:19.167
+Learners are not administrators.
+
+00:00:19.167 --> 00:00:22.727
+They need to find a course, see what it asks of them, and
+
+00:00:22.727 --> 00:00:26.400
+pick up where they stopped, without ever opening the admin.
+
+00:00:27.150 --> 00:00:29.371
+They also need to trust the record:
+
+00:00:29.371 --> 00:00:33.920
+what counts as done, what is still locked, and whether the course is complete.
+
+00:00:34.670 --> 00:00:38.498
+The learner pages do this on the front end of your site.
+
+00:00:38.498 --> 00:00:43.500
+Progress is decided on the server, so the page shows what the record holds.
+
+00:00:47.700 --> 00:00:50.653
+The Learner Pages feature adds the pages.
+
+00:00:50.653 --> 00:00:56.120
+The course catalog lists the published courses, and each course has its own page.
+
+00:00:56.870 --> 00:01:00.916
+The player shows one lesson at a time beside the course outline.
+
+00:01:00.916 --> 00:01:04.210
+It opens from the course page and from My learning.
+
+00:01:04.960 --> 00:01:09.686
+A learner needs the Access learning permission, which the Learner role has.
+
+00:01:09.686 --> 00:01:13.070
+My learning and the transcript have their own video.
+
+00:01:17.271 --> 00:01:20.216
+From My learning, click Course Catalog.
+
+00:01:20.216 --> 00:01:24.471
+It lists every published course and says how many it found.
+
+00:01:24.922 --> 00:01:29.895
+Each card shows the course's cover or a colored pattern, its title, its
+
+00:01:29.895 --> 00:01:33.512
+code, its dates when it has them, and its summary.
+
+00:01:33.962 --> 00:01:36.762
+Search course titles narrows the list.
+
+00:01:36.762 --> 00:01:43.252
+With the Course Categories feature on, a list of categories beside the courses filters them too.
+
+00:01:43.703 --> 00:01:46.103
+Click a course to open its page.
+
+00:01:50.314 --> 00:01:54.183
+The top of the course page shows the summary, the course code, the
+
+00:01:54.183 --> 00:01:58.374
+level, about how long the course takes, and how many items are required.
+
+00:01:58.826 --> 00:02:01.379
+Beside it is the one thing to do next.
+
+00:02:01.379 --> 00:02:06.194
+An enrolled learner sees their progress and Continue Where You Left Off, with
+
+00:02:06.194 --> 00:02:08.166
+the name of the next lesson.
+
+00:02:08.650 --> 00:02:11.776
+The Course Outline lists the lessons by section.
+
+00:02:11.776 --> 00:02:14.149
+Each lesson says what completes it:
+
+00:02:14.149 --> 00:02:18.200
+To do, then the condition, which turns into Done once it is met.
+
+00:02:18.653 --> 00:02:22.167
+A lesson that is not open yet has a lock and names the
+
+00:02:22.167 --> 00:02:23.983
+lesson to complete first.
+
+00:02:24.433 --> 00:02:30.240
+A visitor, or a learner who is not enrolled, can open the lessons marked Free preview.
+
+00:02:30.240 --> 00:02:33.143
+Everything else waits for an enrollment.
+
+00:02:37.341 --> 00:02:41.132
+The player has the Course Outline on one side and the lesson on
+
+00:02:41.132 --> 00:02:43.769
+the other, with the course progress above.
+
+00:02:43.769 --> 00:02:46.681
+Collapse All folds the sections of the outline.
+
+00:02:47.132 --> 00:02:51.880
+Above the lesson, a line gives its kind, its section, its place in
+
+00:02:51.880 --> 00:02:54.452
+the course and what completes it.
+
+00:02:54.908 --> 00:02:58.660
+A video lesson completes when enough of it has been watched.
+
+00:02:58.660 --> 00:03:03.378
+The outline, the progress and the condition update while the page stays open.
+
+00:03:03.828 --> 00:03:08.583
+Opening a locked lesson explains which lesson to complete first, with a button
+
+00:03:08.583 --> 00:03:09.828
+that goes to it.
+
+00:03:10.278 --> 00:03:13.826
+A file lesson lists its files under their own names.
+
+00:03:13.826 --> 00:03:17.618
+This one completes when the learner clicks Mark as Done.
+
+00:03:18.101 --> 00:03:20.823
+Next and Previous move through the outline.
+
+00:03:20.823 --> 00:03:25.045
+Text placed between lessons shows with the lesson it belongs to, and a
+
+00:03:25.045 --> 00:03:27.601
+link lesson completes when it is opened.
+
+00:03:28.053 --> 00:03:30.467
+An acknowledgement shows a statement.
+
+00:03:30.467 --> 00:03:34.960
+The learner ticks it and clicks Confirm, and the confirmation is kept with
+
+00:03:34.960 --> 00:03:36.813
+the statement and the date.
+
+00:03:40.998 --> 00:03:44.925
+When every required item is done, the course is completed.
+
+00:03:44.925 --> 00:03:49.588
+See Your Completion, or Finish on the last lesson, opens the panel You
+
+00:03:49.588 --> 00:03:54.558
+Completed This Course, with the date and the grade when the course has one.
+
+00:03:55.022 --> 00:03:59.411
+The panel links to My Transcript and to anything the completion earned, such
+
+00:03:59.411 --> 00:04:03.372
+as a certificate or a digital credential when your site issues them.
+
+00:04:03.839 --> 00:04:06.169
+The course page shows the same panel.
+
+00:04:06.169 --> 00:04:10.559
+Review the Course opens the player again, and the completion keeps its date
+
+00:04:10.559 --> 00:04:12.889
+whatever the learner does afterwards.
+
+00:04:14.889 --> 00:04:19.364
+The learner pages take a person from the catalog to a completed course,
+
+00:04:19.364 --> 00:04:22.328
+and show at every step what the record holds.
+
+00:04:22.328 --> 00:04:23.839
+Thanks for watching.
+
