@@ -229,7 +229,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [My Pay: Pay Statements, Tax Forms and Pay Details for Every Employee](videos/payroll-my-pay) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll Pay Items and the Pay Preview: Recurring Pay and Deductions](videos/payroll-pay-items) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll Pay Profiles: Set Up a Staff Member to Be Paid](videos/payroll-pay-profiles) | 5:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Payroll Pay Runs: Add a Run, Choose Who Is Paid and Enter Hours](videos/payroll-pay-runs) | 6:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Pay Runs: Add a Run, Choose Who Is Paid and Enter Hours](videos/payroll-pay-runs) | 6:04 | [https://youtu.be/EhR2U948Cgw](https://youtu.be/EhR2U948Cgw) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Pay Schedules and Pay Codes: Periods, Pay Dates and Pay Rules](videos/payroll-pay-schedules-and-pay-codes) | 6:34 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll: Read a Pay Statement and Stub, Take-Home Bonus and Retro Pay](videos/payroll-pay-statements) | 5:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll: Process a Pay Run, Pay by Deposit and Check, Reissue or Void](videos/payroll-process-and-pay) | 4:47 | not uploaded | CrestApps/CrestApps.OrchardCore |
@@ -284,6 +284,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Service Desk: AI Assistant for Suggested Replies and Triage](videos/service-desk-ai-assistant) | 5:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Answer a Ticket with Replies, Notes and Templates](videos/service-desk-answer-a-ticket) | 7:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Approvals by a Manager or Named Approvers](videos/service-desk-approvals) | 5:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk Ticket Boards: Columns, Drag and Drop and Team Boards](videos/service-desk-boards) | 6:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk Desks: Routing, Hours and the Priority Matrix](videos/service-desk-desks) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Getting Started with Tickets, Desks and Permissions](videos/service-desk-getting-started) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk Notifications and Notification Templates](videos/service-desk-notifications) | 4:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
