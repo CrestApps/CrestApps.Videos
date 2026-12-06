@@ -1,0 +1,257 @@
+{
+  "title": "Education Credits and External Learning",
+  "output": "learning-education-credits-and-external-learning",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "CPD": "C.P.D.",
+    "CEU": "C.E.U.",
+    "PDU": "P.D.U.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Education Credits and External Learning",
+      "subtitle": "Count learning in credits, wherever it happened",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Education credits count learning in hours or units. This video shows how to set up credit types, award credits for a course, let people record learning they did elsewhere, review it, and use credits in certifications and automation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why education credits",
+      "subtitle": "One count for all the learning a person does",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Many professions ask for a number of hours of learning every year: CPD hours, continuing education units, and the like."
+            },
+            {
+              "id": "why-2",
+              "text": "Part of that learning happens in your courses, and part of it somewhere else: a conference, a workshop, a course at another provider."
+            },
+            {
+              "id": "why-3",
+              "text": "Education credits keep one count for each person. Courses post credits when they are completed, and people record outside learning with evidence for a reviewer to accept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Credit types, courses, learners and reviewers",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Credit types are under Learning, Education Credits. Each course says how many credits of which type it awards, in its editor."
+            },
+            {
+              "id": "how-2",
+              "text": "A learner sees their totals on the My Education Credits page, and records outside learning there."
+            },
+            {
+              "id": "how-3",
+              "text": "Reviewers accept or reject what people record under Learning, External Learning. A certification path can ask for a number of credits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Credit types",
+      "subtitle": "The kinds of credit people earn",
+      "short": "types",
+      "clips": [
+        {
+          "id": "03-types",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "type-1",
+              "text": "Open Learning, Education Credits and click Add Credit Type. Enter a Name, the Unit shown after an amount, such as hours, and a Description."
+            },
+            {
+              "id": "type-2",
+              "text": "On the External Learning card, People can record external learning of this type decides whether learners may claim this credit for learning done elsewhere. Leave it unticked for credits only your courses award, and click Save."
+            },
+            {
+              "id": "type-3",
+              "text": "The list shows each type with its unit, and a badge on a type that takes no external learning. Deleting a type keeps the credits already earned, but courses that award it then award nothing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Credits for a course",
+      "subtitle": "What completing a course awards",
+      "short": "course",
+      "clips": [
+        {
+          "id": "04-course",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "crs-1",
+              "text": "Edit a course and find Education credits. Each row is a Credit type and the number of Credits the course awards."
+            },
+            {
+              "id": "crs-2",
+              "text": "Valid for (months) makes the credits expire; leave it empty for credits that never expire. Credits are awarded once, when a person completes the course. Click Publish."
+            },
+            {
+              "id": "crs-3",
+              "text": "The course page tells learners what they earn, before they enroll."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What learners see",
+      "subtitle": "My Education Credits and recording outside learning",
+      "short": "learner",
+      "clips": [
+        {
+          "id": "05-learner",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mine-1",
+              "text": "A learner opens My Education Credits. A card for each credit type shows the total they hold, and Credits Earned lists every entry with the day it was earned and the day it expires."
+            },
+            {
+              "id": "mine-2",
+              "text": "Under Record External Learning, the learner enters What you did, the Provider, the day it was Completed on, the Credit type and the Credits they claim. Only types that allow external learning are offered."
+            },
+            {
+              "id": "mine-3",
+              "text": "Evidence is a certificate or a transcript; only the learner and reviewers can open it. After Record, the entry is listed as Waiting for review, and no credits are added yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Review external learning",
+      "subtitle": "Accept or reject what people record",
+      "short": "review",
+      "clips": [
+        {
+          "id": "06-review",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rvw-1",
+              "text": "A reviewer opens Learning, External Learning. Each entry shows the learning, the person, the credits claimed, the provider and its state. The filter narrows the list to one state."
+            },
+            {
+              "id": "rvw-2",
+              "text": "Click Review to open an entry. The page shows the Learning, the Provider, the day it was completed, the Credits claimed and the Evidence file."
+            },
+            {
+              "id": "rvw-3",
+              "text": "Write a Note; it is kept with the review and shown to the person. Reject turns the claim down. Accept and Post the Credits adds the credits to the person's total."
+            },
+            {
+              "id": "rvw-4",
+              "text": "Back on My Education Credits, the learner's total has gone up, and the entry shows Accepted with the reviewer's note."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Credits and certifications",
+      "subtitle": "A requirement of a path, and credits taken back",
+      "short": "certifications",
+      "clips": [
+        {
+          "id": "07-certifications",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cert-1",
+              "text": "Credits can be a requirement of a certification path. On a certification type's Requirements card, choose Education credits earned, the credit type, and how many credits the person needs."
+            },
+            {
+              "id": "cert-2",
+              "text": "The Enrollments list can show the enrollments under review with its Needs review status. The Needs review card of such an enrollment can take back the credits the enrollment earned. The site posts a reversing entry, so totals and requirements stop counting them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Workflows, pipelines and permissions",
+      "subtitle": "Automate credits and move the setup",
+      "short": "automation",
+      "clips": [
+        {
+          "id": "08-automation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "auto-1",
+              "text": "In a workflow, two events start it: Education Credits Awarded and External Learning Submitted. The Award Education Credits task posts credits to a person, once for each Source id."
+            },
+            {
+              "id": "auto-2",
+              "text": "To load learning records from a file, a data pipeline ends in the Record external learning step. Map the fields for the user, the learning, the provider, the credits and the completion date, and choose the Credit type."
+            },
+            {
+              "id": "auto-3",
+              "text": "Each row is recorded as accepted and its credits are posted; rows that cannot be recorded go to the Rejected output. In a deployment plan, the Education credit types step carries the types to another site."
+            },
+            {
+              "id": "auto-4",
+              "text": "Two permissions control this area: Manage education credit types and award credits, and Accept or reject external learning. Only administrators hold them until you give them to a role under Security, Roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Education credits keep one count of a person's learning, from your courses and from anywhere else. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
