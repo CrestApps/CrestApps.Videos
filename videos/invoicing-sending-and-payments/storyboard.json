@@ -1,0 +1,255 @@
+{
+  "title": "Invoicing: Send Invoices and Take Payments",
+  "output": "invoicing-sending-and-payments",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Sending and payments",
+      "subtitle": "From issued to paid",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An issued invoice has to reach the customer and get paid. This video shows how to send, print and share an invoice, what the customer sees, how payments and deposits are recorded, and how orders get their invoices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why it matters",
+      "subtitle": "An invoice that arrives gets paid",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An invoice nobody received is not paid. And an invoice the customer cannot pay without calling you is paid late."
+            },
+            {
+              "id": "why-2",
+              "text": "Each invoice goes out by e-mail as a PDF, with a link to view it and a link to pay it. The same link can be pasted into any message."
+            },
+            {
+              "id": "why-3",
+              "text": "However the money arrives, online, by bank transfer, or as a deposit up front, the invoice shows what is paid and what is still due."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The invoice's page, the customer's pages, the ledger",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The page of an invoice has a Send and share card, with Send, Print, PDF and the Share link."
+            },
+            {
+              "id": "how-2",
+              "text": "Customers open the link without signing in, or find Invoices in their account on your site."
+            },
+            {
+              "id": "how-3",
+              "text": "Payments are recorded on the invoice's balance under Commerce, Transactions, and the invoice follows. The ledger has its own video."
+            },
+            {
+              "id": "how-4",
+              "text": "A draft has a Deposits card, to be paid part of a job first. With Orders on, orders get invoices too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Send an invoice",
+      "subtitle": "By e-mail, as a PDF",
+      "short": "Send an invoice",
+      "clips": [
+        {
+          "id": "03-send",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "send-1",
+              "text": "Open an issued invoice. In the Send and share card, click Send. To starts with the customer's billing e-mail. Copy to and Blind copy to take more addresses, separated by commas."
+            },
+            {
+              "id": "send-2",
+              "text": "The invoice is attached as a PDF, with a link to view it online and, while something is owed, a link to pay it. The message is the Invoice sent to its customer e-mail, under Settings, Commerce, Emails."
+            },
+            {
+              "id": "send-3",
+              "text": "Click Send. When e-mail is not set up for the site, this page says so, and you share the link instead. Sending a draft issues it first, when the settings allow it."
+            },
+            {
+              "id": "send-4",
+              "text": "Back on the invoice, the card says when it was sent, and later when the customer opened it. History keeps who it was sent to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Print and share",
+      "subtitle": "The PDF and the share link",
+      "short": "Print and share an invoice",
+      "clips": [
+        {
+          "id": "04-share",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "share-1",
+              "text": "Print shows the invoice as the customer gets it, with Print and Download PDF. The PDF button downloads it directly. Its look comes from the Invoices document template, which the video on Business Documents covers."
+            },
+            {
+              "id": "share-2",
+              "text": "Under Share link, Copy puts the link on the clipboard. Anyone with this link sees the invoice, and can pay it, without signing in. The invoicing settings say how many days it works."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What the customer sees",
+      "subtitle": "The link, and Invoices in their account",
+      "short": "What customers see",
+      "clips": [
+        {
+          "id": "05-customer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cust-1",
+              "text": "This is the page the link opens: the invoice, with Pay This Invoice, Download PDF and Print. Pay This Invoice opens the payment page with the amount due."
+            },
+            {
+              "id": "cust-2",
+              "text": "A customer who signs in finds Invoices in their account: every invoice billed to them, with its date, due date, total, what is still due and its status."
+            },
+            {
+              "id": "cust-3",
+              "text": "They open an invoice, or download its PDF. To pay several at once, they tick them and click Pay Selected. Invoices in different currencies are paid separately."
+            },
+            {
+              "id": "cust-4",
+              "text": "In the admin, the page of a business account has an Invoices section: what the account owes, how much is overdue, its latest invoices, and New Invoice, which starts an invoice billed to that account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Record a payment",
+      "subtitle": "Money that arrives outside the site",
+      "short": "Payments on an invoice",
+      "clips": [
+        {
+          "id": "06-payment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "When money arrives outside the site, open the invoice and click Open the transaction. Under Record an offline payment, enter the Amount, the Payment method and a Reference, and click Record Payment."
+            },
+            {
+              "id": "rec-2",
+              "text": "The invoice follows at once. Its badge reads Partly paid, the summary shows what is Paid and what is Still due, and History lists the payment."
+            },
+            {
+              "id": "rec-3",
+              "text": "To collect without waiting, tick Charge the customer's saved card in the editor's Payment card. When issued, the invoice is charged to their default saved card when it is due. With no card to charge, it is e-mailed to them to pay instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Ask for a deposit",
+      "subtitle": "Be paid part of a job first",
+      "short": "Ask for a deposit first",
+      "clips": [
+        {
+          "id": "07-deposit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To be paid part of a job first, save the invoice for the whole job as a draft. On its page, under Deposits, enter a Deposit percent, or an amount, and click Ask for a Deposit First."
+            },
+            {
+              "id": "dep-2",
+              "text": "A deposit invoice is drafted for that part, linked to the job's draft. Issue it and send it like any invoice. Its title reads Deposit Invoice."
+            },
+            {
+              "id": "dep-3",
+              "text": "When the deposit is paid, the job's draft lists it under Deposits. Click Deduct From This Invoice: a line takes what was paid off the total. Issue the invoice when the work is done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Invoices for orders",
+      "subtitle": "Draft orders and orders on account",
+      "short": "Invoices for orders",
+      "clips": [
+        {
+          "id": "08-orders",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ord-1",
+              "text": "With Orders on, an order you create for a buyer is a draft order. On its page, Send Invoice issues a numbered invoice from the order, in place of the order's own e-mail."
+            },
+            {
+              "id": "ord-2",
+              "text": "The order's page shows the invoice number and whether it was e-mailed. The buyer pays from the invoice's pay button, which opens the order's own checkout. A draft order made as a quote has Send Quote instead, which sends an estimate."
+            },
+            {
+              "id": "ord-3",
+              "text": "An order a customer checks out on account gets its invoice by itself, with the order's lines, shipping and tax. Paying that invoice pays the order's balance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Send the invoice, share its link, and record what arrives: the invoice always shows what is paid and what is still due. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
