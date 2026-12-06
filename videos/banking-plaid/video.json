@@ -1,0 +1,92 @@
+{
+  "title": "Plaid: Link Bank Accounts and Send ACH With Plaid Transfer | CrestApps for Orchard Core",
+  "description": "A typed account number can be wrong, and an account entered by hand must still be verified before it is paid. With the CrestApps Plaid module, a person signs in to their own bank in a Plaid window and picks the account: the bank's own numbers are saved and the account is verified at once. Plaid Transfer adds a way to send ACH disbursements straight to each payee's bank, with no bank file to download and upload. The video is recorded on a site with no connection to Plaid, so it shows the settings and what each page says, and explains the Plaid window on slides.\n\nIn this video:\n• Why Plaid, and how the two features share one setup\n• Set up Plaid: the secret, the environment and client id, the webhook URL and the connection test\n• Where the link buttons appear for people and for administrators\n• What linking does in the Plaid window, and what happens when access is removed\n• The Plaid Transfer settings: Same Day ACH, accounts entered by number, days early and the ledger\n• Send a batch by Plaid Transfer (ACH), and how settlements and returns come back",
+  "hashtags": [
+    "OrchardCore",
+    "Plaid",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "banking",
+    "Plaid",
+    "Plaid Link",
+    "Plaid Transfer",
+    "ACH",
+    "bank account verification",
+    "direct deposit",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why Plaid"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:23",
+      "title": "Set up Plaid"
+    },
+    {
+      "time": "3:09",
+      "title": "Where linking appears"
+    },
+    {
+      "time": "4:03",
+      "title": "What linking does"
+    },
+    {
+      "time": "4:45",
+      "title": "Plaid Transfer settings"
+    },
+    {
+      "time": "5:41",
+      "title": "Send a batch through Plaid"
+    },
+    {
+      "time": "7:17",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Bank accounts (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/bank-accounts"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/plaid"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Plaid"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/bank-accounts.md",
+    "src/CrestApps.Docs/docs/modules/plaid.md"
+  ],
+  "length": "7:27"
+}

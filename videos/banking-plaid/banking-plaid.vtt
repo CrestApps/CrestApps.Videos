@@ -1,0 +1,245 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.963
+Plaid lets people link their bank instead of typing account numbers, and can
+
+00:00:05.963 --> 00:00:08.626
+send ACH payments without a bank file.
+
+00:00:08.626 --> 00:00:14.800
+This video sets Plaid up, shows where linking appears, and sends a batch through Plaid Transfer.
+
+00:00:19.400 --> 00:00:23.561
+A typed account number can be wrong, and an account entered by hand
+
+00:00:23.561 --> 00:00:26.240
+must still be verified before it is paid.
+
+00:00:26.990 --> 00:00:30.878
+With Plaid, a person signs in to their own bank in a Plaid
+
+00:00:30.878 --> 00:00:33.004
+window and picks the account.
+
+00:00:33.004 --> 00:00:37.620
+The bank's own numbers are saved, and the account is verified at once.
+
+00:00:38.370 --> 00:00:41.355
+Plaid Transfer goes one step further.
+
+00:00:41.355 --> 00:00:47.950
+It sends ACH payments straight to each payee's bank, with no file to download and upload.
+
+00:00:52.150 --> 00:00:53.950
+There are two features.
+
+00:00:53.950 --> 00:00:58.419
+Plaid Bank Account Linking adds the link buttons to bank accounts.
+
+00:00:58.419 --> 00:01:01.770
+Plaid Transfer adds a way to send disbursements.
+
+00:01:02.520 --> 00:01:05.471
+Both use one setup, in Settings, Plaid:
+
+00:01:05.471 --> 00:01:11.570
+the environment, your client id, and the name of a secret that holds your Plaid secret.
+
+00:01:12.320 --> 00:01:17.379
+Sandbox links Plaid's test banks only, and Production links real banks.
+
+00:01:17.379 --> 00:01:22.570
+Each environment has its own secret, and Plaid bills each linked account.
+
+00:01:26.774 --> 00:01:30.877
+The Plaid secret is never kept in the Plaid settings.
+
+00:01:30.877 --> 00:01:37.624
+First open Tools, Security, Secrets and add a text secret named Plaid.Secret that holds it.
+
+00:01:51.335 --> 00:01:53.310
+Then open Settings, Plaid.
+
+00:01:53.310 --> 00:01:59.729
+In the card Credentials, choose the Environment, and type the Client id from your Plaid dashboard.
+
+00:01:59.729 --> 00:02:02.135
+Leaving it empty turns Plaid off.
+
+00:02:08.087 --> 00:02:11.415
+Secret lists the text secrets of the site.
+
+00:02:11.415 --> 00:02:14.257
+Choose Plaid.Secret and click Save.
+
+00:02:17.489 --> 00:02:19.952
+The card Webhook shows the Webhook URL.
+
+00:02:19.952 --> 00:02:23.509
+It is sent to Plaid with each link, so you enter it nowhere
+
+00:02:23.509 --> 00:02:27.449
+for linking, but Plaid must be able to reach it from the internet.
+
+00:02:27.902 --> 00:02:32.111
+In the card Connection Test, Test the Connection asks Plaid for a link
+
+00:02:32.111 --> 00:02:34.105
+token with the saved settings.
+
+00:02:34.105 --> 00:02:38.204
+This recording site has no route to Plaid, so the message says Plaid
+
+00:02:38.204 --> 00:02:40.642
+could not be reached from this server.
+
+00:02:57.242 --> 00:03:02.751
+With working keys, the message says Plaid answered and names the environment.
+
+00:03:02.751 --> 00:03:05.141
+A refusal names what to check:
+
+00:03:05.141 --> 00:03:08.592
+the client id, the environment and the secret.
+
+00:03:12.786 --> 00:03:16.143
+Once the settings are saved, the link buttons show.
+
+00:03:16.143 --> 00:03:20.502
+In Banking, My Bank Accounts, Add Bank Account opens with a box that
+
+00:03:20.502 --> 00:03:24.566
+offers Link Your Bank, above the fields for typing the numbers.
+
+00:03:30.077 --> 00:03:35.287
+On one of your own accounts, Link Your Bank Instead replaces its numbers with the bank's.
+
+00:03:35.287 --> 00:03:39.949
+On any account in Banking, Bank Accounts, an administrator has Link With Plaid,
+
+00:03:39.949 --> 00:03:42.747
+to use while sitting with the account holder.
+
+00:03:52.465 --> 00:03:55.408
+Clicking a link button asks Plaid to start.
+
+00:03:55.408 --> 00:03:58.711
+Here Plaid does not answer, and the page says so.
+
+00:03:58.711 --> 00:04:02.255
+Nothing is saved, and the numbers can still be typed.
+
+00:04:06.455 --> 00:04:11.915
+With Plaid connected, the link page asks for the Account holder and an optional Name.
+
+00:04:11.915 --> 00:04:14.855
+Link Your Bank then opens the Plaid window.
+
+00:04:15.605 --> 00:04:20.343
+The person signs in to their bank and picks a checking or savings account.
+
+00:04:20.343 --> 00:04:24.075
+Their bank password goes to the bank, never to this site.
+
+00:04:24.825 --> 00:04:30.392
+The account is saved with the bank's routing and account numbers and is Verified at once.
+
+00:04:30.392 --> 00:04:34.905
+It is named after the bank and its last digits unless a name was given.
+
+00:04:35.655 --> 00:04:38.158
+Some banks give a number made for Plaid.
+
+00:04:38.158 --> 00:04:42.510
+If the person later removes Plaid's access at their bank, the account goes
+
+00:04:42.510 --> 00:04:44.795
+back to Unverified, with the reason.
+
+00:04:49.007 --> 00:04:53.479
+With Plaid Transfer on, Settings, Plaid has one more card, Transfer.
+
+00:04:53.479 --> 00:04:58.071
+The money leaves from your Plaid Ledger, which you fund from your bank
+
+00:04:58.071 --> 00:05:00.307
+account in the Plaid dashboard.
+
+00:05:03.908 --> 00:05:09.235
+Send by Same Day ACH delivers the same business day when released before
+
+00:05:09.235 --> 00:05:11.830
+Plaid's cut-off, and costs more.
+
+00:05:11.830 --> 00:05:15.928
+Off, standard ACH arrives in one to two business days.
+
+00:05:16.381 --> 00:05:21.046
+Pay accounts entered by number pays accounts that were typed in, once Plaid
+
+00:05:21.046 --> 00:05:23.464
+has turned that on for your account.
+
+00:05:23.464 --> 00:05:26.631
+Off, only accounts linked through Plaid are paid.
+
+00:05:27.083 --> 00:05:31.409
+Plaid sends a transfer as soon as its batch is released, so Send
+
+00:05:31.409 --> 00:05:35.981
+at most this many days early limits how long before its arrival date
+
+00:05:35.981 --> 00:05:37.279
+a batch may go.
+
+00:05:37.279 --> 00:05:40.863
+Plaid Ledger id stays empty for your default ledger.
+
+00:05:45.097 --> 00:05:51.518
+In Banking, Disbursements, tick pending ACH payments, set Arrives, and choose Batch to
+
+00:05:51.518 --> 00:05:53.961
+send by Plaid Transfer (ACH).
+
+00:05:53.961 --> 00:05:58.917
+With bank files also on, the Method filter groups both under ACH.
+
+00:06:25.926 --> 00:06:28.920
+Release the batch in Disbursement Batches.
+
+00:06:28.920 --> 00:06:33.659
+Released too early, the batch stays Open, and the page names the first
+
+00:06:33.659 --> 00:06:34.906
+day it can go.
+
+00:06:48.333 --> 00:06:53.856
+A payment that is sent reads Submitted, with Plaid's transfer id as its trace number.
+
+00:06:53.856 --> 00:06:58.955
+Settlements and returns come back through the webhook and a timer, so payments
+
+00:06:58.955 --> 00:07:02.233
+turn Settled or Returned with no file to import.
+
+00:07:02.701 --> 00:07:07.534
+For that, set the Transfer webhook in the Plaid dashboard to the Webhook
+
+00:07:07.534 --> 00:07:09.455
+URL of the settings page.
+
+00:07:09.455 --> 00:07:14.659
+Test entries cannot go through Plaid Transfer, which sends money only, so send
+
+00:07:14.659 --> 00:07:16.331
+those in a bank file.
+
+00:07:18.331 --> 00:07:22.691
+Set Plaid up once, and people link their own bank while ACH payments
+
+00:07:22.691 --> 00:07:24.340
+go out without a file.
+
+00:07:24.340 --> 00:07:25.871
+Thanks for watching.
+
