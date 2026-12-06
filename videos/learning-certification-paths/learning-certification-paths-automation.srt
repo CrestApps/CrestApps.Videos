@@ -1,0 +1,48 @@
+1
+00:00:03,175 --> 00:00:08,683
+In a workflow, the Start Certification Path task starts a person on a path.
+
+2
+00:00:08,683 --> 00:00:13,375
+Enter the Certification by name, and the User id of the person.
+
+3
+00:00:22,279 --> 00:00:24,370
+Two events start a workflow:
+
+4
+00:00:24,370 --> 00:00:28,061
+Certification Renewal Opened and Certification Lapsed.
+
+5
+00:00:28,061 --> 00:00:31,689
+Each can be limited to the certifications you choose.
+
+6
+00:00:39,147 --> 00:00:45,466
+Under Reports, Certification compliance counts who holds a valid certificate, whose renewal is
+
+7
+00:00:45,466 --> 00:00:50,647
+open, who expires within thirty days and who lapsed, for each certification.
+
+8
+00:00:57,608 --> 00:01:03,581
+A deployment plan carries the paths to another site with the Learning certification paths step.
+
+9
+00:01:03,581 --> 00:01:06,538
+It exports the paths, not people's progress.
+
+10
+00:01:14,019 --> 00:01:18,932
+In the Report Builder, the Learning certifications data source holds where each person
+
+11
+00:01:18,932 --> 00:01:23,686
+stands on each path, the education credits people earned, and the external learning
+
+12
+00:01:23,686 --> 00:01:26,089
+they recorded, for reports of your own.
+
