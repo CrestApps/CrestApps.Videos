@@ -1,0 +1,219 @@
+{
+  "title": "Tax Registrations and Filing Schedules",
+  "output": "tax-registrations-and-filing-schedules",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Tax Registrations and Filing Schedules",
+      "subtitle": "Where you collect, and when you file",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A tax registration records where your business collects a tax, under which number, and how often it files. This video adds one, sets its dates and its filing schedule, and shows what it changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why tax registrations",
+      "subtitle": "Collect only where you must, and never miss a due date",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A business owes sales tax only where it is registered, and each place gives it a number and a calendar of returns, monthly or quarterly, each with its own due day."
+            },
+            {
+              "id": "why-2",
+              "text": "Kept in a spreadsheet, a registration added later is forgotten at checkout, and a due date is found when the penalty letter arrives."
+            },
+            {
+              "id": "why-3",
+              "text": "A tax registration keeps the place, the number and the schedule together. Checkout collects where you are registered, and every return period is listed with its due date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One page, three cards, one rule at checkout",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Registrations are under Commerce, Taxation, Tax Registrations, for people with the Manage taxation permission. Each one names a jurisdiction from Commerce, Taxation, Jurisdictions."
+            },
+            {
+              "id": "how-2",
+              "text": "The page has three cards: Registration, When It Applies, and Returns. Returns appears when the Tax Returns feature is on."
+            },
+            {
+              "id": "how-3",
+              "text": "With no registration, every sales tax rule collects. Once one exists, a rule for a jurisdiction collects only where an active registration covers that place and that tax."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a registration",
+      "subtitle": "Jurisdiction, tax type and number",
+      "short": "Add a tax registration",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Commerce, Taxation, Tax Registrations. The list already holds the registrations for Washington and Idaho. Click Add Tax Registration."
+            },
+            {
+              "id": "add-2",
+              "text": "In the card Registration, give it a Name, such as Michigan sales, use and withholding tax, and choose the Jurisdiction where the business is registered."
+            },
+            {
+              "id": "add-3",
+              "text": "Tax type limits the registration to one tax. Every tax type covers them all, such as a return that holds both sales tax and use tax."
+            },
+            {
+              "id": "add-4",
+              "text": "Type the Registration number the tax authority gave the business, and keep Active ticked: the business collects the tax and files returns under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "When it applies",
+      "subtitle": "Dates and the sales threshold",
+      "clips": [
+        {
+          "id": "04-dates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "date-1",
+              "text": "In the card When It Applies, Effective from and Effective to are the days the registration starts and ends. Outside them, the rules of that place do not collect."
+            },
+            {
+              "id": "date-2",
+              "text": "Sales threshold is for places that require tax only above a level of sales into them. The site collects there only once those sales are recorded against the registration, so leave it empty to collect from the first sale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "How often you file",
+      "subtitle": "The Returns card",
+      "short": "Set the filing schedule",
+      "clips": [
+        {
+          "id": "05-filing",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fil-1",
+              "text": "The card Returns sets the schedule. Filing frequency offers Monthly, Quarterly and Annually. Files no return here leaves the registration out of the tax returns."
+            },
+            {
+              "id": "fil-2",
+              "text": "Due day and Months after the period set the due date: day 20 and one month means the twentieth of the month after the period. A day past the end of a month is its last day."
+            },
+            {
+              "id": "fil-3",
+              "text": "Tick Move a due date on a weekend to the Monday after when the tax authority does. Return form chooses how the boxes are worked out: the generic return totals the figures by kind."
+            },
+            {
+              "id": "fil-4",
+              "text": "Some places also want a yearly return. Choose its Annual return form, then the Annual return due day and the Annual return month: day 28 and month 2 is February 28. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The list",
+      "subtitle": "Badges, changes and inactive registrations",
+      "short": "Change or retire a registration",
+      "clips": [
+        {
+          "id": "06-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Each row shows badges for the jurisdiction, the tax type, the registration number, and how often it files. Search finds a registration by its name."
+            },
+            {
+              "id": "list-2",
+              "text": "Edit opens a registration again. Delete removes one that has no tax returns. A registration with returns is kept, and the page asks you to make it inactive instead."
+            },
+            {
+              "id": "list-3",
+              "text": "Clear Active and save, and the row reads Inactive. The business stops collecting under it, and its earlier returns stay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where the schedule shows",
+      "subtitle": "Every period, with its due date",
+      "clips": [
+        {
+          "id": "07-periods",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "per-1",
+              "text": "Open Commerce, Taxation, Tax Returns. Every period of every active registration is listed by due date, with the return form and its status. The Michigan periods are there already."
+            },
+            {
+              "id": "per-2",
+              "text": "A yearly return has an Annual return badge. Preparing and filing the returns is the subject of the next video, and moving registrations to another site is a step of a deployment plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Record each registration once, with its number and its schedule, and checkout collects where you must while every return waits with its due date. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
