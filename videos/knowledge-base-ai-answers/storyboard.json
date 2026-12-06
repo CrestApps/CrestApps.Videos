@@ -1,0 +1,204 @@
+{
+  "title": "AI Answers from the Knowledge Base",
+  "output": "knowledge-base-ai-answers",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI Answers from the Knowledge Base",
+      "subtitle": "Ask a question, get your own answer",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An AI assistant can answer from your own help articles. This video gives an AI profile the Knowledge Base tools, asks it questions in the admin and on the website, and explains the indexed knowledge base for larger help centers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why AI answers",
+      "subtitle": "Ask a question, get your own answer",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Many readers do not browse or search. They ask a whole question, in their own words, and expect an answer."
+            },
+            {
+              "id": "why-2",
+              "text": "A general AI model answers from what it learned elsewhere. It does not know your return policy or your sign-in page."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant that reads your articles answers from them, and gives the link of the article, so the reader can check."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two ways to answer from articles",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The first way is two tools on an AI profile. The assistant searches the articles and reads them as the person asking, so each reader gets only what they may open."
+            },
+            {
+              "id": "how-2",
+              "text": "The second way is an indexed knowledge base: a data source copies the public articles into a search index, and the profile answers from the passages that match."
+            },
+            {
+              "id": "how-3",
+              "text": "Either way, the profile answers in the admin chat, or in a chat widget on your website."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give a profile the tools",
+      "subtitle": "Search knowledge base, Get knowledge article",
+      "short": "The Knowledge Base tools",
+      "clips": [
+        {
+          "id": "03-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tl-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the assistant's profile. Its instructions tell it to answer only from the help articles, and to give the link."
+            },
+            {
+              "id": "tl-2",
+              "text": "On the Capabilities tab, under Tools, find the Knowledge Base group. Search knowledge base finds the published articles the user may read. Get knowledge article reads one in full."
+            },
+            {
+              "id": "tl-3",
+              "text": "Tick both and click Save. The tools show when the AI agent feature is on, and need no search server."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask in the admin",
+      "subtitle": "Answers with the article's link",
+      "short": "Ask in the admin",
+      "clips": [
+        {
+          "id": "04-ask",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ak-1",
+              "text": "From the profile's Actions menu, click New chat, and ask a question an article answers. The assistant searches the articles and answers from the one that matches, with its link."
+            },
+            {
+              "id": "ak-2",
+              "text": "The link opens the article in the help center, so staff can check the answer or send it on."
+            },
+            {
+              "id": "ak-3",
+              "text": "Ask about something only a staff article covers. Signed in as staff, you get the answer, because the tools read as you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Let visitors ask",
+      "subtitle": "A chat widget on the help center",
+      "short": "Let visitors ask",
+      "clips": [
+        {
+          "id": "05-public",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pb-1",
+              "text": "To put the assistant on the website, open Design, Widgets, and add an Artificial Intelligence Chat widget. Choose the Help center layer and the assistant's Profile, then publish."
+            },
+            {
+              "id": "pb-2",
+              "text": "Customers need a permission. Under Access Control, Roles, edit Authenticated and tick Query AI profile for this one profile. Leave Query any AI profile unticked: it would open every profile to every signed-in customer."
+            },
+            {
+              "id": "pb-3",
+              "text": "A signed-in customer now has a chat button on the help center. They ask in their own words, and the answer comes from your article, with its link."
+            },
+            {
+              "id": "pb-4",
+              "text": "The same staff question finds no article here. A customer cannot open the staff article, so the assistant cannot read it for them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The indexed knowledge base",
+      "subtitle": "For large help centers",
+      "clips": [
+        {
+          "id": "07-indexed",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "idx-1",
+              "text": "A large help center is better served by an indexed knowledge base, which finds passages by meaning, not by matching words. It needs an Elasticsearch or Azure AI Search server."
+            },
+            {
+              "id": "idx-2",
+              "text": "A content index holds the published articles. An AI knowledge base index holds them as passages, and an AI data source copies one into the other and keeps them in step."
+            },
+            {
+              "id": "idx-3",
+              "text": "On the profile's Knowledge tab you choose that data source. Answers then carry numbered sources that link to the articles. The AI Data Sources video shows every screen."
+            },
+            {
+              "id": "idx-4",
+              "text": "Only articles open to everyone are copied. An article you restrict leaves the knowledge base at its next sync, so a public assistant never answers from a staff article."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give a profile the Knowledge Base tools, and readers get answers from your own articles, each limited to what that reader may open. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
