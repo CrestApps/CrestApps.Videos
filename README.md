@@ -233,7 +233,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Payroll Pay Items and the Pay Preview: Recurring Pay and Deductions](videos/payroll-pay-items) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll Pay Profiles: Set Up a Staff Member to Be Paid](videos/payroll-pay-profiles) | 5:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll Pay Runs: Add a Run, Choose Who Is Paid and Enter Hours](videos/payroll-pay-runs) | 6:04 | [https://youtu.be/EhR2U948Cgw](https://youtu.be/EhR2U948Cgw) | CrestApps/CrestApps.OrchardCore |
-| [Payroll Pay Schedules and Pay Codes: Periods, Pay Dates and Pay Rules](videos/payroll-pay-schedules-and-pay-codes) | 6:34 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Pay Schedules and Pay Codes: Periods, Pay Dates and Pay Rules](videos/payroll-pay-schedules-and-pay-codes) | 6:34 | [https://youtu.be/dTH9eKt3G9I](https://youtu.be/dTH9eKt3G9I) | CrestApps/CrestApps.OrchardCore |
 | [Payroll: Read a Pay Statement and Stub, Take-Home Bonus and Retro Pay](videos/payroll-pay-statements) | 5:03 | [https://youtu.be/SMUJABkYIQI](https://youtu.be/SMUJABkYIQI) | CrestApps/CrestApps.OrchardCore |
 | [Payroll: Process a Pay Run, Pay by Deposit and Check, Reissue or Void](videos/payroll-process-and-pay) | 4:47 | [https://youtu.be/5NZZeLT2uaE](https://youtu.be/5NZZeLT2uaE) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Reports, Audit Trail and Pay History](videos/payroll-reports-and-history) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
