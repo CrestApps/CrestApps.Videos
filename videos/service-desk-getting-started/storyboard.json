@@ -1,0 +1,237 @@
+{
+  "title": "Service Desk: Getting Started",
+  "output": "service-desk-getting-started",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: Getting Started",
+      "subtitle": "Tickets, desks and who sees what",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Service Desk turns requests from customers and employees into tickets your team can answer. This video shows what to turn on, where everything is in the menu, how the starter recipe sets up a working desk, and who may see which tickets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a service desk",
+      "subtitle": "Every request in one place",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Requests arrive by phone, by e-mail and in the hallway. Without one place to keep them, some are answered twice and some are never answered."
+            },
+            {
+              "id": "why-2",
+              "text": "A ticket is one request with everything about it: who asked, what was said, who is working on it and where it stands."
+            },
+            {
+              "id": "why-3",
+              "text": "Each ticket belongs to a desk, such as Support, IT or HR, and a desk's permissions decide who may see its tickets."
+            },
+            {
+              "id": "why-4",
+              "text": "Agents reply to the requester, write internal notes for each other, and move the ticket through its statuses until it is solved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Daily work, setup and add-ons",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Service Desk menu holds the daily work: Tickets, the list with its saved views, and Boards, the same tickets as cards in columns."
+            },
+            {
+              "id": "how-2",
+              "text": "For people who manage ticket settings, the same menu holds the setup: Desks, Statuses, Priorities and Views."
+            },
+            {
+              "id": "how-3",
+              "text": "Ticket types and their categories are content types and a taxonomy, so each kind of request asks its own questions."
+            },
+            {
+              "id": "how-4",
+              "text": "Other features join in when you turn them on: the customer portal, a web form, approvals, service levels and the knowledge base. Each has a video of its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn it on",
+      "subtitle": "The Tickets feature",
+      "short": "Turn it on",
+      "clips": [
+        {
+          "id": "03-features",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "Open Tools, Features and search for tickets. The Service Desk category lists Tickets and the features that build on it, such as Tickets Portal, Ticket Web Form and Ticket Approvals. Enable Tickets."
+            },
+            {
+              "id": "feat-2",
+              "text": "Tickets brings Teams, Service Levels and the Timeline with it, because tickets are assigned to teams, measured against targets, and keep their conversation on a timeline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Service Desk menu",
+      "subtitle": "Where everything is",
+      "short": "The Service Desk menu",
+      "clips": [
+        {
+          "id": "04-menu",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "menu-1",
+              "text": "The admin menu has a Service Desk group. Tickets opens the ticket list, with saved views such as My open tickets and Unassigned above it."
+            },
+            {
+              "id": "menu-2",
+              "text": "Boards lists the boards you may open. A site starts with one board, named Service desk, with a column for each kind of status."
+            },
+            {
+              "id": "menu-3",
+              "text": "Desks starts with one desk, Support. Statuses holds the statuses a ticket moves through, from New to Closed, and Priorities holds Low, Normal, High and Urgent."
+            },
+            {
+              "id": "menu-4",
+              "text": "Views holds the saved views of the ticket list. Under Settings, Service Desk, you write the messages requesters get; the notifications video covers that page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Start from the recipe",
+      "subtitle": "A working desk to try",
+      "short": "Help desk starter",
+      "clips": [
+        {
+          "id": "05-recipe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "To start from a working example, open Configuration, Recipes and find Help desk starter. Its description says what it sets up. Click Run."
+            },
+            {
+              "id": "rec-2",
+              "text": "The Desks list has a second desk, IT, for people inside the organization. Both desks count time on weekday business hours, with a standard service level."
+            },
+            {
+              "id": "rec-3",
+              "text": "The New Ticket button on the ticket list offers two kinds of ticket: the general Ticket, and IT request, which asks questions that follow its category, such as the laptop model."
+            },
+            {
+              "id": "rec-4",
+              "text": "The recipe also adds two example workflows that start turned off. Everything it adds is yours to rename and change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Who sees which tickets",
+      "subtitle": "Permissions for each desk",
+      "short": "Permissions",
+      "clips": [
+        {
+          "id": "06-roles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "role-1",
+              "text": "Permissions decide who works where. Open Access Control, Roles and edit a role, such as Support Agent. Search the permissions for tickets."
+            },
+            {
+              "id": "role-2",
+              "text": "Three permissions decide what a role sees: View all tickets, View the tickets of my teams, and View the tickets assigned to me."
+            },
+            {
+              "id": "role-3",
+              "text": "The others decide what it may do: Edit tickets, Reply to tickets, Add internal notes to tickets, Assign tickets, Merge tickets and Delete tickets."
+            },
+            {
+              "id": "role-4",
+              "text": "Each permission exists once for all desks, and once for every desk, such as View the tickets of my teams in Support. That is how HR tickets stay with HR."
+            },
+            {
+              "id": "role-5",
+              "text": "Manage ticket settings opens Desks, Statuses, Priorities and Views. Manage shared ticket boards and Manage my own ticket boards decide who makes boards. Save the role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move the setup",
+      "subtitle": "Deployment plan steps",
+      "short": "Deployment",
+      "clips": [
+        {
+          "id": "07-deployment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy your setup to another site, add steps to a deployment plan. Search the steps for ticket."
+            },
+            {
+              "id": "dep-2",
+              "text": "Desks, Ticket statuses, Ticket priorities, Ticket views and Ticket boards each export every record of their kind. Add the ones you need and run the plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The Service Desk keeps every request as a ticket on a desk, with one menu for the daily work and the setup. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
