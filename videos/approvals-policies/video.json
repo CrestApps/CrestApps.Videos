@@ -1,0 +1,90 @@
+{
+  "title": "Approvals: Policies, Stages and Approver Rules | CrestApps for Orchard Core",
+  "description": "Who may approve a pay run, and does a large one need a second yes from finance? With the CrestApps Approvals module, an approval policy writes the rule down once: the approval type it serves, the conditions that choose it, the stages decided one after the other, who may decide each stage and how many approvals it needs.\n\nIn this video:\n• Why policies, and how types, conditions, stages and built-in rules fit together\n• The policy list and its badges\n• Adding a policy: the approval type, title, technical name, order and conditions\n• Stages: approver rules by permission, role, named users or the manager, and approvals needed\n• Built-in rules: the due time and separation of duties\n• A request that passes two stages, and deleting a policy",
+  "hashtags": [
+    "OrchardCore",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "approvals",
+    "approval policy",
+    "approval stages",
+    "approvers",
+    "separation of duties",
+    "pay run approval",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why policies"
+    },
+    {
+      "time": "0:44",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "The policy list"
+    },
+    {
+      "time": "1:45",
+      "title": "Add a policy"
+    },
+    {
+      "time": "2:39",
+      "title": "Stages and approvers"
+    },
+    {
+      "time": "3:49",
+      "title": "Built-in rules"
+    },
+    {
+      "time": "4:27",
+      "title": "Two stages at work"
+    },
+    {
+      "time": "5:36",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Approvals (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/approvals"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/approvals"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Approvals"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/approvals.md",
+    "src/CrestApps.Docs/docs/modules/approvals.md"
+  ],
+  "length": "5:48"
+}
