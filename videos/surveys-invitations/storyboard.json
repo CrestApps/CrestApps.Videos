@@ -1,0 +1,296 @@
+{
+  "title": "Surveys: invitations",
+  "output": "surveys-invitations",
+  "spoken": {
+    "QR": "Q.R."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: invitations",
+      "subtitle": "A personal link for every person",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A public link tells you how many people answered, not who is still missing. This video shows survey invitations: an invitation list, the people on it, sending, the status of each person, reminders, and what an invited person sees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why invitations",
+      "subtitle": "Know who answered",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "With a public link you cannot tell who answered and who did not, so you cannot remind only the people who are still missing."
+            },
+            {
+              "id": "why-2",
+              "text": "A link that gets forwarded is answered by people you never asked, and nothing stops one person from answering for another."
+            },
+            {
+              "id": "why-3",
+              "text": "An invitation gives each person a link of their own. The list shows who opened it, who started and who completed the survey."
+            },
+            {
+              "id": "why-4",
+              "text": "Reminders go only to the people who have not completed it, and nobody who asked not to be contacted gets an e-mail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A list, its people and their links",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Invitations need the Survey Invitations feature. It adds the Add Invitations button to the Collect Responses page of every survey."
+            },
+            {
+              "id": "how-2",
+              "text": "An invitation list is a collector, like a web link or a kiosk. It holds the e-mail wording, the reminders and the people invited."
+            },
+            {
+              "id": "how-3",
+              "text": "Users of the site get the invitation as a notification. Other people get an e-mail at the address you enter."
+            },
+            {
+              "id": "how-4",
+              "text": "Each invitation has a status, from Not sent to Completed, so the list is also your progress report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create an invitation list",
+      "subtitle": "The wording and the link",
+      "short": "Create a list",
+      "clips": [
+        {
+          "id": "03-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "new-1",
+              "text": "Open Surveys, Surveys. In the menu of the General knowledge quiz choose Collect Responses, then click Add Invitations."
+            },
+            {
+              "id": "new-2",
+              "text": "The Invitation Settings page opens. Name is what staff see on the Collect Responses page, here First week quiz."
+            },
+            {
+              "id": "new-3",
+              "text": "Subject and Message are the wording of the e-mail. Leave them empty for a default text. The personal link is added when your message does not include it."
+            },
+            {
+              "id": "new-4",
+              "text": "Links expire after sets a number of days. Leave it empty for links that never expire."
+            },
+            {
+              "id": "new-5",
+              "text": "Under Reminders, Number of reminders is how many each person may get, and Days between reminders spaces them. Zero sends none. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Invite people",
+      "subtitle": "Users, audiences and e-mail addresses",
+      "short": "Invite people",
+      "clips": [
+        {
+          "id": "04-invite",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inv-1",
+              "text": "The list is empty so far. Click Invite People to add the first people."
+            },
+            {
+              "id": "inv-2",
+              "text": "Under Users of This Site, enter User names, one per line or separated by commas. These people get a notification on the site."
+            },
+            {
+              "id": "inv-3",
+              "text": "Audience invites every member of a user audience in one go. Here, the audience Front desk staff."
+            },
+            {
+              "id": "inv-4",
+              "text": "Under Other People, enter E-mail addresses, one per line, as an address or as a name, a comma and the address. They get an e-mail."
+            },
+            {
+              "id": "inv-5",
+              "text": "Send the invitations now sends as soon as you click Invite. Clear it to only add the people, and send from the list when you are ready."
+            },
+            {
+              "id": "inv-6",
+              "text": "Click Invite. A message says how many people were invited. Inviting someone who is already on the list does not add them twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Send and follow the list",
+      "subtitle": "A status for every person",
+      "short": "Statuses",
+      "clips": [
+        {
+          "id": "05-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "Each row shows who was invited, a status, and when the invitation was sent. The users here are Sent, and the e-mail addresses are Not sent."
+            },
+            {
+              "id": "lst-2",
+              "text": "Send Invitations Not Sent Yet sends everything that is still waiting. E-mail goes out through the site's mail server, up to the daily limit under Settings, Surveys."
+            },
+            {
+              "id": "lst-3",
+              "text": "The status then follows the person: Opened when they open the link, Started when they begin, and Completed when they submit."
+            },
+            {
+              "id": "lst-4",
+              "text": "Not delivered means the address kept being refused, Opted out means the person asked for no e-mail, and Expired means the link ran out."
+            },
+            {
+              "id": "lst-5",
+              "text": "On the Collect Responses page, the list is one more collector, with the badge Invitations and its own Invitations button. Close it there to stop sending."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The personal link",
+      "subtitle": "What an invited person sees",
+      "short": "The personal link",
+      "clips": [
+        {
+          "id": "06-link",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lnk-1",
+              "text": "Jamie Chen was invited by user name. Signed in, she finds the invitation in her notifications and follows it."
+            },
+            {
+              "id": "lnk-2",
+              "text": "The link opens the survey for her alone. The quiz starts by itself; a survey with a statement to accept shows it first, with a Start button."
+            },
+            {
+              "id": "lnk-3",
+              "text": "She answers and submits. The response belongs to her invitation, whichever device she opened the link on."
+            },
+            {
+              "id": "lnk-4",
+              "text": "Back in the admin, her row reads Completed. To let only invited people in, set Audience to Only invited people on the survey's Access and Settings page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Reminders",
+      "subtitle": "Only for the people still missing",
+      "short": "Reminders",
+      "clips": [
+        {
+          "id": "07-remind",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rem-1",
+              "text": "Reminders go out by themselves, as set on the list: here two reminders, three days apart, to everyone who has not completed the survey."
+            },
+            {
+              "id": "rem-2",
+              "text": "Send Reminders Now reminds those people at once, and it leaves out anyone already reminded that day."
+            },
+            {
+              "id": "rem-3",
+              "text": "A bell badge on a row counts the reminders that person got. Reminders stop when the person completes, and when the survey or the list closes."
+            },
+            {
+              "id": "rem-4",
+              "text": "Settings opens the wording, the expiry and the reminders again, for everything the list sends from then on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Opt-outs and anonymity",
+      "subtitle": "Respect for the people you ask",
+      "clips": [
+        {
+          "id": "08-respect",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "opt-1",
+              "text": "Before each e-mail goes out, the site checks whether the address asked not to be contacted. Such a person gets nothing, and the row shows Opted out."
+            },
+            {
+              "id": "opt-2",
+              "text": "Every invitation e-mail ends with an unsubscribe link. It opens a page with one Unsubscribe button, which stops survey invitations and reminders to that address, from every survey."
+            },
+            {
+              "id": "opt-3",
+              "text": "On an anonymous survey, the invitation decides who may start, but the response does not keep the invitation, so answers cannot be traced back to a row of the list."
+            },
+            {
+              "id": "opt-4",
+              "text": "An anonymous response continues only in the browser that started it. On an identified survey, the personal link picks the response up again from any device."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "An invitation list gives every person their own link, shows who is still missing, and reminds only them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
