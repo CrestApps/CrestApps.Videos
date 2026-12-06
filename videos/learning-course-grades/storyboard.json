@@ -1,0 +1,191 @@
+{
+  "title": "Course Grades: Graded Items, Weights and Grade Categories",
+  "output": "learning-course-grades",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Course Grades: Graded Items, Weights and Grade Categories",
+      "subtitle": "How the course grade is worked out",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The course grade is worked out from the graded items of a course. This video shows how to make an item count toward the grade, weigh it, group items into grade categories, and set what a learner must reach to pass."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why grading rules",
+      "subtitle": "How the course grade is worked out",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Many courses end with one question: did the learner pass? The answer comes from several pieces of work that do not all count the same."
+            },
+            {
+              "id": "why-2",
+              "text": "Worked out by hand, weights are forgotten, a lowest score is dropped for one learner and not for another, and nobody can explain a grade."
+            },
+            {
+              "id": "why-3",
+              "text": "Learning computes the course grade from rules kept on the course and on its items, the same way for every learner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Grade card, grade categories and the pass mark",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Every course item has a Grade card: whether it counts toward the course grade, its weight and its pass mark."
+            },
+            {
+              "id": "how-2",
+              "text": "The course has a Grade categories card to group graded items, and a Pass mark under Completion and grade."
+            },
+            {
+              "id": "how-3",
+              "text": "The course grade is the weighted mean of the gradable items, or of the grade categories when the course has them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Graded items",
+      "subtitle": "Make an item count, and weigh it",
+      "short": "items",
+      "clips": [
+        {
+          "id": "03-items",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "grd-1",
+              "text": "Open Learning, Courses and click the course to see its items. Edit an item that gives a score, here the coursework Hazard Walk Report, and scroll to the Grade card."
+            },
+            {
+              "id": "grd-2",
+              "text": "Tick Counts toward the course grade. Weight says how much the item counts beside the others: an item with weight two counts twice as much as an item with weight one."
+            },
+            {
+              "id": "grd-3",
+              "text": "Pass mark is the percentage a learner must reach to pass this item. Below it, the item shows as not passed."
+            },
+            {
+              "id": "grd-4",
+              "text": "On the Course item card, Completed reads When the work is graded. A gradable item of this kind completes when it is graded, so its grade reaches the course grade."
+            },
+            {
+              "id": "grd-5",
+              "text": "The last checkbox lets a result reported by the browser count toward a certification. It is off by default, and matters for learning packages, which report their own result. Publish the item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Grade categories",
+      "subtitle": "Group graded items and drop the lowest",
+      "short": "categories",
+      "clips": [
+        {
+          "id": "04-categories",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cat-1",
+              "text": "Edit the course and scroll to the Grade categories card. Categories are optional. Click Add a Category and enter a name in Category, such as Homework."
+            },
+            {
+              "id": "cat-2",
+              "text": "Weight is the category's share of the course grade. Here Homework weighs 40 and Practical weighs 60."
+            },
+            {
+              "id": "cat-3",
+              "text": "Drop lowest leaves out that many of the category's lowest scores. A row without a name is left out, and the trash button removes a row. Publish the course."
+            },
+            {
+              "id": "cat-4",
+              "text": "Each item's Grade card then has a Grade category select. Choose Homework for the report and for the lifting check, and Practical for the extinguisher practical."
+            },
+            {
+              "id": "cat-5",
+              "text": "A category's score is the weighted mean of its items after the lowest are dropped. A gradable item without a category counts as a category of its own, weighted by its item weight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Passing the course",
+      "subtitle": "Pass mark, minimum grade and the final assessment",
+      "short": "pass",
+      "clips": [
+        {
+          "id": "05-pass",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pass-1",
+              "text": "On the course, under Completion and grade, Pass mark is the percentage of the course grade that passes. Leave it empty for a course without a grade."
+            },
+            {
+              "id": "pass-2",
+              "text": "Minimum course grade holds completion back until the learner reaches it. Final assessment to pass lists the items of the course: choose the one a learner must pass, whatever the rest of their grade."
+            },
+            {
+              "id": "pass-3",
+              "text": "When nothing in a course gives a grade, the editor shows a warning under Minimum course grade: learners get no course grade, the minimum is met without a check, and the pass mark decides nothing."
+            },
+            {
+              "id": "pass-4",
+              "text": "To clear the warning, mark an item Counts toward the course grade and give it, or its category, a weight. Each learner's grades are then listed in the course's gradebook."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Weights on the items, categories on the course and one pass mark turn many pieces of work into a course grade anyone can explain. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
