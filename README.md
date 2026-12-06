@@ -32,7 +32,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Connections and Deployments: Connect Your Site to an AI Service](videos/ai-connections-deployments) | 5:56 | [https://youtu.be/X0tP_6Bdzs4](https://youtu.be/X0tP_6Bdzs4) | CrestApps/CrestApps.OrchardCore |
 | [AI Contact Memory, Signed Webhooks and Integrations](videos/ai-contact-memory-and-integrations) | 6:51 | [https://youtu.be/p5zziSBSpaY](https://youtu.be/p5zziSBSpaY) | CrestApps/CrestApps.OrchardCore |
 | [Route, Decline and Follow AI Conversations with Workflows](videos/ai-conversation-routing-and-events) | 6:22 | [https://youtu.be/771yNbhy2A8](https://youtu.be/771yNbhy2A8) | CrestApps/CrestApps.OrchardCore |
-| [AI Conversation Scoring: QA Cohorts, a Dashboard and Alert Rules](videos/ai-conversation-scoring) | 7:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [AI Conversation Scoring: QA Cohorts, a Dashboard and Alert Rules](videos/ai-conversation-scoring) | 7:04 | [https://youtu.be/40H7DEvscyI](https://youtu.be/40H7DEvscyI) | CrestApps/CrestApps.OrchardCore |
 | [AI Conversation Testing: Profile Versions and Simulated Customers](videos/ai-conversation-testing) | 6:49 | [https://youtu.be/KH3K-wpwL1U](https://youtu.be/KH3K-wpwL1U) | CrestApps/CrestApps.OrchardCore |
 | [AI Conversation Workflows: Look Up, Act and Guide Every Chat and Call](videos/ai-conversation-workflows) | 6:46 | [https://youtu.be/o-gvgt-1te0](https://youtu.be/o-gvgt-1te0) | CrestApps/CrestApps.OrchardCore |
 | [AI Data Extraction and Post-Session Processing: Learn From Every Chat](videos/ai-data-extraction-post-session) | 3:34 | [https://youtu.be/JiL7Sa_1x1I](https://youtu.be/JiL7Sa_1x1I) | CrestApps/CrestApps.OrchardCore |
@@ -184,6 +184,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Invoicing Settings and Automation: Approvals, Workflows, AI and Reports](videos/invoicing-settings-and-automation) | 6:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Course Outline: Sections, Lesson Order and Release Rules](videos/learning-course-outline-and-release-rules) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Courses: Create a Course With Enrollment, Completion and Staff](videos/learning-courses) | 5:44 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning: Enrollment by Cohort and Self Enrollment](videos/learning-enrollment-by-cohort-and-self-enrollment) | 4:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
