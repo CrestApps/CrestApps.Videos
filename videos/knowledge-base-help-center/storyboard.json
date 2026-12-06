@@ -1,0 +1,243 @@
+{
+  "title": "The Help Center",
+  "output": "knowledge-base-help-center",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The Help Center",
+      "subtitle": "Answers readers find on their own",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The help center is where readers meet your articles. This video walks through it as a visitor: the home page, categories, search and an article's page, what each reader may see, and the widgets that build it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a help center",
+      "subtitle": "Answers readers find on their own",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An article helps only when the person with the question can find it, at any hour, without asking anyone."
+            },
+            {
+              "id": "why-2",
+              "text": "Some look for a topic, others type a few words. And not every article is meant for every reader."
+            },
+            {
+              "id": "why-3",
+              "text": "The help center gives each reader both ways in, puts the most helpful articles first, and shows only what that reader may open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One page, three widgets",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The help center is at the address help on your site, and every article has its own page under it."
+            },
+            {
+              "id": "how-2",
+              "text": "Three widgets build both pages: a search box above, the categories beside, and related articles after an article."
+            },
+            {
+              "id": "how-3",
+              "text": "The Knowledge Base recipe places them on a layer named Help center. You move or change them under Design, Widgets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The home page",
+      "subtitle": "Categories with their most helpful articles",
+      "short": "The home page",
+      "clips": [
+        {
+          "id": "03-home",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "hm-1",
+              "text": "Open the help center as a visitor. The search box is on top, and the page lists the articles by category."
+            },
+            {
+              "id": "hm-2",
+              "text": "Each category shows its most helpful articles first, with the title and the summary. When a category has more than five, a link opens all of them."
+            },
+            {
+              "id": "hm-3",
+              "text": "Beside them, Categories lists every category with the number of articles in it. A sub-category is indented, and its articles count in its parent too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A category's page",
+      "subtitle": "Its articles, and a search within it",
+      "short": "A category's page",
+      "clips": [
+        {
+          "id": "04-category",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ct-1",
+              "text": "Click a category to open its page. It lists the articles of the category and of its sub-categories."
+            },
+            {
+              "id": "ct-2",
+              "text": "The search box now searches within that category. Type a word and click Search, and Articles Found lists the matches."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Search",
+      "subtitle": "By the words of the title and summary",
+      "short": "Search",
+      "clips": [
+        {
+          "id": "05-search",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sr-1",
+              "text": "From All articles, the search covers the whole help center. It looks for your words in each article's title and summary."
+            },
+            {
+              "id": "sr-2",
+              "text": "When nothing matches, the page says so and asks for other words. That is a sign an article, or a better summary, is missing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "An article's page",
+      "subtitle": "The answer, feedback and related articles",
+      "short": "An article's page",
+      "clips": [
+        {
+          "id": "06-article",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ar-1",
+              "text": "Open an article. Its page keeps the search box above and the categories beside it, with the article's own category picked."
+            },
+            {
+              "id": "ar-2",
+              "text": "The article ends with Was this helpful, and Related Articles: others of the same category first, most helpful first, then those that share its words."
+            },
+            {
+              "id": "ar-3",
+              "text": "Back to the help center returns to the home page from any article."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "What each reader sees",
+      "subtitle": "Only the articles they may open",
+      "short": "What each reader sees",
+      "clips": [
+        {
+          "id": "07-readers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rr-1",
+              "text": "A visitor sees only the articles open to everyone. Articles for signed-in people and for staff are not listed, not counted and not found."
+            },
+            {
+              "id": "rr-2",
+              "text": "Signed in, the same page shows more. Here a customer also gets the article on member discounts, and the category's count goes up."
+            },
+            {
+              "id": "rr-3",
+              "text": "The staff article stays hidden from the customer, in the lists, in search and in related articles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The widgets",
+      "subtitle": "Move, change or remove them",
+      "short": "The widgets",
+      "clips": [
+        {
+          "id": "08-widgets",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wd-1",
+              "text": "In the admin, open Design, Widgets. The Help center layer holds three widgets, each in a zone of its own: Help center search, Knowledge base categories and Related articles."
+            },
+            {
+              "id": "wd-2",
+              "text": "Edit Related articles to change Articles to show, from one to twenty. Publish the widget to apply it."
+            },
+            {
+              "id": "wd-3",
+              "text": "Drag a widget to another zone to show it elsewhere, such as your theme's sidebar. Without the search or categories widget, the help center's page shows its own."
+            },
+            {
+              "id": "wd-4",
+              "text": "Back on an article, Related Articles follows the number you set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Readers browse by category or search by word, see only what they may open, and find the most helpful articles first. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
