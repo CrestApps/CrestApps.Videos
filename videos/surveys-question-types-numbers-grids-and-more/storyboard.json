@@ -1,0 +1,251 @@
+{
+  "title": "Surveys: number, rating, grid and date questions",
+  "output": "surveys-question-types-numbers-grids-and-more",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: number, rating, grid and date questions",
+      "subtitle": "Answers you can count and compare",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "This video goes through the question types of Surveys that measure: number, slider, constant sum, rating, matrix, drop-down matrix, and date and time. For each one it shows the settings card in the designer, then how a respondent answers it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these types",
+      "subtitle": "Answers you can count and compare",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Ask for a number in a plain text box and you get twelve, a dozen, and about ten. Nothing adds up, and nothing can be averaged."
+            },
+            {
+              "id": "why-2",
+              "text": "A fixed scale gives every respondent the same choices, so this month's score can be compared with last month's."
+            },
+            {
+              "id": "why-3",
+              "text": "Surveys has a question type for each kind of measure, and each type has a settings card that sets its limits and how it shows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Four groups in the Add a Question window",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "In the Add a Question window, the Number group holds Number, Slider and Constant sum."
+            },
+            {
+              "id": "how-2",
+              "text": "The Rating group holds Rating, and two ready-made rating questions: Net Promoter Score and Customer satisfaction."
+            },
+            {
+              "id": "how-3",
+              "text": "The Grid group holds Matrix and Drop-down matrix, which ask the same thing about several rows."
+            },
+            {
+              "id": "how-4",
+              "text": "The Date group holds Date and time. Each type's card sits in the editor under the Question card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Number and slider",
+      "subtitle": "A range, a step and a unit",
+      "short": "Number and slider",
+      "clips": [
+        {
+          "id": "03-number",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "num-1",
+              "text": "Open a number question. In Number Settings, Smallest value and Largest value set the range an answer must fall in."
+            },
+            {
+              "id": "num-2",
+              "text": "Step is the size of each jump, and Most decimals limits the digits after the point. Leave either empty to accept any value."
+            },
+            {
+              "id": "num-3",
+              "text": "Unit shows after the box, such as kilometers or a percent sign. Show as switches between a number box and a slider."
+            },
+            {
+              "id": "sl-1",
+              "text": "The Slider type is always a slider. Slider Settings has the Lowest value, the Highest value and the Step, and a label for each end of the track."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Constant sum",
+      "subtitle": "Numbers that add up",
+      "clips": [
+        {
+          "id": "04-sum",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cs-1",
+              "text": "A constant sum question asks for a number on each row, and the numbers must add up to the Total. Use it to split a budget, or a hundred percent of someone's time."
+            },
+            {
+              "id": "cs-2",
+              "text": "The Rows card holds the items, and Unit shows after each box. The respondent sees a running total next to the total it must reach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Rating",
+      "subtitle": "Stars, numbers or faces",
+      "short": "Rating",
+      "clips": [
+        {
+          "id": "05-rating",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rt-1",
+              "text": "Open a rating question. In Rating Settings, Lowest value and Highest value set the scale, with at most eleven values between them."
+            },
+            {
+              "id": "rt-2",
+              "text": "Show as picks Stars, Numbers or Faces. Label of the lowest value and Label of the highest value put words at both ends, such as Poor and Excellent."
+            },
+            {
+              "id": "rt-3",
+              "text": "Results show decides what the results work out for this question: The average, The Net Promoter Score, or The customer satisfaction score."
+            },
+            {
+              "id": "rt-4",
+              "text": "The Add a Question window also offers Net Promoter Score, a rating from zero to ten, and Customer satisfaction, from one to five. Both are rating questions with these settings filled in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Matrix and drop-down matrix",
+      "subtitle": "The same scale for several rows",
+      "short": "Matrix",
+      "clips": [
+        {
+          "id": "06-matrix",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mx-1",
+              "text": "A matrix rates several rows on the same columns. The Rows card holds the rows and the Choices card holds the columns."
+            },
+            {
+              "id": "mx-2",
+              "text": "In Matrix Settings, Each row takes One column or Several columns. Every row must be answered applies when the question is required."
+            },
+            {
+              "id": "md-1",
+              "text": "A drop-down matrix puts a drop-down list in every cell. Type the column headings in Columns, under Drop-Down Matrix Settings; clear a heading to remove that column."
+            },
+            {
+              "id": "md-2",
+              "text": "Each cell offers the question's choices, so the Choices card holds what the lists contain. Every cell must be answered works like the box of the matrix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Date and time",
+      "subtitle": "A date, a time or both",
+      "short": "Date and time",
+      "clips": [
+        {
+          "id": "07-date",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dt-1",
+              "text": "A date and time question asks for A date, A time, or A date and a time. Pick one in Ask for, then click Save Question."
+            },
+            {
+              "id": "dt-2",
+              "text": "Earliest and Latest limit the answer. They follow what the question asks for, which is why you save first: change Ask for later, and you enter both limits again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "As a respondent",
+      "subtitle": "What each type looks like",
+      "clips": [
+        {
+          "id": "08-preview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pre-1",
+              "text": "Click Preview. The number shows its unit, the slider shows its end labels, and the constant sum counts up to its total as you type."
+            },
+            {
+              "id": "pre-2",
+              "text": "On the next page, the rating shows as stars with a word at each end, the matrix as a grid of radio buttons, and the date as a date picker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A number with limits, a scale with labels, a grid or a date: pick the type, set its card, and the answers come back ready to count. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
