@@ -1,0 +1,188 @@
+{
+  "title": "Learning: AI Tools for Training Staff",
+  "output": "learning-ai-tools-for-staff",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning: AI Tools for Training Staff",
+      "subtitle": "Ask who is overdue, and whose access is ending",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Learning adds tools to the site's AI, so staff can ask about learners in plain words. This video shows the Learning tools, how to give them to an AI profile, what staff can ask, and who each person gets to see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why AI tools for staff",
+      "subtitle": "A question instead of a filtered list",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A training manager starts the week with two questions: who is behind on a course, and whose access is about to end."
+            },
+            {
+              "id": "why-2",
+              "text": "The answers are in the enrollments list, behind filters, one course at a time. An instructor with three courses repeats the search three times."
+            },
+            {
+              "id": "why-3",
+              "text": "With the Learning tools, an AI chat answers the question directly, from the live records, and only with the learners that person is allowed to see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Five tools and an agent, in the Learning category",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Learning Assistant feature adds tools to the tools list of every AI profile, in the category Learning. They need the AI Agent feature."
+            },
+            {
+              "id": "how-2",
+              "text": "Two are for staff: Overdue learners, and Learners whose access ends soon."
+            },
+            {
+              "id": "how-3",
+              "text": "Three are for the learner who is signed in: My learning progress, My next lesson, and Explain my quiz result, which needs Learning Assessments."
+            },
+            {
+              "id": "how-4",
+              "text": "The Learning Tutor Agent bundles the three learner tools, so another profile can hand a learner's question to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give a profile the staff tools",
+      "subtitle": "The Learning category on the Capabilities tab",
+      "short": "profile",
+      "clips": [
+        {
+          "id": "03-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prof-1",
+              "text": "Open Artificial Intelligence, AI Profiles, and add a profile, here Training Desk. AI profiles have their own video; this one needs only a title, a deployment and its tools."
+            },
+            {
+              "id": "prof-2",
+              "text": "On the Capabilities tab, find the category Learning in the tools list. Each tool has a line that says what it does. Tick Overdue learners and Learners whose access ends soon."
+            },
+            {
+              "id": "prof-3",
+              "text": "The same card lists the agents. Learning Tutor Agent is there for profiles that also answer learners about their own courses. Save the profile."
+            },
+            {
+              "id": "prof-4",
+              "text": "Staff need the permission to chat with this profile. Give it to the Training Manager and Instructor roles under Access Control, Roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask as a training manager",
+      "subtitle": "Everyone's records, in one answer",
+      "short": "ask",
+      "clips": [
+        {
+          "id": "04-manager",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mgr-1",
+              "text": "Elena Novak is a training manager. She opens a chat with Training Desk and asks which learners are overdue."
+            },
+            {
+              "id": "mgr-2",
+              "text": "The answer lists each learner whose course is past its due date and not completed, soonest first, with the course, the due date and the progress so far."
+            },
+            {
+              "id": "mgr-3",
+              "text": "She asks whose access ends in the next two weeks. The tool looks fourteen days ahead unless the question gives another number, up to ninety, and lists the learners still working on a course."
+            },
+            {
+              "id": "mgr-4",
+              "text": "The lists hold names, courses, dates and progress. They never hold answers or grades, and dates come back in the site's time zone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Who each person sees",
+      "subtitle": "The same question, a different list",
+      "short": "scope",
+      "clips": [
+        {
+          "id": "05-scope",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "scope-1",
+              "text": "What a person sees follows their rights in Learning. Elena holds View learner records, so her list covers every course."
+            },
+            {
+              "id": "scope-2",
+              "text": "Priya Patel is an instructor with Manage the courses you teach. She asks the same question and gets only the learners of Workplace Safety Basics, the course she is on the staff of."
+            },
+            {
+              "id": "scope-3",
+              "text": "With the Staff feature on, a manager also sees the people who report to them. Anyone else is told they are not allowed to see other learners' records."
+            },
+            {
+              "id": "scope-4",
+              "text": "Jamie Chen is a learner. Asked through the same profile, the staff tools give Jamie no names at all."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The Learning tools let staff ask the site who is overdue and whose access is ending, and each person hears only about the learners they may see. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
