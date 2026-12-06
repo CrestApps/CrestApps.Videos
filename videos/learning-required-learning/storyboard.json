@@ -1,0 +1,209 @@
+{
+  "title": "Required Learning: Rules, Due Dates and Reminders",
+  "output": "learning-required-learning",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Required Learning: Rules, Due Dates and Reminders",
+      "subtitle": "Require a course or a path of a group of people",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Required learning asks a group of people to complete a course, a learning path or a certification path by a due date. This video shows how to add a rule, see who it covers, run it, and keep it up to date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why required learning",
+      "subtitle": "Training that everyone must finish",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some training is not optional: safety before the first shift, privacy every year, onboarding for every hire."
+            },
+            {
+              "id": "why-2",
+              "text": "Enrolling people one by one misses those who join later, and nobody remembers to chase the ones who are late."
+            },
+            {
+              "id": "why-3",
+              "text": "A required learning rule names what is required and of whom. It enrolls the people, sets a due date, reminds them, and tells their manager when it is overdue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Rules, audiences and people",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Rules are under Learning, Required Learning. Each rule requires one course, one learning path or one certification path."
+            },
+            {
+              "id": "how-2",
+              "text": "Who is required comes from a user audience, a group chosen by rules such as a role or a team, and from people you name."
+            },
+            {
+              "id": "how-3",
+              "text": "Each rule has a People page with everyone's state, and a page that shows who it covers before anything changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a rule",
+      "subtitle": "What, who and by when",
+      "short": "rule",
+      "clips": [
+        {
+          "id": "03-rule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rule-1",
+              "text": "Open Learning, Required Learning and click Add Required Learning. On the Requirement card, enter a Name: it is the name people see."
+            },
+            {
+              "id": "rule-2",
+              "text": "What is required is a Course, a Learning path or a Certification path. The select under it lists the ones of that kind. Choose one."
+            },
+            {
+              "id": "rule-3",
+              "text": "On Who Is Required, choose an Audience. Everyone in it must complete the learning, and so must people who join it later. Audiences are kept under Content, User Audiences."
+            },
+            {
+              "id": "rule-4",
+              "text": "People takes user names, separated by commas, who are required besides the audience. A rule needs an audience, people, or both."
+            },
+            {
+              "id": "rule-5",
+              "text": "On Due Date and Reminders, Due is No due date, On a date, Some days after it is required, or Some days after the hire date. Here it is thirty days after it is required."
+            },
+            {
+              "id": "rule-6",
+              "text": "Reminders are the days before the due date to remind the person, such as fourteen, seven and one. Tell the manager counts days after the due date; left empty, the manager is never told."
+            },
+            {
+              "id": "rule-7",
+              "text": "Under Status, On is ticked. Save lets the rule run within the hour. Save and Run Now applies it at once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The first run",
+      "subtitle": "People, states and the list of rules",
+      "short": "run",
+      "clips": [
+        {
+          "id": "04-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "The rule runs and opens its People page. Everyone in the audience is listed with a state and a due date, and each of them is enrolled in the course."
+            },
+            {
+              "id": "run-2",
+              "text": "Back on the list, each rule shows what it requires, its audience, its named people and how many people it covers. People and Edit are beside it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Who it covers",
+      "subtitle": "Look before you run",
+      "short": "preview",
+      "clips": [
+        {
+          "id": "05-preview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prev-1",
+              "text": "In the Actions menu of a rule, Who It Covers lists the people the rule covers today, without changing anything."
+            },
+            {
+              "id": "prev-2",
+              "text": "Required already marks people the rule has reached. Required on the next run marks people who joined since the last run, or everyone when the rule has never run."
+            },
+            {
+              "id": "prev-3",
+              "text": "Run Now applies the rule. People who joined the audience are enrolled, and people who left it stop being required: the rule lets go of them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Keep rules up to date",
+      "subtitle": "Daily runs, Off and Delete",
+      "short": "upkeep",
+      "clips": [
+        {
+          "id": "06-upkeep",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "keep-1",
+              "text": "You rarely need Run Now. Every rule that is on runs by itself once a day, and reminders and overdue notices are sent every hour."
+            },
+            {
+              "id": "keep-2",
+              "text": "To pause a rule, edit it and untick On. It requires nobody else, the states it made stay, and the list shows Off beside its name."
+            },
+            {
+              "id": "keep-3",
+              "text": "Delete removes the rule and the states of its people. The enrollments it made stay, so nobody loses their progress."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Required learning turns must-do training into rules that enroll the right people, set due dates and send reminders by themselves. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
