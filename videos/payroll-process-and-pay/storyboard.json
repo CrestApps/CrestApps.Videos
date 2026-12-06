@@ -1,0 +1,237 @@
+{
+  "title": "Payroll: Process and Pay",
+  "output": "payroll-process-and-pay",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Process and Pay",
+      "subtitle": "Final statements, deposits and checks",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An approved pay run is processed to pay people. This video processes a run, sends the pay by deposit and check, reissues a lost check, and voids a statement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why process and pay",
+      "subtitle": "From approved numbers to money sent",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Once a run is approved, two things must happen together: the statements become the record of what was paid, and the money actually leaves."
+            },
+            {
+              "id": "why-2",
+              "text": "When those are kept apart, a statement can say paid while the check was never printed, or a deposit goes out twice."
+            },
+            {
+              "id": "why-3",
+              "text": "Processing does both in one step. Each statement becomes final, and each person's net pay becomes a deposit or a check in Banking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Process, send, correct",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Process and Pay is on the approved run's page, for people with the Process pay runs permission."
+            },
+            {
+              "id": "how-2",
+              "text": "Net pay is paid as each pay profile splits it. A deposit goes to Banking's Disbursements, and a check to its check register, both from the employer's funding account."
+            },
+            {
+              "id": "how-3",
+              "text": "A final statement never changes. With the Void pay statements permission, you reissue a payment or void the whole statement on its page."
+            },
+            {
+              "id": "how-4",
+              "text": "Banking's own videos cover making the bank file and printing checks. This one follows the pay from the run to Banking and back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Process the run",
+      "subtitle": "Final, numbered statements",
+      "short": "process",
+      "clips": [
+        {
+          "id": "03-process",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pro-1",
+              "text": "Open Payroll, Pay Runs and open the approved run. The bottom bar now has Process and Pay. Click it."
+            },
+            {
+              "id": "pro-2",
+              "text": "The dialog explains what happens: the statements become final, deposits go to the bank file and checks to the check register. Click Process and Pay."
+            },
+            {
+              "id": "pro-3",
+              "text": "A message confirms the run was processed, and its status is Paid. Each statement is final and has a number, and the hours it paid are marked as paid."
+            },
+            {
+              "id": "pro-4",
+              "text": "Pay items with a goal, such as a loan, move toward it. Each person with a user is told their statement is ready, without any amount in the message."
+            },
+            {
+              "id": "pro-5",
+              "text": "When a payment can't be made, such as with no funding account, the run is Partly paid and the statement says why. Fix it, then click Pay What Is Left."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Send the pay",
+      "subtitle": "Deposits and checks in Banking",
+      "short": "send",
+      "clips": [
+        {
+          "id": "04-send",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "snd-1",
+              "text": "A card, Next: send the pay, says what is left to do: deposits wait to be batched into a bank file, and checks wait to be printed."
+            },
+            {
+              "id": "snd-2",
+              "text": "Click Batch the Deposits. Banking's Disbursements page lists a pending deposit for each person paid by deposit, from Contoso's operating account."
+            },
+            {
+              "id": "snd-3",
+              "text": "Back on the run, click Print the Checks. The check register has Sam Rivera's check, issued, with his pay statement as the stub."
+            },
+            {
+              "id": "snd-4",
+              "text": "Batching the deposits into a bank file and printing the checks are done in Banking, as for any other payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "How a statement was paid",
+      "subtitle": "The payments of one person",
+      "short": "paid",
+      "clips": [
+        {
+          "id": "05-paid",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pd-1",
+              "text": "In the Register, open Sam Rivera. The statement is Paid, has its statement number, and lists the period."
+            },
+            {
+              "id": "pd-2",
+              "text": "The card Net pay is paid lists each payment: By check, with the check number and the amount. A person paid by deposit shows By deposit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Reissue a payment",
+      "subtitle": "A lost check, paid again",
+      "short": "reissue",
+      "clips": [
+        {
+          "id": "06-reissue",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rei-1",
+              "text": "Sam's check was lost. Under the payment, type why it is paid again, such as Check lost in the mail."
+            },
+            {
+              "id": "rei-2",
+              "text": "Click Reissue. The old check is voided and a check with a new number takes its place. A deposit not yet in a bank file is cancelled instead."
+            },
+            {
+              "id": "rei-3",
+              "text": "For a deposit, Pay it by check reissues the money as a check, for example when the bank returned the deposit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Void a statement",
+      "subtitle": "Cancel a statement in the year's totals",
+      "short": "void",
+      "clips": [
+        {
+          "id": "07-void",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "void-1",
+              "text": "Avery Lee was paid on the wrong salary. Open Avery's statement. The card Void this statement says what voiding does."
+            },
+            {
+              "id": "void-2",
+              "text": "Type why it is voided, click Void, and confirm. Voiding can't be undone."
+            },
+            {
+              "id": "void-3",
+              "text": "The statement now reads Voided, and links to the statement that voids it. That reversal has the opposite amounts, so the pay drops out of the year's totals."
+            },
+            {
+              "id": "void-4",
+              "text": "Avery's deposit was not in a bank file yet, so it was stopped. Pay items go back, and the hours can be paid again. Pay what is owed in another run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Process an approved run, send the pay from Banking, and correct a final statement by reissuing or voiding it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

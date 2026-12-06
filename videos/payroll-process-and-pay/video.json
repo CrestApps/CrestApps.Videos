@@ -1,0 +1,92 @@
+{
+  "title": "Payroll: Process a Pay Run, Pay by Deposit and Check, Reissue or Void | CrestApps for Orchard Core",
+  "description": "Once a pay run is approved, its statements must become the record of what was paid at the same moment the money leaves. In CrestApps Payroll, Process and Pay makes every statement final and numbered, and turns each person's net pay into a deposit in Banking's Disbursements or a check in the check register, from the employer's funding account. A final statement never changes: a lost check is reissued, and a wrong statement is voided by a reversing statement.\n\nIn this video:\n• Why processing and paying happen in one step, and how a run, Banking and corrections fit together\n• Process an approved run: final, numbered statements, and Pay What Is Left\n• Send the pay: deposits waiting for a bank file and checks waiting to be printed\n• How a statement was paid: deposits and checks on the statement\n• Reissue a payment, such as a lost check\n• Void a statement with a reason, and the reversing statement",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "process payroll",
+    "direct deposit",
+    "paychecks",
+    "void pay statement",
+    "reissue check",
+    "pay run"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "Why process and pay"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "Process the run"
+    },
+    {
+      "time": "2:23",
+      "title": "Send the pay"
+    },
+    {
+      "time": "3:02",
+      "title": "How a statement was paid"
+    },
+    {
+      "time": "3:25",
+      "title": "Reissue a payment"
+    },
+    {
+      "time": "3:53",
+      "title": "Void a statement"
+    },
+    {
+      "time": "4:36",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Pay runs (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-pay-runs"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-pay-runs.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "4:47"
+}

@@ -1,0 +1,280 @@
+1
+00:00:01,000 --> 00:00:04,419
+An approved pay run is processed to pay people.
+
+2
+00:00:04,419 --> 00:00:09,451
+This video processes a run, sends the pay by deposit and check, reissues
+
+3
+00:00:09,451 --> 00:00:12,160
+a lost check, and voids a statement.
+
+4
+00:00:16,760 --> 00:00:20,476
+Once a run is approved, two things must happen together:
+
+5
+00:00:20,476 --> 00:00:25,690
+the statements become the record of what was paid, and the money actually leaves.
+
+6
+00:00:26,440 --> 00:00:30,959
+When those are kept apart, a statement can say paid while the check
+
+7
+00:00:30,959 --> 00:00:34,240
+was never printed, or a deposit goes out twice.
+
+8
+00:00:34,990 --> 00:00:37,407
+Processing does both in one step.
+
+9
+00:00:37,407 --> 00:00:42,490
+Each statement becomes final, and each person's net pay becomes a deposit or
+
+10
+00:00:42,490 --> 00:00:44,040
+a check in Banking.
+
+11
+00:00:48,240 --> 00:00:52,411
+Process and Pay is on the approved run's page, for people with the
+
+12
+00:00:52,411 --> 00:00:54,380
+Process pay runs permission.
+
+13
+00:00:55,130 --> 00:00:58,401
+Net pay is paid as each pay profile splits it.
+
+14
+00:00:58,401 --> 00:01:03,623
+A deposit goes to Banking's Disbursements, and a check to its check register,
+
+15
+00:01:03,623 --> 00:01:06,580
+both from the employer's funding account.
+
+16
+00:01:07,330 --> 00:01:09,670
+A final statement never changes.
+
+17
+00:01:09,670 --> 00:01:14,596
+With the Void pay statements permission, you reissue a payment or void the
+
+18
+00:01:14,596 --> 00:01:16,690
+whole statement on its page.
+
+19
+00:01:17,440 --> 00:01:21,853
+Banking's own videos cover making the bank file and printing checks.
+
+20
+00:01:21,853 --> 00:01:25,670
+This one follows the pay from the run to Banking and back.
+
+21
+00:01:29,850 --> 00:01:33,571
+Open Payroll, Pay Runs and open the approved run.
+
+22
+00:01:33,571 --> 00:01:36,615
+The bottom bar now has Process and Pay.
+
+23
+00:01:36,615 --> 00:01:37,630
+Click it.
+
+24
+00:01:40,428 --> 00:01:42,870
+The dialog explains what happens:
+
+25
+00:01:42,870 --> 00:01:48,945
+the statements become final, deposits go to the bank file and checks to the check register.
+
+26
+00:01:48,945 --> 00:01:50,698
+Click Process and Pay.
+
+27
+00:01:51,150 --> 00:01:55,582
+A message confirms the run was processed, and its status is Paid.
+
+28
+00:01:55,582 --> 00:01:59,890
+Each statement is final and has a number, and the hours it paid
+
+29
+00:01:59,890 --> 00:02:01,450
+are marked as paid.
+
+30
+00:02:01,901 --> 00:02:05,132
+Pay items with a goal, such as a loan, move toward it.
+
+31
+00:02:05,132 --> 00:02:09,172
+Each person with a user is told their statement is ready, without any
+
+32
+00:02:09,172 --> 00:02:10,681
+amount in the message.
+
+33
+00:02:11,131 --> 00:02:15,837
+When a payment can't be made, such as with no funding account, the
+
+34
+00:02:15,837 --> 00:02:19,236
+run is Partly paid and the statement says why.
+
+35
+00:02:19,236 --> 00:02:21,981
+Fix it, then click Pay What Is Left.
+
+36
+00:02:26,163 --> 00:02:27,349
+A card, Next:
+
+37
+00:02:27,349 --> 00:02:30,095
+send the pay, says what is left to do:
+
+38
+00:02:30,095 --> 00:02:35,213
+deposits wait to be batched into a bank file, and checks wait to be printed.
+
+39
+00:02:35,666 --> 00:02:37,574
+Click Batch the Deposits.
+
+40
+00:02:37,574 --> 00:02:43,175
+Banking's Disbursements page lists a pending deposit for each person paid by deposit,
+
+41
+00:02:43,175 --> 00:02:45,576
+from Contoso's operating account.
+
+42
+00:02:46,028 --> 00:02:48,931
+Back on the run, click Print the Checks.
+
+43
+00:02:48,931 --> 00:02:54,738
+The check register has Sam Rivera's check, issued, with his pay statement as the stub.
+
+44
+00:02:55,188 --> 00:02:59,423
+Batching the deposits into a bank file and printing the checks are done
+
+45
+00:02:59,423 --> 00:03:01,788
+in Banking, as for any other payment.
+
+46
+00:03:05,990 --> 00:03:08,612
+In the Register, open Sam Rivera.
+
+47
+00:03:08,612 --> 00:03:13,720
+The statement is Paid, has its statement number, and lists the period.
+
+48
+00:03:14,209 --> 00:03:17,547
+The card Net pay is paid lists each payment:
+
+49
+00:03:17,547 --> 00:03:21,085
+By check, with the check number and the amount.
+
+50
+00:03:21,085 --> 00:03:24,289
+A person paid by deposit shows By deposit.
+
+51
+00:03:28,493 --> 00:03:30,049
+Sam's check was lost.
+
+52
+00:03:30,049 --> 00:03:34,833
+Under the payment, type why it is paid again, such as Check lost in the mail.
+
+53
+00:03:35,284 --> 00:03:36,548
+Click Reissue.
+
+54
+00:03:36,548 --> 00:03:41,352
+The old check is voided and a check with a new number takes its place.
+
+55
+00:03:41,352 --> 00:03:45,144
+A deposit not yet in a bank file is cancelled instead.
+
+56
+00:03:45,595 --> 00:03:49,671
+For a deposit, Pay it by check reissues the money as a check,
+
+57
+00:03:49,671 --> 00:03:52,895
+for example when the bank returned the deposit.
+
+58
+00:03:57,074 --> 00:03:59,914
+Avery Lee was paid on the wrong salary.
+
+59
+00:03:59,914 --> 00:04:01,744
+Open Avery's statement.
+
+60
+00:04:01,744 --> 00:04:05,404
+The card Void this statement says what voiding does.
+
+61
+00:04:05,854 --> 00:04:09,685
+Type why it is voided, click Void, and confirm.
+
+62
+00:04:09,685 --> 00:04:11,854
+Voiding can't be undone.
+
+63
+00:04:13,232 --> 00:04:17,741
+The statement now reads Voided, and links to the statement that voids it.
+
+64
+00:04:17,741 --> 00:04:22,762
+That reversal has the opposite amounts, so the pay drops out of the year's totals.
+
+65
+00:04:24,766 --> 00:04:29,263
+Avery's deposit was not in a bank file yet, so it was stopped.
+
+66
+00:04:29,263 --> 00:04:33,033
+Pay items go back, and the hours can be paid again.
+
+67
+00:04:33,033 --> 00:04:35,546
+Pay what is owed in another run.
+
+68
+00:04:37,546 --> 00:04:42,266
+Process an approved run, send the pay from Banking, and correct a final
+
+69
+00:04:42,266 --> 00:04:44,902
+statement by reissuing or voiding it.
+
+70
+00:04:44,902 --> 00:04:46,496
+Thanks for watching.
+
