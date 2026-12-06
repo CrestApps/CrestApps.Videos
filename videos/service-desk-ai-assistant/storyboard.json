@@ -1,0 +1,235 @@
+{
+  "title": "Service Desk AI Assistant",
+  "output": "service-desk-ai-assistant",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk AI Assistant",
+      "subtitle": "Suggested replies and triage, checked by an agent",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An AI profile can draft replies for your agents and triage tickets. This video shows how to choose the profile, how Suggest a Reply and Triage work on a ticket, and the ticket tools a chat assistant can use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why an assistant",
+      "subtitle": "Less typing, faster sorting, the agent decides",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Agents write many answers that are nearly the same, and each one still has to fit the conversation in front of them."
+            },
+            {
+              "id": "why-2",
+              "text": "Sorting is slow too: someone reads a long thread to decide what it is about and how urgent it is."
+            },
+            {
+              "id": "why-3",
+              "text": "The assistant writes a draft of the next reply, and a short summary with a suggested priority. An agent checks both before anything reaches the requester."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One profile, each desk, every ticket",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The assistant is a chat AI profile, with its instructions, its knowledge and its model. You choose it under Settings, Service Desk."
+            },
+            {
+              "id": "how-2",
+              "text": "Every desk uses that profile, unless the desk names another one or turns the assistant off."
+            },
+            {
+              "id": "how-3",
+              "text": "Tickets on a desk with a profile show an AI Assistant card with two buttons: Suggest a Reply and Triage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Choose the profile",
+      "subtitle": "Settings, Service Desk, and each desk",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "03-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "setup-1",
+              "text": "Open Settings, Service Desk. Under AI Assistant, AI profile for replies is the chat profile that writes suggested replies and triages tickets, on every desk that names no profile of its own."
+            },
+            {
+              "id": "setup-2",
+              "text": "The hint says what leaves the site: the ticket's conversation, internal notes and the requester's name included, goes to the profile's AI provider. Choose a provider whose terms fit your tickets, and click Save."
+            },
+            {
+              "id": "setup-3",
+              "text": "Now open Service Desk, Desks and edit a desk. Its AI Assistant card starts on The service desk's profile. Choose another profile here, or No AI assistant on this desk."
+            },
+            {
+              "id": "setup-4",
+              "text": "A triage sets the priority it suggests lets a triage change the priority, within limits: it may lower it, or raise it at most one step above the ticket type's default. Tick it and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Suggest a reply",
+      "subtitle": "A draft you check, edit and send",
+      "short": "reply",
+      "clips": [
+        {
+          "id": "04-reply",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "reply-1",
+              "text": "Open a ticket on that desk. The AI Assistant card is in the right column. Click Suggest a Reply."
+            },
+            {
+              "id": "reply-2",
+              "text": "The assistant reads the conversation and writes the next reply into the reply box. The card says: Check the reply, then send it. Nothing has been sent."
+            },
+            {
+              "id": "reply-3",
+              "text": "Read it, and change what does not fit. Whether it goes out as Reply to the Requester or stays an Internal Note is still your choice."
+            },
+            {
+              "id": "reply-4",
+              "text": "Click Send, as for any reply. If the profile, its model or the connection fails, the card says the assistant isn't available right now, and the rest of the page works as usual."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Triage a ticket",
+      "subtitle": "A summary and a priority, as an internal note",
+      "short": "triage",
+      "clips": [
+        {
+          "id": "05-triage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tri-1",
+              "text": "Triage is for a ticket nobody has read yet. Open it and click Triage in the AI Assistant card."
+            },
+            {
+              "id": "tri-2",
+              "text": "The assistant adds an internal note to the conversation: a short summary of the request, and the priority it suggests. The requester never sees it."
+            },
+            {
+              "id": "tri-3",
+              "text": "Because this desk lets a triage set the priority, the ticket's priority follows the suggestion, within the limits. When the suggestion goes beyond them, the note says Not set, and an agent decides."
+            },
+            {
+              "id": "tri-4",
+              "text": "To triage every ticket as it arrives, open Workflows, add a workflow that starts with the event Ticket Created, and add the task Triage Ticket With AI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ticket tools for chat",
+      "subtitle": "Ask an assistant about your tickets",
+      "short": "tools",
+      "clips": [
+        {
+          "id": "06-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tool-1",
+              "text": "Tickets also come as tools for any chat AI profile. Open Artificial Intelligence, Profiles, edit a profile, and on Capabilities find the Tickets tools."
+            },
+            {
+              "id": "tool-2",
+              "text": "List ticket options, Search tickets and Get ticket read. Create ticket, Add ticket reply and Update ticket write, so give them only to a profile whose users should change tickets. Click Save."
+            },
+            {
+              "id": "tool-3",
+              "text": "In a chat with that profile, ask about your tickets in plain words. The assistant searches with your permissions, so it only finds tickets you may see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "What it sends",
+      "subtitle": "Know what leaves the site",
+      "clips": [
+        {
+          "id": "07-data",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "data-1",
+              "text": "For a reply or a triage, the assistant sends the ticket's number and subject and its latest replies and internal notes, with the names in them."
+            },
+            {
+              "id": "data-2",
+              "text": "They go to the AI service of the profile you chose, so pick a service whose data terms fit what your tickets hold."
+            },
+            {
+              "id": "data-3",
+              "text": "Protected information, such as a login a requester shared, is kept apart from the conversation and is never sent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The assistant drafts and sorts, and an agent checks and sends: that is how the Service Desk uses AI. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

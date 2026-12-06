@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:03.169 --> 00:00:06.226
+Triage is for a ticket nobody has read yet.
+
+00:00:06.226 --> 00:00:09.719
+Open it and click Triage in the AI Assistant card.
+
+00:00:16.523 --> 00:00:20.076
+The assistant adds an internal note to the conversation:
+
+00:00:20.076 --> 00:00:23.915
+a short summary of the request, and the priority it suggests.
+
+00:00:23.915 --> 00:00:25.863
+The requester never sees it.
+
+00:00:26.315 --> 00:00:31.917
+Because this desk lets a triage set the priority, the ticket's priority follows
+
+00:00:31.917 --> 00:00:34.554
+the suggestion, within the limits.
+
+00:00:34.554 --> 00:00:40.355
+When the suggestion goes beyond them, the note says Not set, and an agent decides.
+
+00:00:40.805 --> 00:00:45.730
+To triage every ticket as it arrives, open Workflows, add a workflow that
+
+00:00:45.730 --> 00:00:50.905
+starts with the event Ticket Created, and add the task Triage Ticket With AI.
+
