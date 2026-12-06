@@ -1,0 +1,200 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.739
+Learning keeps a record of every enrollment.
+
+00:00:03.739 --> 00:00:06.915
+This video shows how to read it and move it in bulk:
+
+00:00:06.915 --> 00:00:11.790
+the three Learning reports, the Learning data in the Report Builder, enrolling many
+
+00:00:11.790 --> 00:00:15.350
+people with a data pipeline, and exporting learner records.
+
+00:00:19.950 --> 00:00:22.837
+Managers ask the same questions every month:
+
+00:00:22.837 --> 00:00:28.090
+how many people finished each course, who has stopped, and what one person completed.
+
+00:00:28.840 --> 00:00:31.507
+And some work is too large for a form:
+
+00:00:31.507 --> 00:00:35.870
+enrolling a few hundred people, or moving records to another site.
+
+00:00:36.620 --> 00:00:40.392
+Reports answer the questions from the enrollment records.
+
+00:00:40.392 --> 00:00:45.840
+A data pipeline step enrolls a whole list, and a deployment step exports the records.
+
+00:00:50.040 --> 00:00:55.037
+With the Reports feature on, the Reports menu has Course completion and Inactive
+
+00:00:55.037 --> 00:00:59.860
+learners under Operations, and Learner transcript under Compliance and Audit.
+
+00:01:00.610 --> 00:01:04.195
+Reading them needs the View learning reports permission.
+
+00:01:04.195 --> 00:01:09.110
+Exporting needs Export learner records, because the records hold personal data.
+
+00:01:09.860 --> 00:01:14.170
+The Report Builder has a Learning data source, Data Pipelines has an Enroll
+
+00:01:14.170 --> 00:01:18.160
+learners step, and deployment plans have a Learning enrollments step.
+
+00:01:22.366 --> 00:01:25.385
+Open Reports, Operations, Course completion.
+
+00:01:25.385 --> 00:01:29.311
+It covers the people who enrolled in the period at the top.
+
+00:01:29.311 --> 00:01:31.606
+Change the dates and click Show.
+
+00:01:32.057 --> 00:01:38.317
+Summary gives the people enrolled, how many completed, the completion rate and the number of courses.
+
+00:01:38.768 --> 00:01:41.960
+The Courses table has a row for each course:
+
+00:01:41.960 --> 00:01:48.152
+Enrolled, In progress, Completed, Expired or withdrawn, the Completion rate and the Average
+
+00:01:48.152 --> 00:01:50.068
+grade, with a Total row.
+
+00:01:50.520 --> 00:01:53.104
+Export downloads the report as a file.
+
+00:01:53.104 --> 00:01:58.038
+It needs the Export learner records permission, so a training manager can read
+
+00:01:58.038 --> 00:02:00.740
+the report without taking the data away.
+
+00:02:04.929 --> 00:02:09.450
+Inactive learners lists the people taking a course who have not opened it
+
+00:02:09.450 --> 00:02:11.853
+for longer than the inactive period:
+
+00:02:11.853 --> 00:02:17.289
+the learner, the course, the last activity, the days idle, the progress and the due date.
+
+00:02:17.740 --> 00:02:23.209
+Learner transcript, under Compliance and Audit, lists the courses completed in the period,
+
+00:02:23.209 --> 00:02:26.570
+with the grade, whether it was passed, and the cycle.
+
+00:02:27.022 --> 00:02:31.766
+Type a user name in Learner to see one person's completions, or leave
+
+00:02:31.766 --> 00:02:33.537
+it empty for everyone.
+
+00:02:33.537 --> 00:02:38.282
+This is the staff's view of what each learner reads on My Transcript.
+
+00:02:42.464 --> 00:02:47.201
+In the Report Builder, the Learning data source offers four data sets:
+
+00:02:47.201 --> 00:02:51.564
+Enrollments, Course item progress, Completions and Course staff.
+
+00:02:52.017 --> 00:02:58.194
+Enrollments has one row for each enrollment, with its status, dates, progress and grade.
+
+00:02:58.194 --> 00:03:03.188
+Course item progress goes down to each item a learner opened, with the
+
+00:03:03.188 --> 00:03:05.225
+time spent and the score.
+
+00:03:05.225 --> 00:03:08.117
+Designing a report has its own videos.
+
+00:03:12.319 --> 00:03:17.633
+To enroll many people at once, add the Enroll learners step to a data pipeline.
+
+00:03:17.633 --> 00:03:19.258
+It is a destination:
+
+00:03:19.258 --> 00:03:22.759
+each row that reaches it is one learner to enroll.
+
+00:03:23.211 --> 00:03:27.711
+Under Learner and Course, User id field is the input field that holds
+
+00:03:27.711 --> 00:03:29.451
+each learner's user id.
+
+00:03:29.451 --> 00:03:33.711
+Choose one Course for every row, or Use the course field and name
+
+00:03:33.711 --> 00:03:36.411
+the field that holds each row's course.
+
+00:03:36.861 --> 00:03:40.596
+Under Dates, name the fields that hold a due date and the end
+
+00:03:40.596 --> 00:03:42.826
+of access, if your rows have them.
+
+00:03:42.826 --> 00:03:48.401
+Under Behavior, the checkbox enrolls learners who have not completed the prerequisite courses.
+
+00:03:48.851 --> 00:03:50.072
+Run the pipeline.
+
+00:03:50.072 --> 00:03:54.214
+The run reports how many learners were enrolled, and rows that could not
+
+00:03:54.214 --> 00:03:57.240
+be are sent to the Rejected output with the reason.
+
+00:03:57.240 --> 00:03:59.841
+Running it again adds no second enrollment.
+
+00:04:00.292 --> 00:04:05.146
+The enrollments it made are in Learning, Enrollments, and their access grants name
+
+00:04:05.146 --> 00:04:07.132
+a data pipeline as the source.
+
+00:04:11.329 --> 00:04:16.999
+To copy records to another site, add the Learning enrollments step to a deployment plan.
+
+00:04:16.999 --> 00:04:22.489
+Choose one Course or Every course, and a range of enrollment dates in your time zone.
+
+00:04:22.939 --> 00:04:27.482
+Include the progress on each course item adds what each learner did.
+
+00:04:27.482 --> 00:04:31.841
+People are named by user name, so the same users must exist where
+
+00:04:31.841 --> 00:04:33.499
+the file is imported.
+
+00:04:33.951 --> 00:04:39.302
+The export needs the Export learner records permission and is recorded, because learner
+
+00:04:39.302 --> 00:04:41.201
+records hold personal data.
+
+00:04:43.201 --> 00:04:48.148
+Reports read the enrollment records, a pipeline step enrolls a whole list, and
+
+00:04:48.148 --> 00:04:50.739
+a deployment step exports the records.
+
+00:04:50.739 --> 00:04:52.271
+Thanks for watching.
+

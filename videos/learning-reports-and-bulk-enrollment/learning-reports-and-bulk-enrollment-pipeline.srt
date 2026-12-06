@@ -1,0 +1,64 @@
+1
+00:00:03,202 --> 00:00:08,516
+To enroll many people at once, add the Enroll learners step to a data pipeline.
+
+2
+00:00:08,516 --> 00:00:10,142
+It is a destination:
+
+3
+00:00:10,142 --> 00:00:13,642
+each row that reaches it is one learner to enroll.
+
+4
+00:00:14,094 --> 00:00:18,594
+Under Learner and Course, User id field is the input field that holds
+
+5
+00:00:18,594 --> 00:00:20,334
+each learner's user id.
+
+6
+00:00:20,334 --> 00:00:24,594
+Choose one Course for every row, or Use the course field and name
+
+7
+00:00:24,594 --> 00:00:27,294
+the field that holds each row's course.
+
+8
+00:00:27,744 --> 00:00:31,479
+Under Dates, name the fields that hold a due date and the end
+
+9
+00:00:31,479 --> 00:00:33,709
+of access, if your rows have them.
+
+10
+00:00:33,709 --> 00:00:39,284
+Under Behavior, the checkbox enrolls learners who have not completed the prerequisite courses.
+
+11
+00:00:39,735 --> 00:00:40,956
+Run the pipeline.
+
+12
+00:00:40,956 --> 00:00:45,097
+The run reports how many learners were enrolled, and rows that could not
+
+13
+00:00:45,097 --> 00:00:48,123
+be are sent to the Rejected output with the reason.
+
+14
+00:00:48,123 --> 00:00:50,725
+Running it again adds no second enrollment.
+
+15
+00:00:51,175 --> 00:00:56,030
+The enrollments it made are in Learning, Enrollments, and their access grants name
+
+16
+00:00:56,030 --> 00:00:58,015
+a data pipeline as the source.
+

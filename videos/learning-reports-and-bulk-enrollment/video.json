@@ -1,0 +1,93 @@
+{
+  "title": "Learning: Reports, Bulk Enrollment and Exporting Learner Records | CrestApps for Orchard Core",
+  "description": "Managers ask the same questions every month: who finished each course, who has stopped, what one person completed. And some work is too large for a form. CrestApps Learning for Orchard Core answers with three reports, a Learning data source in the Report Builder, a data pipeline step that enrolls a whole list of people, and a deployment step that exports learner records.\n\nIn this video:\n• Why reports and bulk tools, and where they are\n• The Course completion report\n• Inactive learners and the Learner transcript report\n• The Learning data sets in the Report Builder\n• Enrolling many people at once with the Enroll learners pipeline step\n• Exporting learner records with a deployment plan",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "learning management system",
+    "LMS",
+    "learning reports",
+    "course completion report",
+    "bulk enrollment",
+    "data pipelines",
+    "learner records",
+    "transcript report",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why reports and bulk tools"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:19",
+      "title": "Course completion"
+    },
+    {
+      "time": "2:01",
+      "title": "Inactive learners and transcripts"
+    },
+    {
+      "time": "2:39",
+      "title": "Learning in the Report Builder"
+    },
+    {
+      "time": "3:09",
+      "title": "Enroll many people at once"
+    },
+    {
+      "time": "4:08",
+      "title": "Export learner records"
+    },
+    {
+      "time": "4:42",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Enrollments (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/enrollments"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/enrollments.md",
+    "src/CrestApps.Docs/docs/modules/learning.md"
+  ],
+  "length": "4:53"
+}
