@@ -54,7 +54,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Profiles, Personas and Templates: Build and Reuse Your Assistants](videos/ai-profiles-personas-templates) | 10:51 | [https://youtu.be/AfIqxjZidec](https://youtu.be/AfIqxjZidec) | CrestApps/CrestApps.OrchardCore |
 | [AI Prompt Security: Protect Your Public AI Assistants](videos/ai-prompt-security) | 4:43 | [https://youtu.be/kXEgtCFMwM4](https://youtu.be/kXEgtCFMwM4) | CrestApps/CrestApps.OrchardCore |
 | [Other AI Providers: OpenAI-Compatible Endpoints, Ollama and Azure AI Inference](videos/ai-providers-other) | 3:27 | [https://youtu.be/UWB_pxbz9CI](https://youtu.be/UWB_pxbz9CI) | CrestApps/CrestApps.OrchardCore |
-| [AI Quality in Workflows: Scheduled Tests, Alerts, Tools and Reports](videos/ai-quality-workflows-and-tools) | 8:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [AI Quality in Workflows: Scheduled Tests, Alerts, Tools and Reports](videos/ai-quality-workflows-and-tools) | 8:04 | [https://youtu.be/izj4Dp-SCqE](https://youtu.be/izj4Dp-SCqE) | CrestApps/CrestApps.OrchardCore |
 | [Realtime Voice: Set Up a Spoken Conversation With Your AI Assistant](videos/ai-realtime-voice) | 4:42 | [https://youtu.be/-cuUgCEB_wc](https://youtu.be/-cuUgCEB_wc) | CrestApps/CrestApps.OrchardCore |
 | [AI Roles and Permissions: Who Can Do What With AI](videos/ai-roles-permissions) | 3:31 | [https://youtu.be/M7qNeIcrasU](https://youtu.be/M7qNeIcrasU) | CrestApps/CrestApps.OrchardCore |
 | [AI Site Settings: A Tour of Settings, Artificial Intelligence](videos/ai-site-settings) | 3:40 | [https://youtu.be/MhyG13Wmmuk](https://youtu.be/MhyG13Wmmuk) | CrestApps/CrestApps.OrchardCore |
