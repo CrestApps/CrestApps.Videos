@@ -1,0 +1,269 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.236
+A board shows tickets as cards in columns, one column for each stage of the work.
+
+00:00:06.236 --> 00:00:10.751
+This video shows how to read a board, move cards, change its columns,
+
+00:00:10.751 --> 00:00:13.700
+build a team board and pin it to your menu.
+
+00:00:18.300 --> 00:00:20.458
+A list answers what to do next.
+
+00:00:20.458 --> 00:00:24.191
+It does not show at a glance how much work is waiting, how
+
+00:00:24.191 --> 00:00:26.990
+much is in progress and where it piles up.
+
+00:00:27.740 --> 00:00:28.886
+A board does.
+
+00:00:28.886 --> 00:00:33.468
+Each column holds the tickets of some statuses, and dragging a card to
+
+00:00:33.468 --> 00:00:35.880
+another column changes its status.
+
+00:00:36.630 --> 00:00:40.170
+Each team can have a board of its own, with only its desks,
+
+00:00:40.170 --> 00:00:43.928
+its ticket types and its columns, and a limit that shows when a
+
+00:00:43.928 --> 00:00:45.290
+column is too full.
+
+00:00:49.490 --> 00:00:52.363
+Boards are under Service Desk, Boards.
+
+00:00:52.363 --> 00:00:58.110
+A site starts with one board, Service desk, with a column for each kind of status.
+
+00:00:58.860 --> 00:01:03.487
+A board is shared with everybody who works on tickets, with one team,
+
+00:01:03.487 --> 00:01:05.523
+or kept for its owner only.
+
+00:01:05.523 --> 00:01:09.780
+Anyone who opens it sees only the tickets they may already see.
+
+00:01:10.530 --> 00:01:15.723
+Manage shared ticket boards lets someone make boards for everybody or for a team.
+
+00:01:15.723 --> 00:01:20.080
+Manage my own ticket boards lets agents keep boards for themselves.
+
+00:01:24.301 --> 00:01:26.279
+Open Service Desk, Boards.
+
+00:01:26.279 --> 00:01:30.916
+Each board shows its name and description, who it is shared with, and
+
+00:01:30.916 --> 00:01:32.771
+how many columns it has.
+
+00:01:37.285 --> 00:01:40.779
+Open shows the board, and Pin to Menu puts it in your own
+
+00:01:40.779 --> 00:01:42.443
+menu under Service Desk.
+
+00:01:42.443 --> 00:01:46.215
+Edit and Delete are there for the people who manage the board.
+
+00:01:50.401 --> 00:01:52.414
+Click Open on Service desk.
+
+00:01:52.414 --> 00:01:56.805
+Each column shows its name and how many tickets it holds, and when
+
+00:01:56.805 --> 00:02:00.221
+it holds many, the footer says how many are shown.
+
+00:02:06.890 --> 00:02:11.988
+Each card shows the ticket's number and subject, its priority, when it is
+
+00:02:11.988 --> 00:02:16.569
+due or that it is past its target, the requester, the assignee or
+
+00:02:16.569 --> 00:02:19.150
+Unassigned, the team and the desk.
+
+00:02:19.601 --> 00:02:24.663
+Search by number or subject narrows every column at once, and the second
+
+00:02:24.663 --> 00:02:29.271
+filter shows Anybody's tickets, My tickets or Unassigned tickets.
+
+00:02:36.801 --> 00:02:40.727
+A hint above the columns says some statuses are in no column, so
+
+00:02:40.727 --> 00:02:42.746
+their tickets don't show here.
+
+00:02:42.746 --> 00:02:45.101
+Closed tickets are never on a board.
+
+00:02:49.282 --> 00:02:52.099
+Drag the printer ticket from New to Open.
+
+00:02:52.099 --> 00:02:56.415
+The status changes as you drop it, with every rule a status change
+
+00:02:56.415 --> 00:02:59.772
+has on the ticket page, and a message confirms it.
+
+00:03:05.216 --> 00:03:08.762
+The menu button on a card does the same without dragging:
+
+00:03:08.762 --> 00:03:11.520
+it asks which column to move the ticket to.
+
+00:03:11.520 --> 00:03:15.516
+Closed tickets and tickets you may not change can't be picked up.
+
+00:03:15.968 --> 00:03:18.006
+The board keeps up by itself:
+
+00:03:18.006 --> 00:03:23.190
+when someone changes a ticket elsewhere, its card moves within seconds with SignalR
+
+00:03:23.190 --> 00:03:25.928
+on, and within twenty seconds without it.
+
+00:03:30.113 --> 00:03:31.602
+Click Edit Board.
+
+00:03:31.602 --> 00:03:33.675
+The editor has four cards:
+
+00:03:33.675 --> 00:03:37.819
+Board, Who It Is For, Which Tickets It Shows, and Columns.
+
+00:03:37.819 --> 00:03:39.373
+Scroll to Columns.
+
+00:03:44.110 --> 00:03:48.996
+Columns run from left to right; the handle and the arrows reorder them.
+
+00:03:48.996 --> 00:03:53.121
+Each has a Name, a Limit and its Statuses, and a status can
+
+00:03:53.121 --> 00:03:54.898
+be in one column only.
+
+00:03:54.898 --> 00:03:57.690
+Tick Waiting for a part under On hold.
+
+00:03:58.236 --> 00:04:01.833
+With two statuses, A card dropped here gets appears.
+
+00:04:01.833 --> 00:04:04.499
+Keep Ask which status and click Save.
+
+00:04:04.499 --> 00:04:08.467
+The hint is gone, and a card dropped on On hold asks which
+
+00:04:08.467 --> 00:04:10.576
+of the two statuses it gets.
+
+00:04:10.576 --> 00:04:15.226
+Choose Waiting for a part, and the card shows it as its status badge.
+
+00:04:19.445 --> 00:04:21.805
+Back on the list, click Add Board.
+
+00:04:21.805 --> 00:04:26.761
+Under Board, enter the Name IT triage and a Description, which the list shows.
+
+00:04:26.761 --> 00:04:29.475
+Position says where the board is listed.
+
+00:04:35.520 --> 00:04:39.261
+Under Who It Is For, choose A team, and pick IT Help Desk.
+
+00:04:39.261 --> 00:04:43.879
+Only me keeps a board for yourself; Everybody who works on tickets shares
+
+00:04:43.879 --> 00:04:45.340
+it with all agents.
+
+00:04:48.451 --> 00:04:53.729
+Which Tickets It Shows narrows the board to Desks, Teams and Ticket types;
+
+00:04:53.729 --> 00:04:55.973
+leave a field empty for all.
+
+00:04:55.973 --> 00:05:00.129
+Assigned to and Cards in order of work as in saved views.
+
+00:05:00.129 --> 00:05:03.231
+Choose the IT desk and Most urgent first.
+
+00:05:04.886 --> 00:05:09.499
+Under Columns, a new board starts with a column for each kind of status.
+
+00:05:09.499 --> 00:05:13.580
+Rename New to To do and Open to Working, and remove the Pending
+
+00:05:13.580 --> 00:05:16.596
+and On hold columns with their trash buttons.
+
+00:05:23.017 --> 00:05:28.061
+Tick Waiting for the requester in Working, rename Solved to Done, and give
+
+00:05:28.061 --> 00:05:29.763
+Working a Limit of 2.
+
+00:05:29.763 --> 00:05:34.618
+The header shows when a column holds more, but moves are never refused.
+
+00:05:34.618 --> 00:05:35.689
+Click Save.
+
+00:05:35.689 --> 00:05:37.076
+The board opens:
+
+00:05:37.076 --> 00:05:41.742
+To do holds one ticket, Working holds three, so its count turns red,
+
+00:05:41.742 --> 00:05:44.327
+and Done holds the two solved ones.
+
+00:05:48.532 --> 00:05:49.863
+Open IT triage.
+
+00:05:49.863 --> 00:05:54.176
+The Working column is over its limit, and with one desk on the
+
+00:05:54.176 --> 00:05:56.776
+board the cards leave the desk out.
+
+00:05:56.776 --> 00:05:58.298
+Click Pin to Menu:
+
+00:05:58.298 --> 00:06:01.152
+IT triage is listed under Service Desk.
+
+00:06:01.614 --> 00:06:04.825
+Other Boards switches to another board you may open.
+
+00:06:04.825 --> 00:06:09.420
+Delete removes a board and leaves its tickets as they are, after you confirm.
+
+00:06:09.420 --> 00:06:11.524
+Cancel keeps the board as it is.
+
+00:06:13.524 --> 00:06:17.722
+A board shows where all the work stands, moves tickets with a drag,
+
+00:06:17.722 --> 00:06:20.138
+and gives each team its own columns.
+
+00:06:20.138 --> 00:06:21.634
+Thanks for watching.
+

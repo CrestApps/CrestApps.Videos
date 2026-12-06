@@ -1,0 +1,254 @@
+{
+  "title": "Service Desk: Ticket Boards",
+  "output": "service-desk-boards",
+  "spoken": {
+    "T-5": "T 5",
+    "T-13": "T 13"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: Ticket Boards",
+      "subtitle": "Tickets as cards in columns",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A board shows tickets as cards in columns, one column for each stage of the work. This video shows how to read a board, move cards, change its columns, build a team board and pin it to your menu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why boards",
+      "subtitle": "See where all the work stands",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A list answers what to do next. It does not show at a glance how much work is waiting, how much is in progress and where it piles up."
+            },
+            {
+              "id": "why-2",
+              "text": "A board does. Each column holds the tickets of some statuses, and dragging a card to another column changes its status."
+            },
+            {
+              "id": "why-3",
+              "text": "Each team can have a board of its own, with only its desks, its ticket types and its columns, and a limit that shows when a column is too full."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Boards, columns and who sees them",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Boards are under Service Desk, Boards. A site starts with one board, Service desk, with a column for each kind of status."
+            },
+            {
+              "id": "how-2",
+              "text": "A board is shared with everybody who works on tickets, with one team, or kept for its owner only. Anyone who opens it sees only the tickets they may already see."
+            },
+            {
+              "id": "how-3",
+              "text": "Manage shared ticket boards lets someone make boards for everybody or for a team. Manage my own ticket boards lets agents keep boards for themselves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The boards list",
+      "subtitle": "Open, pin, edit or delete",
+      "short": "The boards list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Service Desk, Boards. Each board shows its name and description, who it is shared with, and how many columns it has."
+            },
+            {
+              "id": "list-2",
+              "text": "Open shows the board, and Pin to Menu puts it in your own menu under Service Desk. Edit and Delete are there for the people who manage the board."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Read a board",
+      "subtitle": "Columns of cards",
+      "short": "Read a board",
+      "clips": [
+        {
+          "id": "04-read",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "read-1",
+              "text": "Click Open on Service desk. Each column shows its name and how many tickets it holds, and when it holds many, the footer says how many are shown."
+            },
+            {
+              "id": "read-2",
+              "text": "Each card shows the ticket's number and subject, its priority, when it is due or that it is past its target, the requester, the assignee or Unassigned, the team and the desk."
+            },
+            {
+              "id": "read-3",
+              "text": "Search by number or subject narrows every column at once, and the second filter shows Anybody's tickets, My tickets or Unassigned tickets."
+            },
+            {
+              "id": "read-4",
+              "text": "A hint above the columns says some statuses are in no column, so their tickets don't show here. Closed tickets are never on a board."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Move cards",
+      "subtitle": "Drag a card to change its status",
+      "short": "Move cards",
+      "clips": [
+        {
+          "id": "05-move",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "move-1",
+              "text": "Drag the printer ticket from New to Open. The status changes as you drop it, with every rule a status change has on the ticket page, and a message confirms it."
+            },
+            {
+              "id": "move-2",
+              "text": "The menu button on a card does the same without dragging: it asks which column to move the ticket to. Closed tickets and tickets you may not change can't be picked up."
+            },
+            {
+              "id": "move-3",
+              "text": "The board keeps up by itself: when someone changes a ticket elsewhere, its card moves within seconds with SignalR on, and within twenty seconds without it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Change the columns",
+      "subtitle": "Every status in its place",
+      "short": "Change the columns",
+      "clips": [
+        {
+          "id": "06-columns",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "col-1",
+              "text": "Click Edit Board. The editor has four cards: Board, Who It Is For, Which Tickets It Shows, and Columns. Scroll to Columns."
+            },
+            {
+              "id": "col-2",
+              "text": "Columns run from left to right; the handle and the arrows reorder them. Each has a Name, a Limit and its Statuses, and a status can be in one column only. Tick Waiting for a part under On hold."
+            },
+            {
+              "id": "col-3",
+              "text": "With two statuses, A card dropped here gets appears. Keep Ask which status and click Save. The hint is gone, and a card dropped on On hold asks which of the two statuses it gets. Choose Waiting for a part, and the card shows it as its status badge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "A board for a team",
+      "subtitle": "Its own tickets and columns",
+      "short": "Build a board",
+      "clips": [
+        {
+          "id": "07-new",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "new-1",
+              "text": "Back on the list, click Add Board. Under Board, enter the Name IT triage and a Description, which the list shows. Position says where the board is listed."
+            },
+            {
+              "id": "new-2",
+              "text": "Under Who It Is For, choose A team, and pick IT Help Desk. Only me keeps a board for yourself; Everybody who works on tickets shares it with all agents."
+            },
+            {
+              "id": "new-3",
+              "text": "Which Tickets It Shows narrows the board to Desks, Teams and Ticket types; leave a field empty for all. Assigned to and Cards in order of work as in saved views. Choose the IT desk and Most urgent first."
+            },
+            {
+              "id": "new-4",
+              "text": "Under Columns, a new board starts with a column for each kind of status. Rename New to To do and Open to Working, and remove the Pending and On hold columns with their trash buttons."
+            },
+            {
+              "id": "new-5",
+              "text": "Tick Waiting for the requester in Working, rename Solved to Done, and give Working a Limit of 2. The header shows when a column holds more, but moves are never refused. Click Save. The board opens: To do holds one ticket, Working holds three, so its count turns red, and Done holds the two solved ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Pin and look after boards",
+      "subtitle": "One click from the menu",
+      "short": "Pin a board",
+      "clips": [
+        {
+          "id": "08-pin",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pin-1",
+              "text": "Open IT triage. The Working column is over its limit, and with one desk on the board the cards leave the desk out. Click Pin to Menu: IT triage is listed under Service Desk."
+            },
+            {
+              "id": "pin-2",
+              "text": "Other Boards switches to another board you may open. Delete removes a board and leaves its tickets as they are, after you confirm. Cancel keeps the board as it is."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A board shows where all the work stands, moves tickets with a drag, and gives each team its own columns. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
