@@ -1,0 +1,300 @@
+1
+00:00:01,000 --> 00:00:04,433
+Learning imports the course backups that Moodle writes.
+
+2
+00:00:04,433 --> 00:00:08,260
+This video shows how to back up a course in Moodle, import the
+
+3
+00:00:08,260 --> 00:00:13,100
+file, read what was and was not imported, check the course, and import it again.
+
+4
+00:00:17,700 --> 00:00:21,910
+A school that has taught in Moodle has years of courses there:
+
+5
+00:00:21,910 --> 00:00:27,110
+sections, pages, files, links, packages and quizzes with their question banks.
+
+6
+00:00:27,860 --> 00:00:31,842
+Building each one again by hand takes weeks, and it is hard to
+
+7
+00:00:31,842 --> 00:00:34,360
+know afterwards what was left behind.
+
+8
+00:00:35,110 --> 00:00:39,796
+The Moodle import reads a course backup file and builds the course from it.
+
+9
+00:00:39,796 --> 00:00:44,830
+Whatever it cannot bring over is listed in the import's report, course by course.
+
+10
+00:00:49,030 --> 00:00:53,369
+The Learning Moodle Import feature adds the Moodle backup as a file format
+
+11
+00:00:53,369 --> 00:00:57,600
+of Bulk Import, the Content Transfer screen that has a video of its own.
+
+12
+00:00:58,350 --> 00:01:02,835
+You upload the backup on the import page of the Course content type.
+
+13
+00:01:02,835 --> 00:01:08,290
+The import runs in the background, one row for the course and one for each activity.
+
+14
+00:01:09,040 --> 00:01:14,211
+A row that cannot be imported, or that needs your attention afterwards, becomes
+
+15
+00:01:14,211 --> 00:01:17,800
+a failed row with its reason, in a file you download.
+
+16
+00:01:22,000 --> 00:01:26,246
+In Moodle, open the course and go to Course reuse, Backup.
+
+17
+00:01:26,246 --> 00:01:30,160
+In older versions it is under Administration, Backup.
+
+18
+00:01:30,910 --> 00:01:35,753
+Keep Include activities and resources, Include blocks and Include files.
+
+19
+00:01:35,753 --> 00:01:38,548
+Leave the users and their attempts out:
+
+20
+00:01:38,548 --> 00:01:41,280
+learners are not moved by this import.
+
+21
+00:01:42,030 --> 00:01:46,217
+Finish the backup and download the file from the Course backup area.
+
+22
+00:01:46,217 --> 00:01:50,461
+Both kinds of backup file work, the zip archive of older versions and
+
+23
+00:01:50,461 --> 00:01:53,120
+the compressed tar archive of later ones.
+
+24
+00:01:57,320 --> 00:02:01,857
+The course keeps its title, summary, dates, picture and category.
+
+25
+00:02:01,857 --> 00:02:08,120
+Its short name becomes the Course code, and its sections become the sections of the outline.
+
+26
+00:02:08,870 --> 00:02:15,556
+Pages, files and URLs become page, file and link lessons, and labels become text.
+
+27
+00:02:15,556 --> 00:02:20,320
+SCORM and IMS content packages become learning packages.
+
+28
+00:02:21,070 --> 00:02:25,495
+Quizzes keep their settings, with their questions in a question bank.
+
+29
+00:02:25,495 --> 00:02:31,630
+Assignments become coursework, and feedback and choice become surveys, when those features are on.
+
+30
+00:02:32,380 --> 00:02:37,408
+Self enrolment becomes open enrollment, or enrollment with a key.
+
+31
+00:02:37,408 --> 00:02:43,640
+The key itself is never imported, and neither are forums, glossaries or databases.
+
+32
+00:02:47,828 --> 00:02:51,999
+Open Tools, Features and enable Learning Moodle Import.
+
+33
+00:02:51,999 --> 00:02:59,588
+It turns on Learning Assessments, Learning SCORM Packages, Course Categories, Content Transfer and Media.
+
+34
+00:03:23,130 --> 00:03:28,004
+Turn on Learning Coursework and Learning Surveys as well if your Moodle courses
+
+35
+00:03:28,004 --> 00:03:30,527
+have assignments, feedback or choices.
+
+36
+00:03:30,527 --> 00:03:34,770
+With a feature off, its activities are reported instead of imported.
+
+37
+00:03:38,961 --> 00:03:40,716
+Open Content, Import.
+
+38
+00:03:40,716 --> 00:03:43,706
+The Bulk Import page lists every import.
+
+39
+00:03:43,706 --> 00:03:46,111
+Click Import and choose Course.
+
+40
+00:03:51,451 --> 00:03:56,121
+Under File Requirements, the page lists the formats it takes, and says what
+
+41
+00:03:56,121 --> 00:04:01,771
+a Moodle course backup becomes and that everything not imported is reported as a failed row.
+
+42
+00:04:02,222 --> 00:04:03,892
+Choose the backup file.
+
+43
+00:04:03,892 --> 00:04:08,556
+Tick Publish imported content to publish the course and its items; leave it
+
+44
+00:04:08,556 --> 00:04:12,012
+off to save them as drafts you publish after checking.
+
+45
+00:04:12,462 --> 00:04:13,660
+Click Upload.
+
+46
+00:04:13,660 --> 00:04:18,896
+The file is sent in pieces, with a progress bar, so large backups go through.
+
+47
+00:04:18,896 --> 00:04:23,122
+Then the import waits in the list and runs in the background.
+
+48
+00:04:27,335 --> 00:04:32,322
+Back on Bulk Import, the row of the import shows its status and progress.
+
+49
+00:04:32,322 --> 00:04:38,065
+When it ends, it shows the records imported successfully and the records with errors.
+
+50
+00:04:38,525 --> 00:04:40,808
+The errors are counted by reason.
+
+51
+00:04:40,808 --> 00:04:44,964
+Not imported from Moodle is for things the site has no place for:
+
+52
+00:04:44,964 --> 00:04:46,135
+here, a forum.
+
+53
+00:04:46,586 --> 00:04:51,506
+Needs attention after the Moodle import is for things to finish by hand:
+
+54
+00:04:51,506 --> 00:04:56,426
+here, the enrollment key, which Moodle keeps and the import never reads.
+
+55
+00:04:56,879 --> 00:05:00,409
+Open the row's Actions menu and click Download Errors.
+
+56
+00:05:00,409 --> 00:05:04,880
+The file has one row for each problem, naming the course, the activity
+
+57
+00:05:04,880 --> 00:05:06,939
+and the reason in a sentence.
+
+58
+00:05:11,133 --> 00:05:12,762
+Open Learning, Courses.
+
+59
+00:05:12,762 --> 00:05:17,591
+Warehouse Housekeeping is there, with its Course code from the Moodle short name
+
+60
+00:05:17,591 --> 00:05:21,073
+and the category Safety, added to the course categories.
+
+61
+00:05:25,279 --> 00:05:29,242
+On the Outline card, the two Moodle sections are the sections of the
+
+62
+00:05:29,242 --> 00:05:32,669
+course, with the page and the link in the places they had.
+
+63
+00:05:33,120 --> 00:05:36,734
+How learners enroll is set to a key, as in Moodle.
+
+64
+00:05:36,734 --> 00:05:40,800
+Type an Enrollment key and publish, or nobody can enroll.
+
+65
+00:05:41,773 --> 00:05:47,109
+The page lesson holds the text of the Moodle page, and the link lesson its address.
+
+66
+00:05:47,109 --> 00:05:50,286
+Each one completes the way Moodle completed it:
+
+67
+00:05:50,286 --> 00:05:53,463
+when opened, or when the learner marks it done.
+
+68
+00:05:57,648 --> 00:06:00,864
+Upload a backup of the same Moodle course again.
+
+69
+00:06:00,864 --> 00:06:05,688
+The import recognizes the course and its activities by their Moodle ids and
+
+70
+00:06:05,688 --> 00:06:08,308
+updates them instead of making copies.
+
+71
+00:06:19,064 --> 00:06:22,836
+Activities added in Moodle since then are added in their place.
+
+72
+00:06:22,836 --> 00:06:26,554
+Items and sections you added on this site stay where they are.
+
+73
+00:06:28,554 --> 00:06:32,781
+A Moodle course backup becomes a course with its sections and items, and
+
+74
+00:06:32,781 --> 00:06:35,925
+the report tells you what is left to finish by hand.
+
+75
+00:06:35,925 --> 00:06:37,334
+Thanks for watching.
+
