@@ -1,0 +1,242 @@
+{
+  "title": "Payroll: Pay Profiles",
+  "output": "payroll-pay-profiles",
+  "spoken": {
+    "Tax ID": "Tax I.D.",
+    "tax id": "tax I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Pay Profiles",
+      "subtitle": "What payroll needs to pay a person",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A pay profile holds what payroll needs to pay a staff member. This video shows where pay profiles are, how to add one, every card of its page, the protected tax id, and what Ready to pay means."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why pay profiles",
+      "subtitle": "Everything payroll needs, in one place",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Before payroll can pay someone, it needs more than a name: a pay schedule, a tax id, a home address, tax elections, and somewhere to send the money."
+            },
+            {
+              "id": "why-2",
+              "text": "When those details sit in separate files, a missing one is found on payday, and a tax id ends up in too many places."
+            },
+            {
+              "id": "why-3",
+              "text": "A pay profile keeps them on the staff member, lists what is still missing, and shows only the last characters of the tax id."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "On the staff member, behind a password",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "There is no separate list of employees. A pay profile is on the staff member: Staff, All Staff, the person's profile, the Pay section, the Payroll card."
+            },
+            {
+              "id": "how-2",
+              "text": "Pay is private, so the section first asks for your password. Seeing a profile takes the View pay profiles permission, changing one takes Manage pay profiles, and the full tax id takes View full tax ids."
+            },
+            {
+              "id": "how-3",
+              "text": "The rate or salary itself stays on the staff member's Pay card. The company and its pay schedules are under Payroll, Management. Other videos cover them."
+            },
+            {
+              "id": "how-4",
+              "text": "The profile's page has a card for each part: Pay Profile, Pay, Tax ID, Where the Cost Goes, Home Address, Tax Elections and Net Pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a pay profile",
+      "subtitle": "From the staff member's Pay section",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Staff, All Staff and open a person's profile. Click Pay. The section reads Pay is private. Click Confirm Your Password, type your password, and click Confirm."
+            },
+            {
+              "id": "add-2",
+              "text": "The Pay card shows the person's rate or salary. Below it, the Payroll card reads Not paid through payroll yet. Click Add Pay Profile."
+            },
+            {
+              "id": "add-3",
+              "text": "The staff member is already filled in. Choose the Pay schedule, which sets the person's pay periods and pay dates."
+            },
+            {
+              "id": "add-4",
+              "text": "Worker type is Employee or Contractor. A contractor has no tax withheld unless backup withholding applies. Overtime is Paid overtime or Exempt from overtime."
+            },
+            {
+              "id": "add-5",
+              "text": "Click Save. The page opens again with a yellow box, Not ready to pay, that lists what is still missing: the tax id, a tax election, and how net pay is paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Pay Profile and Pay cards",
+      "subtitle": "Status, legal name, work site and pay",
+      "clips": [
+        {
+          "id": "04-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prof-1",
+              "text": "The rest of the Pay Profile card is optional. Paid a tipped wage is for a cash wage below the minimum wage: a week whose wage and tips fall short is made up."
+            },
+            {
+              "id": "prof-2",
+              "text": "Withhold on a contractor's payments turns on backup withholding, for a contractor the tax agency told you to withhold on."
+            },
+            {
+              "id": "prof-3",
+              "text": "Status is Active, On leave or Terminated. Legal name is printed on statements and forms when it differs from the staff member's name."
+            },
+            {
+              "id": "prof-4",
+              "text": "Work site is a team whose tax jurisdictions apply to the work. Retro pay from is the first day retro pay may reach back to."
+            },
+            {
+              "id": "prof-5",
+              "text": "The Pay card shows the Pay type with the hourly rate or the yearly salary, read from the staff member. Change Pay opens the staff member, where a raise is added from the day it starts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The tax id",
+      "subtitle": "Protected, and shown in full only on request",
+      "short": "tax-id",
+      "clips": [
+        {
+          "id": "05-tax-id",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tax-1",
+              "text": "On the Tax ID card, type the number under New tax id, and click Save. It is kept protected."
+            },
+            {
+              "id": "tax-2",
+              "text": "On file shows only the last characters. When the same number is on file for someone else, a warning names that person, so a typing mistake is caught."
+            },
+            {
+              "id": "tax-3",
+              "text": "With the View full tax ids permission, click Show the Full Number. The page shows the number, and says that this view was recorded."
+            },
+            {
+              "id": "tax-4",
+              "text": "Click Back to the Pay Profile. To replace the number, type another one and save. Remove the tax id clears it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Cost and home address",
+      "subtitle": "Where the cost goes, and where the person lives",
+      "clips": [
+        {
+          "id": "06-address",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "adr-1",
+              "text": "Where the Cost Goes sets the person's Department, and an Activity and job. Payroll uses them when an hour or an amount says nothing about where its cost goes."
+            },
+            {
+              "id": "adr-2",
+              "text": "Home Address is for taxes and forms. Choose the Country, then enter the street address, the city, the state and the ZIP code. State and local taxes apply by where the person lives or works. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Ready to pay",
+      "subtitle": "The Payroll card, and people who leave",
+      "short": "ready",
+      "clips": [
+        {
+          "id": "07-ready",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rdy-1",
+              "text": "Back on the staff profile, the Payroll card shows the pay profile with its pay schedule, Employee or Contractor, and the end of the tax id. Open returns to its page."
+            },
+            {
+              "id": "rdy-2",
+              "text": "While something is missing, the card lists it. Once the tax election and the net pay are entered, both pages read Ready to pay. The video on tax elections and net pay shows them."
+            },
+            {
+              "id": "rdy-3",
+              "text": "When someone leaves, set Status to Terminated and save. Nobody changes their own pay profile on these pages, unless Settings, Payroll allows it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Add a pay profile on the staff member, fill in what the yellow box lists, and the person is ready to pay. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

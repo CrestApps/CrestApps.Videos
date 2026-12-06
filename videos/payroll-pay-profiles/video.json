@@ -1,0 +1,92 @@
+{
+  "title": "Payroll Pay Profiles: Set Up a Staff Member to Be Paid | CrestApps for Orchard Core",
+  "description": "Before payroll can pay someone it needs a pay schedule, a tax id, a home address, tax elections and somewhere to send the money. Kept in separate files, a missing detail is found on payday and tax ids end up in too many places. In CrestApps Payroll a pay profile keeps all of it on the staff member, behind a password, lists what is still missing, and shows only the last characters of the tax id.\n\nIn this video:\n• Why pay profiles, and where they are: the Pay section of a staff member's profile\n• Adding a pay profile: confirming your password, the pay schedule, worker type and overtime\n• The Pay Profile card (tipped wage, backup withholding, status, legal name, work site, retro pay) and the Pay card\n• The tax id: kept protected, the same-number warning, and the page that shows the full number\n• Where the cost goes, and the home address\n• The Payroll card on the staff profile, Ready to pay, and people who leave",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "pay profile",
+    "employee setup",
+    "tax id",
+    "pay schedule",
+    "staff",
+    "human resources"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why pay profiles"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:40",
+      "title": "Add a pay profile"
+    },
+    {
+      "time": "2:44",
+      "title": "The Pay Profile and Pay cards"
+    },
+    {
+      "time": "3:38",
+      "title": "The tax id"
+    },
+    {
+      "time": "4:20",
+      "title": "Cost and home address"
+    },
+    {
+      "time": "4:50",
+      "title": "Ready to pay"
+    },
+    {
+      "time": "5:29",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Pay profiles and pay items (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-employees"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-employees.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "5:40"
+}
