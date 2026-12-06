@@ -1,0 +1,272 @@
+1
+00:00:01,000 --> 00:00:05,725
+This video goes through the choice and text question types of Surveys:
+
+2
+00:00:05,725 --> 00:00:11,259
+single choice, multiple choice, yes or no, ranking, short text, long text, multiple
+
+3
+00:00:11,259 --> 00:00:16,420
+text and contact information, each with its settings, then the checks you can
+
+4
+00:00:16,420 --> 00:00:17,850
+add to an answer.
+
+5
+00:00:22,450 --> 00:00:24,688
+Every answer has a shape:
+
+6
+00:00:24,688 --> 00:00:30,970
+one pick from a list, several picks, an order, a few words, or a whole paragraph.
+
+7
+00:00:31,720 --> 00:00:35,576
+Ask with the wrong type and you get answers you cannot count, or
+
+8
+00:00:35,576 --> 00:00:37,670
+respondents who give up halfway.
+
+9
+00:00:38,420 --> 00:00:41,322
+Surveys has a question type for each shape.
+
+10
+00:00:41,322 --> 00:00:46,120
+Each type has its own settings card in the editor, under the Question card.
+
+11
+00:00:50,320 --> 00:00:53,626
+Every question starts with the same Question card:
+
+12
+00:00:53,626 --> 00:00:57,640
+its text, code, description and whether an answer is required.
+
+13
+00:00:58,390 --> 00:01:02,773
+Types that list things add a Choices card, a Rows card, or both.
+
+14
+00:01:02,773 --> 00:01:05,090
+The designer video covers them.
+
+15
+00:01:05,840 --> 00:01:10,329
+Then comes the card named after the type, such as Single Choice Settings
+
+16
+00:01:10,329 --> 00:01:11,998
+or Short Text Settings.
+
+17
+00:01:11,998 --> 00:01:14,070
+That card is the subject here.
+
+18
+00:01:14,820 --> 00:01:21,300
+Text and number questions also have a Validation card, for checks on what the respondent typed.
+
+19
+00:01:25,504 --> 00:01:27,825
+Open a single choice question.
+
+20
+00:01:27,825 --> 00:01:33,241
+In Single Choice Settings, Show the options as picks radio buttons, buttons, a
+
+21
+00:01:33,241 --> 00:01:38,464
+drop-down list for long lists, or image tiles that use each choice's image.
+
+22
+00:01:42,895 --> 00:01:48,475
+Columns sets how many columns radio buttons use on a wide screen, from one to four.
+
+23
+00:01:48,475 --> 00:01:51,295
+It keeps a long list short on the page.
+
+24
+00:01:51,747 --> 00:01:57,097
+A multiple choice question shows as check boxes, image tiles or tags.
+
+25
+00:01:57,097 --> 00:02:02,447
+Fewest options and Most options limit how many a respondent may tick.
+
+26
+00:02:06,628 --> 00:02:11,020
+A yes or no question shows as Yes and No, True and False,
+
+27
+00:02:11,020 --> 00:02:16,808
+a switch, or a consent check box, the kind people tick to agree to something.
+
+28
+00:02:20,748 --> 00:02:25,253
+Label of yes and Label of no replace the words, for example I
+
+29
+00:02:25,253 --> 00:02:27,337
+agree and I do not agree.
+
+30
+00:02:27,337 --> 00:02:30,228
+Leave them empty for the usual words.
+
+31
+00:02:30,685 --> 00:02:34,932
+A ranking question asks respondents to put its choices in order.
+
+32
+00:02:34,932 --> 00:02:39,665
+Items to rank limits it to the top few; leave it empty to rank them all.
+
+33
+00:02:42,642 --> 00:02:48,162
+Answer with chooses between a list with move buttons and a rank number for each item.
+
+34
+00:02:52,416 --> 00:02:54,433
+Short text takes one line.
+
+35
+00:02:54,433 --> 00:02:57,017
+Expect tells the browser what kind:
+
+36
+00:02:57,017 --> 00:03:01,428
+any text, an e-mail address, a web address or a phone number, so
+
+37
+00:03:01,428 --> 00:03:03,886
+a phone shows the right keyboard.
+
+38
+00:03:09,180 --> 00:03:13,237
+Most characters caps the length; empty means five hundred.
+
+39
+00:03:13,237 --> 00:03:18,560
+Pattern is a regular expression the browser checks while the respondent types.
+
+40
+00:03:19,012 --> 00:03:21,789
+Long text is for a paragraph or an essay.
+
+41
+00:03:21,789 --> 00:03:26,103
+Visible lines sets the height of the box, and Fewest words and Most
+
+42
+00:03:26,103 --> 00:03:28,112
+words set how much to write.
+
+43
+00:03:32,296 --> 00:03:37,737
+Multiple text asks for several short answers in one question, one box for each row.
+
+44
+00:03:37,737 --> 00:03:42,138
+Most characters of each item caps each box, and Every item must be
+
+45
+00:03:42,138 --> 00:03:45,256
+filled applies when the question is required.
+
+46
+00:03:48,304 --> 00:03:51,914
+Contact information is a ready-made block:
+
+47
+00:03:51,914 --> 00:03:55,448
+name, e-mail, phone, company and address.
+
+48
+00:03:55,448 --> 00:03:59,584
+Set each part to Not asked, Optional or Required.
+
+49
+00:04:05,966 --> 00:04:11,595
+The box next to each part renames it for respondents, so Phone can read Mobile number.
+
+50
+00:04:11,595 --> 00:04:13,186
+Click Save Question.
+
+51
+00:04:17,482 --> 00:04:21,717
+The Validation card adds checks to a text or number answer.
+
+52
+00:04:21,717 --> 00:04:23,997
+Click Add Check and pick one:
+
+53
+00:04:23,997 --> 00:04:29,862
+a length, a number range, a pattern, an e-mail address, a web address, or a formula.
+
+54
+00:04:40,319 --> 00:04:44,069
+Value holds the number, pattern or formula the check needs.
+
+55
+00:04:44,069 --> 00:04:45,569
+Message is optional:
+
+56
+00:04:45,569 --> 00:04:49,319
+write what the respondent should read when the check fails.
+
+57
+00:04:51,837 --> 00:04:55,725
+Checks run on the server when the page is sent, so they hold
+
+58
+00:04:55,725 --> 00:04:57,964
+even if the browser is bypassed.
+
+59
+00:04:57,964 --> 00:05:00,497
+Click Save Question, then Save Draft.
+
+60
+00:05:04,685 --> 00:05:05,920
+Click Preview.
+
+61
+00:05:05,920 --> 00:05:10,612
+The plan shows as buttons, the activities as check boxes, the rules as
+
+62
+00:05:10,612 --> 00:05:14,625
+a consent box, and the ranking as a list with move buttons.
+
+63
+00:05:28,631 --> 00:05:32,799
+On the second page, type a wrong e-mail address and send the page.
+
+64
+00:05:32,799 --> 00:05:37,141
+The message you wrote shows under the question, and the answer is not
+
+65
+00:05:37,141 --> 00:05:39,051
+accepted until it is right.
+
+66
+00:05:41,051 --> 00:05:44,920
+Pick the type that fits the answer you need, set its card, and
+
+67
+00:05:44,920 --> 00:05:47,992
+add a check where a wrong answer would cost you.
+
+68
+00:05:47,992 --> 00:05:49,471
+Thanks for watching.
+
