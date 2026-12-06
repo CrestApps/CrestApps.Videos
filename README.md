@@ -347,7 +347,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Workforce Attendance: Late Starts, No-Shows and Attendance Points](videos/workforce-attendance) | 4:27 | [https://youtu.be/JQ3a3b5cgjU](https://youtu.be/JQ3a3b5cgjU) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Adherence: Do Agents Follow Their Schedule?](videos/workforce-contact-center-adherence) | 6:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Forecasting: Staff Every 15 Minutes to Your Service Goal](videos/workforce-contact-center-forecasting) | 6:34 | [https://youtu.be/1HLP2nHaPWo](https://youtu.be/1HLP2nHaPWo) | CrestApps/CrestApps.OrchardCore |
-| [Contact Center Intraday: Watch the Day, Offer Hours, Plan Headcount](videos/workforce-contact-center-intraday) | 5:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Intraday: Watch the Day, Offer Hours, Plan Headcount](videos/workforce-contact-center-intraday) | 5:42 | [https://youtu.be/KR7k9rV_4Do](https://youtu.be/KR7k9rV_4Do) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | not uploaded | CrestApps/CrestApps.OrchardCore |
