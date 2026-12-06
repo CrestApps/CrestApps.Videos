@@ -1,0 +1,44 @@
+1
+00:00:03,181 --> 00:00:05,980
+A field can show only when it applies.
+
+2
+00:00:05,980 --> 00:00:10,625
+Edit the IT request type, then its Laptop model field, and find the
+
+3
+00:00:10,625 --> 00:00:12,661
+card Show This Field When.
+
+4
+00:00:19,823 --> 00:00:24,914
+Each condition reads a field or value, such as the ticket category, with
+
+5
+00:00:24,914 --> 00:00:28,438
+a condition such as is or is under, and a value.
+
+6
+00:00:28,438 --> 00:00:32,353
+Here, Laptop model shows only for the Laptop category.
+
+7
+00:00:32,804 --> 00:00:35,585
+A condition can also read another field:
+
+8
+00:00:35,585 --> 00:00:39,878
+Who else is affected shows only when Is this an outage is ticked.
+
+9
+00:00:39,878 --> 00:00:43,384
+Leave the conditions empty to always show the field.
+
+10
+00:00:43,835 --> 00:00:48,009
+When the form is sent, what a hidden field holds is dropped, and
+
+11
+00:00:48,009 --> 00:00:50,455
+its required setting doesn't count.
+

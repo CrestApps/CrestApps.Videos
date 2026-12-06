@@ -1,0 +1,212 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.809
+A ticket type is a kind of request with its own questions, and
+
+00:00:04.809 --> 00:00:07.274
+categories say what a ticket is about.
+
+00:00:07.274 --> 00:00:11.475
+This video makes a ticket type, sets what its tickets start with, and
+
+00:00:11.475 --> 00:00:15.060
+uses categories to route tickets and choose the questions.
+
+00:00:19.660 --> 00:00:25.483
+A password reset, a broken laptop and a question about pay need different information.
+
+00:00:25.483 --> 00:00:29.280
+One form for all of them asks too much, or too little.
+
+00:00:30.030 --> 00:00:33.483
+A ticket type is a content type with the Ticket part.
+
+00:00:33.483 --> 00:00:37.579
+Each kind of request has its own fields, and its own desk, team,
+
+00:00:37.579 --> 00:00:40.330
+priority and service level to start with.
+
+00:00:41.080 --> 00:00:45.629
+Categories sort the tickets of a type, such as Hardware, then Laptop.
+
+00:00:45.629 --> 00:00:49.571
+A category can send a ticket to another desk or team, and a
+
+00:00:49.571 --> 00:00:53.150
+field can show only for the categories it applies to.
+
+00:00:57.350 --> 00:01:02.349
+Ticket types are under Design, Content Definition, Content Types.
+
+00:01:02.349 --> 00:01:07.840
+The Tickets feature makes one, named Ticket, whose title is the Subject.
+
+00:01:08.590 --> 00:01:12.484
+The Ticket part's settings on the type say what a ticket of that
+
+00:01:12.484 --> 00:01:16.990
+type starts with, who may send it, and which taxonomy holds its categories.
+
+00:01:17.740 --> 00:01:22.855
+Categories are the terms of a taxonomy, edited with your content items.
+
+00:01:22.855 --> 00:01:27.770
+Each term carries the Ticket category part, with routing of its own.
+
+00:01:31.947 --> 00:01:38.168
+Open Design, Content Definition, Content Types and create a type, such as HR request.
+
+00:01:38.168 --> 00:01:42.337
+Add the Title part and the Ticket part to it, and save.
+
+00:02:01.580 --> 00:02:04.598
+Then add the fields the type should ask for.
+
+00:02:04.598 --> 00:02:08.943
+Click Add Field, name it Start date, choose a Date field and save.
+
+00:02:08.943 --> 00:02:13.410
+Agents find the type under the New Ticket button of the ticket list.
+
+00:02:17.611 --> 00:02:21.024
+Edit the Ticket part on the type to open its settings.
+
+00:02:21.024 --> 00:02:24.550
+Desk is the desk a ticket of this type goes to when none
+
+00:02:24.550 --> 00:02:28.191
+is chosen, such as one created by a workflow or an e-mail.
+
+00:02:35.637 --> 00:02:39.829
+Team sends its tickets to a team before the desk's default team.
+
+00:02:39.829 --> 00:02:46.177
+Priority is the priority they start with, and Service-level policy is used before the desk's policy.
+
+00:02:46.629 --> 00:02:51.450
+With the Skills feature on, Required skills limits assignment to team members who
+
+00:02:51.450 --> 00:02:53.999
+hold every one of the skills you choose.
+
+00:02:54.450 --> 00:02:58.658
+Customers can submit it offers the type to customers in the portal, on
+
+00:02:58.658 --> 00:03:00.486
+desks that serve customers.
+
+00:03:00.486 --> 00:03:04.030
+Description for customers tells them what the type is for.
+
+00:03:04.480 --> 00:03:09.219
+Categories names the taxonomy whose terms are this type's categories.
+
+00:03:09.219 --> 00:03:14.274
+A category is required makes people choose one, and Only the most specific
+
+00:03:14.274 --> 00:03:17.876
+category has them pick Laptop rather than Hardware.
+
+00:03:17.876 --> 00:03:18.950
+Click Save.
+
+00:03:23.119 --> 00:03:25.628
+Categories live in a taxonomy.
+
+00:03:25.628 --> 00:03:29.949
+Open the IT categories taxonomy from your content items.
+
+00:03:29.949 --> 00:03:33.782
+Its term type is Ticket category, and terms nest:
+
+00:03:33.782 --> 00:03:36.849
+Laptop and Printer are under Hardware.
+
+00:03:45.667 --> 00:03:48.148
+Edit a category, such as Network.
+
+00:03:48.148 --> 00:03:52.220
+Its values are what a ticket of this category starts with:
+
+00:03:52.220 --> 00:03:55.529
+Desk, Team, Priority and Service-level policy.
+
+00:03:55.529 --> 00:04:01.127
+Leave a value empty to take it from the category above, then from the ticket type.
+
+00:04:01.581 --> 00:04:06.336
+Only agents can choose it hides the category, and those under it, from customers.
+
+00:04:06.336 --> 00:04:10.871
+Description for customers shows under the picker, such as what to have ready.
+
+00:04:11.333 --> 00:04:14.703
+Save the category, then publish the taxonomy.
+
+00:04:14.703 --> 00:04:19.393
+Changes to categories take effect once the taxonomy is published.
+
+00:04:23.574 --> 00:04:26.373
+A field can show only when it applies.
+
+00:04:26.373 --> 00:04:31.018
+Edit the IT request type, then its Laptop model field, and find the
+
+00:04:31.018 --> 00:04:33.054
+card Show This Field When.
+
+00:04:40.217 --> 00:04:45.307
+Each condition reads a field or value, such as the ticket category, with
+
+00:04:45.307 --> 00:04:48.831
+a condition such as is or is under, and a value.
+
+00:04:48.831 --> 00:04:52.747
+Here, Laptop model shows only for the Laptop category.
+
+00:04:53.197 --> 00:04:55.978
+A condition can also read another field:
+
+00:04:55.978 --> 00:05:00.271
+Who else is affected shows only when Is this an outage is ticked.
+
+00:05:00.271 --> 00:05:03.777
+Leave the conditions empty to always show the field.
+
+00:05:04.228 --> 00:05:08.403
+When the form is sent, what a hidden field holds is dropped, and
+
+00:05:08.403 --> 00:05:10.848
+its required setting doesn't count.
+
+00:05:15.131 --> 00:05:19.352
+Open Service Desk, Tickets, then New Ticket, IT request.
+
+00:05:19.352 --> 00:05:22.483
+Choose the category one level at a time:
+
+00:05:22.483 --> 00:05:24.389
+Hardware, then Laptop.
+
+00:05:24.389 --> 00:05:27.111
+The Laptop model question appears.
+
+00:05:40.735 --> 00:05:44.203
+Tick Is this an outage, and Who else is affected appears.
+
+00:05:44.203 --> 00:05:48.387
+The same questions follow the answers in the Details card of a ticket,
+
+00:05:48.387 --> 00:05:51.635
+and in the portal and the web form when you use them.
+
+00:05:53.635 --> 00:05:58.409
+Ticket types ask the right questions for each kind of request, and categories
+
+00:05:58.409 --> 00:06:00.709
+send each ticket where it belongs.
+
+00:06:00.709 --> 00:06:02.205
+Thanks for watching.
+
