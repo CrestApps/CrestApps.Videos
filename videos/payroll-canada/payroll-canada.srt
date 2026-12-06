@@ -1,0 +1,344 @@
+1
+00:00:01,000 --> 00:00:07,237
+Canada Income Tax and Canada Payroll Filings pay people in Canada by the published formulas.
+
+2
+00:00:07,237 --> 00:00:12,520
+This video sets up a Canadian employer, enters a person's claims, and follows
+
+3
+00:00:12,520 --> 00:00:16,020
+the deductions to the remittance and the T4 slip.
+
+4
+00:00:20,620 --> 00:00:25,805
+Every Canadian pay deducts federal and provincial tax, the Canada Pension Plan and
+
+5
+00:00:25,805 --> 00:00:31,520
+Employment Insurance, and the employer adds its own share of the pension and the insurance.
+
+6
+00:00:32,270 --> 00:00:37,819
+The formulas change every January, some provinces change again in July, and Quebec
+
+7
+00:00:37,819 --> 00:00:41,539
+has its own tax, pension plan and parental insurance.
+
+8
+00:00:41,539 --> 00:00:43,620
+A spreadsheet falls behind.
+
+9
+00:00:44,370 --> 00:00:49,593
+Here each deduction is an income tax rule that follows the published formulas,
+
+10
+00:00:49,593 --> 00:00:54,878
+worked out from each person's claims, remitted on your schedule and reported on
+
+11
+00:00:54,878 --> 00:00:56,370
+T4 and RL-1 slips.
+
+12
+00:01:00,570 --> 00:01:05,354
+Canada Income Tax, in Taxation, works out the deductions.
+
+13
+00:01:05,354 --> 00:01:10,290
+Its rules for a year come as a recipe under Tools, Recipes.
+
+14
+00:01:11,040 --> 00:01:16,970
+Canada Payroll Filings, in Payroll, adds the T4 and RL-1 forms, a Canada
+
+15
+00:01:16,970 --> 00:01:20,620
+card on the employer, and the T4 XML file.
+
+16
+00:01:21,370 --> 00:01:26,460
+The employer registers with the CRA as CA and, for people in Quebec,
+
+17
+00:01:26,460 --> 00:01:28,798
+with Revenu Québec as CA-QC.
+
+18
+00:01:28,798 --> 00:01:33,750
+Taxes go by the province of employment, never by the home address.
+
+19
+00:01:34,500 --> 00:01:41,139
+Each person gives you a federal TD1 and a provincial one, or a TP-1015.3 in Quebec.
+
+20
+00:01:41,139 --> 00:01:44,720
+They are tax elections on the pay profile.
+
+21
+00:01:48,927 --> 00:01:52,800
+Open Tools, Recipes, find Canada Income Tax:
+
+22
+00:01:52,800 --> 00:01:55,278
+2026 rules, and click Run.
+
+23
+00:01:55,278 --> 00:02:00,467
+It adds the rules and their tax tables for pay dates in 2026.
+
+24
+00:02:07,034 --> 00:02:10,490
+Open Commerce, Taxation, Income Tax Rules.
+
+25
+00:02:10,490 --> 00:02:16,322
+Federal income tax has the kind Federal income tax (TD1), and each province
+
+26
+00:02:16,322 --> 00:02:22,010
+and territory has a rule of the kind Provincial or territorial income tax
+
+27
+00:02:22,010 --> 00:02:23,954
+(TD1), such as CA-ON.
+
+28
+00:02:33,042 --> 00:02:39,065
+The Canada Pension Plan, the second contribution CPP2 and Employment Insurance are flat
+
+29
+00:02:39,065 --> 00:02:41,590
+rate rules with a yearly maximum.
+
+30
+00:02:41,590 --> 00:02:47,612
+Each employer's share is a share of the employee's, 1.4 times for Employment Insurance.
+
+31
+00:02:49,038 --> 00:02:55,756
+British Columbia, Newfoundland and Labrador and Prince Edward Island have a second version from July 1.
+
+32
+00:02:55,756 --> 00:02:58,037
+Every rule starts Not verified:
+
+33
+00:02:58,037 --> 00:03:02,598
+check it against the CRA's publications before the year's first pay.
+
+34
+00:03:06,802 --> 00:03:13,810
+With Multiple Employers on, open Payroll, Management, Employers and click Add Employer.
+
+35
+00:03:13,810 --> 00:03:20,292
+Enter the Name, Contoso Canada, CA as the Country pack, and CAD as the Currency.
+
+36
+00:03:46,585 --> 00:03:51,473
+Under Tax Registrations, click Add Registration and choose CA.
+
+37
+00:03:51,473 --> 00:03:57,080
+Enter the Agency, and as Account id the business number with its payroll
+
+38
+00:03:57,080 --> 00:03:59,955
+program account, ending in RP0001.
+
+39
+00:04:00,408 --> 00:04:02,722
+Deposits is your remitter type:
+
+40
+00:04:02,722 --> 00:04:07,537
+Monthly for a regular remitter, or Quarterly by the 15th, Twice a month
+
+41
+00:04:07,537 --> 00:04:09,288
+or Four times a month.
+
+42
+00:04:09,739 --> 00:04:14,495
+For people in Quebec, add CA-QC with the Revenu Québec number.
+
+43
+00:04:14,495 --> 00:04:20,231
+Where people work, CA-ON here, is the province of employment of anyone whose
+
+44
+00:04:20,231 --> 00:04:22,819
+pay profile names no work site.
+
+45
+00:04:23,269 --> 00:04:29,564
+On the Canada card, choose the Dental benefits code that box 45 of every T4 reports.
+
+46
+00:04:29,564 --> 00:04:35,369
+Fill in the contact, the address and the account to pay from, and click Save.
+
+47
+00:04:56,178 --> 00:05:00,425
+Assigned Rates then lists Employment Insurance for the employer.
+
+48
+00:05:00,425 --> 00:05:04,066
+Add Multiplier is for a reduced rate the CRA approved.
+
+49
+00:05:04,066 --> 00:05:07,768
+In Quebec, the health services fund rate goes here too.
+
+50
+00:05:11,952 --> 00:05:17,853
+On Noah Martin's staff profile, add a pay profile with the employer Contoso Canada.
+
+51
+00:05:17,853 --> 00:05:23,422
+Under Tax ID, a social insurance number that fails its check digit is refused.
+
+52
+00:05:41,699 --> 00:05:45,747
+Under New Tax Election, enter CA and the day it starts.
+
+53
+00:05:45,747 --> 00:05:50,656
+The federal TD1 asks for the Total claim amount, empty for the basic
+
+54
+00:05:50,656 --> 00:05:54,969
+personal amount, and any additional tax to deduct each pay.
+
+55
+00:05:55,839 --> 00:06:01,577
+Save, and add a second election, CA-ON, from the Ontario TD1.
+
+56
+00:06:01,577 --> 00:06:10,739
+In Quebec, the CA-QC election follows the TP-1015.3, with its claim amount, deductions and exemption.
+
+57
+00:06:11,190 --> 00:06:16,021
+A person whose work site names no province, or several, can't be paid
+
+58
+00:06:16,021 --> 00:06:17,631
+until it names one.
+
+59
+00:06:17,631 --> 00:06:19,371
+Pay net pay by check:
+
+60
+00:06:19,371 --> 00:06:22,850
+direct deposit writes US dollar bank files only.
+
+61
+00:06:27,041 --> 00:06:32,334
+Noah's statement from a processed pay run of Contoso Canada shows federal income
+
+62
+00:06:32,334 --> 00:06:39,041
+tax, Ontario income tax, the Canada Pension Plan and Employment Insurance, each with its taxable wages.
+
+63
+00:06:47,312 --> 00:06:52,303
+The employer's lines add its pension contribution and insurance premium.
+
+64
+00:06:52,303 --> 00:06:56,270
+Once a yearly maximum is reached, nothing more is taken.
+
+65
+00:06:56,270 --> 00:07:01,452
+A bonus is taxed as the year's tax with it, less the year's tax without it.
+
+66
+00:07:05,654 --> 00:07:10,979
+Open Payroll, Liabilities and Filings, Liabilities, and choose Contoso Canada.
+
+67
+00:07:10,979 --> 00:07:15,734
+The CA row holds federal and provincial tax, the pension plan and the
+
+68
+00:07:15,734 --> 00:07:19,284
+insurance, both shares, due by your remitter type.
+
+69
+00:07:19,736 --> 00:07:23,479
+After you pay the CRA, fill in Record a deposit:
+
+70
+00:07:23,479 --> 00:07:30,757
+the Jurisdiction CA, the period, the Amount, Paid on and the Confirmation number, and click Record.
+
+71
+00:07:30,757 --> 00:07:33,946
+Revenu Québec's deposits go under CA-QC.
+
+72
+00:07:38,135 --> 00:07:43,013
+Open Filings, choose Contoso Canada, then the form T4 slips and T4 Summary
+
+73
+00:07:43,013 --> 00:07:45,330
+and the year, and click Prepare.
+
+74
+00:07:45,330 --> 00:07:50,635
+Each person paid Canadian deductions has a slip for each province they worked in.
+
+75
+00:07:55,934 --> 00:07:58,400
+The Fields card is the Summary:
+
+76
+00:07:58,400 --> 00:08:06,063
+the employer's pension and insurance, the total deductions, the remittances you recorded and the balance due.
+
+77
+00:08:06,063 --> 00:08:09,394
+Boxes 24 and 26 stop at the year's maximums.
+
+78
+00:08:09,848 --> 00:08:14,395
+Under Statements of each person, PDF opens Noah's T4 slip.
+
+79
+00:08:14,395 --> 00:08:19,582
+RL-1 slips and RL-1 Summary are prepared the same way for people in
+
+80
+00:08:19,582 --> 00:08:22,708
+Quebec, with the health services fund.
+
+81
+00:08:27,496 --> 00:08:31,642
+To file over the Internet, the recipe Canada Payroll:
+
+82
+00:08:31,642 --> 00:08:35,787
+T4 slips as a T4 XML file adds a draft data pipeline.
+
+83
+00:08:35,787 --> 00:08:40,986
+Once you mark the filing as filed, people see their slips in My Pay.
+
+84
+00:08:42,986 --> 00:08:48,947
+Canadian payroll follows the published formulas, from each person's claims to the remittance
+
+85
+00:08:48,947 --> 00:08:50,285
+and the T4 slip.
+
+86
+00:08:50,285 --> 00:08:51,866
+Thanks for watching.
+

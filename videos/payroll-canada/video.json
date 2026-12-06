@@ -1,0 +1,99 @@
+{
+  "title": "Payroll for Canada: Source Deductions, Remittances and T4 Slips | CrestApps for Orchard Core",
+  "description": "Every Canadian pay deducts federal and provincial tax, CPP and EI, the employer adds its share, and the formulas change every year, with Quebec's own tax, pension plan and parental insurance on top. In CrestApps Payroll, Canada Income Tax works out each deduction by the CRA's and Revenu Québec's formulas from each person's TD1 claims, and Canada Payroll Filings remits them on the employer's remitter schedule and reports them on T4 and RL-1 slips.\n\nIn this video:\n• Why Canadian payroll needs rules that follow the published formulas\n• How it is organized: two features, CA and CA-QC registrations, TD1 claims\n• The year's rules from a recipe, their kinds and versions\n• A Canadian employer: registrations, remitter type, dental benefits code and assigned rates\n• Each person's social insurance number and TD1 elections\n• The deductions on the pay statement\n• The CA liabilities and recording a remittance\n• T4 and RL-1 slips, the T4 PDF, the T4 XML file and My Pay",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "Canadian payroll",
+    "source deductions",
+    "CPP",
+    "EI",
+    "TD1",
+    "T4 slip",
+    "RL-1",
+    "remittances",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why Canadian payroll"
+    },
+    {
+      "time": "0:57",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:45",
+      "title": "The year's rules"
+    },
+    {
+      "time": "3:03",
+      "title": "The Canadian employer"
+    },
+    {
+      "time": "5:08",
+      "title": "Each person's claims"
+    },
+    {
+      "time": "6:23",
+      "title": "On the pay statement"
+    },
+    {
+      "time": "7:02",
+      "title": "Remit the source deductions"
+    },
+    {
+      "time": "7:34",
+      "title": "T4 and RL-1 slips"
+    },
+    {
+      "time": "8:42",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Canadian payroll (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/canada-payroll"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll.Canada"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/canada-payroll.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "8:53",
+  "produced": "2026-12-05"
+}
