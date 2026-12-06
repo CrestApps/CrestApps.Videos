@@ -1,0 +1,40 @@
+1
+00:00:03,205 --> 00:00:09,603
+Back on the 1099 form, Yearly Values holds ReportingThreshold twice:
+
+2
+00:00:09,603 --> 00:00:13,148
+600 from 1982, and 2,000 from 2026.
+
+3
+00:00:13,148 --> 00:00:17,385
+A formula reads it with VALUE and the name.
+
+4
+00:00:17,837 --> 00:00:22,633
+A filing uses the latest year at or before its own, so a
+
+5
+00:00:22,633 --> 00:00:27,507
+filing for 2027 keeps 2,000 until you add a row for 2027.
+
+6
+00:00:27,957 --> 00:00:34,046
+On the Washington return, click Add Value and enter the Name PenaltyRate, From
+
+7
+00:00:34,046 --> 00:00:36,294
+year 2020 and Value 0.05.
+
+8
+00:00:36,294 --> 00:00:42,527
+Then edit line 7 and replace the rate in its formula with VALUE and PenaltyRate.
+
+9
+00:00:43,744 --> 00:00:49,269
+When the rate changes, add a row for that year and leave the formula alone.
+
+10
+00:00:49,269 --> 00:00:53,224
+VALUE also takes a fallback, for a year with no row.
+

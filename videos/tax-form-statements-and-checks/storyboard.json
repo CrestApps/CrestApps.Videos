@@ -1,0 +1,297 @@
+{
+  "title": "Tax Form Statements, Yearly Values and Checks",
+  "output": "tax-form-statements-and-checks",
+  "spoken": {
+    "1099-NEC": "ten ninety-nine N.E.C.",
+    "1096": "ten ninety-six",
+    "1099": "ten ninety-nine",
+    "W-2": "W 2",
+    "W-3": "W 3",
+    "T4": "T 4",
+    "401(k)": "four oh one K",
+    "PDF": "P.D.F.",
+    "ISACCOUNT": "is account",
+    "ReportingThreshold": "reporting threshold",
+    "PenaltyRate": "penalty rate"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Tax Form Statements, Yearly Values and Checks",
+      "subtitle": "Who is reported, what changes by year, what must be true",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Some tax forms give every person a statement, such as a W-2 or a 1099. This video shows recipient fields and statements, yearly values for figures that change, and checks that flag a filing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why statements, values and checks",
+      "subtitle": "Who is reported, what changes by year, what must be true",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A W-2 is two forms in one: a statement for each employee, and totals for the agency. A 1099 goes only to contractors paid above a threshold that changes."
+            },
+            {
+              "id": "why-2",
+              "text": "A tax form says who is reported, which fields are on each statement, which are added up on the filing, and how the statement is printed."
+            },
+            {
+              "id": "why-3",
+              "text": "Yearly values hold the figures that change in January, and checks add a note to a filing when something must be fixed first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Recipients, two lists of fields, values, checks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "On a form prepared from Payroll, Recipients says who gets a statement, and Fields has two lists: On each recipient's statement, and On the filing."
+            },
+            {
+              "id": "how-2",
+              "text": "A recipient field is worked out from one person's records. A filing field is worked out from the records of everyone reported."
+            },
+            {
+              "id": "how-3",
+              "text": "Yearly Values and Checks are on every form, and A Recipient's Statement holds the texts of the printed copy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Recipients",
+      "subtitle": "Who gets a statement, and who is reported",
+      "short": "recipients",
+      "clips": [
+        {
+          "id": "03-recipients",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Open Forms 1099-NEC and 1096. Under Recipients, Each recipient gets a statement keeps a statement for each person on the filing, to print and to give them once the form is filed."
+            },
+            {
+              "id": "rec-2",
+              "text": "Without it, recipient fields are only added up on the filing. A statement for each jurisdiction under the form's makes one for each province or state a person worked in, as a T4 slip does."
+            },
+            {
+              "id": "rec-3",
+              "text": "A recipient is reported when holds a formula over the recipient fields. Here a contractor is reported when box 1 reaches the reporting threshold, or when box 4, the tax withheld, is above zero."
+            },
+            {
+              "id": "rec-4",
+              "text": "Left empty, anyone with a field that isn't zero is reported. Note for no tax id adds a line to the filing for each reported person with no tax id on file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Statement fields and filing fields",
+      "subtitle": "Two lists, and totals between them",
+      "short": "statement-and-filing-fields",
+      "clips": [
+        {
+          "id": "04-lists",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "Under Fields, box 1 on each statement is GROSS, the contractor's gross pay, and box 4 is the tax withheld. In the dialog, On moves a field between the statement and the filing."
+            },
+            {
+              "id": "lst-2",
+              "text": "On the filing, line 3 is RECIPIENTS, the number of people reported. Lines 4 and 5 use TOTAL, which adds a recipient field up over everyone reported."
+            },
+            {
+              "id": "lst-3",
+              "text": "On Forms W-2 and W-3, Add up on the filing does the same without a formula: the filing gets everyone's total under the same number, as a W-3 totals the W-2s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Fields that pay codes report to",
+      "subtitle": "A box with no formula",
+      "short": "pay-code-fields",
+      "clips": [
+        {
+          "id": "05-paycodes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pc-1",
+              "text": "Edit box 12 code D of the W-2. It has no formula. Pay codes report to it is on, so the box is the amounts of the pay codes that name it."
+            },
+            {
+              "id": "pc-2",
+              "text": "On the printed statement is Not printed, Always printed, or Printed when not zero. The row shows the choices as tags: Added up, Pay codes, Printed when not zero."
+            },
+            {
+              "id": "pc-3",
+              "text": "A pay code names its boxes under Payroll, Management, Pay Codes. On the 401(k) pay code, Tax form fields lists every field that takes pay codes, and box 12 code D is selected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Yearly values",
+      "subtitle": "Figures that change in January",
+      "short": "yearly-values",
+      "clips": [
+        {
+          "id": "06-yearly",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "yr-1",
+              "text": "Back on the 1099 form, Yearly Values holds ReportingThreshold twice: 600 from 1982, and 2,000 from 2026. A formula reads it with VALUE and the name."
+            },
+            {
+              "id": "yr-2",
+              "text": "A filing uses the latest year at or before its own, so a filing for 2027 keeps 2,000 until you add a row for 2027."
+            },
+            {
+              "id": "yr-3",
+              "text": "On the Washington return, click Add Value and enter the Name PenaltyRate, From year 2020 and Value 0.05. Then edit line 7 and replace the rate in its formula with VALUE and PenaltyRate."
+            },
+            {
+              "id": "yr-4",
+              "text": "When the rate changes, add a row for that year and leave the formula alone. VALUE also takes a fallback, for a year with no row."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Checks",
+      "subtitle": "A note on the filing when something is wrong",
+      "short": "checks",
+      "clips": [
+        {
+          "id": "07-checks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "A check is a formula over the filing fields that must be true. Under Checks, click Add Check. Must be true holds the formula, and Note when it is not holds the text."
+            },
+            {
+              "id": "chk-2",
+              "text": "This check tests that the registration number has nine digits, with ISACCOUNT. In the shape, a hash sign is a digit, an at sign is a letter, and spaces and dashes are ignored."
+            },
+            {
+              "id": "chk-3",
+              "text": "When a check fails, its note is added to the filing or the return. The filing is still prepared: the note tells whoever files it what to fix first."
+            },
+            {
+              "id": "chk-4",
+              "text": "Save the form. Every check needs its note, and a check whose formula doesn't work is refused like a field's."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "A recipient's statement",
+      "subtitle": "The texts of the printed copy",
+      "short": "recipient-statement",
+      "clips": [
+        {
+          "id": "08-statement",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "st-1",
+              "text": "On Forms W-2 and W-3, A Recipient's Statement sets how each copy is printed. Called is the name the recipient sees, such as Form W-2. Printed title and Line under the title head the page."
+            },
+            {
+              "id": "st-2",
+              "text": "Recipient's tax id label names the person's number, and Masked tax id prints it with only its last characters readable."
+            },
+            {
+              "id": "st-3",
+              "text": "Filer's number label names the employer's number. Filer's number from picks the registration whose account number is printed. Left empty, the filer's tax id is printed."
+            },
+            {
+              "id": "st-4",
+              "text": "File name is the start of the PDF's name. The statement prints the recipient fields marked as printed, in the order of the list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Where a form is used",
+      "subtitle": "Payroll filings and tax registrations",
+      "short": "where-used",
+      "clips": [
+        {
+          "id": "09-use",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A payroll form is prepared under Payroll, Liabilities and Filings, Filings, for an employer registered in the form's jurisdiction. The video on payroll filings shows it."
+            },
+            {
+              "id": "use-2",
+              "text": "A return form is chosen on a tax registration. Under Returns, Return form lists the forms prepared from Sales tax returns, and Annual return form picks the yearly one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Recipients, yearly values, checks and the statement texts complete a tax form. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
