@@ -1,0 +1,101 @@
+{
+  "title": "Moving Courses from Moodle: Import Course Backups (.mbz) | CrestApps for Orchard Core",
+  "description": "A school that has taught in Moodle has years of courses there, and building each one again by hand takes weeks. CrestApps Learning imports a Moodle course backup (.mbz) as a course: its sections, pages, files, links, SCORM packages and quizzes with their questions. Everything it cannot bring over is listed in the import's report, so you know what to finish by hand.\n\nIn this video:\n• Why import from Moodle, and how the import works through Bulk Import on the Course type\n• Back up the course in Moodle\n• What becomes what: activities, enrolment and completion\n• Turn on Learning Moodle Import\n• Import the backup, published or as drafts\n• Read the result: imported records, errors by reason, and the errors file\n• Check the course: outline, lessons and the enrollment key\n• Import a course again to update it",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "Moodle",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "learning management system",
+    "LMS",
+    "Moodle",
+    "Moodle migration",
+    "mbz",
+    "course backup",
+    "course import",
+    "SCORM",
+    "e-learning",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why import from Moodle"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:18",
+      "title": "Back up the course in Moodle"
+    },
+    {
+      "time": "1:54",
+      "title": "What becomes what"
+    },
+    {
+      "time": "2:44",
+      "title": "Turn on the import"
+    },
+    {
+      "time": "3:35",
+      "title": "Import the backup"
+    },
+    {
+      "time": "4:24",
+      "title": "Read the result"
+    },
+    {
+      "time": "5:08",
+      "title": "Check the course"
+    },
+    {
+      "time": "5:54",
+      "title": "Import a course again"
+    },
+    {
+      "time": "6:27",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Moving courses from Moodle (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/moodle-import"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-assessments"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Assessments.MoodleImport"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/moodle-import.md"
+  ],
+  "length": "6:38",
+  "produced": "2026-12-06"
+}

@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:03.214 --> 00:00:08.200
+Back on Bulk Import, the row of the import shows its status and progress.
+
+00:00:08.200 --> 00:00:13.944
+When it ends, it shows the records imported successfully and the records with errors.
+
+00:00:14.403 --> 00:00:16.686
+The errors are counted by reason.
+
+00:00:16.686 --> 00:00:20.842
+Not imported from Moodle is for things the site has no place for:
+
+00:00:20.842 --> 00:00:22.013
+here, a forum.
+
+00:00:22.464 --> 00:00:27.384
+Needs attention after the Moodle import is for things to finish by hand:
+
+00:00:27.384 --> 00:00:32.304
+here, the enrollment key, which Moodle keeps and the import never reads.
+
+00:00:32.757 --> 00:00:36.287
+Open the row's Actions menu and click Download Errors.
+
+00:00:36.287 --> 00:00:40.758
+The file has one row for each problem, naming the course, the activity
+
+00:00:40.758 --> 00:00:42.817
+and the reason in a sentence.
+

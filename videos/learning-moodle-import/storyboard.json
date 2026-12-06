@@ -1,0 +1,287 @@
+{
+  "title": "Moving Courses from Moodle",
+  "output": "learning-moodle-import",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "Moodle": "Moodle",
+    "SCORM": "skorm",
+    "mbz": "M B Z",
+    "IMS": "I.M.S."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Moving Courses from Moodle",
+      "subtitle": "Import a Moodle course backup as a course",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Learning imports the course backups that Moodle writes. This video shows how to back up a course in Moodle, import the file, read what was and was not imported, check the course, and import it again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why import from Moodle",
+      "subtitle": "Years of courses, moved without retyping",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A school that has taught in Moodle has years of courses there: sections, pages, files, links, packages and quizzes with their question banks."
+            },
+            {
+              "id": "why-2",
+              "text": "Building each one again by hand takes weeks, and it is hard to know afterwards what was left behind."
+            },
+            {
+              "id": "why-3",
+              "text": "The Moodle import reads a course backup file and builds the course from it. Whatever it cannot bring over is listed in the import's report, course by course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A file format of Bulk Import on the Course type",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Learning Moodle Import feature adds the Moodle backup as a file format of Bulk Import, the Content Transfer screen that has a video of its own."
+            },
+            {
+              "id": "how-2",
+              "text": "You upload the backup on the import page of the Course content type. The import runs in the background, one row for the course and one for each activity."
+            },
+            {
+              "id": "how-3",
+              "text": "A row that cannot be imported, or that needs your attention afterwards, becomes a failed row with its reason, in a file you download."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Back up the course in Moodle",
+      "subtitle": "One file with the .mbz extension",
+      "short": "backup",
+      "clips": [
+        {
+          "id": "03-backup",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "bak-1",
+              "text": "In Moodle, open the course and go to Course reuse, Backup. In older versions it is under Administration, Backup."
+            },
+            {
+              "id": "bak-2",
+              "text": "Keep Include activities and resources, Include blocks and Include files. Leave the users and their attempts out: learners are not moved by this import."
+            },
+            {
+              "id": "bak-3",
+              "text": "Finish the backup and download the file from the Course backup area. Both kinds of backup file work, the zip archive of older versions and the compressed tar archive of later ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "What becomes what",
+      "subtitle": "Moodle activities as course items",
+      "short": "mapping",
+      "clips": [
+        {
+          "id": "04-map",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "map-1",
+              "text": "The course keeps its title, summary, dates, picture and category. Its short name becomes the Course code, and its sections become the sections of the outline."
+            },
+            {
+              "id": "map-2",
+              "text": "Pages, files and URLs become page, file and link lessons, and labels become text. SCORM and IMS content packages become learning packages."
+            },
+            {
+              "id": "map-3",
+              "text": "Quizzes keep their settings, with their questions in a question bank. Assignments become coursework, and feedback and choice become surveys, when those features are on."
+            },
+            {
+              "id": "map-4",
+              "text": "Self enrolment becomes open enrollment, or enrollment with a key. The key itself is never imported, and neither are forums, glossaries or databases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Turn on the import",
+      "subtitle": "One feature, and what it brings",
+      "short": "feature",
+      "clips": [
+        {
+          "id": "05-feature",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "Open Tools, Features and enable Learning Moodle Import. It turns on Learning Assessments, Learning SCORM Packages, Course Categories, Content Transfer and Media."
+            },
+            {
+              "id": "feat-2",
+              "text": "Turn on Learning Coursework and Learning Surveys as well if your Moodle courses have assignments, feedback or choices. With a feature off, its activities are reported instead of imported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Import the backup",
+      "subtitle": "Upload the file on the Course import page",
+      "short": "import",
+      "clips": [
+        {
+          "id": "06-import",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "imp-1",
+              "text": "Open Content, Import. The Bulk Import page lists every import. Click Import and choose Course."
+            },
+            {
+              "id": "imp-2",
+              "text": "Under File Requirements, the page lists the formats it takes, and says what a Moodle course backup becomes and that everything not imported is reported as a failed row."
+            },
+            {
+              "id": "imp-3",
+              "text": "Choose the backup file. Tick Publish imported content to publish the course and its items; leave it off to save them as drafts you publish after checking."
+            },
+            {
+              "id": "imp-4",
+              "text": "Click Upload. The file is sent in pieces, with a progress bar, so large backups go through. Then the import waits in the list and runs in the background."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Read the result",
+      "subtitle": "What was imported, and what was not",
+      "short": "result",
+      "clips": [
+        {
+          "id": "07-result",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "res-1",
+              "text": "Back on Bulk Import, the row of the import shows its status and progress. When it ends, it shows the records imported successfully and the records with errors."
+            },
+            {
+              "id": "res-2",
+              "text": "The errors are counted by reason. Not imported from Moodle is for things the site has no place for: here, a forum."
+            },
+            {
+              "id": "res-3",
+              "text": "Needs attention after the Moodle import is for things to finish by hand: here, the enrollment key, which Moodle keeps and the import never reads."
+            },
+            {
+              "id": "res-4",
+              "text": "Open the row's Actions menu and click Download Errors. The file has one row for each problem, naming the course, the activity and the reason in a sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Check the course",
+      "subtitle": "Outline, lessons and enrollment",
+      "short": "course",
+      "clips": [
+        {
+          "id": "08-course",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "crs-1",
+              "text": "Open Learning, Courses. Warehouse Housekeeping is there, with its Course code from the Moodle short name and the category Safety, added to the course categories."
+            },
+            {
+              "id": "crs-2",
+              "text": "On the Outline card, the two Moodle sections are the sections of the course, with the page and the link in the places they had."
+            },
+            {
+              "id": "crs-3",
+              "text": "How learners enroll is set to a key, as in Moodle. Type an Enrollment key and publish, or nobody can enroll."
+            },
+            {
+              "id": "crs-4",
+              "text": "The page lesson holds the text of the Moodle page, and the link lesson its address. Each one completes the way Moodle completed it: when opened, or when the learner marks it done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Import a course again",
+      "subtitle": "An update, not a copy",
+      "short": "again",
+      "clips": [
+        {
+          "id": "09-again",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "agn-1",
+              "text": "Upload a backup of the same Moodle course again. The import recognizes the course and its activities by their Moodle ids and updates them instead of making copies."
+            },
+            {
+              "id": "agn-2",
+              "text": "Activities added in Moodle since then are added in their place. Items and sections you added on this site stay where they are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A Moodle course backup becomes a course with its sections and items, and the report tells you what is left to finish by hand. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
