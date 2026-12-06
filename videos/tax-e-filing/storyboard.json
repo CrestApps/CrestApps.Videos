@@ -1,0 +1,248 @@
+{
+  "title": "Tax E-Filing",
+  "output": "tax-e-filing",
+  "spoken": {
+    "E-Filing": "E-filing"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Tax E-Filing",
+      "subtitle": "File a return, record the answer",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Tax E-Filing files a tax return electronically and records the tax authority's answer. This video shows when a return can be filed, files one, records a rejection and then an acceptance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why e-filing",
+      "subtitle": "No retyping, and the answer kept with the return",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Filing on a tax authority's site means typing every box of the return again, and keeping its answer somewhere, often in an email nobody can find later."
+            },
+            {
+              "id": "why-2",
+              "text": "A rejected return must be corrected and filed again before the due date, and someone has to know it was rejected."
+            },
+            {
+              "id": "why-3",
+              "text": "Tax E-Filing builds the file from the return itself, keeps every submission with the authority's answer, and marks an accepted return as filed with its confirmation number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A card on the return, formats and channels",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Tax E-Filing feature on, a return's page has an Electronic filing card. Filing needs the File tax returns permission."
+            },
+            {
+              "id": "how-2",
+              "text": "A submission is a file format sent through a channel. The site has one channel, Download and file by hand: you download the file and upload it on the authority's site."
+            },
+            {
+              "id": "how-3",
+              "text": "A state's own format, and a channel that sends the file by itself, come from an add-on pack. They appear in the same card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "When a return can be filed",
+      "subtitle": "Ready to file, and its period over",
+      "short": "When a return can be filed",
+      "clips": [
+        {
+          "id": "03-when",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "when-1",
+              "text": "Open Commerce, Taxation, Tax Returns and the December return, still a draft. The Electronic filing card says to mark the return ready to file first."
+            },
+            {
+              "id": "when-2",
+              "text": "Click Mark Ready to File. Now the card says the period ends on December 31, and the return can be filed once it is over."
+            },
+            {
+              "id": "when-3",
+              "text": "A return covers its whole period, so it is never filed early. Click Reopen to make it a draft again, and go back to the list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "File a return",
+      "subtitle": "Choose how, then download the file",
+      "short": "File electronically",
+      "clips": [
+        {
+          "id": "04-file",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "file-1",
+              "text": "Open the November return, ready to file. Under File as, choose the file format and the channel. Here the only choice is the tax return file, downloaded and filed by hand."
+            },
+            {
+              "id": "file-2",
+              "text": "Click File Electronically. The message says the file is ready: download it, file it on the authority's site, then record the answer. The file needs the registration number, or it is refused."
+            },
+            {
+              "id": "file-3",
+              "text": "The card lists the submission: when it was submitted, its channel, and the status Waiting for the agency's answer to be recorded. Click Download and file it on the authority's site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "A rejection",
+      "subtitle": "Record it, correct, file again",
+      "short": "Record a rejection",
+      "clips": [
+        {
+          "id": "05-reject",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rej-1",
+              "text": "Below the submission, The agency records the answer. Choose Rejected the return, keep the day in Filed on, and type the reason the authority gave in Message."
+            },
+            {
+              "id": "rej-2",
+              "text": "Click Record the Answer. The submission reads Rejected, with the message, and the return stays ready to file."
+            },
+            {
+              "id": "rej-3",
+              "text": "Correct what the authority asked for, and click File Electronically again. A second submission waits for its answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "An acceptance",
+      "subtitle": "The return is marked as filed",
+      "short": "Record an acceptance",
+      "clips": [
+        {
+          "id": "06-accept",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "When the authority accepts the return, choose Accepted the return, enter the day it was filed, and the Confirmation number it gave."
+            },
+            {
+              "id": "acc-2",
+              "text": "Click Record the Answer. The return is marked as filed, with the confirmation number in its summary, and both submissions stay in the card."
+            },
+            {
+              "id": "acc-3",
+              "text": "Record the payment as for any filed return. A return that is filed, by hand or electronically, can't be filed again: correct it with an amendment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move to another site",
+      "subtitle": "Registrations, returns and submissions",
+      "short": "Deployment steps",
+      "clips": [
+        {
+          "id": "07-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To move the tax records to another site, open Tools, Deployments, create a plan, and click Add Step. Under Taxation, Tax registrations exports the registrations with their numbers and thresholds."
+            },
+            {
+              "id": "dep-2",
+              "text": "Tax returns exports every return with its amendments and payments, and E-file submissions every submission, with its file and the authority's answer. Add all three."
+            },
+            {
+              "id": "dep-3",
+              "text": "Exemption certificates carries your customers' certificates, which have no page of their own. Run the plan to download the file, and import it on the other site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Channels that send by themselves",
+      "subtitle": "Tests and answers fetched for you",
+      "clips": [
+        {
+          "id": "08-auto",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "auto-1",
+              "text": "A channel from a pack sends the file to the tax authority itself. Its submissions read Waiting for the agency's answer, and the site asks for the answer every fifteen minutes."
+            },
+            {
+              "id": "auto-2",
+              "text": "Check the Answer asks at once. An accepted return is marked as filed on its own, and a rejected one waits for you to correct it."
+            },
+            {
+              "id": "auto-3",
+              "text": "A channel that takes tests adds Test submission. The file goes to the authority's test system, nothing is filed, and the return stays ready to file for real."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "File from the return itself, keep every answer with it, and an accepted return is marked as filed with its confirmation number. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
