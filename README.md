@@ -17,7 +17,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Advanced SEO: Structured Data for Search Engines and AI](videos/advanced-seo) | 5:57 | [https://youtu.be/pTG4X6c5GkI](https://youtu.be/pTG4X6c5GkI) | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: AI Assistant, Permissions and Deployment](videos/advanced-seo-assistant-and-administration) | 5:25 | [https://youtu.be/AnmQJE5NXeU](https://youtu.be/AnmQJE5NXeU) | CrestApps/CrestApps.OrchardCore |
 | [Agentic Commerce for Administrators: Features, Permissions and Recipes](videos/agentic-commerce-administration) | 7:15 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [AI Agent Checkout, Payments and Orders in Your Store](videos/agentic-commerce-checkout-and-orders) | 6:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [AI Agent Checkout, Payments and Orders in Your Store](videos/agentic-commerce-checkout-and-orders) | 6:39 | [https://youtu.be/RnPA30O_Mqg](https://youtu.be/RnPA30O_Mqg) | CrestApps/CrestApps.OrchardCore |
 | [Product Feeds for AI Agents and ChatGPT, and Your Own AI Assistant](videos/agentic-commerce-product-feeds) | 5:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Agentic Commerce Protocols Explained: UCP, ACP and AP2 Mandates](videos/agentic-commerce-protocols) | 6:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Sell Through AI Agents: Set Up Your Store for Gemini and ChatGPT](videos/agentic-commerce-setup) | 5:39 | [https://youtu.be/45pYHzwI7H0](https://youtu.be/45pYHzwI7H0) | CrestApps/CrestApps.OrchardCore |
