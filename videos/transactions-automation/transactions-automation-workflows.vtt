@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:03.182 --> 00:00:08.708
+In a workflow, the Transactions group has seven events, such as Transaction Created,
+
+00:00:08.708 --> 00:00:12.331
+Transaction Payment Recorded and Transaction Settled.
+
+00:00:12.331 --> 00:00:18.042
+Transaction Overdue starts the first time a balance is found unpaid after its due date.
+
+00:00:18.494 --> 00:00:23.273
+Each event can be limited by Sources, such as one payment provider, and
+
+00:00:23.273 --> 00:00:26.438
+by Reference types, such as Invoice or Order.
+
+00:00:26.438 --> 00:00:29.914
+Left empty, every transaction starts the workflow.
+
+00:00:30.789 --> 00:00:33.101
+Three tasks act on a balance:
+
+00:00:33.101 --> 00:00:39.775
+Record Transaction Payment, Adjust Transaction and Cancel Transaction, for example to write off
+
+00:00:39.775 --> 00:00:43.079
+a small leftover balance once it is overdue.
+
