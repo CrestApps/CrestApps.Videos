@@ -1,0 +1,251 @@
+{
+  "title": "Certificates: Print, Verify, Renew and Revoke",
+  "output": "learning-certificates-renewal-and-verification",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "CPD": "C.P.D.",
+    "CEU": "C.E.U.",
+    "QR": "Q.R.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Certificates: Print, Verify, Renew and Revoke",
+      "subtitle": "From the holder's page to renewal and revocation",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "People who earn a certification see it on My Certifications, print it, and prove it with a public verification page. This video follows a certificate from the learner's page to verification, the printed design, renewal and revocation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why issued certificates",
+      "subtitle": "Proof anyone can check",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A certificate is only worth something if the holder can show it and anyone can check it."
+            },
+            {
+              "id": "why-2",
+              "text": "A paper copy can be out of date: it may have expired, or have been withdrawn, and the paper does not say so."
+            },
+            {
+              "id": "why-3",
+              "text": "Every certificate the site issues has a number, a printed copy and a verification page that always tells its state today: valid, expired or revoked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "My Certifications, the verification page, the template",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Holders find their certificates on My Certifications, with the printed certificate and its verification page."
+            },
+            {
+              "id": "how-2",
+              "text": "The Verify a Certificate page is public. It takes the verification code printed on the certificate, or its QR code."
+            },
+            {
+              "id": "how-3",
+              "text": "A Certificate Template content item decides how the printed certificate looks. Renewal and revocation follow the certification's path."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "My Certifications",
+      "subtitle": "What a holder sees",
+      "short": "learner",
+      "clips": [
+        {
+          "id": "03-learner",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "my-1",
+              "text": "Signed in as the learner, Jamie Chen opens My Certifications. Each certification she is working toward or holds is a card with its state."
+            },
+            {
+              "id": "my-2",
+              "text": "Her Certified Forklift Operator card is Certified. It shows the day it was issued, the certificate number, and the day it is valid until."
+            },
+            {
+              "id": "my-3",
+              "text": "Certificate opens the printed certificate as a PDF, with her name, the number, the dates and a QR code."
+            },
+            {
+              "id": "my-4",
+              "text": "Verification Page opens the public page for this certificate. The line under the buttons gives the code she can hand to anyone who needs to check it."
+            },
+            {
+              "id": "my-5",
+              "text": "A learner who is still working on a certification, like Marcus Hill, sees In progress and how many requirements are met so far. The site notifies holders when a certificate is issued, renewed or revoked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Verify a certificate",
+      "subtitle": "The public verification page",
+      "short": "verify",
+      "clips": [
+        {
+          "id": "04-verify",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ver-1",
+              "text": "Anyone can check a certificate, with no account. On the Verify a Certificate page, enter the Verification code and click Verify."
+            },
+            {
+              "id": "ver-2",
+              "text": "The result says Valid, with the Holder, the certification and who issued it, the Number, Issued on, Valid until and the Code. View the Certificate opens the printed copy."
+            },
+            {
+              "id": "ver-3",
+              "text": "A code that matches nothing says so, and the page shows nothing more about the holder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Design the printed certificate",
+      "subtitle": "The Certificate Template",
+      "short": "design",
+      "clips": [
+        {
+          "id": "05-design",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tpl-1",
+              "text": "To design the printed certificate, open Content, Content Items and create a Certificate Template. Give it a title, then choose the Paper, US Letter or A4, and tick Landscape to lay it on its side."
+            },
+            {
+              "id": "tpl-2",
+              "text": "Font is a font installed on the server. Accent color and Text color set the colors, Frame the page with a border draws a border, and Background image puts a picture behind the text."
+            },
+            {
+              "id": "tpl-3",
+              "text": "Under QR code, Print the QR code of the verification page adds the code, with its position and size in points from the top left of the page."
+            },
+            {
+              "id": "tpl-4",
+              "text": "Under Text blocks, each row is one block of text with its Left, Top, Width and Size, how it is aligned, its Lines, and whether it is Bold or uses the Accent color. Publish the template."
+            },
+            {
+              "id": "tpl-5",
+              "text": "Back on the certification type, choose it as the Certificate template on the Issued Certificates card and save. Preview a Certificate shows a sample with the saved settings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Renewal and lapse",
+      "subtitle": "The next cycle, before the certificate expires",
+      "short": "renewal",
+      "clips": [
+        {
+          "id": "06-renewal",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rnw-1",
+              "text": "When the renewal window of a certificate comes, the site opens renewal. The holder gets a notification and, with the path's setting, is enrolled in the renewal courses again."
+            },
+            {
+              "id": "rnw-2",
+              "text": "Sofia Reyes holds a Safety Awareness Card whose renewal is open. Her card on My Certifications says Renewal open, and lists the courses that renew it."
+            },
+            {
+              "id": "rnw-3",
+              "text": "On People on This Path, her row shows Renewal open. When she completes the renewal requirements, the site issues the next certificate as cycle two, and the earlier one stays in her history."
+            },
+            {
+              "id": "rnw-4",
+              "text": "The verification page of the earlier certificate then says it has been renewed with a newer one."
+            },
+            {
+              "id": "rnw-5",
+              "text": "A holder who does not renew by the expiry date becomes Lapsed. Within the grace period they can still renew; after it, they start over with the first-certificate requirements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Revoke a certificate",
+      "subtitle": "Withdraw it, or revoke it from a review",
+      "short": "revoke",
+      "clips": [
+        {
+          "id": "07-revoke",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-1",
+              "text": "To take a certificate back, open Content, Certificates, open the Actions menu of the certificate and click Withdraw. A certificate the site issued cannot be edited or deleted, only withdrawn."
+            },
+            {
+              "id": "rev-2",
+              "text": "The verification page shows Revoked at once, with the day it was revoked, and the person's state on the path becomes Revoked."
+            },
+            {
+              "id": "rev-3",
+              "text": "When a quiz result that a completed course rests on is voided, the enrollment is flagged, and the Enrollments list can filter by Needs review. The flagged enrollment has a Needs review card that offers Revoke the certificate; the review stays open until you clear it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Every certificate the site issues can be shown, printed, checked, renewed and withdrawn. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
