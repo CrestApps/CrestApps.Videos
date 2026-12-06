@@ -1,0 +1,209 @@
+{
+  "title": "Service Desk Reports",
+  "output": "service-desk-reports",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk Reports",
+      "subtitle": "Volume, speed, service levels, people, time and accounts",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Service Desk comes with reports on how many tickets arrive, how fast they are answered, who solves them and what the work costs. This video goes through every ticket report, and shows the Tickets data source for building your own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why reports",
+      "subtitle": "A list shows tickets, a report shows the desk",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The ticket list shows what is open today. It does not show whether this month was busier than the last, or slower."
+            },
+            {
+              "id": "why-2",
+              "text": "Yet the same questions return every month: how many tickets, how fast were they answered, who solved them, and what did the work cost."
+            },
+            {
+              "id": "why-3",
+              "text": "The ticket reports answer them from what each ticket recorded: when it was created, answered, solved and reopened, and the time logged on it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Eight reports in three categories",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Reports feature on, the ticket reports are on the Reports page, next to the reports of the other modules."
+            },
+            {
+              "id": "how-2",
+              "text": "They sit in three categories: Operations for volume and speed, Agent Performance for people and time, and Executive for accounts."
+            },
+            {
+              "id": "how-3",
+              "text": "You need the View ticket reports permission, and each report counts only the tickets you may see."
+            },
+            {
+              "id": "how-4",
+              "text": "For anything else, the Report Builder has a Tickets data source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Volume and distribution",
+      "subtitle": "How many, and of what kind",
+      "short": "volume",
+      "clips": [
+        {
+          "id": "03-volume",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "vol-1",
+              "text": "Open Reports. Under Operations, open Ticket Volume and Backlog. Choose the days at the top and click Show; the report starts on the last thirty days."
+            },
+            {
+              "id": "vol-2",
+              "text": "The Summary counts the tickets Created and Solved in those days, and those Open now, Overdue now, which are past their next service-level target, and Unassigned now."
+            },
+            {
+              "id": "vol-3",
+              "text": "Below are the tickets created and solved by day, the age of the open tickets, from under a day to over four weeks, and the backlog at the start of each day, which the site records once a day for each desk."
+            },
+            {
+              "id": "vol-4",
+              "text": "Ticket Distribution splits the tickets created in the period by channel, by desk, by ticket type, by priority, and by where they stand now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Speed and service levels",
+      "subtitle": "How fast, and against which promise",
+      "short": "speed",
+      "clips": [
+        {
+          "id": "04-speed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "spd-1",
+              "text": "Ticket Response and Resolution Times shows how many tickets got a first response from an agent, the median first response, the median time to solve, and the share solved on first contact."
+            },
+            {
+              "id": "spd-2",
+              "text": "By priority gives the median and the average of both times for each priority. These are calendar times, counted from when the ticket was created."
+            },
+            {
+              "id": "spd-3",
+              "text": "Ticket Service Level Compliance counts in business hours. For each target, and for each account, it shows the targets that ended in the period, met or breached, the compliance, and those running now that are already late."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "People, time and accounts",
+      "subtitle": "Who solved what, and what it cost",
+      "short": "people",
+      "clips": [
+        {
+          "id": "05-people",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ppl-1",
+              "text": "Under Agent Performance, Ticket Agent and Team Performance lists, by assignee and by team, the tickets solved, the median times, how many were reopened or escalated, how many were solved on first contact, and the tickets open now."
+            },
+            {
+              "id": "ppl-2",
+              "text": "With Time Tracker, Ticket Time adds up the time logged on tickets, Billable and Not billed, by person, by account, by desk and by ticket type, and lists the tickets with the most time."
+            },
+            {
+              "id": "ppl-3",
+              "text": "Ticket Resolution and Work Time compares how long solved tickets took with how long people worked on them: the median work time, the effort, which adds up every person's time, and the touch ratio."
+            },
+            {
+              "id": "ppl-4",
+              "text": "Under Executive, Account Health puts each account on one line: tickets opened, solved and open now, targets met, satisfaction from the requesters' ratings, time worked, and the share of its agreement hours used."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Build your own",
+      "subtitle": "The Tickets data source",
+      "short": "builder",
+      "clips": [
+        {
+          "id": "06-builder",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bld-1",
+              "text": "For a question no report answers, open Reports, Report Builder and start a report. The data source Tickets has six data sets."
+            },
+            {
+              "id": "bld-2",
+              "text": "Tickets has one row for each ticket as it is. Ticket replies and notes, Ticket changes and Ticket links have a row for each of those. Ticket backlog holds the open tickets of each day, and Ticket categories the categories."
+            },
+            {
+              "id": "bld-3",
+              "text": "Pick Tickets, add the desk and the status as columns and count the rows: a table of tickets by desk and status, which you can save, chart and share like any designed report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Eight reports answer the everyday questions, and the Tickets data source answers the rest. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
