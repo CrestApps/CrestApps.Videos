@@ -1,0 +1,91 @@
+{
+  "title": "Learning Gradebook: Course Grades, Grade Scales and Quiz Reports | CrestApps for Orchard Core",
+  "description": "The grades of a course are spread over quizzes, coursework and other graded items, each with its own page, and a percentage is not how every school reports. The CrestApps Learning gradebook puts every learner of a course in one table with the result of each graded item, the score of each grade category and the course grade, and a grade scale shows them as letters or as pass and fail.\n\nIn this video:\n• Why a gradebook, and how the course grade is worked out\n• Grade scales: bands with a starting percentage, a grade and whether it passes\n• The gradebook: learners, graded items, grade categories, dropped scores and the course grade\n• Show grades through a scale, and who sees which courses\n• What makes an item count, the quiz reports, and moving scales with a deployment plan",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "gradebook",
+    "grade scales",
+    "letter grades",
+    "course grade",
+    "weighted grades",
+    "quiz reports",
+    "item analysis",
+    "LMS",
+    "learning management system",
+    "online courses",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why a gradebook"
+    },
+    {
+      "time": "0:43",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:08",
+      "title": "Grade scales"
+    },
+    {
+      "time": "1:56",
+      "title": "Read the gradebook"
+    },
+    {
+      "time": "3:02",
+      "title": "What counts"
+    },
+    {
+      "time": "3:29",
+      "title": "Quiz reports and moving scales"
+    },
+    {
+      "time": "4:17",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Grading (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/grading"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-assessments"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Assessments.Gradebook"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/grading.md",
+    "src/CrestApps.Docs/docs/modules/learning-assessments.md"
+  ],
+  "length": "4:30"
+}
