@@ -196,7 +196,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 5:43 | [https://youtu.be/Tk8ChfZiVNs](https://youtu.be/Tk8ChfZiVNs) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Setup: Connect SMS and Start Receiving Texts](videos/messaging-setup) | 5:59 | [https://youtu.be/qglLcS_dp8s](https://youtu.be/qglLcS_dp8s) | CrestApps/CrestApps.OrchardCore |
-| [Text Messages with Telnyx: Set Up the Telnyx SMS Provider](videos/messaging-telnyx-sms) | 5:16 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Text Messages with Telnyx: Set Up the Telnyx SMS Provider](videos/messaging-telnyx-sms) | 5:16 | [https://youtu.be/_HpAJWPXqOM](https://youtu.be/_HpAJWPXqOM) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Templates and Broadcasts: Canned Replies and Group Texts](videos/messaging-templates-broadcasts) | 5:32 | [https://youtu.be/nBWsEwCUFsQ](https://youtu.be/nBWsEwCUFsQ) | CrestApps/CrestApps.OrchardCore |
 | [NLWeb: Let People and AI Agents Ask Your Site Questions](videos/nlweb) | 6:53 | [https://youtu.be/I_1vV8Tr-1w](https://youtu.be/I_1vV8Tr-1w) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Management 2.0 Walkthroughs](videos/omnichannel-2-walkthroughs) | 6:43 | [https://youtu.be/YPLb7Wf9f-4](https://youtu.be/YPLb7Wf9f-4) | CrestApps/CrestApps.OrchardCore |
