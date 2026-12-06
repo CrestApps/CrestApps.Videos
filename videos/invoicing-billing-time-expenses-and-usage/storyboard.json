@@ -1,0 +1,236 @@
+{
+  "title": "Invoicing: Bill Time, Expenses and Usage",
+  "output": "invoicing-billing-time-expenses-and-usage",
+  "spoken": {
+    "API": "A.P.I.",
+    "USD": "U.S.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Billing time, expenses and usage",
+      "subtitle": "Work billed after it happens",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Some work is billed after it happens: an expense paid for a customer, hours somebody tracked, or how much of a service they used. This video shows unbilled charges, billing tracked time, and usage meters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why billing",
+      "subtitle": "Every cost reaches an invoice, once",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Costs and hours pile up between invoices: a trip to the customer's site, replacement parts, an afternoon of consulting. Each one has to reach an invoice, and only once."
+            },
+            {
+              "id": "why-2",
+              "text": "Kept in a spreadsheet, some are forgotten and some are billed twice, and nobody can tell which hours were already on an invoice."
+            },
+            {
+              "id": "why-3",
+              "text": "Invoicing Billing keeps them in one place until you bill them. A draft invoice offers the customer's unbilled work, and once billed, it is never offered again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Charges, time and usage meters",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on Invoicing Billing under Tools, Features. Commerce gets Unbilled Charges, for expenses and fees, and Usage Meters, for what customers use by quantity."
+            },
+            {
+              "id": "how-2",
+              "text": "A draft invoice's page gets an Unbilled work card. With Time Tracker on, the same card finds the hours a person tracked and bills them at an hourly rate."
+            },
+            {
+              "id": "how-3",
+              "text": "Usage is billed by recurring plans, which have a video of their own. These pages need the permission Create invoices and change drafts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Keep a charge to bill later",
+      "subtitle": "Unbilled Charges",
+      "short": "Unbilled charges",
+      "clips": [
+        {
+          "id": "03-charge",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "charge-1",
+              "text": "Open Commerce, Unbilled Charges. Each row shows a charge with the badge Unbilled or Billed, the customer, the day and the price. Click Add a Charge."
+            },
+            {
+              "id": "charge-2",
+              "text": "In the Charge card, click Find a customer and pick who it is billed to: a user, a customer or a business account. The charge is offered on their next draft invoice."
+            },
+            {
+              "id": "charge-3",
+              "text": "The Description is printed on the invoice line, such as Travel to the site. Kind is Expense, Time, Service, Item or Fee, and Day is when it was incurred."
+            },
+            {
+              "id": "charge-4",
+              "text": "In the Price card, enter the Quantity and its unit, and Cost each, what it cost you. Markup percent is added on top, such as 10 to pass it on at cost plus 10 percent."
+            },
+            {
+              "id": "charge-5",
+              "text": "Currency limits the charge to invoices in that currency, and Tax category says how it is taxed. Click Save, and the charge waits in the list as Unbilled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Bill charges on an invoice",
+      "subtitle": "The Unbilled work card",
+      "short": "Bill charges on a draft invoice",
+      "clips": [
+        {
+          "id": "04-invoice",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "unb-1",
+              "text": "Open a draft invoice for the same customer. The Unbilled work card lists every charge kept for them in the invoice's currency, each ticked, with its day and price."
+            },
+            {
+              "id": "unb-2",
+              "text": "Untick what should wait, and click Add the Charges Chosen. Each charge becomes a line of the draft, with its description, its quantity and its price after the markup."
+            },
+            {
+              "id": "unb-3",
+              "text": "Back in Unbilled Charges, the charge reads Billed and can't be changed or deleted. Taking the line off the draft, deleting the draft or voiding the invoice makes it unbilled again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Bill tracked time",
+      "subtitle": "Hours at an hourly rate",
+      "short": "Bill tracked time",
+      "clips": [
+        {
+          "id": "05-time",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "time-1",
+              "text": "With Time Tracker on, the same card bills hours. Under Time of, choose a person, then the days From and Through, and the Rate an hour. Click Find Time."
+            },
+            {
+              "id": "time-2",
+              "text": "The card lists the ended entries nobody billed yet, each with its stage, the person, the day and the hours. Untick any you don't bill, and click Add the Time Chosen."
+            },
+            {
+              "id": "time-3",
+              "text": "Each entry becomes a Time line at the rate you gave. Billed time can't be changed or removed in Time Tracker, and voiding the invoice releases it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Usage meters",
+      "subtitle": "What customers use by quantity",
+      "short": "Usage meters",
+      "clips": [
+        {
+          "id": "06-meter",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "meter-1",
+              "text": "Some services are paid by how much is used, such as API calls, seats or storage. Open Commerce, Usage Meters and click Add Usage Meter."
+            },
+            {
+              "id": "meter-2",
+              "text": "Name is printed on invoices, such as API calls. Code is the key other systems record usage with, in lowercase, such as api-calls. Unit, such as calls, is printed with the quantity."
+            },
+            {
+              "id": "meter-3",
+              "text": "A period's usage is says how a period is counted: the quantities added up, the most at once, such as seats, or the latest reading, such as storage at the end."
+            },
+            {
+              "id": "meter-4",
+              "text": "Take usage on this meter stays ticked; off, it refuses further usage, but what was recorded is still billed. Click Save. The row shows the code and how usage is counted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Record usage",
+      "subtitle": "By hand, or from your systems",
+      "short": "Record usage",
+      "clips": [
+        {
+          "id": "07-usage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Usually your own systems send usage through the commerce API. To record it by hand, click Usage on the meter. The Record usage card asks for the Customer and the Quantity."
+            },
+            {
+              "id": "use-2",
+              "text": "When is the moment it was used. Event id is optional: recording the same event id again does nothing, so a retry is never counted twice. Click Record."
+            },
+            {
+              "id": "use-3",
+              "text": "Latest usage lists each record with when, the customer, the quantity and the event id. A recurring plan bills it each period, priced by tiers, as the video on recurring invoices shows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep charges, hours and usage until you bill them, and each one reaches an invoice exactly once. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Invoicing Billing: Bill Expenses, Tracked Time and Usage | CrestApps for Orchard Core",
+  "description": "Costs and hours pile up between invoices, and kept in a spreadsheet some are forgotten and some are billed twice. The CrestApps Invoicing Billing feature keeps expenses, fees, tracked time and usage until you bill them: a draft invoice offers the customer's unbilled work, and once billed, it is never offered again.\n\nIn this video:\n• Why billing, and how charges, time and usage meters fit together\n• Keeping a charge to bill later: customer, kind, day, cost and markup\n• Adding unbilled charges to a draft invoice\n• Billing the hours people tracked in Time Tracker at an hourly rate\n• Usage meters: name, code, unit and how a period's usage is counted\n• Recording usage by hand, and the event id that stops double counting",
+  "hashtags": [
+    "OrchardCore",
+    "Invoicing",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "invoicing",
+    "billable expenses",
+    "unbilled charges",
+    "markup",
+    "time billing",
+    "billable hours",
+    "usage billing",
+    "usage meters",
+    "metered billing",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Commerce and Store"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why billing"
+    },
+    {
+      "time": "0:52",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:28",
+      "title": "Keep a charge to bill later"
+    },
+    {
+      "time": "2:30",
+      "title": "Bill charges on an invoice"
+    },
+    {
+      "time": "3:10",
+      "title": "Bill tracked time"
+    },
+    {
+      "time": "3:47",
+      "title": "Usage meters"
+    },
+    {
+      "time": "4:39",
+      "title": "Record usage"
+    },
+    {
+      "time": "5:20",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Invoicing (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/invoicing"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/invoicing"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Invoicing.Billing"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/invoicing.md",
+    "src/CrestApps.Docs/docs/modules/invoicing.md",
+    "src/CrestApps.Docs/docs/modules/time-tracker.md"
+  ],
+  "length": "5:31"
+}
