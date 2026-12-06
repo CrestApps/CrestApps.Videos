@@ -126,7 +126,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Finding Your Way: The Admin Menu of the Contact Center and CRM](videos/contact-center-finding-your-way) | 5:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Interval Statistics: 15-Minute Queue and Agent Numbers](videos/contact-center-interval-statistics) | 4:26 | [https://youtu.be/2FhcAnwNPzQ](https://youtu.be/2FhcAnwNPzQ) | CrestApps/CrestApps.OrchardCore |
 | [IVR Menus: Let Callers Press a Key to Reach the Right Team](videos/contact-center-ivr-menus) | 6:29 | [https://youtu.be/jnAvSGOVroQ](https://youtu.be/jnAvSGOVroQ) | CrestApps/CrestApps.OrchardCore |
-| [Supervise Live AI Calls: Follow, Listen, Guide and Take Over](videos/contact-center-live-ai-calls) | 4:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Supervise Live AI Calls: Follow, Listen, Guide and Take Over](videos/contact-center-live-ai-calls) | 4:56 | [https://youtu.be/j4GYH7is5Is](https://youtu.be/j4GYH7is5Is) | CrestApps/CrestApps.OrchardCore |
 | [The Live Dashboard: Watch Queues and Agents in Real Time](videos/contact-center-live-dashboard) | 5:42 | [https://youtu.be/Ort2ROejF7s](https://youtu.be/Ort2ROejF7s) | CrestApps/CrestApps.OrchardCore |
 | [Numbers Not In Service: Skip Dead Numbers Automatically](videos/contact-center-numbers-not-in-service) | 5:24 | [https://youtu.be/F_-vZDykP84](https://youtu.be/F_-vZDykP84) | CrestApps/CrestApps.OrchardCore |
 | [Queues: Decide Who Takes the Next Call, and What Callers Hear](videos/contact-center-queues) | 5:53 | [https://youtu.be/Mnn9Xkm1KGY](https://youtu.be/Mnn9Xkm1KGY) | CrestApps/CrestApps.OrchardCore |
