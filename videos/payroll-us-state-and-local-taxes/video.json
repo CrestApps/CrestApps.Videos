@@ -1,0 +1,103 @@
+{
+  "title": "Payroll: US State and Local Income Taxes, from the Rule to Form W-2 | CrestApps for Orchard Core",
+  "description": "State and city income taxes depend on where each person lives and works, and a city often taxes its residents at one rate and the people who only work there at another. In CrestApps Payroll each of these taxes is an income tax rule with a jurisdiction: a state rule that withholds by the state's certificate, and city rules for residents and nonresidents. The company registers with each agency, a team or the company says where people work, the home address says where they live, and the taxes appear on each pay statement and in boxes 15 to 20 of Form W-2.\n\nIn this video:\n• Why state and local taxes need their own rules, and how jurisdiction codes tie everything together\n• A state income tax rule with the state withholding certificate method\n• City tax rules for residents and nonresidents, with one tax per pay, and verifying a rule\n• State and local tax registrations, where people work, and assigned rates on the company\n• Work site jurisdictions on a team, the home address and the state tax election on a pay profile\n• State and city tax lines on the pay preview and the pay statement\n• Form W-2 boxes 15 to 20: state and local wages and income tax",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "state income tax",
+    "local income tax",
+    "city tax",
+    "withholding",
+    "Form W-2",
+    "tax registrations",
+    "income tax rules"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why state and local taxes"
+    },
+    {
+      "time": "0:55",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:44",
+      "title": "The state income tax rule"
+    },
+    {
+      "time": "2:51",
+      "title": "City tax rules"
+    },
+    {
+      "time": "3:56",
+      "title": "Register the company"
+    },
+    {
+      "time": "4:53",
+      "title": "Work sites and homes"
+    },
+    {
+      "time": "5:48",
+      "title": "On the pay statement"
+    },
+    {
+      "time": "6:20",
+      "title": "Form W-2, boxes 15 to 20"
+    },
+    {
+      "time": "7:03",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Income tax (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/income-tax"
+    },
+    {
+      "label": "Your company and payroll access (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-employers"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Taxation.IncomeTax.UnitedStates"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/income-tax.md",
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-employers.md",
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-filings.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "7:13"
+}

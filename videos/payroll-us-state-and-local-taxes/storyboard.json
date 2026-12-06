@@ -1,0 +1,280 @@
+{
+  "title": "Payroll: US State and Local Taxes",
+  "output": "payroll-us-state-and-local-taxes",
+  "spoken": {
+    "US-MI-DETROIT": "U.S. M.I. Detroit",
+    "US-MI": "U.S. M.I.",
+    "W-2": "W 2",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: US State and Local Taxes",
+      "subtitle": "State and city taxes on every pay",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "State and city income taxes are income tax rules, and Payroll applies them by where each person lives and works. This video sets up a state tax and a city tax, and follows them to the pay statement and Form W-2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why state and local taxes",
+      "subtitle": "The tax depends on the place",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Federal tax works the same everywhere, but state and city taxes depend on the place. Two people at one desk can owe different taxes."
+            },
+            {
+              "id": "why-2",
+              "text": "A state withholds by its own certificate, with exemptions and deductions. A city often taxes its residents at one rate and the people who only work there at another."
+            },
+            {
+              "id": "why-3",
+              "text": "Here each tax is an income tax rule with a jurisdiction. Payroll reads the home address and the work site, applies the rules that match, and reports the totals on Form W-2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Codes, rules, registrations and places",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Jurisdictions are codes. US is the country, US-MI is Michigan, and US-MI-DETROIT is the city of Detroit. Rules, registrations, work sites and elections all use the same codes."
+            },
+            {
+              "id": "how-2",
+              "text": "The rules are under Commerce, Taxation, Income Tax Rules. The video on income tax rules covers the list and the federal rules."
+            },
+            {
+              "id": "how-3",
+              "text": "The company registers with each agency under Payroll, Management, Company. A tax applies only to a company registered in its jurisdiction."
+            },
+            {
+              "id": "how-4",
+              "text": "Where a person lives comes from the home address on the pay profile. Where they work comes from a work site team, or from the company."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The state income tax rule",
+      "subtitle": "A state's withholding certificate method",
+      "short": "state-rule",
+      "clips": [
+        {
+          "id": "03-state-rule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "st-1",
+              "text": "Open Commerce, Taxation, Income Tax Rules and click Add Income Tax Rule. Choose State income tax (withholding certificate), the annualized method that state withholding guides describe."
+            },
+            {
+              "id": "st-2",
+              "text": "Enter the Name shown on pay statements, a Tax code that stays the same every year, and the Jurisdiction, US-MI. A jurisdiction with a dash applies only to people who live or work there."
+            },
+            {
+              "id": "st-3",
+              "text": "The method's card takes the year's figures from the state's guide. Choose the table for Brackets of a year's taxable wages, then enter First exemption and Each further exemption."
+            },
+            {
+              "id": "st-4",
+              "text": "Standard deduction, Head of household deduction and the yearly wages under which nothing is withheld are for states that have them. Deducts the taxes subtracts Social Security and Medicare first."
+            },
+            {
+              "id": "st-5",
+              "text": "Tick The person's election applies, so each person's state certificate is read. Enter the first pay date under From and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "City tax rules",
+      "subtitle": "Residents, nonresidents and one tax per pay",
+      "short": "city-rules",
+      "clips": [
+        {
+          "id": "04-city-rules",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "city-1",
+              "text": "A city tax is a Flat rate rule. Enter the Jurisdiction, US-MI-DETROIT, and under Applies to choose Residents only, so the rule needs a home in the city."
+            },
+            {
+              "id": "city-2",
+              "text": "Only one of the group keeps two city taxes off one pay. Rules that share a group compete and the lowest priority wins, so the resident rule gets zero."
+            },
+            {
+              "id": "city-3",
+              "text": "Election of names the jurisdiction whose certificate the rule reads, US-MI. In the Rate card, enter the Rate, and under Each exemption what one exemption takes off a year's income."
+            },
+            {
+              "id": "city-4",
+              "text": "The second rule has the same jurisdiction and group, with Nonresidents who work there, its own rate and priority one, for people who work in the city and live elsewhere."
+            },
+            {
+              "id": "city-5",
+              "text": "A rule shows Not verified until someone checks it against the agency's publication and chooses Verify in its Actions menu. Any later change clears the mark."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Register the company",
+      "subtitle": "State and local registrations and assigned rates",
+      "short": "company",
+      "clips": [
+        {
+          "id": "05-company",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "co-1",
+              "text": "Open Payroll, Management, Company. Under Tax Registrations, click Add Registration, choose the Jurisdiction, and enter the Agency and your Account id."
+            },
+            {
+              "id": "co-2",
+              "text": "Deposits is how often you pay that agency. With two accounts in one state, Taxes says which one covers income tax and which covers unemployment. Register the city the same way."
+            },
+            {
+              "id": "co-3",
+              "text": "Where people work lists the jurisdictions of your place of business, for anyone whose pay profile names no work site. A business with one location needs no teams."
+            },
+            {
+              "id": "co-4",
+              "text": "Save, and Assigned Rates lists the taxes whose rule gives each payer its own rate, such as state unemployment. Click Add Rate, then enter the day it starts and your rate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Work sites and homes",
+      "subtitle": "Where each person works and lives",
+      "short": "people",
+      "clips": [
+        {
+          "id": "06-people",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ppl-1",
+              "text": "With several locations, a team is the work site. Open Content, Teams, edit the team, and in its Payroll card enter the Tax jurisdictions, separated with commas."
+            },
+            {
+              "id": "ppl-2",
+              "text": "On a person's pay profile, Work site names that team. Home Address decides where they live: its state and city become their home jurisdictions."
+            },
+            {
+              "id": "ppl-3",
+              "text": "The profile says Not ready to pay until the state has a tax election. Under New Tax Election, enter the jurisdiction, US-MI, and the day it starts."
+            },
+            {
+              "id": "ppl-4",
+              "text": "The state certificate asks for Exemptions, Exemptions for age or blindness, Head of household, Extra withholding each pay period, and Exempt from withholding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "On the pay statement",
+      "subtitle": "State and city lines on each pay",
+      "short": "statement",
+      "clips": [
+        {
+          "id": "07-statement",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Click Preview the Next Pay. Next to the federal taxes, the lines show the state income tax and the city tax at the resident rate, each with its taxable wages."
+            },
+            {
+              "id": "pay-2",
+              "text": "A colleague at the same work site who lives in another city gets the nonresident rule instead. Only one rule of the group is worked out."
+            },
+            {
+              "id": "pay-3",
+              "text": "A processed pay statement keeps the same lines by tax code, and what you owe each state and city shows under Liabilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Form W-2, boxes 15 to 20",
+      "subtitle": "State and local wages and tax at year end",
+      "short": "w2",
+      "clips": [
+        {
+          "id": "08-w2",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "w2-1",
+              "text": "At year end the W-2 reports these taxes. Under Commerce, Taxation, Tax Forms, the form's Payroll card has List the income taxes below the country ticked."
+            },
+            {
+              "id": "w2-2",
+              "text": "On the prepared filing, the fields include boxes 16 and 17, state wages and state income tax, and boxes 18 and 19, local wages and local income tax."
+            },
+            {
+              "id": "w2-3",
+              "text": "Each person's PDF prints a row per state and city. Box 15 has the state and your account id from its registration, and box 20 the locality name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "State and city taxes are rules with a jurisdiction, matched to each person's home and work site. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
