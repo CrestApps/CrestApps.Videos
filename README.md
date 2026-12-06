@@ -275,7 +275,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Product Reviews: Let Buyers Rate What They Bought](videos/reviews) | 5:29 | [https://youtu.be/bFGcjOY0htU](https://youtu.be/bFGcjOY0htU) | CrestApps/CrestApps.OrchardCore |
 | [Sales Tax Settings: Rounding, Origin, Product Codes and Use Tax](videos/sales-tax-settings-and-use-tax) | 5:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Book, Confirm, Move and Cancel Appointments](videos/scheduling-book-and-manage) | 3:32 | [https://youtu.be/4a-UeJOTCxg](https://youtu.be/4a-UeJOTCxg) | CrestApps/CrestApps.OrchardCore |
-| [Scheduling: Resource Groups and Booking Rules for Online Booking](videos/scheduling-booking-policies-and-resource-groups) | 5:52 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Scheduling: Resource Groups and Booking Rules for Online Booking](videos/scheduling-booking-policies-and-resource-groups) | 5:52 | [https://youtu.be/ZyhLs54JwHc](https://youtu.be/ZyhLs54JwHc) | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Online Booking and the Waitlist](videos/scheduling-online-booking-and-waitlist) | 3:30 | [https://youtu.be/3QgBemXGSlI](https://youtu.be/3QgBemXGSlI) | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: How Open Times Are Worked Out](videos/scheduling-open-times) | 4:10 | [https://youtu.be/xtl8h87a-rE](https://youtu.be/xtl8h87a-rE) | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Resources and Appointment Types for Bookable Time](videos/scheduling-people-rooms-appointment-types) | 4:25 | [https://youtu.be/eyv91yZlgyA](https://youtu.be/eyv91yZlgyA) | CrestApps/CrestApps.OrchardCore |
