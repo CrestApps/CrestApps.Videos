@@ -1,0 +1,173 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.469
+An AI assistant can answer from your own help articles.
+
+00:00:04.469 --> 00:00:09.018
+This video gives an AI profile the Knowledge Base tools, asks it questions
+
+00:00:09.018 --> 00:00:13.454
+in the admin and on the website, and explains the indexed knowledge base
+
+00:00:13.454 --> 00:00:15.160
+for larger help centers.
+
+00:00:19.760 --> 00:00:22.601
+Many readers do not browse or search.
+
+00:00:22.601 --> 00:00:27.490
+They ask a whole question, in their own words, and expect an answer.
+
+00:00:28.240 --> 00:00:31.818
+A general AI model answers from what it learned elsewhere.
+
+00:00:31.818 --> 00:00:35.340
+It does not know your return policy or your sign-in page.
+
+00:00:36.090 --> 00:00:40.287
+An assistant that reads your articles answers from them, and gives the link
+
+00:00:40.287 --> 00:00:42.670
+of the article, so the reader can check.
+
+00:00:46.870 --> 00:00:49.957
+The first way is two tools on an AI profile.
+
+00:00:49.957 --> 00:00:54.958
+The assistant searches the articles and reads them as the person asking, so
+
+00:00:54.958 --> 00:00:57.860
+each reader gets only what they may open.
+
+00:00:58.610 --> 00:01:01.474
+The second way is an indexed knowledge base:
+
+00:01:01.474 --> 00:01:05.769
+a data source copies the public articles into a search index, and the
+
+00:01:05.769 --> 00:01:08.690
+profile answers from the passages that match.
+
+00:01:09.440 --> 00:01:13.496
+Either way, the profile answers in the admin chat, or in a chat
+
+00:01:13.496 --> 00:01:15.200
+widget on your website.
+
+00:01:19.454 --> 00:01:24.170
+Open Artificial Intelligence, Profiles, and edit the assistant's profile.
+
+00:01:24.170 --> 00:01:29.604
+Its instructions tell it to answer only from the help articles, and to give the link.
+
+00:01:38.864 --> 00:01:43.061
+On the Capabilities tab, under Tools, find the Knowledge Base group.
+
+00:01:43.061 --> 00:01:47.315
+Search knowledge base finds the published articles the user may read.
+
+00:01:47.315 --> 00:01:49.924
+Get knowledge article reads one in full.
+
+00:01:52.496 --> 00:01:54.473
+Tick both and click Save.
+
+00:01:54.473 --> 00:01:59.576
+The tools show when the AI agent feature is on, and need no search server.
+
+00:02:03.776 --> 00:02:09.440
+From the profile's Actions menu, click New chat, and ask a question an article answers.
+
+00:02:09.440 --> 00:02:15.226
+The assistant searches the articles and answers from the one that matches, with its link.
+
+00:02:27.001 --> 00:02:30.857
+The link opens the article in the help center, so staff can check
+
+00:02:30.857 --> 00:02:32.541
+the answer or send it on.
+
+00:02:38.526 --> 00:02:41.724
+Ask about something only a staff article covers.
+
+00:02:41.724 --> 00:02:46.226
+Signed in as staff, you get the answer, because the tools read as you.
+
+00:02:50.426 --> 00:02:54.833
+To put the assistant on the website, open Design, Widgets, and add an
+
+00:02:54.833 --> 00:02:57.301
+Artificial Intelligence Chat widget.
+
+00:02:57.301 --> 00:03:01.826
+Choose the Help center layer and the assistant's Profile, then publish.
+
+00:03:21.039 --> 00:03:23.326
+Customers need a permission.
+
+00:03:23.326 --> 00:03:30.121
+Under Access Control, Roles, edit Authenticated and tick Query AI profile for this one profile.
+
+00:03:30.121 --> 00:03:32.947
+Leave Query any AI profile unticked:
+
+00:03:32.947 --> 00:03:37.119
+it would open every profile to every signed-in customer.
+
+00:03:53.199 --> 00:03:56.933
+A signed-in customer now has a chat button on the help center.
+
+00:03:56.933 --> 00:04:01.819
+They ask in their own words, and the answer comes from your article, with its link.
+
+00:04:10.565 --> 00:04:13.637
+The same staff question finds no article here.
+
+00:04:13.637 --> 00:04:18.895
+A customer cannot open the staff article, so the assistant cannot read it for them.
+
+00:04:23.095 --> 00:04:28.143
+A large help center is better served by an indexed knowledge base, which
+
+00:04:28.143 --> 00:04:31.702
+finds passages by meaning, not by matching words.
+
+00:04:31.702 --> 00:04:35.455
+It needs an Elasticsearch or Azure AI Search server.
+
+00:04:36.205 --> 00:04:39.318
+A content index holds the published articles.
+
+00:04:39.318 --> 00:04:43.651
+An AI knowledge base index holds them as passages, and an AI data
+
+00:04:43.651 --> 00:04:47.435
+source copies one into the other and keeps them in step.
+
+00:04:48.185 --> 00:04:52.304
+On the profile's Knowledge tab you choose that data source.
+
+00:04:52.304 --> 00:04:56.613
+Answers then carry numbered sources that link to the articles.
+
+00:04:56.613 --> 00:04:59.845
+The AI Data Sources video shows every screen.
+
+00:05:00.595 --> 00:05:03.337
+Only articles open to everyone are copied.
+
+00:05:03.337 --> 00:05:07.678
+An article you restrict leaves the knowledge base at its next sync, so
+
+00:05:07.678 --> 00:05:11.105
+a public assistant never answers from a staff article.
+
+00:05:13.105 --> 00:05:17.229
+Give a profile the Knowledge Base tools, and readers get answers from your
+
+00:05:17.229 --> 00:05:20.425
+own articles, each limited to what that reader may open.
+
+00:05:20.425 --> 00:05:21.765
+Thanks for watching.
+
