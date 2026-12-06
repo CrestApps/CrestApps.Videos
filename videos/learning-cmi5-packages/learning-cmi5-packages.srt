@@ -1,0 +1,232 @@
+1
+00:00:01,000 --> 00:00:05,761
+cmi5 is the standard that joins packaged lessons with learning statements.
+
+2
+00:00:05,761 --> 00:00:09,926
+This video shows how to import a cmi5 course into a course item,
+
+3
+00:00:09,926 --> 00:00:14,270
+how learners launch its units, and where their statements are kept.
+
+4
+00:00:18,870 --> 00:00:23,005
+A SCORM package talks only to the page that plays it, and all
+
+5
+00:00:23,005 --> 00:00:26,090
+of its lessons must live inside the package.
+
+6
+00:00:26,840 --> 00:00:30,242
+A cmi5 course is a list of assignable units.
+
+7
+00:00:30,242 --> 00:00:35,072
+Each unit, or AU, reports what the learner did as statements to a
+
+8
+00:00:35,072 --> 00:00:39,630
+learning record store, and a unit may live on another server.
+
+9
+00:00:40,380 --> 00:00:44,089
+The Learning package item imports cmi5 courses too.
+
+10
+00:00:44,089 --> 00:00:50,141
+Each enrollment gets a registration, the statements are checked against the cmi5 rules,
+
+11
+00:00:50,141 --> 00:00:53,720
+and the item counts when every unit is satisfied.
+
+12
+00:00:57,920 --> 00:01:03,071
+The feature Learning cmi5 Packages adds cmi5 to the Learning package item.
+
+13
+00:01:03,071 --> 00:01:07,900
+It turns on the Learning Record Store, where the statements are kept.
+
+14
+00:01:08,650 --> 00:01:13,732
+The import page takes a zip file with the course structure at its root.
+
+15
+00:01:13,732 --> 00:01:17,890
+A unit is a file of the package, or a secure web address.
+
+16
+00:01:18,640 --> 00:01:21,868
+Learners launch each unit from the course player.
+
+17
+00:01:21,868 --> 00:01:25,860
+Staff read the statements under Learning, Learning Statements.
+
+18
+00:01:30,041 --> 00:01:34,201
+Create a Learning package item in the course and save it.
+
+19
+00:01:34,201 --> 00:01:36,446
+Then click Import a Package.
+
+20
+00:01:36,446 --> 00:01:41,991
+With the feature on, the hint under Package file also describes a cmi5 course.
+
+21
+00:01:42,442 --> 00:01:45,204
+Choose the zip file and click Import.
+
+22
+00:01:45,204 --> 00:01:49,702
+The message names the course and its number of AUs, and asks you
+
+23
+00:01:49,702 --> 00:01:51,372
+to publish the item.
+
+24
+00:01:51,842 --> 00:01:56,631
+The Learning package card shows the cmi5 badge, the Course id from the
+
+25
+00:01:56,631 --> 00:01:59,718
+course structure, and the Assignable units.
+
+26
+00:01:59,718 --> 00:02:05,452
+Each unit has badges for when it is satisfied, its mastery score and how it launches.
+
+27
+00:02:05,929 --> 00:02:10,238
+Frame means a file of the package, run in the sandboxed frame.
+
+28
+00:02:10,238 --> 00:02:14,294
+Own window means the unit opens in a window of its own, as
+
+29
+00:02:14,294 --> 00:02:16,829
+every unit on another server does.
+
+30
+00:02:17,280 --> 00:02:20,945
+A cmi5 course has no card for attempts and scoring:
+
+31
+00:02:20,945 --> 00:02:23,839
+those belong to the course's own rules.
+
+32
+00:02:23,839 --> 00:02:29,241
+The item completes when the course is satisfied, when every unit met its rule.
+
+33
+00:02:29,241 --> 00:02:30,720
+Publish the item.
+
+34
+00:02:34,900 --> 00:02:38,084
+Jamie Chen opens the item in the course player.
+
+35
+00:02:38,084 --> 00:02:43,250
+Each assignable unit is a row with its status, Not started, and a Launch button.
+
+36
+00:02:43,701 --> 00:02:46,248
+Launch starts a session for this unit.
+
+37
+00:02:46,248 --> 00:02:50,531
+The unit gets a short-lived key that opens the record store only for
+
+38
+00:02:50,531 --> 00:02:53,541
+this learner, this registration and this unit.
+
+39
+00:02:53,992 --> 00:02:56,332
+Jamie finishes the first unit.
+
+40
+00:02:56,332 --> 00:03:00,557
+Its row reads Satisfied, and its button reads Launch Again.
+
+41
+00:03:00,557 --> 00:03:03,352
+The second unit is still Not started.
+
+42
+00:03:03,803 --> 00:03:07,767
+When the last unit is satisfied, the course is satisfied.
+
+43
+00:03:07,767 --> 00:03:13,743
+The item counts in Jamie's progress, and its result is marked as reported by the browser.
+
+44
+00:03:14,194 --> 00:03:18,731
+If a learner closes a unit without finishing, its session stays open.
+
+45
+00:03:18,731 --> 00:03:23,934
+The next launch records the earlier session as abandoned and starts another one.
+
+46
+00:03:28,129 --> 00:03:30,312
+Every step left a statement.
+
+47
+00:03:30,312 --> 00:03:32,945
+Open Learning, Learning Statements.
+
+48
+00:03:32,945 --> 00:03:38,724
+The site wrote launched for each unit; the unit wrote initialized, passed, completed
+
+49
+00:03:38,724 --> 00:03:41,999
+and terminated; and the site wrote satisfied.
+
+50
+00:03:42,449 --> 00:03:47,006
+Each row shows who did what, the result badges, the first characters of
+
+51
+00:03:47,006 --> 00:03:49,728
+the registration and when it was stored.
+
+52
+00:03:49,728 --> 00:03:53,989
+Type the learner's user name in the search box to see only theirs.
+
+53
+00:03:54,440 --> 00:03:57,093
+Click View on the passed statement.
+
+54
+00:03:57,093 --> 00:04:02,528
+It shows the verb, the unit as its object, the registration and who stored it.
+
+55
+00:04:02,528 --> 00:04:07,640
+A statement that breaks the cmi5 rules is refused and never appears here.
+
+56
+00:04:09,640 --> 00:04:14,944
+With cmi5, a packaged course reports each unit as statements, and the course
+
+57
+00:04:14,944 --> 00:04:18,178
+item completes when the course is satisfied.
+
+58
+00:04:18,178 --> 00:04:19,860
+Thanks for watching.
+
