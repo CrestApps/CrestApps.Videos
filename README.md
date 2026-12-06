@@ -88,7 +88,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Buyer Account and Guest Orders: Find an Order With or Without an Account](videos/buyer-account-guest-orders) | 5:25 | [https://youtu.be/m2D3rtOm1e4](https://youtu.be/m2D3rtOm1e4) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Color-Code Events with Categories](videos/calendars-categories-and-colors) | 3:05 | [https://youtu.be/VBxA0Nt7iQ0](https://youtu.be/VBxA0Nt7iQ0) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Create a Calendar and Share It with the Right People](videos/calendars-create-and-share) | 3:39 | [https://youtu.be/B4kW2MzzHss](https://youtu.be/B4kW2MzzHss) | CrestApps/CrestApps.OrchardCore |
-| [Calendars: Dashboard Widget, Follow-Ups on Your Calendar and Reports](videos/calendars-dashboard-follow-ups-and-reports) | 4:54 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Calendars: Dashboard Widget, Follow-Ups on Your Calendar and Reports](videos/calendars-dashboard-follow-ups-and-reports) | 4:54 | [https://youtu.be/2Dh3aQ30zGk](https://youtu.be/2Dh3aQ30zGk) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Which Features to Turn On, and How to Copy Calendars](videos/calendars-deployment-and-features) | 4:05 | [https://youtu.be/HgFlNjeYSvY](https://youtu.be/HgFlNjeYSvY) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Repeating Events, Attendees and Invitations](videos/calendars-events-recurrence-attendees) | 4:28 | [https://youtu.be/Hcaog-jIK3s](https://youtu.be/Hcaog-jIK3s) | CrestApps/CrestApps.OrchardCore |
 | [External Calendars: Show an iCalendar Feed Read-Only](videos/calendars-external) | 3:30 | [https://youtu.be/h8a__H_Gq1s](https://youtu.be/h8a__H_Gq1s) | CrestApps/CrestApps.OrchardCore |
