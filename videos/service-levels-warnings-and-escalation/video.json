@@ -1,0 +1,100 @@
+{
+  "title": "Service Levels: Warnings, Escalation Workflows and Compliance Report | CrestApps for Orchard Core",
+  "description": "A service-level target helps only when someone hears about it in time. In CrestApps for Orchard Core every policy has a warning point: when a ticket nears a target, and again when it misses it, the assignee or the team is notified and a workflow can escalate the ticket. This video shows the warning on a ticket, the notifications, the escalation workflow of the Help desk starter recipe, the warning event and the Check Ticket Service Level task, the Ticket Service Level Compliance report, the Service levels data set of the Report Builder, and the AI tools that list targets at risk.\n\nIn this video:\n• Why warnings and escalation, and how they are organized\n• The warning point of a policy, and what a ticket shows\n• Who is notified when a target is due soon or missed\n• A workflow that escalates a breached ticket\n• The warning event and the Check Ticket Service Level task\n• The Ticket Service Level Compliance report and the Service levels data set\n• AI tools for targets at risk",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "SLA",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service levels",
+    "SLA",
+    "escalation",
+    "workflows",
+    "tickets",
+    "help desk",
+    "service desk",
+    "SLA report",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "CRM and Omnichannel",
+    "Reports and Data",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why warnings and escalation"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:19",
+      "title": "The warning point"
+    },
+    {
+      "time": "1:59",
+      "title": "Who is told"
+    },
+    {
+      "time": "2:23",
+      "title": "Escalate a breached ticket"
+    },
+    {
+      "time": "3:14",
+      "title": "Act on the warning"
+    },
+    {
+      "time": "3:59",
+      "title": "The compliance report"
+    },
+    {
+      "time": "4:45",
+      "title": "Ask the AI"
+    },
+    {
+      "time": "5:17",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Service Levels (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/administration/service-levels"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/service-levels"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.ServiceLevels"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/administration/service-levels.md",
+    "src/CrestApps.Docs/docs/modules/tickets/workflows.md",
+    "src/CrestApps.Docs/docs/user-manual/service-desk/reports.md",
+    "src/CrestApps.Docs/docs/modules/service-levels.md"
+  ],
+  "length": "5:29"
+}

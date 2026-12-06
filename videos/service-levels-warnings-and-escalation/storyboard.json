@@ -1,0 +1,249 @@
+{
+  "title": "Service Level Warnings and Escalation",
+  "output": "service-levels-warnings-and-escalation",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Level Warnings and Escalation",
+      "subtitle": "Act before a target is missed",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A target helps only when someone hears about it in time. This video shows what happens when a ticket nears or misses a service-level target: the warning, the notification, workflows that escalate, the compliance report, and the AI tools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why warnings and escalation",
+      "subtitle": "Act before a target is missed",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A missed target found the next morning is only a statistic. The team needs to hear about it while there is still time to act."
+            },
+            {
+              "id": "why-2",
+              "text": "Nobody can watch every clock on every ticket. The site checks them every minute, and raises each warning and each miss once."
+            },
+            {
+              "id": "why-3",
+              "text": "From there you decide what follows: a notification, a higher priority, another team, and a report at the end of the month."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Warning, breach, and what follows",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each policy has a warning point, a share of the target. When that share has passed, the target is at risk. When all of it has passed, it is breached."
+            },
+            {
+              "id": "how-2",
+              "text": "Both moments notify the ticket's assignee, or the members of its team, and both can start a workflow."
+            },
+            {
+              "id": "how-3",
+              "text": "The Ticket Service Level Compliance report counts what was met and what was breached, and two AI tools answer questions about targets at risk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The warning point",
+      "subtitle": "From due, to at risk, to past its target",
+      "short": "The warning point",
+      "clips": [
+        {
+          "id": "03-warning",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wn-1",
+              "text": "Open Content, Service Levels, and edit a policy. Warn at is the share of a target that may pass before the warning, here fifty percent."
+            },
+            {
+              "id": "wn-2",
+              "text": "Open a ticket on that policy. Its resolution is still due, but the badge has turned yellow: the warning point has passed."
+            },
+            {
+              "id": "wn-3",
+              "text": "The first response went further. No agent replied in time, so it reads Past its target, in red."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Who is told",
+      "subtitle": "A notification for the assignee or the team",
+      "short": "Notifications",
+      "clips": [
+        {
+          "id": "04-notify",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "nt-1",
+              "text": "The ticket's assignee gets a notification each time: A service-level target is due soon, and later, A service-level target was missed. A ticket without an assignee tells the members of its team."
+            },
+            {
+              "id": "nt-2",
+              "text": "Click a notification to open its ticket. Each warning and each miss is told once, so the list stays short."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Escalate a breached ticket",
+      "subtitle": "A workflow that acts for you",
+      "short": "Escalate with a workflow",
+      "clips": [
+        {
+          "id": "05-escalate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "esc-1",
+              "text": "A workflow can act on its own. The Help desk starter recipe brings one, named Escalate a ticket whose target is breached. Open it under Workflows."
+            },
+            {
+              "id": "esc-2",
+              "text": "It starts with the event Ticket Service Level Breached. Desks, Ticket types and Ticket categories limit which tickets start it. Leave them empty for every ticket."
+            },
+            {
+              "id": "esc-3",
+              "text": "The Escalate Ticket task raises the ticket's escalation level by one. It can also move the ticket to another Team and set a Priority. A second task adds a note that says why."
+            },
+            {
+              "id": "esc-4",
+              "text": "Turn the workflow on. The next ticket that misses a target shows Escalation level one, and the note in its conversation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Act on the warning",
+      "subtitle": "The warning event and the check task",
+      "short": "The warning event and check task",
+      "clips": [
+        {
+          "id": "06-check",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "To act earlier, start a workflow with the event Ticket Service Level Warning. It starts when a ticket is close to missing a target."
+            },
+            {
+              "id": "chk-2",
+              "text": "The task Check Ticket Service Level looks at a ticket at any point of a workflow. Its outcomes say how the ticket stands: on track, warning, breached, paused, or none when it has no targets."
+            },
+            {
+              "id": "chk-3",
+              "text": "Connect each outcome to what should follow, such as a note for the team lead on a warning and an escalation on a breach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The compliance report",
+      "subtitle": "What was met, what was breached",
+      "short": "The compliance report",
+      "clips": [
+        {
+          "id": "07-report",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rp-1",
+              "text": "Open Reports, and the report Ticket Service Level Compliance. The Summary shows the targets that ended in the period, the share that was met, the number breached, and those running now that are breached or warned."
+            },
+            {
+              "id": "rp-2",
+              "text": "By target has a row for first response, next response and resolution, with Compliance as a percentage and the Median business time used."
+            },
+            {
+              "id": "rp-3",
+              "text": "A second table shows the same per account, with the accounts that had the most missed targets first."
+            },
+            {
+              "id": "rp-4",
+              "text": "For reports of your own, the Report Builder has a Service levels data set, with one row per timer: its metric, when it was due, and whether it was met, warned or breached."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Ask the AI",
+      "subtitle": "Targets at risk, in plain words",
+      "short": "The AI tools",
+      "clips": [
+        {
+          "id": "08-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "With the AI agent feature on, an AI profile's Capabilities tab offers two Service Levels tools: List service level risks and Get service level timers."
+            },
+            {
+              "id": "ai-2",
+              "text": "Ask which tickets are past a target or close to one, and the assistant lists them, most overdue first, limited to the records you may see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set the warning point, let notifications and workflows carry the news, and read the compliance report to see how the promise was kept. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

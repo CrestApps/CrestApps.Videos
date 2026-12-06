@@ -1,0 +1,48 @@
+1
+00:00:03,189 --> 00:00:05,524
+A workflow can act on its own.
+
+2
+00:00:05,524 --> 00:00:11,752
+The Help desk starter recipe brings one, named Escalate a ticket whose target is breached.
+
+3
+00:00:11,752 --> 00:00:13,699
+Open it under Workflows.
+
+4
+00:00:16,057 --> 00:00:19,916
+It starts with the event Ticket Service Level Breached.
+
+5
+00:00:19,916 --> 00:00:24,787
+Desks, Ticket types and Ticket categories limit which tickets start it.
+
+6
+00:00:24,787 --> 00:00:27,317
+Leave them empty for every ticket.
+
+7
+00:00:28,522 --> 00:00:33,266
+The Escalate Ticket task raises the ticket's escalation level by one.
+
+8
+00:00:33,266 --> 00:00:37,631
+It can also move the ticket to another Team and set a Priority.
+
+9
+00:00:37,631 --> 00:00:40,542
+A second task adds a note that says why.
+
+10
+00:00:42,166 --> 00:00:43,671
+Turn the workflow on.
+
+11
+00:00:43,671 --> 00:00:48,018
+The next ticket that misses a target shows Escalation level one, and the
+
+12
+00:00:48,018 --> 00:00:49,746
+note in its conversation.
+
