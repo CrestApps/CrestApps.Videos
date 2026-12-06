@@ -1,0 +1,36 @@
+1
+00:00:03,181 --> 00:00:05,998
+Drag the printer ticket from New to Open.
+
+2
+00:00:05,998 --> 00:00:10,314
+The status changes as you drop it, with every rule a status change
+
+3
+00:00:10,314 --> 00:00:13,671
+has on the ticket page, and a message confirms it.
+
+4
+00:00:19,115 --> 00:00:22,661
+The menu button on a card does the same without dragging:
+
+5
+00:00:22,661 --> 00:00:25,419
+it asks which column to move the ticket to.
+
+6
+00:00:25,419 --> 00:00:29,415
+Closed tickets and tickets you may not change can't be picked up.
+
+7
+00:00:29,867 --> 00:00:31,905
+The board keeps up by itself:
+
+8
+00:00:31,905 --> 00:00:37,089
+when someone changes a ticket elsewhere, its card moves within seconds with SignalR
+
+9
+00:00:37,089 --> 00:00:39,827
+on, and within twenty seconds without it.
+
