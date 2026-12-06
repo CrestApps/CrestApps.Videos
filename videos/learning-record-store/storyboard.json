@@ -1,0 +1,223 @@
+{
+  "title": "Learning Record Store: Find and Read Learning Statements",
+  "output": "learning-record-store",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "xAPI": "x A.P.I.",
+    "cmi5": "C.M.I. five",
+    "LRS": "L.R.S.",
+    "IRI": "I.R.I.",
+    "UTC": "U.T.C.",
+    "OpenID": "Open I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning Record Store: Find and Read Learning Statements",
+      "subtitle": "What learners did, as statements nobody can change",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Learning Record Store keeps learning statements: short records of what a learner did, sent by courses and learning tools. This video shows how to find and read statements, and how an administrator lets a tool send them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a learning record store",
+      "subtitle": "One place for what learners did, anywhere",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Learning happens in many places: a packaged course, a simulator, a mobile app. Each of them knows what a learner did, and none of them is the course site."
+            },
+            {
+              "id": "why-2",
+              "text": "The xAPI standard gives them one sentence to report it: who did what, to what, with which result. A learning record store receives those statements and keeps them."
+            },
+            {
+              "id": "why-3",
+              "text": "The site is such a store. Statements cannot be changed or deleted, each client is an application with its own permissions, and a person's sign-in never opens the store."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The feature, the list and the clients",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The feature is Learning Record Store. Tools send statements to the site's xAPI address, and cmi5 courses launched from the site get short-lived access of their own."
+            },
+            {
+              "id": "how-2",
+              "text": "Staff read statements under Learning, Learning Statements, with the permission Read all learning statements of the Learning Record Store."
+            },
+            {
+              "id": "how-3",
+              "text": "An administrator registers each tool as an OpenID application, and gives it a role that holds the store's permissions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Find statements",
+      "subtitle": "Search by actor, filter by verb, activity, registration and day",
+      "short": "find",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ls-1",
+              "text": "Open Learning, Learning Statements. The latest statements come first. Each row reads as a sentence: the actor, the verb and the object, with the verb's full id under it."
+            },
+            {
+              "id": "ls-2",
+              "text": "The Result column has badges: Success or No success, Complete, the scaled score as a percentage, and the first characters of the registration. Stored is when the store received the statement."
+            },
+            {
+              "id": "ls-3",
+              "text": "The search box finds statements by actor: a user name, an e-mail address or an account name. Type a user name and search, and only that learner's statements stay."
+            },
+            {
+              "id": "ls-4",
+              "text": "In the toolbar, Verb filters by what was done, such as passed or completed. Activity IRI is the address that names an activity, and Registration is one enrollment's run through a course."
+            },
+            {
+              "id": "ls-5",
+              "text": "Stored from and Stored to limit the days, in your time zone. Click Filter to apply the text and date filters, and Clear to remove them all."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Open a statement",
+      "subtitle": "Its details, its registration, and voiding",
+      "short": "open",
+      "clips": [
+        {
+          "id": "04-statement",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sv-1",
+              "text": "Click View on a statement. The heading repeats the sentence. Below it are the Statement id, the Verb and the Object with their ids, when it was Stored, the Timestamp the tool gave, and Stored by."
+            },
+            {
+              "id": "sv-2",
+              "text": "Registration is a link: it opens the list filtered to that registration, so you follow one run from launched to satisfied. Attachments, when a tool sent any, are listed with their type and size."
+            },
+            {
+              "id": "sv-3",
+              "text": "The lower card, Statement as stored, holds the whole statement as the tool sent it. The times inside it are in UTC; the times above are in your time zone."
+            },
+            {
+              "id": "sv-4",
+              "text": "A statement cannot be edited. To cancel one, a tool sends another statement that voids it. The voided one gets a Voided badge in the list, and its page links to the voiding statement under Voided by."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Who can send statements",
+      "subtitle": "A role and an OpenID application for each tool",
+      "short": "clients",
+      "clips": [
+        {
+          "id": "05-clients",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cl-1",
+              "text": "A tool never uses a person's sign-in. It gets a role of its own under Security, Roles, here LRS Client, with the store's permissions ticked."
+            },
+            {
+              "id": "cl-2",
+              "text": "Write learning statements to the Learning Record Store lets the client store statements. Read the learning statements the client stored returns only its own, and Read all learning statements returns everyone's."
+            },
+            {
+              "id": "cl-3",
+              "text": "Manage the documents of the Learning Record Store covers the state and profile documents a tool keeps beside its statements. The Administrator role holds all four permissions."
+            },
+            {
+              "id": "cl-4",
+              "text": "The tool itself is an application under Security, OpenID Connect, Management, Applications. It has a client id and a secret, allows the client credentials flow, and holds the role under Client Credentials Roles."
+            },
+            {
+              "id": "cl-5",
+              "text": "Give the tool's provider the client id, the secret and the store's address on your site. On a statement's page, Stored by names the client that sent it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Workflows, export and reports",
+      "subtitle": "What else statements can do",
+      "short": "automation",
+      "clips": [
+        {
+          "id": "06-automation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "Statements can start automation. In a workflow, the event Learning Statement Stored starts when the store keeps a statement. Verbs lists the verb ids that start it, one a line; leave it empty for every verb."
+            },
+            {
+              "id": "dep-1",
+              "text": "In a deployment plan, the step Learning statements exports every statement as it was stored, with its voided mark. It needs the Export learner records permission, and the export is recorded."
+            },
+            {
+              "id": "rb-1",
+              "text": "In the Report Builder, the data set Learning statements offers the same records for reports: the actor account, verb, object, registration, success, completion, scores and dates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The Learning Record Store keeps what learners did as statements nobody can change, and shows them to the people allowed to read them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:03.206 --> 00:00:05.924
+A tool never uses a person's sign-in.
+
+00:00:05.924 --> 00:00:10.412
+It gets a role of its own under Security, Roles, here LRS Client,
+
+00:00:10.412 --> 00:00:13.066
+with the store's permissions ticked.
+
+00:00:13.517 --> 00:00:18.808
+Write learning statements to the Learning Record Store lets the client store statements.
+
+00:00:18.808 --> 00:00:23.479
+Read the learning statements the client stored returns only its own, and Read
+
+00:00:23.479 --> 00:00:26.237
+all learning statements returns everyone's.
+
+00:00:26.688 --> 00:00:31.429
+Manage the documents of the Learning Record Store covers the state and profile
+
+00:00:31.429 --> 00:00:34.307
+documents a tool keeps beside its statements.
+
+00:00:34.307 --> 00:00:37.468
+The Administrator role holds all four permissions.
+
+00:00:37.928 --> 00:00:44.501
+The tool itself is an application under Security, OpenID Connect, Management, Applications.
+
+00:00:44.501 --> 00:00:49.514
+It has a client id and a secret, allows the client credentials flow,
+
+00:00:49.514 --> 00:00:53.308
+and holds the role under Client Credentials Roles.
+
+00:00:53.764 --> 00:00:59.519
+Give the tool's provider the client id, the secret and the store's address on your site.
+
+00:00:59.519 --> 00:01:03.744
+On a statement's page, Stored by names the client that sent it.
+
