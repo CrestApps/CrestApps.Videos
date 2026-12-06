@@ -1,0 +1,287 @@
+{
+  "title": "Invoicing: Create and Issue Invoices",
+  "output": "invoicing-invoices",
+  "spoken": {
+    "USD": "U.S.D.",
+    "EUR": "E.U.R."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Invoices",
+      "subtitle": "Draft, check and issue",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An invoice tells a customer what they owe, line by line, with tax. This video shows the invoices list, every card of the invoice editor, and what issuing does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why invoicing",
+      "subtitle": "What is owed, by whom, by when",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A business that bills after the work, or bills other businesses, cannot wait for a checkout. It needs a document that says what is owed, by whom, and by when."
+            },
+            {
+              "id": "why-2",
+              "text": "Written by hand, invoices end up with duplicate numbers, the wrong tax, and totals nobody can match to what customers paid."
+            },
+            {
+              "id": "why-3",
+              "text": "The Invoicing feature keeps each invoice as a draft you can change, then issues it with a number and adds its total to what the customer owes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Drafts, issued invoices and the ledger",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Invoices are under Commerce, Invoices. A draft has no number and owes nothing. You can change it or delete it."
+            },
+            {
+              "id": "how-2",
+              "text": "Issuing gives the invoice the next number, such as INV-1001, sets its due date from the payment term, and posts what is owed to Commerce, Transactions."
+            },
+            {
+              "id": "how-3",
+              "text": "An issued invoice never changes. It is paid, credited, voided or written off, and its page keeps the history."
+            },
+            {
+              "id": "how-4",
+              "text": "Sending and payments, credit notes, and the settings each have their own video. So do estimates, recurring invoices and late fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The invoices list",
+      "subtitle": "Find any invoice",
+      "short": "The invoices list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Commerce, Invoices. The newest invoices come first. Each row shows the number, or Draft invoice, the status, who it is billed to, the total and the due date."
+            },
+            {
+              "id": "list-2",
+              "text": "Search by number, customer or reference. The Status filter keeps Draft, Open, Written off or Void invoices. The Payment filter keeps Unpaid, Partly paid or Paid ones."
+            },
+            {
+              "id": "list-3",
+              "text": "View opens an invoice's page, and Edit opens a draft in the editor. Click New Invoice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Who it is billed to",
+      "subtitle": "The Billed To card",
+      "short": "Who an invoice is billed to",
+      "clips": [
+        {
+          "id": "04-billed-to",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bill-1",
+              "text": "The Billed To card says who owes the invoice. Click Find a customer and search your users, customers and business accounts. Their billing details are copied onto the invoice when you issue it."
+            },
+            {
+              "id": "bill-2",
+              "text": "Name on the invoice and E-mail replace the customer's billing name and e-mail. To bill someone who is not in the site, leave Customer empty and fill in these two fields."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Lines",
+      "subtitle": "What you charge for",
+      "short": "The lines of an invoice",
+      "clips": [
+        {
+          "id": "05-lines",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "line-1",
+              "text": "Under Lines, each row is one thing you charge for. Choose its Kind: Item, Service, Time, Expense, Fee or Deposit. Type the Description; the Details button opens a longer text under it."
+            },
+            {
+              "id": "line-2",
+              "text": "Enter the Quantity, the Unit, such as project or month, and the Price of one. Discount percent takes a share off the line. The Amount is worked out as you type."
+            },
+            {
+              "id": "line-3",
+              "text": "Tax category says how the line is taxed; Default leaves it to your tax rules. The tax itself comes from Taxation, which has its own video."
+            },
+            {
+              "id": "line-4",
+              "text": "Add Line adds a row. With Products on, Pick a Product searches your catalog and fills in the name, the price and the tax category."
+            },
+            {
+              "id": "line-5",
+              "text": "A Section heading line prints a heading between lines, and a Text line prints a note; neither has an amount. The arrows move a line up or down, and the cross removes it."
+            },
+            {
+              "id": "line-6",
+              "text": "Below the lines are the Subtotal, the tax and the Total. The tax is an estimate until you save. Update works everything out again and keeps the editor open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Split into payments",
+      "subtitle": "The Payment Schedule card",
+      "short": "Split an invoice into payments",
+      "clips": [
+        {
+          "id": "06-schedule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sch-1",
+              "text": "With Installment Plans on, the editor has a Payment Schedule card. Choose whether you give the parts as Amounts or as Percents of the total, then click Add Payment for each part."
+            },
+            {
+              "id": "sch-2",
+              "text": "Give each part a Due date and its value. Allocated and Left to allocate show what is still to share out, and the cross removes a part. When the invoice is issued, each part becomes a payment of its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Payment",
+      "subtitle": "Currency, dates and terms",
+      "short": "Payment details of an invoice",
+      "clips": [
+        {
+          "id": "07-payment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "In the Payment card, Currency is a three-letter code, such as USD or EUR. Left empty, the customer's currency is used. With Exchange Rates on, an invoice in another currency records the rate of its issue day for reports."
+            },
+            {
+              "id": "pay-2",
+              "text": "Issue date is the date printed on the invoice; left empty, it is the day you issue it. Payment term sets the due date from it: the customer's term, else the default, unless you choose one."
+            },
+            {
+              "id": "pay-3",
+              "text": "Prices include tax means the prices you typed already contain the tax. Let the customer pay part of it accepts any amount up to what is due."
+            },
+            {
+              "id": "pay-4",
+              "text": "Charge the customer's saved card is in the video on payments, and No late fees in the one on late fees. Purchase order and Reference are printed on the invoice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Printed text",
+      "subtitle": "Notes, terms and footer",
+      "clips": [
+        {
+          "id": "08-text",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "text-1",
+              "text": "In Printed Text, Notes, Terms and Footer are printed on this invoice. Left empty, the defaults from the invoicing settings are printed. Internal note is seen by staff only."
+            },
+            {
+              "id": "text-2",
+              "text": "Save Draft keeps the invoice as a draft and opens its page. Save and Issue issues it in the same step."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Issue the invoice",
+      "subtitle": "A number, a due date, a balance",
+      "short": "Issue an invoice",
+      "clips": [
+        {
+          "id": "09-issue",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "iss-1",
+              "text": "The draft's page shows its summary and its lines. The Draft card has Edit Draft, Issue and Delete Draft. Click Issue, and confirm."
+            },
+            {
+              "id": "iss-2",
+              "text": "The invoice has its number, the Issued date, and the Due date with its payment term. The badges read Open and Unpaid, and the summary shows the Total, what is Paid and what is Still due."
+            },
+            {
+              "id": "iss-3",
+              "text": "History records who issued it. Open the transaction leads to the balance it posted under Commerce, Transactions. From here on, the invoice is corrected with a credit note."
+            },
+            {
+              "id": "iss-4",
+              "text": "An invoice with a payment schedule has a Payment schedule card on its page: each part with its due date, its amount and its status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Draft an invoice line by line, check it, and issue it: its number, its due date and what the customer owes follow from it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
