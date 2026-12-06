@@ -1,0 +1,290 @@
+{
+  "title": "Invoicing: Settings and Automation",
+  "output": "invoicing-settings-and-automation",
+  "spoken": {
+    "PDFs": "P.D.F.s",
+    "API": "A.P.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Invoicing settings and automation",
+      "subtitle": "Decide once, then let it run",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Some invoicing choices are made once, and some work should happen without anyone clicking. This video covers the invoicing settings, approval of large invoices, workflows, the AI assistant, the reports, and moving invoices to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why settings and automation",
+      "subtitle": "Decide once, then let it run",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every invoice needs a payment term, a currency and the same printed terms. Typed on each invoice, sooner or later one is wrong."
+            },
+            {
+              "id": "why-2",
+              "text": "Some steps should never depend on memory: a second pair of eyes on a large invoice, or a reminder when an invoice is late."
+            },
+            {
+              "id": "why-3",
+              "text": "The settings decide what every invoice starts with. Approvals, workflows and the AI assistant take care of the rest, and the reports show how it is going."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Settings, then the features that use invoices",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The settings are under Settings, Commerce, Invoicing, for people with the Manage invoicing settings permission. They have four cards."
+            },
+            {
+              "id": "how-2",
+              "text": "Workflows, the AI assistant, reports and deployment plans each need their feature turned on. The invoicing parts then appear in them by themselves."
+            },
+            {
+              "id": "how-3",
+              "text": "The e-mails use the templates under Settings, Commerce, Emails, and the printed documents use the Business Documents templates, which have a video of their own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "What every invoice starts with",
+      "subtitle": "General and Behavior",
+      "short": "Invoicing settings",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Commerce, Invoicing. In General, Default payment term is used when the customer has no term of their own. Due on issue makes an invoice due the day it is issued."
+            },
+            {
+              "id": "set-2",
+              "text": "Default currency is used when the customer has no currency. Cash rounding rounds each total to a step, such as 0.05, and prints the difference as a rounding line."
+            },
+            {
+              "id": "set-3",
+              "text": "Under Behavior, Prices include tax makes invoices start with tax-inclusive prices. Let customers pay part of an invoice accepts any amount up to what is due."
+            },
+            {
+              "id": "set-4",
+              "text": "Sending a draft issues it numbers a draft before it goes out. Allow issue dates after today permits a future date, and the last check keeps dates in the order of the numbers, as some countries require."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Links and printed text",
+      "subtitle": "Links and Validity, and Printed Text",
+      "short": "Default printed text",
+      "clips": [
+        {
+          "id": "04-text",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "txt-1",
+              "text": "In Links and Validity, Share links last sets how many days an invoice's link works without signing in. Estimates are valid for sets how long a sent estimate can be accepted."
+            },
+            {
+              "id": "txt-2",
+              "text": "Printed Text holds the Default notes, terms and footer, printed on every invoice that has none of its own, such as how to pay by bank transfer. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Approve large invoices",
+      "subtitle": "A second pair of eyes",
+      "short": "Approve large invoices",
+      "clips": [
+        {
+          "id": "05-approval",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "app-1",
+              "text": "Under Behavior, Approve invoices from is the total from which an invoice needs approval. Enter 5000 and save. Zero sends every invoice for approval; empty sends none."
+            },
+            {
+              "id": "app-2",
+              "text": "Open a draft over that amount. In the Draft card, Issue is replaced by Submit for Approval. Click it, and the badge reads Awaiting approval."
+            },
+            {
+              "id": "app-3",
+              "text": "Whoever submits an invoice can't approve it. Signed in as Priya, who may approve invoices, the Waiting for approval card offers Approve and Issue, or a Reason and Reject."
+            },
+            {
+              "id": "app-4",
+              "text": "Approve and Issue gives the invoice its number, and the summary shows who approved it. Rejecting makes it a draft again, with the reason on its page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Workflows",
+      "subtitle": "Events and tasks for invoices",
+      "short": "Automate invoices",
+      "clips": [
+        {
+          "id": "06-workflows",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "With Workflows on, create a workflow and open its Events tab. Under Invoicing, events start when an invoice is created, issued, sent, viewed, paid in part or in full, overdue, voided or credited."
+            },
+            {
+              "id": "wf-2",
+              "text": "Estimates and recurring plans add events of their own. Invoice Overdue starts the first time an open invoice is found unpaid after its due date."
+            },
+            {
+              "id": "wf-3",
+              "text": "On the Tasks tab, Invoicing offers Create, Issue, Send and Void Invoice, Record Invoice Payment and Create Credit Note. Each names the invoice it works on, and ends Done or Failed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The AI assistant",
+      "subtitle": "Ask about invoices in plain words",
+      "short": "Ask the AI assistant",
+      "clips": [
+        {
+          "id": "07-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "With the Orchard Core AI Agent feature on, edit an AI profile and open Capabilities. The Invoicing category has tools to find, draft, issue, approve and credit invoices, and record payments."
+            },
+            {
+              "id": "ai-2",
+              "text": "Tick Find invoices, Get an invoice and Summarize receivables, and save. The tools act with the permissions of the person chatting, and voids, payments and credit notes are previewed first."
+            },
+            {
+              "id": "ai-3",
+              "text": "Open the admin chat and ask who owes the most. The assistant sums the open invoices by currency and by how late they are, and names the customers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Reports",
+      "subtitle": "How invoicing is doing",
+      "short": "Invoicing reports",
+      "clips": [
+        {
+          "id": "08-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "With Reports on, open Reports, Commerce, Receivables aging: what customers owe today, by customer, from not due yet to over ninety days."
+            },
+            {
+              "id": "rep-2",
+              "text": "Invoice register lists the invoices issued in a period, and Payments collected the payments by method. Three more show invoiced sales by customer and by item, and the tax."
+            },
+            {
+              "id": "rep-3",
+              "text": "For your own reports, the Report Builder's Invoicing data source has Invoices, Invoice lines, Invoice taxes and Credit notes, and Estimates and Recurring plans when those features are on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Move and connect",
+      "subtitle": "Deployment, webhooks, the API and privacy",
+      "short": "Move invoices",
+      "clips": [
+        {
+          "id": "09-move",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mv-1",
+              "text": "To move invoices to another site, open Tools, Deployments, Plans and add the Invoices step. Keep the transactions ticked, so open invoices can be paid there."
+            },
+            {
+              "id": "mv-2",
+              "text": "Credit notes, Estimates, Recurring invoices, Late fees and Usage meters have steps of their own. Issued invoices keep their numbers on the other site."
+            }
+          ]
+        },
+        {
+          "id": "09-connect",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "con-1",
+              "text": "With Commerce Webhooks on, another system can be told about the same moments as the workflow events. The Invoicing API lets back-office systems work with invoices; a developer sets it up."
+            },
+            {
+              "id": "con-2",
+              "text": "Erasing a customer's data under Commerce, Customers removes their name and contact details from their invoices, but keeps the numbers, amounts and issued PDFs a business must keep."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set what every invoice starts with once, and let approvals, workflows, the assistant and the reports do the rest. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

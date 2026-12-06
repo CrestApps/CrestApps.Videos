@@ -1,0 +1,102 @@
+{
+  "title": "Invoicing Settings and Automation: Approvals, Workflows, AI and Reports | CrestApps for Orchard Core",
+  "description": "Every invoice needs a payment term, a currency and the same printed terms, and some steps should never depend on memory, such as a second pair of eyes on a large invoice. In CrestApps Invoicing the settings decide what every invoice starts with, large invoices wait for someone else's approval, workflows and the AI assistant act on invoices, and the reports show what customers owe and what was collected.\n\nIn this video:\n• Why settings and automation, and where each piece is\n• General and Behavior: payment term, currency, cash rounding, tax-inclusive prices, partial payments and dates\n• Links and Validity, and the default printed text\n• Approving large invoices: the threshold, Submit for Approval, Approve and Issue or Reject\n• Workflow events and tasks for invoices\n• The AI assistant's Invoicing tools in the admin chat\n• The invoicing reports and the Report Builder's Invoicing data source\n• Moving invoices with deployment plans, webhooks, the API and privacy requests",
+  "hashtags": [
+    "OrchardCore",
+    "Invoicing",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "invoicing",
+    "invoice settings",
+    "invoice approval",
+    "workflows",
+    "AI assistant",
+    "receivables aging",
+    "accounts receivable reports",
+    "deployment plans",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Reports and Data",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why settings and automation"
+    },
+    {
+      "time": "0:51",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:24",
+      "title": "What every invoice starts with"
+    },
+    {
+      "time": "2:18",
+      "title": "Links and printed text"
+    },
+    {
+      "time": "2:45",
+      "title": "Approve large invoices"
+    },
+    {
+      "time": "3:35",
+      "title": "Workflows"
+    },
+    {
+      "time": "4:22",
+      "title": "The AI assistant"
+    },
+    {
+      "time": "5:04",
+      "title": "Reports"
+    },
+    {
+      "time": "5:42",
+      "title": "Move and connect"
+    },
+    {
+      "time": "6:34",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Invoicing (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/invoicing#choose-what-new-invoices-start-with"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/invoicing#settings"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Invoicing"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/invoicing.md",
+    "src/CrestApps.Docs/docs/modules/invoicing.md"
+  ],
+  "length": "6:45"
+}
