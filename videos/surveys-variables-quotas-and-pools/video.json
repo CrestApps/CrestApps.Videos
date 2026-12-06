@@ -1,0 +1,96 @@
+{
+  "title": "Surveys: Variables, Quotas, Random Order and Question Pools | CrestApps for Orchard Core",
+  "description": "Some things a survey needs are not questions. In the CrestApps Surveys module, variables record what a link carries or work out a value from the answers, quotas stop collecting once enough people of one kind have answered, and question pools show each respondent a random draw of questions, from the page or from a question bank. This video sets up each of them in the designer and tries them in Preview.\n\nIn this video:\n• Why variables, quotas and pools\n• Variables: hidden or calculated, with a type, a default and a formula\n• Quotas: a limit, a rule, and what happens when it is full\n• Random question order, and questions that keep their place\n• Question pools: draw some of a page's questions\n• Draw questions from a question bank\n• Try the draw in Preview",
+  "hashtags": [
+    "OrchardCore",
+    "Surveys",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "surveys",
+    "survey quotas",
+    "hidden fields",
+    "question randomization",
+    "question pool",
+    "calculated variables",
+    "forms",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why variables, quotas and pools"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:18",
+      "title": "Variables"
+    },
+    {
+      "time": "2:24",
+      "title": "Quotas"
+    },
+    {
+      "time": "3:15",
+      "title": "Random question order"
+    },
+    {
+      "time": "3:39",
+      "title": "Question pools"
+    },
+    {
+      "time": "4:22",
+      "title": "Draw from a question bank"
+    },
+    {
+      "time": "4:48",
+      "title": "Try it"
+    },
+    {
+      "time": "5:16",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Logic (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/surveys/logic"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/surveys/logic"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Surveys"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/surveys/logic.md",
+    "src/CrestApps.Docs/docs/user-manual/surveys/question-banks.md",
+    "src/CrestApps.Docs/docs/modules/surveys/logic.md"
+  ],
+  "length": "5:28"
+}

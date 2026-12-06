@@ -1,0 +1,206 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.303
+This video covers three things a survey can have besides questions:
+
+00:00:05.303 --> 00:00:09.725
+variables that record or work out a value, quotas that limit how many
+
+00:00:09.725 --> 00:00:15.620
+responses of one kind you collect, and question pools that give each respondent a random draw.
+
+00:00:20.220 --> 00:00:25.615
+You want to know which newsletter or poster brought each respondent, without asking them.
+
+00:00:25.615 --> 00:00:27.660
+The link can carry that value.
+
+00:00:28.410 --> 00:00:32.640
+You want two hundred answers from subscribers, not two thousand.
+
+00:00:32.640 --> 00:00:36.810
+Once a group is full, more answers only cost people their time.
+
+00:00:37.560 --> 00:00:42.103
+And for a fair quiz or an unbiased survey, respondents should not all
+
+00:00:42.103 --> 00:00:44.950
+get the same questions in the same order.
+
+00:00:49.150 --> 00:00:53.109
+In the designer, Survey Settings has a Variables tab.
+
+00:00:53.109 --> 00:00:57.000
+A variable is a named value kept with each response.
+
+00:00:57.750 --> 00:01:00.154
+The Quotas tab holds the quotas.
+
+00:01:00.154 --> 00:01:04.330
+Each one counts the completed responses that match its rule.
+
+00:01:05.080 --> 00:01:10.120
+The page editor holds the Question order of the page and its Question Pools.
+
+00:01:10.870 --> 00:01:15.318
+The question editor says whether a question keeps its place when the page
+
+00:01:15.318 --> 00:01:17.570
+shuffles, and which pool it is in.
+
+00:01:21.748 --> 00:01:26.846
+Open the designer, scroll to Survey Settings and click the Variables tab.
+
+00:01:26.846 --> 00:01:32.138
+Click Add Variable and give it a Code, the name that formulas and rules use.
+
+00:01:35.928 --> 00:01:38.388
+Kind is Hidden or Calculated.
+
+00:01:38.388 --> 00:01:42.955
+A hidden variable takes its value from outside the answers.
+
+00:01:42.955 --> 00:01:45.064
+Type says what it holds:
+
+00:01:45.064 --> 00:01:48.788
+Text, Whole number, Number, Yes or no, or Date.
+
+00:01:50.334 --> 00:01:54.434
+Type a Default value, used when nothing sets the variable.
+
+00:01:54.434 --> 00:01:58.150
+After a save, a hidden variable shows From the link:
+
+00:01:58.150 --> 00:02:03.724
+tick it to let the survey's link set the value, such as source equals newsletter.
+
+00:02:04.176 --> 00:02:10.268
+A calculated variable has a Formula over the answers, with question codes in square brackets.
+
+00:02:10.268 --> 00:02:14.206
+Here it adds the print and digital issues read in a month.
+
+00:02:15.226 --> 00:02:21.942
+Rules and formulas can read a variable like a question, and each response shows its variables.
+
+00:02:21.942 --> 00:02:23.486
+Click Save Draft.
+
+00:02:27.660 --> 00:02:30.443
+Click the Quotas tab, then Add Quota.
+
+00:02:30.443 --> 00:02:33.680
+Give the quota a Title, a Code, and a Limit:
+
+00:02:33.680 --> 00:02:36.981
+the number of completed responses it accepts.
+
+00:02:36.981 --> 00:02:40.670
+Click Save Draft, so that the quota shows its rule.
+
+00:02:44.241 --> 00:02:50.064
+Open Count responses when and build the rule, here respondents who say they subscribe.
+
+00:02:50.064 --> 00:02:53.481
+Without a rule, every completed response counts.
+
+00:02:56.091 --> 00:02:58.880
+When full decides what happens at the limit.
+
+00:02:58.880 --> 00:03:03.509
+Screen out new respondents turns away those who match, Close the survey stops
+
+00:03:03.509 --> 00:03:06.911
+it for everyone, and Only count does nothing but count.
+
+00:03:07.362 --> 00:03:12.880
+For screening out, pick the Ending those respondents see, here Enough subscribers.
+
+00:03:12.880 --> 00:03:14.322
+Click Save Draft.
+
+00:03:18.512 --> 00:03:20.586
+Click a page in the outline.
+
+00:03:20.586 --> 00:03:25.955
+Question order is As designed, or Shuffled, which gives each respondent the page's
+
+00:03:25.955 --> 00:03:28.212
+questions in a different order.
+
+00:03:28.664 --> 00:03:32.993
+To hold a question still, such as an introduction at the top, open
+
+00:03:32.993 --> 00:03:36.361
+it and tick Keep its place when the page shuffles.
+
+00:03:36.361 --> 00:03:37.924
+Click Save Question.
+
+00:03:42.124 --> 00:03:46.324
+A pool shows each respondent only some of its questions.
+
+00:03:46.324 --> 00:03:52.014
+In the page editor, under Question Pools, click Add Pool and type a Pool name.
+
+00:03:52.465 --> 00:03:56.431
+Draw is how many of the pool's questions one respondent gets.
+
+00:03:56.431 --> 00:03:59.805
+Shuffle puts the drawn questions in a random order.
+
+00:04:00.257 --> 00:04:05.957
+Present evenly shows the least-shown questions first, so that over many respondents every
+
+00:04:05.957 --> 00:04:09.137
+question gets about the same number of answers.
+
+00:04:09.137 --> 00:04:10.457
+Click Save Page.
+
+00:04:10.908 --> 00:04:13.132
+Then put questions in the pool.
+
+00:04:13.132 --> 00:04:18.242
+Open a question, set Question pool to the pool's name, and click Save Question.
+
+00:04:18.242 --> 00:04:21.128
+Do the same for each question of the pool.
+
+00:04:25.327 --> 00:04:28.234
+A pool can also draw from a question bank.
+
+00:04:28.234 --> 00:04:31.807
+Add a second pool and pick the bank in the Bank list.
+
+00:04:37.427 --> 00:04:43.409
+Tags and Difficulty narrow the bank's questions, and Most questions caps how many are considered.
+
+00:04:43.409 --> 00:04:47.127
+The questions are copied into the survey when you publish.
+
+00:04:51.330 --> 00:04:53.648
+Click Save Draft, then Preview.
+
+00:04:53.648 --> 00:04:57.157
+The opinion page shows two of its four statements.
+
+00:04:57.157 --> 00:05:00.040
+A second preview shows a different pair.
+
+00:05:08.970 --> 00:05:13.111
+A respondent who leaves and comes back keeps the same draw, so the
+
+00:05:13.111 --> 00:05:15.470
+questions do not change under them.
+
+00:05:17.470 --> 00:05:22.005
+Variables carry and work out values, quotas stop at the number you need,
+
+00:05:22.005 --> 00:05:25.028
+and pools give each respondent their own draw.
+
+00:05:25.028 --> 00:05:26.540
+Thanks for watching.
+
