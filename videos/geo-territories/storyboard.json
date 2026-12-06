@@ -1,0 +1,250 @@
+{
+  "title": "Territories and Maps",
+  "output": "geo-territories",
+  "spoken": {
+    "GeoJSON": "Geo Jason",
+    "OSRM": "O.S.R.M.",
+    "API": "A.P.I.",
+    "OpenStreetMap": "Open Street Map"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Territories and Maps",
+      "subtitle": "The areas you serve, and how places get on the map",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Territories group the places you serve, so work goes to the people who cover them. This video draws a territory, says who serves it, finds the territory of a place, and sets up maps, geocoding, travel times and the map providers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why territories",
+      "subtitle": "Work goes to the people who cover the place",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A service company covers an area, and usually splits it: one team north of the river, another in the city centre."
+            },
+            {
+              "id": "why-2",
+              "text": "Without territories, every job is offered to everyone, and a technician is sent across the region past three colleagues who were closer."
+            },
+            {
+              "id": "why-3",
+              "text": "A territory is an area drawn on the map, a list of postal codes, or both. Each place belongs to one, and each territory has the people who serve it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Territories, places and the map settings",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Territories are under Field Service, Territories. A territory can be part of a larger one, such as a district inside a city."
+            },
+            {
+              "id": "how-2",
+              "text": "A place with coordinates belongs to the smallest shape drawn around it. A place without coordinates goes by its postal code."
+            },
+            {
+              "id": "how-3",
+              "text": "Settings, Maps and Geocoding chooses how addresses get coordinates, how travel times are worked out, and which map is shown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a territory",
+      "subtitle": "Draw it, or list its postal codes",
+      "short": "territory",
+      "clips": [
+        {
+          "id": "03-territory",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ter-1",
+              "text": "Open Field Service, Territories, and click Add Territory. In the Details card, enter a Name, and under Part of, choose the larger territory it belongs to, if any."
+            },
+            {
+              "id": "ter-2",
+              "text": "In the Area card, draw with the tools on the left of the map: a rectangle, or a polygon, clicking each corner and then the first one again. Other territories show in grey."
+            },
+            {
+              "id": "ter-3",
+              "text": "Draw more than one shape if the territory has separate parts. The other tools drag a corner, move a shape, cut a hole in it, or erase it."
+            },
+            {
+              "id": "ter-4",
+              "text": "Under Postal codes, in the same card, list the codes, separated by commas. End a code with a star to take every code that starts with it."
+            },
+            {
+              "id": "ter-5",
+              "text": "In the Time and Travel card, choose the Time zone, and an Average travel speed if it differs from the site's, because travel in a dense city is slower."
+            },
+            {
+              "id": "ter-6",
+              "text": "To bring a shape in from another mapping tool, open The shape as GeoJSON, under the map, and paste it. The map then shows the shape."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Who serves a territory",
+      "subtitle": "Technicians and teams",
+      "short": "who-serves",
+      "clips": [
+        {
+          "id": "04-who-serves",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "With Dispatch on, the form ends with the Who Serves It card. Choose the Technicians and the Teams that work in the territory."
+            },
+            {
+              "id": "who-2",
+              "text": "Dispatch offers them first for work there, and only them when the dispatch settings say so. Leave both empty, and anyone can be offered. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Find the territory of a place",
+      "subtitle": "By its shape, or by its postal code",
+      "short": "find",
+      "clips": [
+        {
+          "id": "05-find",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fnd-1",
+              "text": "The Territories page shows every drawn territory on one map. In the list below, badges show the larger territory, Drawn on the map, the postal codes and the time zone."
+            },
+            {
+              "id": "fnd-2",
+              "text": "Under Find the Territory of a Place, enter a Latitude and a Longitude, a Postal code, or both, and click Find."
+            },
+            {
+              "id": "fnd-3",
+              "text": "The page names the territory, says whether it matched by its shape on the map or by its postal code, and marks the place on the map."
+            },
+            {
+              "id": "fnd-4",
+              "text": "Edit reopens a territory. Delete removes it, and the territories inside it move up to its parent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Set up maps and geocoding",
+      "subtitle": "Coordinates, travel times and map tiles",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "06-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "geo-1",
+              "text": "Open Settings, Maps and Geocoding. In the Providers card, Geocoding chooses the provider that finds the coordinates of addresses, in the background. Until you choose one, addresses wait, and the page counts how many are waiting, geocoded and not found."
+            },
+            {
+              "id": "geo-2",
+              "text": "Travel times come from a provider, or from the Built-in estimate. Routes on maps draws routes from a provider, or Straight lines."
+            },
+            {
+              "id": "geo-3",
+              "text": "The Built-in Travel Estimate card sets that estimate: the straight-line distance, times the Road factor, at the Average speed. Keep travel times is the number of minutes a provider's answers are reused."
+            },
+            {
+              "id": "geo-4",
+              "text": "In the Maps card, Tile address and Attribution say where the map pictures come from. The OpenStreetMap tile server is only for trying things out. Maps start at sets the latitude, longitude and zoom of an empty map."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Use a map provider",
+      "subtitle": "Azure Maps, Google Maps or OSRM",
+      "short": "providers",
+      "clips": [
+        {
+          "id": "07-providers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prv-1",
+              "text": "Turn on the Azure Maps, Google Maps or OSRM feature, and its card appears at the bottom of the same page."
+            },
+            {
+              "id": "prv-2",
+              "text": "For Azure Maps, paste the primary key of your account under Subscription key. For Google Maps, paste an API key made for the Geocoding, Distance Matrix and Directions services. Google bills each request."
+            },
+            {
+              "id": "prv-3",
+              "text": "OSRM is a routing server you run yourself. Enter its Server address and its Profile, usually driving. It gives travel times and routes, but doesn't geocode."
+            },
+            {
+              "id": "prv-4",
+              "text": "Then choose the provider at the top, under Geocoding, Travel times or Routes on maps, and click Save. A saved key is never shown again: enter another to replace it, or tick Remove the key."
+            },
+            {
+              "id": "prv-5",
+              "text": "When a travel provider is missing or fails, the built-in estimate is used. A geocoding problem, such as a refused key, shows on this page as Latest problem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Draw where you work, and every job knows its territory and who serves it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
