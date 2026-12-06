@@ -124,7 +124,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Dispositions: The Outcome of Every Activity](videos/contact-center-dispositions) | 5:02 | [https://youtu.be/TwLaVmopCYg](https://youtu.be/TwLaVmopCYg) | CrestApps/CrestApps.OrchardCore |
 | [Inbound Entry Points: Route Calls and Texts to the Right Queue](videos/contact-center-entry-points-ivr) | 7:02 | [https://youtu.be/OwaVP2rRMsQ](https://youtu.be/OwaVP2rRMsQ) | CrestApps/CrestApps.OrchardCore |
 | [Finding Your Way: The Admin Menu of the Contact Center and CRM](videos/contact-center-finding-your-way) | 5:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Contact Center Interval Statistics: 15-Minute Queue and Agent Numbers](videos/contact-center-interval-statistics) | 4:26 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Interval Statistics: 15-Minute Queue and Agent Numbers](videos/contact-center-interval-statistics) | 4:26 | [https://youtu.be/2FhcAnwNPzQ](https://youtu.be/2FhcAnwNPzQ) | CrestApps/CrestApps.OrchardCore |
 | [IVR Menus: Let Callers Press a Key to Reach the Right Team](videos/contact-center-ivr-menus) | 6:29 | [https://youtu.be/jnAvSGOVroQ](https://youtu.be/jnAvSGOVroQ) | CrestApps/CrestApps.OrchardCore |
 | [Supervise Live AI Calls: Follow, Listen, Guide and Take Over](videos/contact-center-live-ai-calls) | 4:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [The Live Dashboard: Watch Queues and Agents in Real Time](videos/contact-center-live-dashboard) | 5:42 | [https://youtu.be/Ort2ROejF7s](https://youtu.be/Ort2ROejF7s) | CrestApps/CrestApps.OrchardCore |
