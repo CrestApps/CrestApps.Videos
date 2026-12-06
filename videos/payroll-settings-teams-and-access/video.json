@@ -1,0 +1,98 @@
+{
+  "title": "Payroll Settings, Teams and Access: Duties, Journal and Roles | CrestApps for Orchard Core",
+  "description": "Payroll moves money and holds private data, so it needs rules: who may approve a pay run, who may change pay, which ledger accounts each line is posted to, and what each role may see. In CrestApps Payroll these are the settings under Settings, Payroll, the Payroll card on each team and on each payroll tax form, and a set of permissions with three sample roles.\n\nIn this video:\n• Why payroll needs these settings, and where they are\n• Separation of duties: approving your own pay run, changing your own pay, and the employee review\n• Calculation: the tax provider, the least net pay and the minimum wage of tipped people\n• Journal accounts, and accounts for one pay code or one tax\n• The Payroll card on a team: ledger code and a work site's tax jurisdictions\n• The Payroll card on a tax form\n• Permissions, and the sample roles Payroll administrator, Payroll clerk and Payroll approver",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "payroll settings",
+    "separation of duties",
+    "payroll journal",
+    "ledger accounts",
+    "cost center",
+    "permissions",
+    "roles",
+    "payroll clerk"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why these settings"
+    },
+    {
+      "time": "0:53",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:28",
+      "title": "Separation of duties"
+    },
+    {
+      "time": "2:08",
+      "title": "Calculation"
+    },
+    {
+      "time": "2:46",
+      "title": "Journal accounts"
+    },
+    {
+      "time": "4:03",
+      "title": "The Payroll card on a team"
+    },
+    {
+      "time": "4:39",
+      "title": "The Payroll card on a tax form"
+    },
+    {
+      "time": "5:14",
+      "title": "Permissions and sample roles"
+    },
+    {
+      "time": "6:40",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Your company and payroll access (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-employers"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-employers.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "6:50"
+}

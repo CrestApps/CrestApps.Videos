@@ -1,0 +1,257 @@
+{
+  "title": "Payroll Settings, Teams and Access",
+  "output": "payroll-settings-teams-and-access",
+  "spoken": {
+    "W-2": "W two",
+    "REG": "R.E.G."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll Settings, Teams and Access",
+      "subtitle": "Who may do what, and where pay is posted",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Payroll's settings say who may approve a pay run, how pay is calculated and which ledger accounts it is posted to. This video shows them, the Payroll card on a team and on a tax form, and the permissions and sample roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these settings",
+      "subtitle": "Rules for the people who run payroll",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Payroll moves money and holds private data. The person who prepares a pay run should not be the one who approves it, and nobody should change their own pay."
+            },
+            {
+              "id": "why-2",
+              "text": "Accounting needs every pay statement as debits and credits on its own accounts, by cost center."
+            },
+            {
+              "id": "why-3",
+              "text": "And payroll staff need exactly the access their job takes: one prepares, another approves, a third only reads reports."
+            },
+            {
+              "id": "why-4",
+              "text": "Payroll's settings, its card on each team, and its permissions answer these three needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Settings, teams and roles",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Settings, Payroll has the cards Separation of Duties, Calculation, Journal Accounts, and Pay Code and Tax Accounts."
+            },
+            {
+              "id": "how-2",
+              "text": "With Teams on, each team's editor gets a Payroll card with a ledger code and tax jurisdictions. A tax form prepared from payroll has a Payroll card as well."
+            },
+            {
+              "id": "how-3",
+              "text": "Access Control, Roles lists the permissions under Pay Setup and Payroll, and the recipe Payroll: sample roles adds three roles to start from."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Separation of duties",
+      "subtitle": "Who may approve, who may change pay",
+      "short": "duties",
+      "clips": [
+        {
+          "id": "03-duties",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dut-1",
+              "text": "Open Settings, Payroll. On Separation of Duties, The person who prepared a pay run may approve it is off by default. Turn it on only for a business where one person runs payroll."
+            },
+            {
+              "id": "dut-2",
+              "text": "People may change their own pay in the admin pages is off too: nobody changes their own pay rate, pay items, inputs or garnishments."
+            },
+            {
+              "id": "dut-3",
+              "text": "Employees review their coming pay before the run is submitted tells each employee with a user to look at their pay in My Pay once a run is calculated. The run shows their answers, and warns before it is submitted with a question open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Calculation",
+      "subtitle": "Tax provider, least net pay and tips",
+      "short": "calculation",
+      "clips": [
+        {
+          "id": "04-calculation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cal-1",
+              "text": "On the Calculation card, Tax provider chooses what works out taxes. With one provider, the Income tax rules of Taxation, leave it on The only one there is."
+            },
+            {
+              "id": "cal-2",
+              "text": "Least net pay protects take-home pay: deductions taken after tax are cut, the largest priority number first, so net pay is never below it."
+            },
+            {
+              "id": "cal-3",
+              "text": "Minimum wage of tipped people is the least an hour a person on a tipped wage must earn with their tips. Most tips count an hour caps the tips counted toward it. Leave both empty for no check."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Journal accounts",
+      "subtitle": "Debits and credits for accounting",
+      "short": "journal",
+      "clips": [
+        {
+          "id": "05-journal",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "jou-1",
+              "text": "Journal Accounts turns each line of a final pay statement into a debit and a credit. Payroll keeps no ledger: a data pipeline writes the entries to the file your accounting system imports."
+            },
+            {
+              "id": "jou-2",
+              "text": "Net pay owed is credited by pay and debited by deductions and the employee's taxes. Wages expense is debited by earnings, and Deductions payable and Taxes payable are credited by what is withheld."
+            },
+            {
+              "id": "jou-3",
+              "text": "Employer taxes expense, Benefits expense, Benefits payable and Reimbursements expense hold the employer's side: its taxes, its contributions and reimbursements."
+            },
+            {
+              "id": "jou-4",
+              "text": "Pay Code and Tax Accounts gives one pay code or one tax its own Debit account and Credit account. Type its code, such as REG, leave a side empty to keep the default, and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Payroll card on a team",
+      "subtitle": "Ledger code and work site",
+      "short": "teams",
+      "clips": [
+        {
+          "id": "06-team",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "team-1",
+              "text": "Open Content, Teams and edit a team. People who manage payroll settings see a Payroll card. Ledger code is the cost center the team's pay costs go to in the payroll journal."
+            },
+            {
+              "id": "team-2",
+              "text": "Tax jurisdictions is for a team used as a work site: where the people who work there are taxed for their work, as codes separated with commas. A pay profile names its work site, and the site's jurisdictions come before the company's."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The Payroll card on a tax form",
+      "subtitle": "Whose pay a form reports",
+      "clips": [
+        {
+          "id": "07-taxform",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tf-1",
+              "text": "Open Commerce, Taxation, Tax Forms and edit a form prepared from Payroll. On its Payroll card, Pay of chooses whose pay the form reports: Employees, Contractors, or Employees and contractors."
+            },
+            {
+              "id": "tf-2",
+              "text": "Only people taxed in limits the form to one jurisdiction. List the income taxes below the country prints state and local wages as rows, and Pay code prefix starts the names of the fields that pay codes report to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Permissions and sample roles",
+      "subtitle": "Who may do what",
+      "short": "access",
+      "clips": [
+        {
+          "id": "08-access",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Open Access Control, Roles and edit a role. Under Pay Setup, Manage pay setup opens pay schedules and pay codes, and Export payroll data allows exports."
+            },
+            {
+              "id": "acc-2",
+              "text": "Under Payroll, Manage payroll settings and employers opens the company, these settings and the team card. Manage pay profiles and View pay profiles cover people's pay setup, and View full tax ids shows a whole tax ID."
+            },
+            {
+              "id": "acc-3",
+              "text": "Prepare pay runs, Approve pay runs, Process pay runs and Void pay statements are one permission for each step of a pay run. View pay runs only reads them."
+            },
+            {
+              "id": "acc-4",
+              "text": "Manage garnishments, Manage payroll filings and View payroll reports open those pages. View the pay of managed staff is for managers, and View own pay and Manage own pay details are for each person's own pay."
+            },
+            {
+              "id": "acc-5",
+              "text": "Open Tools, Recipes and run Payroll: sample roles. It adds Payroll administrator, with everything, Payroll clerk, who keeps pay profiles and prepares pay runs but never approves, and Payroll approver."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep preparing and approving apart, send pay to the right accounts, and give each role only what it needs. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
