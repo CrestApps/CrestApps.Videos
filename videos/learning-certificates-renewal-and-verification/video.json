@@ -1,0 +1,91 @@
+{
+  "title": "Certificates: Print, Verify, Renew and Revoke Earned Certifications | CrestApps for Orchard Core",
+  "description": "A certificate is only worth something if its holder can show it and anyone can check it, and a paper copy does not say that it expired or was withdrawn. Every certificate CrestApps Learning issues has a number, a printed copy and a public verification page that tells its state today, and it is renewed as a new cycle before it expires.\n\nIn this video:\n• Why issued certificates, and how My Certifications, the verification page and the template fit together\n• My Certifications: the state, the dates, the printed certificate and the verification code\n• Verify a Certificate: the public page that says valid, expired or revoked\n• Design the printed certificate with a Certificate Template: page, colors, QR code and text blocks\n• Renewal and lapse: renewal open, the next cycle, the grace period\n• Revoke a certificate: withdraw it, or revoke it from an enrollment under review",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "learning management system",
+    "LMS",
+    "certificate verification",
+    "printed certificate",
+    "certificate renewal",
+    "revoke certificate",
+    "QR code certificate",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why issued certificates"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:16",
+      "title": "My Certifications"
+    },
+    {
+      "time": "2:10",
+      "title": "Verify a certificate"
+    },
+    {
+      "time": "2:41",
+      "title": "Design the printed certificate"
+    },
+    {
+      "time": "3:55",
+      "title": "Renewal and lapse"
+    },
+    {
+      "time": "4:59",
+      "title": "Revoke a certificate"
+    },
+    {
+      "time": "5:56",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Certifications (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/certifications"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-certifications"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Certifications"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/certifications.md",
+    "src/CrestApps.Docs/docs/modules/learning-certifications.md"
+  ],
+  "length": "6:07"
+}
