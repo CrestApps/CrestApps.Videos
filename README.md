@@ -33,7 +33,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Contact Memory, Signed Webhooks and Integrations](videos/ai-contact-memory-and-integrations) | 6:51 | [https://youtu.be/p5zziSBSpaY](https://youtu.be/p5zziSBSpaY) | CrestApps/CrestApps.OrchardCore |
 | [Route, Decline and Follow AI Conversations with Workflows](videos/ai-conversation-routing-and-events) | 6:22 | [https://youtu.be/771yNbhy2A8](https://youtu.be/771yNbhy2A8) | CrestApps/CrestApps.OrchardCore |
 | [AI Conversation Scoring: QA Cohorts, a Dashboard and Alert Rules](videos/ai-conversation-scoring) | 7:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [AI Conversation Testing: Profile Versions and Simulated Customers](videos/ai-conversation-testing) | 6:49 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [AI Conversation Testing: Profile Versions and Simulated Customers](videos/ai-conversation-testing) | 6:49 | [https://youtu.be/KH3K-wpwL1U](https://youtu.be/KH3K-wpwL1U) | CrestApps/CrestApps.OrchardCore |
 | [AI Conversation Workflows: Look Up, Act and Guide Every Chat and Call](videos/ai-conversation-workflows) | 6:46 | [https://youtu.be/o-gvgt-1te0](https://youtu.be/o-gvgt-1te0) | CrestApps/CrestApps.OrchardCore |
 | [AI Data Extraction and Post-Session Processing: Learn From Every Chat](videos/ai-data-extraction-post-session) | 3:34 | [https://youtu.be/JiL7Sa_1x1I](https://youtu.be/JiL7Sa_1x1I) | CrestApps/CrestApps.OrchardCore |
 | [AI Data Sources: Answers From Your Site's Content](videos/ai-data-sources) | 5:26 | [https://youtu.be/LDs71B6_6m8](https://youtu.be/LDs71B6_6m8) | CrestApps/CrestApps.OrchardCore |
