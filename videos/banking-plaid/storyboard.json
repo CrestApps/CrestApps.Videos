@@ -1,0 +1,246 @@
+{
+  "title": "Plaid",
+  "output": "banking-plaid",
+  "spoken": {
+    "ACH": "A.C.H.",
+    "Plaid": "Plad"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Plaid",
+      "subtitle": "Link a bank, and send ACH without a file",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Plaid lets people link their bank instead of typing account numbers, and can send ACH payments without a bank file. This video sets Plaid up, shows where linking appears, and sends a batch through Plaid Transfer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why Plaid",
+      "subtitle": "Numbers from the bank itself",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "pwhy-1",
+              "text": "A typed account number can be wrong, and an account entered by hand must still be verified before it is paid."
+            },
+            {
+              "id": "pwhy-2",
+              "text": "With Plaid, a person signs in to their own bank in a Plaid window and picks the account. The bank's own numbers are saved, and the account is verified at once."
+            },
+            {
+              "id": "pwhy-3",
+              "text": "Plaid Transfer goes one step further. It sends ACH payments straight to each payee's bank, with no file to download and upload."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two features, one setup",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "phow-1",
+              "text": "There are two features. Plaid Bank Account Linking adds the link buttons to bank accounts. Plaid Transfer adds a way to send disbursements."
+            },
+            {
+              "id": "phow-2",
+              "text": "Both use one setup, in Settings, Plaid: the environment, your client id, and the name of a secret that holds your Plaid secret."
+            },
+            {
+              "id": "phow-3",
+              "text": "Sandbox links Plaid's test banks only, and Production links real banks. Each environment has its own secret, and Plaid bills each linked account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Set up Plaid",
+      "subtitle": "Secret, credentials, webhook and test",
+      "short": "Set up Plaid",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pset-1",
+              "text": "The Plaid secret is never kept in the Plaid settings. First open Tools, Security, Secrets and add a text secret named Plaid.Secret that holds it."
+            },
+            {
+              "id": "pset-2",
+              "text": "Then open Settings, Plaid. In the card Credentials, choose the Environment, and type the Client id from your Plaid dashboard. Leaving it empty turns Plaid off."
+            },
+            {
+              "id": "pset-3",
+              "text": "Secret lists the text secrets of the site. Choose Plaid.Secret and click Save."
+            },
+            {
+              "id": "pset-4",
+              "text": "The card Webhook shows the Webhook URL. It is sent to Plaid with each link, so you enter it nowhere for linking, but Plaid must be able to reach it from the internet."
+            },
+            {
+              "id": "pset-5",
+              "text": "In the card Connection Test, Test the Connection asks Plaid for a link token with the saved settings. This recording site has no route to Plaid, so the message says Plaid could not be reached from this server."
+            },
+            {
+              "id": "pset-6",
+              "text": "With working keys, the message says Plaid answered and names the environment. A refusal names what to check: the client id, the environment and the secret."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Where linking appears",
+      "subtitle": "Three buttons",
+      "short": "Link the bank instead",
+      "clips": [
+        {
+          "id": "04-link",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "plink-1",
+              "text": "Once the settings are saved, the link buttons show. In Banking, My Bank Accounts, Add Bank Account opens with a box that offers Link Your Bank, above the fields for typing the numbers."
+            },
+            {
+              "id": "plink-2",
+              "text": "On one of your own accounts, Link Your Bank Instead replaces its numbers with the bank's. On any account in Banking, Bank Accounts, an administrator has Link With Plaid, to use while sitting with the account holder."
+            },
+            {
+              "id": "plink-3",
+              "text": "Clicking a link button asks Plaid to start. Here Plaid does not answer, and the page says so. Nothing is saved, and the numbers can still be typed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What linking does",
+      "subtitle": "In the Plaid window",
+      "clips": [
+        {
+          "id": "05-does",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "pdo-1",
+              "text": "With Plaid connected, the link page asks for the Account holder and an optional Name. Link Your Bank then opens the Plaid window."
+            },
+            {
+              "id": "pdo-2",
+              "text": "The person signs in to their bank and picks a checking or savings account. Their bank password goes to the bank, never to this site."
+            },
+            {
+              "id": "pdo-3",
+              "text": "The account is saved with the bank's routing and account numbers and is Verified at once. It is named after the bank and its last digits unless a name was given."
+            },
+            {
+              "id": "pdo-4",
+              "text": "Some banks give a number made for Plaid. If the person later removes Plaid's access at their bank, the account goes back to Unverified, with the reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Plaid Transfer settings",
+      "subtitle": "The Transfer card",
+      "short": "Plaid Transfer",
+      "clips": [
+        {
+          "id": "06-transfer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "xset-1",
+              "text": "With Plaid Transfer on, Settings, Plaid has one more card, Transfer. The money leaves from your Plaid Ledger, which you fund from your bank account in the Plaid dashboard."
+            },
+            {
+              "id": "xset-2",
+              "text": "Send by Same Day ACH delivers the same business day when released before Plaid's cut-off, and costs more. Off, standard ACH arrives in one to two business days."
+            },
+            {
+              "id": "xset-3",
+              "text": "Pay accounts entered by number pays accounts that were typed in, once Plaid has turned that on for your account. Off, only accounts linked through Plaid are paid."
+            },
+            {
+              "id": "xset-4",
+              "text": "Plaid sends a transfer as soon as its batch is released, so Send at most this many days early limits how long before its arrival date a batch may go. Plaid Ledger id stays empty for your default ledger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Send a batch through Plaid",
+      "subtitle": "Batch, release, and what comes back",
+      "clips": [
+        {
+          "id": "07-send",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "xsend-1",
+              "text": "In Banking, Disbursements, tick pending ACH payments, set Arrives, and choose Batch to send by Plaid Transfer (ACH). With bank files also on, the Method filter groups both under ACH."
+            },
+            {
+              "id": "xsend-2",
+              "text": "Release the batch in Disbursement Batches. Released too early, the batch stays Open, and the page names the first day it can go."
+            },
+            {
+              "id": "xsend-3",
+              "text": "A payment that is sent reads Submitted, with Plaid's transfer id as its trace number. Settlements and returns come back through the webhook and a timer, so payments turn Settled or Returned with no file to import."
+            },
+            {
+              "id": "xsend-4",
+              "text": "For that, set the Transfer webhook in the Plaid dashboard to the Webhook URL of the settings page. Test entries cannot go through Plaid Transfer, which sends money only, so send those in a bank file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set Plaid up once, and people link their own bank while ACH payments go out without a file. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
