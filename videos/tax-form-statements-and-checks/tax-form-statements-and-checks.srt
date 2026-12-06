@@ -1,0 +1,344 @@
+1
+00:00:01,000 --> 00:00:06,482
+Some tax forms give every person a statement, such as a W-2 or a 1099.
+
+2
+00:00:06,482 --> 00:00:13,263
+This video shows recipient fields and statements, yearly values for figures that change,
+
+3
+00:00:13,263 --> 00:00:15,860
+and checks that flag a filing.
+
+4
+00:00:20,460 --> 00:00:22,882
+A W-2 is two forms in one:
+
+5
+00:00:22,882 --> 00:00:27,650
+a statement for each employee, and totals for the agency.
+
+6
+00:00:27,650 --> 00:00:33,250
+A 1099 goes only to contractors paid above a threshold that changes.
+
+7
+00:00:34,000 --> 00:00:38,098
+A tax form says who is reported, which fields are on each statement,
+
+8
+00:00:38,098 --> 00:00:42,140
+which are added up on the filing, and how the statement is printed.
+
+9
+00:00:42,890 --> 00:00:47,310
+Yearly values hold the figures that change in January, and checks add a
+
+10
+00:00:47,310 --> 00:00:50,640
+note to a filing when something must be fixed first.
+
+11
+00:00:54,840 --> 00:00:59,793
+On a form prepared from Payroll, Recipients says who gets a statement, and
+
+12
+00:00:59,793 --> 00:01:01,465
+Fields has two lists:
+
+13
+00:01:01,465 --> 00:01:04,870
+On each recipient's statement, and On the filing.
+
+14
+00:01:05,620 --> 00:01:09,479
+A recipient field is worked out from one person's records.
+
+15
+00:01:09,479 --> 00:01:13,880
+A filing field is worked out from the records of everyone reported.
+
+16
+00:01:14,630 --> 00:01:19,582
+Yearly Values and Checks are on every form, and A Recipient's Statement holds
+
+17
+00:01:19,582 --> 00:01:21,730
+the texts of the printed copy.
+
+18
+00:01:25,933 --> 00:01:28,444
+Open Forms 1099-NEC and 1096.
+
+19
+00:01:28,444 --> 00:01:34,830
+Under Recipients, Each recipient gets a statement keeps a statement for each person
+
+20
+00:01:34,830 --> 00:01:39,853
+on the filing, to print and to give them once the form is filed.
+
+21
+00:01:40,304 --> 00:01:44,488
+Without it, recipient fields are only added up on the filing.
+
+22
+00:01:44,488 --> 00:01:49,734
+A statement for each jurisdiction under the form's makes one for each province
+
+23
+00:01:49,734 --> 00:01:53,044
+or state a person worked in, as a T4 slip does.
+
+24
+00:01:53,494 --> 00:01:58,615
+A recipient is reported when holds a formula over the recipient fields.
+
+25
+00:01:58,615 --> 00:02:04,069
+Here a contractor is reported when box 1 reaches the reporting threshold, or
+
+26
+00:02:04,069 --> 00:02:07,394
+when box 4, the tax withheld, is above zero.
+
+27
+00:02:07,845 --> 00:02:12,310
+Left empty, anyone with a field that isn't zero is reported.
+
+28
+00:02:12,310 --> 00:02:16,301
+Note for no tax id adds a line to the filing for each
+
+29
+00:02:16,301 --> 00:02:19,345
+reported person with no tax id on file.
+
+30
+00:02:23,534 --> 00:02:28,891
+Under Fields, box 1 on each statement is GROSS, the contractor's gross pay,
+
+31
+00:02:28,891 --> 00:02:31,273
+and box 4 is the tax withheld.
+
+32
+00:02:31,273 --> 00:02:36,234
+In the dialog, On moves a field between the statement and the filing.
+
+33
+00:02:39,644 --> 00:02:44,878
+On the filing, line 3 is RECIPIENTS, the number of people reported.
+
+34
+00:02:44,878 --> 00:02:51,044
+Lines 4 and 5 use TOTAL, which adds a recipient field up over everyone reported.
+
+35
+00:02:51,495 --> 00:02:57,777
+On Forms W-2 and W-3, Add up on the filing does the same without a formula:
+
+36
+00:02:57,777 --> 00:03:04,525
+the filing gets everyone's total under the same number, as a W-3 totals the W-2s.
+
+37
+00:03:08,730 --> 00:03:11,128
+Edit box 12 code D of the W-2.
+
+38
+00:03:11,128 --> 00:03:12,727
+It has no formula.
+
+39
+00:03:12,727 --> 00:03:16,791
+Pay codes report to it is on, so the box is the amounts
+
+40
+00:03:16,791 --> 00:03:19,190
+of the pay codes that name it.
+
+41
+00:03:24,352 --> 00:03:30,726
+On the printed statement is Not printed, Always printed, or Printed when not zero.
+
+42
+00:03:30,726 --> 00:03:33,623
+The row shows the choices as tags:
+
+43
+00:03:33,623 --> 00:03:37,172
+Added up, Pay codes, Printed when not zero.
+
+44
+00:03:37,623 --> 00:03:42,857
+A pay code names its boxes under Payroll, Management, Pay Codes.
+
+45
+00:03:42,857 --> 00:03:48,389
+On the 401(k) pay code, Tax form fields lists every field that takes
+
+46
+00:03:48,389 --> 00:03:51,903
+pay codes, and box 12 code D is selected.
+
+47
+00:03:56,108 --> 00:04:02,506
+Back on the 1099 form, Yearly Values holds ReportingThreshold twice:
+
+48
+00:04:02,506 --> 00:04:06,051
+600 from 1982, and 2,000 from 2026.
+
+49
+00:04:06,051 --> 00:04:10,288
+A formula reads it with VALUE and the name.
+
+50
+00:04:10,740 --> 00:04:15,536
+A filing uses the latest year at or before its own, so a
+
+51
+00:04:15,536 --> 00:04:20,410
+filing for 2027 keeps 2,000 until you add a row for 2027.
+
+52
+00:04:20,861 --> 00:04:26,950
+On the Washington return, click Add Value and enter the Name PenaltyRate, From
+
+53
+00:04:26,950 --> 00:04:29,197
+year 2020 and Value 0.05.
+
+54
+00:04:29,197 --> 00:04:35,431
+Then edit line 7 and replace the rate in its formula with VALUE and PenaltyRate.
+
+55
+00:04:36,648 --> 00:04:42,172
+When the rate changes, add a row for that year and leave the formula alone.
+
+56
+00:04:42,172 --> 00:04:46,128
+VALUE also takes a fallback, for a year with no row.
+
+57
+00:04:50,333 --> 00:04:54,615
+A check is a formula over the filing fields that must be true.
+
+58
+00:04:54,615 --> 00:04:56,883
+Under Checks, click Add Check.
+
+59
+00:04:56,883 --> 00:05:01,733
+Must be true holds the formula, and Note when it is not holds the text.
+
+60
+00:05:02,187 --> 00:05:07,509
+This check tests that the registration number has nine digits, with ISACCOUNT.
+
+61
+00:05:07,509 --> 00:05:11,120
+In the shape, a hash sign is a digit, an at sign is
+
+62
+00:05:11,120 --> 00:05:14,287
+a letter, and spaces and dashes are ignored.
+
+63
+00:05:14,739 --> 00:05:19,169
+When a check fails, its note is added to the filing or the return.
+
+64
+00:05:19,169 --> 00:05:21,323
+The filing is still prepared:
+
+65
+00:05:21,323 --> 00:05:24,769
+the note tells whoever files it what to fix first.
+
+66
+00:05:25,219 --> 00:05:26,461
+Save the form.
+
+67
+00:05:26,461 --> 00:05:31,119
+Every check needs its note, and a check whose formula doesn't work is
+
+68
+00:05:31,119 --> 00:05:32,919
+refused like a field's.
+
+69
+00:05:37,120 --> 00:05:43,054
+On Forms W-2 and W-3, A Recipient's Statement sets how each copy is printed.
+
+70
+00:05:43,054 --> 00:05:47,540
+Called is the name the recipient sees, such as Form W-2.
+
+71
+00:05:47,540 --> 00:05:51,810
+Printed title and Line under the title head the page.
+
+72
+00:05:53,906 --> 00:05:59,311
+Recipient's tax id label names the person's number, and Masked tax id prints
+
+73
+00:05:59,311 --> 00:06:02,476
+it with only its last characters readable.
+
+74
+00:06:02,926 --> 00:06:06,283
+Filer's number label names the employer's number.
+
+75
+00:06:06,283 --> 00:06:11,227
+Filer's number from picks the registration whose account number is printed.
+
+76
+00:06:11,227 --> 00:06:14,156
+Left empty, the filer's tax id is printed.
+
+77
+00:06:14,607 --> 00:06:17,552
+File name is the start of the PDF's name.
+
+78
+00:06:17,552 --> 00:06:23,317
+The statement prints the recipient fields marked as printed, in the order of the list.
+
+79
+00:06:27,520 --> 00:06:32,838
+A payroll form is prepared under Payroll, Liabilities and Filings, Filings, for an
+
+80
+00:06:32,838 --> 00:06:36,041
+employer registered in the form's jurisdiction.
+
+81
+00:06:36,041 --> 00:06:38,700
+The video on payroll filings shows it.
+
+82
+00:06:39,645 --> 00:06:43,060
+A return form is chosen on a tax registration.
+
+83
+00:06:43,060 --> 00:06:48,644
+Under Returns, Return form lists the forms prepared from Sales tax returns, and
+
+84
+00:06:48,644 --> 00:06:51,665
+Annual return form picks the yearly one.
+
+85
+00:06:53,665 --> 00:06:59,125
+Recipients, yearly values, checks and the statement texts complete a tax form.
+
+86
+00:06:59,125 --> 00:07:00,815
+Thanks for watching.
+
