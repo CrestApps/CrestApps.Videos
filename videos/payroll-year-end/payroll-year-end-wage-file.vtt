@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:03.209 --> 00:00:10.680
+The Social Security Administration takes W-2 figures as a file in its EFW2 format.
+
+00:00:10.680 --> 00:00:15.519
+Open Tools, Recipes, and run United States Payroll:
+
+00:00:15.519 --> 00:00:19.169
+W-2 wage records as an SSA EFW2 file.
+
+00:00:21.738 --> 00:00:28.009
+It adds a draft pipeline named W-2 EFW2 file under Tools, Data Pipelines.
+
+00:00:28.009 --> 00:00:34.358
+It reads the W-2 wage records of the latest year and writes the EFW2 file.
+
+00:00:42.576 --> 00:00:47.420
+Your user id with the agency comes from a tax registration on the
+
+00:00:47.420 --> 00:00:52.196
+company whose Agency is SSA, with the user id as its Account id.
+
+00:00:57.506 --> 00:01:01.846
+Add a delivery step that keeps the file private, such as an SFTP
+
+00:01:01.846 --> 00:01:05.380
+server or a download link, never the media library.
+
+00:01:05.380 --> 00:01:08.046
+Then publish the pipeline and run it.
+
+00:01:13.960 --> 00:01:18.236
+Only someone who may view full tax ids gets the social security numbers
+
+00:01:18.236 --> 00:01:22.179
+in the file, and each number read is recorded in the audit trail.
+
+00:01:22.179 --> 00:01:24.900
+You upload the file to the agency yourself.
+
