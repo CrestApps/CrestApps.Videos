@@ -1,0 +1,102 @@
+{
+  "title": "Service Desk: Automate Tickets with Workflow Events, Tasks and Actions | CrestApps for Orchard Core",
+  "description": "Every help desk has rules people apply by hand: escalate what is late, remind a requester who went silent, give certain requests to a certain team. With Orchard Core Workflows on, the CrestApps Service Desk adds sixteen ticket events and a set of ticket tasks, so those rules run by themselves. An event can be narrowed to desks, ticket types and categories; an action you name shows under Actions on the ticket page; and deployment steps, webhooks and the audit trail connect the desk to your other sites and systems.\n\nIn this video:\n• Why automate, and how events and tasks fit together\n• The ticket events, and narrowing one to desks, ticket types, categories and changes\n• The ticket tasks: create, update, assign, reply, note, notify, escalate, link, find and check\n• Your own action under Actions on the ticket page\n• Ticket Time Elapsed: follow up after silence, in clock or business hours\n• Deployment steps, webhooks and the audit trail",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service desk",
+    "help desk",
+    "tickets",
+    "workflows",
+    "automation",
+    "escalation",
+    "ticket routing",
+    "webhooks",
+    "audit trail",
+    "deployment",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Contact Center",
+    "CRM and Omnichannel",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why automate"
+    },
+    {
+      "time": "0:44",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:21",
+      "title": "Ticket events"
+    },
+    {
+      "time": "3:07",
+      "title": "Ticket tasks"
+    },
+    {
+      "time": "4:35",
+      "title": "Your own action on a ticket"
+    },
+    {
+      "time": "5:51",
+      "title": "Follow up after silence"
+    },
+    {
+      "time": "6:58",
+      "title": "Move, connect and record"
+    },
+    {
+      "time": "8:12",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Help desk starter (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/service-desk/help-desk-starter"
+    },
+    {
+      "label": "Ticket workflows (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tickets/workflows"
+    },
+    {
+      "label": "Recipes and deployment (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tickets/recipes-and-deployment"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Tickets"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/tickets/workflows.md",
+    "src/CrestApps.Docs/docs/modules/tickets/recipes-and-deployment.md",
+    "src/CrestApps.Docs/docs/modules/tickets/webhooks-and-audit-trail.md",
+    "src/CrestApps.Docs/docs/user-manual/service-desk/help-desk-starter.md"
+  ],
+  "length": "8:23"
+}
