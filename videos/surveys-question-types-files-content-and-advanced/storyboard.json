@@ -1,0 +1,255 @@
+{
+  "title": "Surveys: files, signatures, text blocks and advanced questions",
+  "output": "surveys-question-types-files-content-and-advanced",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "PDF": "P.D.F.",
+    "PNG": "P.N.G.",
+    "N2": "N two"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: files, signatures, text blocks and advanced questions",
+      "subtitle": "More than questions on a page",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "This video covers the question types of Surveys that are more than a question: file upload, signature, text block, hidden value and calculated value, and the three quiz types that match and fill in words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these types",
+      "subtitle": "More than questions on a page",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An inspection needs a photo. A registration needs a document, and a consent form needs a signature."
+            },
+            {
+              "id": "why-2",
+              "text": "A long page needs instructions and an image between the questions, so respondents know what comes next."
+            },
+            {
+              "id": "why-3",
+              "text": "And some values are never typed at all: where the respondent came from, or a total worked out from the answers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Where the types are in the Add a Question window",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "In the Add a Question window, File upload is in the Files group, which shows when the Attachments feature is on. Signature is in the Advanced group."
+            },
+            {
+              "id": "how-2",
+              "text": "Text block is in the Content group. It shows text and an image, and takes no answer."
+            },
+            {
+              "id": "how-3",
+              "text": "Hidden value and Calculated value are in the Advanced group. Respondents do not answer them; the survey fills them in."
+            },
+            {
+              "id": "how-4",
+              "text": "The Quiz group holds Matching, Fill in the blanks and Choose the missing words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "File upload and signature",
+      "subtitle": "Files and a drawn signature",
+      "short": "File upload and signature",
+      "clips": [
+        {
+          "id": "03-files",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fu-1",
+              "text": "Open a file upload question. In File Upload Settings, Most files sets how many files one respondent may send, up to twenty."
+            },
+            {
+              "id": "fu-2",
+              "text": "Largest file is in megabytes; leave it empty for ten. The site's own limit, under Settings, Surveys, still caps it."
+            },
+            {
+              "id": "fu-3",
+              "text": "Allowed file types takes one extension in each box, such as PDF or PNG. Leave them empty to allow what the site's attachments allow."
+            },
+            {
+              "id": "sg-1",
+              "text": "A signature question gives a drawing area for a finger, a pen or the mouse. Signature Settings has one field: the height of the drawing area, in pixels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Text block",
+      "subtitle": "Text and an image, no answer",
+      "short": "Text block",
+      "clips": [
+        {
+          "id": "04-block",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tb-1",
+              "text": "A text block shows content between questions. In Text Block Settings, Text takes plain text or formatted text, which is cleaned when you save."
+            },
+            {
+              "id": "tb-2",
+              "text": "Image is the address of a picture shown above the text, such as a path in the media library. A text block has no answer, so it never appears in the results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Hidden value",
+      "subtitle": "Record what the link carries",
+      "short": "Hidden value",
+      "clips": [
+        {
+          "id": "05-hidden",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "hv-1",
+              "text": "A hidden value question records a hidden variable with the response, such as the campaign a link was sent with. Respondents never see it."
+            },
+            {
+              "id": "hv-2",
+              "text": "In Hidden Value Settings, Variable names the variable to record. Leave it empty to use the question's own code. Variables themselves are set under Survey Settings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Calculated value",
+      "subtitle": "A formula over the answers",
+      "short": "Calculated value",
+      "clips": [
+        {
+          "id": "06-calc",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cv-1",
+              "text": "A calculated value question works out a value from other answers. In Calculated Value Settings, write the Formula with question codes in square brackets, such as price times quantity."
+            },
+            {
+              "id": "cv-2",
+              "text": "Respondents is set to Do not see the value, or See the value, which shows the result to the respondent."
+            },
+            {
+              "id": "cv-3",
+              "text": "Format takes a number format, such as N2 for two decimals. Leave it empty to show the plain value."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The quiz types",
+      "subtitle": "Match, type or pick the missing words",
+      "short": "Quiz types",
+      "clips": [
+        {
+          "id": "07-quiz",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "qz-1",
+              "text": "A matching question pairs each prompt with an answer. The Rows card holds the prompts and the Choices card holds the answers. Show the answers in a random order shuffles the lists."
+            },
+            {
+              "id": "qz-2",
+              "text": "Fill in the blanks takes a Text with each blank written as the right answer in double square brackets. A bar inside the brackets separates other accepted answers."
+            },
+            {
+              "id": "qz-3",
+              "text": "Respondents see a box in place of each blank and never see the answers. Answers must match case makes capital letters count."
+            },
+            {
+              "id": "qz-4",
+              "text": "Choose the missing words is written the same way, but respondents pick each word from a list. Wrong words adds words that fit no blank."
+            },
+            {
+              "id": "qz-5",
+              "text": "Pick words with chooses between a drop-down in each blank and words dragged into the blanks. Points and right answers are covered in the quizzes video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "As a respondent",
+      "subtitle": "What each type looks like",
+      "clips": [
+        {
+          "id": "08-preview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pre-1",
+              "text": "Click Preview. The text block shows its text above the first question. Type a price and a quantity, and draw the signature with the mouse."
+            },
+            {
+              "id": "pre-2",
+              "text": "The matching question shows a list next to each prompt, and each blank shows as a box or a drop-down inside the sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Files, signatures, text between questions, and values the survey fills in for itself: each has a type, and each type has one card to set. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
