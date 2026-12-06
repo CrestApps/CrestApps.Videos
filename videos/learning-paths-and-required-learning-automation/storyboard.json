@@ -1,0 +1,219 @@
+{
+  "title": "Learning Paths and Required Learning: Notifications, Workflows and Reports",
+  "output": "learning-paths-and-required-learning-automation",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning Paths and Required Learning: Notifications, Workflows and Reports",
+      "subtitle": "Notices, workflow activities, deployment and data sets",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Learning paths and required learning tell people what is happening and connect to the rest of the site. This video covers their notifications, workflow events and tasks, the deployment step, the report data sets and the permissions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automation",
+      "subtitle": "Let the site react to each change",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Rules and paths already enroll and remind people. Often you want more: a welcome message, a task for a supervisor, a chart of who is overdue."
+            },
+            {
+              "id": "why-2",
+              "text": "Doing that by hand means exporting lists and sending messages yourself, and it stops the day someone forgets."
+            },
+            {
+              "id": "why-3",
+              "text": "Notifications, workflows and report data sets let the site react to each change and show where everyone stands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Where each piece is",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Notifications arrive on each person's Notifications page, and each person chooses which kinds they receive."
+            },
+            {
+              "id": "how-2",
+              "text": "Workflow events and tasks are in the Learning category of the workflow editor."
+            },
+            {
+              "id": "how-3",
+              "text": "Rules move between sites with a deployment step, and the Report Builder reads the Learning programs data source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Notifications",
+      "subtitle": "What learners and managers are told",
+      "short": "notifications",
+      "clips": [
+        {
+          "id": "03-notify",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "note-1",
+              "text": "A person gets Learning required when a rule reaches them, Required learning due soon on each reminder day, and Required learning overdue once the due date has passed."
+            },
+            {
+              "id": "note-2",
+              "text": "The manager on the person's staff record gets the overdue notice after the rule's Tell the manager days. Learning path completed goes to a person who finishes a path."
+            },
+            {
+              "id": "note-3",
+              "text": "Each message says where to go next: My required learning for the learner, Team learning for the manager. In the notification preferences, a person chooses how each kind reaches them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Workflow events",
+      "subtitle": "Start a workflow from required learning or a path",
+      "short": "events",
+      "clips": [
+        {
+          "id": "04-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "In a workflow, add an event. The Learning category holds Learning Required, Required Learning Due Soon, Required Learning Overdue and Required Learning Exemption Granted."
+            },
+            {
+              "id": "ev-2",
+              "text": "Each of them has one field, Required learning. Choose the rules it listens to, or leave it empty for every rule."
+            },
+            {
+              "id": "ev-3",
+              "text": "The workflow receives the rule, the person, the state and the due date, so the next activity can message the person or open a task for a supervisor."
+            },
+            {
+              "id": "ev-4",
+              "text": "Learning Path Completed starts when a person completes a path. Open the Learning paths field to choose the paths, or leave it empty for every path."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Workflow tasks",
+      "subtitle": "Require learning and exempt from a workflow",
+      "short": "tasks",
+      "clips": [
+        {
+          "id": "05-tasks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "Two tasks act on rules. Require Learning adds a person to the named people of a rule and runs it. Choose the rule and give the User id, usually taken from the workflow's input."
+            },
+            {
+              "id": "task-2",
+              "text": "Grant Required Learning Exemption exempts a person from a rule with a Reason: choose the rule, give the User id and type why. Both tasks end in Done or Failed, so the workflow can branch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Deployment and reports",
+      "subtitle": "Move rules and chart progress",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "06-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To copy rules to another site, add the Required learning step to a deployment plan. It exports every rule, without the states of people."
+            },
+            {
+              "id": "rep-1",
+              "text": "In the Report Builder, the Learning programs data source has three data sets. Path progress has one row per person on a path, with the open stage and the courses completed."
+            },
+            {
+              "id": "rep-2",
+              "text": "Required learning has one row per rule. State per person has one row per person under a rule: the state, the due date, completion, the exemption reason and whether the manager was told. Drag State and Due to the columns, and each row shows where one person stands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Permissions",
+      "subtitle": "Who manages, exempts and sees a team",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "07-roles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Three permissions control this area. Manage required learning creates, runs and deletes rules and sees who they cover. Exempt people from required learning is separate."
+            },
+            {
+              "id": "perm-2",
+              "text": "See the required learning of the people who report to you opens Team Learning for managers. Only administrators hold the three until you grant them to a role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Notifications, workflows, a deployment step and report data sets connect learning paths and required learning to everything else your site does. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+1
+00:00:01,000 --> 00:00:05,959
+Learning paths and required learning tell people what is happening and connect to
+
+2
+00:00:05,959 --> 00:00:07,498
+the rest of the site.
+
+3
+00:00:07,498 --> 00:00:12,969
+This video covers their notifications, workflow events and tasks, the deployment step, the
+
+4
+00:00:12,969 --> 00:00:15,420
+report data sets and the permissions.
+
+5
+00:00:20,020 --> 00:00:23,712
+Rules and paths already enroll and remind people.
+
+6
+00:00:23,712 --> 00:00:25,458
+Often you want more:
+
+7
+00:00:25,458 --> 00:00:30,560
+a welcome message, a task for a supervisor, a chart of who is overdue.
+
+8
+00:00:31,310 --> 00:00:36,364
+Doing that by hand means exporting lists and sending messages yourself, and it
+
+9
+00:00:36,364 --> 00:00:38,530
+stops the day someone forgets.
+
+10
+00:00:39,280 --> 00:00:45,230
+Notifications, workflows and report data sets let the site react to each change
+
+11
+00:00:45,230 --> 00:00:47,820
+and show where everyone stands.
+
+12
+00:00:52,020 --> 00:00:59,560
+Notifications arrive on each person's Notifications page, and each person chooses which kinds they receive.
+
+13
+00:01:00,310 --> 00:01:05,250
+Workflow events and tasks are in the Learning category of the workflow editor.
+
+14
+00:01:06,000 --> 00:01:10,582
+Rules move between sites with a deployment step, and the Report Builder reads
+
+15
+00:01:10,582 --> 00:01:12,790
+the Learning programs data source.
+
+16
+00:01:16,979 --> 00:01:21,911
+A person gets Learning required when a rule reaches them, Required learning due
+
+17
+00:01:21,911 --> 00:01:27,249
+soon on each reminder day, and Required learning overdue once the due date has passed.
+
+18
+00:01:27,745 --> 00:01:32,356
+The manager on the person's staff record gets the overdue notice after the
+
+19
+00:01:32,356 --> 00:01:34,374
+rule's Tell the manager days.
+
+20
+00:01:34,374 --> 00:01:38,235
+Learning path completed goes to a person who finishes a path.
+
+21
+00:01:38,686 --> 00:01:41,161
+Each message says where to go next:
+
+22
+00:01:41,161 --> 00:01:45,627
+My required learning for the learner, Team learning for the manager.
+
+23
+00:01:45,627 --> 00:01:50,636
+In the notification preferences, a person chooses how each kind reaches them.
+
+24
+00:01:54,830 --> 00:01:56,976
+In a workflow, add an event.
+
+25
+00:01:56,976 --> 00:02:03,667
+The Learning category holds Learning Required, Required Learning Due Soon, Required Learning Overdue
+
+26
+00:02:03,667 --> 00:02:06,570
+and Required Learning Exemption Granted.
+
+27
+00:02:11,273 --> 00:02:14,681
+Each of them has one field, Required learning.
+
+28
+00:02:14,681 --> 00:02:19,333
+Choose the rules it listens to, or leave it empty for every rule.
+
+29
+00:02:19,784 --> 00:02:24,210
+The workflow receives the rule, the person, the state and the due date,
+
+30
+00:02:24,210 --> 00:02:28,924
+so the next activity can message the person or open a task for a supervisor.
+
+31
+00:02:29,375 --> 00:02:33,506
+Learning Path Completed starts when a person completes a path.
+
+32
+00:02:33,506 --> 00:02:38,975
+Open the Learning paths field to choose the paths, or leave it empty for every path.
+
+33
+00:02:43,178 --> 00:02:45,055
+Two tasks act on rules.
+
+34
+00:02:45,055 --> 00:02:50,170
+Require Learning adds a person to the named people of a rule and runs it.
+
+35
+00:02:50,170 --> 00:02:55,608
+Choose the rule and give the User id, usually taken from the workflow's input.
+
+36
+00:03:01,401 --> 00:03:06,728
+Grant Required Learning Exemption exempts a person from a rule with a Reason:
+
+37
+00:03:06,728 --> 00:03:10,130
+choose the rule, give the User id and type why.
+
+38
+00:03:10,130 --> 00:03:14,431
+Both tasks end in Done or Failed, so the workflow can branch.
+
+39
+00:03:18,614 --> 00:03:24,178
+To copy rules to another site, add the Required learning step to a deployment plan.
+
+40
+00:03:24,178 --> 00:03:27,804
+It exports every rule, without the states of people.
+
+41
+00:03:38,984 --> 00:03:44,026
+In the Report Builder, the Learning programs data source has three data sets.
+
+42
+00:03:44,026 --> 00:03:48,096
+Path progress has one row per person on a path, with the open
+
+43
+00:03:48,096 --> 00:03:50,404
+stage and the courses completed.
+
+44
+00:03:57,621 --> 00:04:00,447
+Required learning has one row per rule.
+
+45
+00:04:00,447 --> 00:04:04,152
+State per person has one row per person under a rule:
+
+46
+00:04:04,152 --> 00:04:10,245
+the state, the due date, completion, the exemption reason and whether the manager was told.
+
+47
+00:04:10,245 --> 00:04:15,521
+Drag State and Due to the columns, and each row shows where one person stands.
+
+48
+00:04:19,721 --> 00:04:22,334
+Three permissions control this area.
+
+49
+00:04:22,334 --> 00:04:27,748
+Manage required learning creates, runs and deletes rules and sees who they cover.
+
+50
+00:04:27,748 --> 00:04:31,171
+Exempt people from required learning is separate.
+
+51
+00:04:38,404 --> 00:04:43,788
+See the required learning of the people who report to you opens Team Learning for managers.
+
+52
+00:04:43,788 --> 00:04:47,784
+Only administrators hold the three until you grant them to a role.
+
+53
+00:04:49,784 --> 00:04:55,663
+Notifications, workflows, a deployment step and report data sets connect learning paths and
+
+54
+00:04:55,663 --> 00:04:59,178
+required learning to everything else your site does.
+
+55
+00:04:59,178 --> 00:05:00,754
+Thanks for watching.
+
