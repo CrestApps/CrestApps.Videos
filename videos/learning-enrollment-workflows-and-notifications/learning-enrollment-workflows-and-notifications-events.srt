@@ -1,0 +1,52 @@
+1
+00:00:03,202 --> 00:00:06,054
+Open Workflows and create a workflow.
+
+2
+00:00:06,054 --> 00:00:11,362
+In the activity list, open the Learning category, and it lists the events.
+
+3
+00:00:12,394 --> 00:00:18,340
+Learner Enrolled, Enrollment Requested and Enrollment Status Changed follow an enrollment.
+
+4
+00:00:18,340 --> 00:00:24,224
+Course Started, Course Item Completed and Course Completed follow the learner's progress.
+
+5
+00:00:24,674 --> 00:00:28,889
+Access Expiring and Learner Inactive start once for an enrollment:
+
+6
+00:00:28,889 --> 00:00:32,987
+when its access ends soon, or when the learner has not worked on
+
+7
+00:00:32,987 --> 00:00:34,684
+the course for a while.
+
+8
+00:00:35,136 --> 00:00:37,002
+Choose Course Completed.
+
+9
+00:00:37,002 --> 00:00:41,358
+Under Trigger, Courses limits the event to the courses you pick.
+
+10
+00:00:41,358 --> 00:00:43,536
+Choose none for every course.
+
+11
+00:00:43,995 --> 00:00:47,961
+Also start for changes a workflow made is off by default, so a
+
+12
+00:00:47,961 --> 00:00:52,045
+workflow that changes an enrollment does not start itself again.
+
+13
+00:00:52,045 --> 00:00:53,095
+Click Apply.
+

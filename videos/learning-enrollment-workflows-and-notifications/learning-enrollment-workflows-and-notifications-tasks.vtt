@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:03.204 --> 00:00:05.726
+Click Tasks to list the tasks.
+
+00:00:05.726 --> 00:00:13.361
+The Learning category has Enroll User, Approve Enrollment, Reject Enrollment, Change Enrollment Status,
+
+00:00:13.361 --> 00:00:17.774
+Extend Access or Due Date, and Mark Course Item Complete.
+
+00:00:18.226 --> 00:00:22.872
+Enroll User takes the user and the course, and optionally when access ends
+
+00:00:22.872 --> 00:00:24.789
+and when the course is due.
+
+00:00:24.789 --> 00:00:29.146
+The hint under each field shows how to take the value from the event.
+
+00:00:29.596 --> 00:00:34.950
+The other tasks take an enrollment and a reason, which is kept on the enrollment.
+
+00:00:34.950 --> 00:00:40.736
+Change Enrollment Status also takes the status, and Extend Access or Due Date the dates.
+
+00:00:41.186 --> 00:00:45.480
+Enroll User ends in Done or Failed, and the tasks on an enrollment
+
+00:00:45.480 --> 00:00:49.118
+also in NotFound, so the workflow can go on either way.
+
+00:00:49.118 --> 00:00:54.366
+Connect the event to the task, check that the workflow is enabled, and publish it.
+
+00:00:54.817 --> 00:01:00.193
+Here, completing Forklift Operation enrolls the learner in First Aid Refresher.
+
+00:01:00.193 --> 00:01:06.076
+Approve Daniel Okafor's completion, and his next enrollment appears, with a workflow as
+
+00:01:06.076 --> 00:01:08.037
+the source of its access.
+
