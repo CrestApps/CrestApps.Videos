@@ -1,0 +1,220 @@
+{
+  "title": "Payroll: Tax Elections and Net Pay",
+  "output": "payroll-tax-elections-and-pay-distribution",
+  "spoken": {
+    "US": "U.S.",
+    "W-4": "W four"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Tax Elections and Net Pay",
+      "subtitle": "The withholding form, and where pay goes",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Two cards finish a pay profile: the tax election, taken from the person's withholding form, and Net Pay, which says where the money goes. This video shows both, and what the person is told."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why elections and net pay",
+      "subtitle": "Two people, two different pays",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Two people on the same salary can have different tax withheld. It depends on the withholding form each of them filled in: the filing status, the dependents, extra withholding."
+            },
+            {
+              "id": "why-2",
+              "text": "And each person chooses where pay goes: one bank account, two accounts, or a paper check."
+            },
+            {
+              "id": "why-3",
+              "text": "The pay profile keeps both. An election applies from a day on, and earlier ones stay as history. Net pay is split by rows, in order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two cards of the pay profile",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Both are cards of the pay profile: Staff, All Staff, the person's profile, Pay, then Open on the Payroll card."
+            },
+            {
+              "id": "how-2",
+              "text": "Tax Elections lists the history. New Tax Election adds an election for a jurisdiction, such as US for the federal Form W-4, from the day it starts."
+            },
+            {
+              "id": "how-3",
+              "text": "Net Pay holds rows: a deposit to one of the person's bank accounts, or a check, for an amount, a percent, or what is left."
+            },
+            {
+              "id": "how-4",
+              "text": "The yellow box at the top of the profile says what is missing: an election for each jurisdiction whose tax reads one, and how net pay is paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Enter a tax election",
+      "subtitle": "From the person's Form W-4",
+      "short": "election",
+      "clips": [
+        {
+          "id": "03-election",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "el-1",
+              "text": "Open the pay profile. The box asks for the tax election for US. Scroll to New Tax Election. Under Jurisdiction and day, type US, or pick it from the list, and choose the day the election starts."
+            },
+            {
+              "id": "el-2",
+              "text": "The fields follow the federal Form W-4. Form year is 2020 or later, or 2019 or earlier for a form with allowances. Choose the Filing status of Step 1c."
+            },
+            {
+              "id": "el-3",
+              "text": "Tick Multiple jobs or spouse works for Step 2c. Dependents and other credits, Other income, and Deductions are the yearly amounts of Steps 3, 4a and 4b."
+            },
+            {
+              "id": "el-4",
+              "text": "Extra withholding each pay period is Step 4c. Allowances is only for a form from 2019 or earlier. Exempt from withholding and Nonresident alien are checkboxes."
+            },
+            {
+              "id": "el-5",
+              "text": "Click Save. The Tax Elections card lists the election with its jurisdiction, the day it starts, its values, and who entered it and when."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Change an election",
+      "subtitle": "Add one from the day it changes",
+      "clips": [
+        {
+          "id": "04-change",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chg-1",
+              "text": "An election is never edited. When the person hands in another form, add an election for the same jurisdiction from the day it changes."
+            },
+            {
+              "id": "chg-2",
+              "text": "The history keeps both, the latest first, and each pay uses the election in effect on its pay date."
+            },
+            {
+              "id": "chg-3",
+              "text": "The list under Jurisdiction and day offers the jurisdictions the company is registered in. A state with its own certificate takes an election as well. The video on state and local taxes covers it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Where net pay goes",
+      "subtitle": "Deposits and checks, in order",
+      "short": "net-pay",
+      "clips": [
+        {
+          "id": "05-net-pay",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "net-1",
+              "text": "A deposit needs a bank account that belongs to the person. Under Banking, Bank Accounts, such an account has the staff member as its Owner. The video on bank accounts shows how to add one."
+            },
+            {
+              "id": "net-2",
+              "text": "On the pay profile, scroll to Net Pay. In the first row, choose Deposit under Paid by, then the Bank account. Each account shows its status, such as Verified."
+            },
+            {
+              "id": "net-3",
+              "text": "Takes says how much the row takes: An amount, A percent, or What is left. Choose An amount and type it under Amount or %, with a dot for decimals."
+            },
+            {
+              "id": "net-4",
+              "text": "Rows are paid in order, and the last row takes what is left. In the second row, choose Deposit, the other account, and What is left."
+            },
+            {
+              "id": "net-5",
+              "text": "Check, under Paid by, pays a row by paper check and needs no bank account. To drop a row, set Paid by back to none and clear its bank account. Click Save."
+            },
+            {
+              "id": "net-6",
+              "text": "The form refuses a split that cannot work: a deposit with no bank account, percents that add up to more than 100, or a row after the one that takes what is left."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ready, and what the person is told",
+      "subtitle": "A notice for every change",
+      "clips": [
+        {
+          "id": "06-ready",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rdy-1",
+              "text": "With the election and the net pay saved, the box at the top turns green and reads Ready to pay."
+            },
+            {
+              "id": "rdy-2",
+              "text": "A person with a user account gets a notification when a tax election is added, and when where their pay goes is changed. A change they did not ask for gets noticed."
+            },
+            {
+              "id": "rdy-3",
+              "text": "People can also enter their own election and net pay in My Pay, which has its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Enter the election from the person's form, split net pay by rows, and the profile is ready to pay. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
