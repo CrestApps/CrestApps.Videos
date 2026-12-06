@@ -1,0 +1,90 @@
+{
+  "title": "Service Desk: Ticket Approvals by a Manager or Named Approvers | CrestApps for Orchard Core",
+  "description": "A request for a laptop, for access to a system or for a refund should not reach the agents before someone has said yes. With Ticket Approvals in the CrestApps Service Desk, a ticket type asks for up to three approval steps, one after the other, each decided by one of its approvers or by the requester's manager. The ticket waits in a status of your choice, approvers are told in their notifications and decide on a page of their own, and a refusal solves the ticket and tells the requester why.\n\nIn this video:\n• Why some requests wait, and how approval steps are organized\n• Set up the steps on a ticket type: the waiting status, step names, approvers and the requester's manager\n• A ticket that waits for approval\n• Approve from the notification and from the ticket page\n• Refuse with a comment the requester reads, or cancel the approval",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service desk",
+    "help desk",
+    "tickets",
+    "ticket approvals",
+    "approval workflow",
+    "manager approval",
+    "IT requests",
+    "customer support",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Contact Center",
+    "CRM and Omnichannel",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why approvals"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:19",
+      "title": "Set up the steps"
+    },
+    {
+      "time": "2:16",
+      "title": "A ticket that waits"
+    },
+    {
+      "time": "3:16",
+      "title": "Approve a request"
+    },
+    {
+      "time": "4:05",
+      "title": "Refuse or cancel"
+    },
+    {
+      "time": "5:04",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Ticket approvals (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/service-desk/approvals"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tickets/approvals"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Tickets.Approvals"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/service-desk/approvals.md",
+    "src/CrestApps.Docs/docs/modules/tickets/approvals.md"
+  ],
+  "length": "5:14"
+}
