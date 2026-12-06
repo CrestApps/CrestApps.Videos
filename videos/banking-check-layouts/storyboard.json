@@ -1,0 +1,260 @@
+{
+  "title": "Check Layouts",
+  "output": "banking-check-layouts",
+  "spoken": {
+    "MICR": "my-ker",
+    "E-13B": "E thirteen B",
+    "PNG": "P.N.G.",
+    "JPEG": "jay-peg"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Check Layouts",
+      "subtitle": "Fit your checks to your paper",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A check layout tells the site where everything prints on your check paper. This video shows how to add a layout, arrange it in the Check Designer, add the payer, the signatures and the check line, calibrate it, and make it an account's default."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why check layouts",
+      "subtitle": "Fit your checks to your paper",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Check paper differs. Some businesses print on blank check paper, others on pre-printed checks from the bank, and the check can sit at the top, the middle or the bottom of the sheet."
+            },
+            {
+              "id": "why-2",
+              "text": "A printer that feeds a little high or a little left puts the amount outside its box, and the bank reads the line at the bottom only where it expects it."
+            },
+            {
+              "id": "why-3",
+              "text": "A check layout holds all of that for one kind of paper and one printer: the paper, the sheet, where each field prints, the signatures, the check line and a calibration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One page, six cards",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Check layouts are under Banking, Check Layouts, for people with the Manage check layouts permission. Checks is a feature of the Banking module."
+            },
+            {
+              "id": "how-2",
+              "text": "A layout is one page with six cards: The Layout, Check Designer, Payer, Signatures, Check Line and Calibration."
+            },
+            {
+              "id": "how-3",
+              "text": "Each bank account of the business can name a default layout, so its checks print with the right one without anyone choosing. Bank accounts have their own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a layout",
+      "subtitle": "Paper and sheet",
+      "short": "layout",
+      "clips": [
+        {
+          "id": "03-layout",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lay-1",
+              "text": "Open Banking, Check Layouts. Each row shows the paper a layout is for and what it prints. Click Add Check Layout."
+            },
+            {
+              "id": "lay-2",
+              "text": "Give it a Name, and use Notes for the stock and the printer the layout is calibrated for."
+            },
+            {
+              "id": "lay-3",
+              "text": "Paper is Blank check paper or Pre-printed checks. On blank paper the layout also prints the payer, the bank and the check line. Pre-printed checks have them already."
+            },
+            {
+              "id": "lay-4",
+              "text": "Sheet says where the check sits: on top with two vouchers below, in the middle, on the bottom, or three checks a sheet with no voucher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Check Designer",
+      "subtitle": "Drag every field into place",
+      "short": "designer",
+      "clips": [
+        {
+          "id": "04-designer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "des-1",
+              "text": "The Check Designer draws the check at its real proportions, with sample values. Drag a field to move it, and drag its right edge to change its width."
+            },
+            {
+              "id": "des-2",
+              "text": "Click a field, and the bar above the check shows its Left, Top, Width and Size in points: 72 points make an inch. The arrow keys move it one point at a time."
+            },
+            {
+              "id": "des-3",
+              "text": "Leave off stops a field from printing. A field drawn in red reaches into the band at the bottom that is kept clear for the check line, so move it up."
+            },
+            {
+              "id": "des-4",
+              "text": "Exact positions, under the check, lists every field with its numbers, for when you prefer to type them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Payer and signatures",
+      "subtitle": "What blank paper needs",
+      "short": "signatures",
+      "clips": [
+        {
+          "id": "05-payer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "On blank paper, the Payer card holds the name and address printed at the top of the check. Choose the country first, because the address fields follow its format. The designer shows them as you type."
+            },
+            {
+              "id": "pay-2",
+              "text": "Under Signatures, upload a PNG or JPEG picture to print above the signature line. It is kept encrypted, never in the media library."
+            },
+            {
+              "id": "pay-3",
+              "text": "Second signature above takes an amount. Checks for more than that amount print a second signature line, and Second signature takes its picture. Leave the amount empty for never."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The check line",
+      "subtitle": "Routing, account and check numbers",
+      "short": "check-line",
+      "clips": [
+        {
+          "id": "06-micr",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "micr-1",
+              "text": "The check line is the row of routing, account and check numbers at the bottom, which banks read by machine. Tick Print the check line on blank paper, and leave it off on pre-printed checks."
+            },
+            {
+              "id": "micr-2",
+              "text": "The line prints in a special font that is not included. Under Check line font, upload a TrueType MICR E-13B font you are licensed to use. Until then, the page warns that the check line can't print."
+            },
+            {
+              "id": "micr-3",
+              "text": "Symbol characters are the four characters the font draws its symbols on. Most fonts use A, B, C, D. Font size sets the size of the line."
+            },
+            {
+              "id": "micr-4",
+              "text": "Business check format prints the check number left of the routing number. Off, it prints after the account number, as on personal checks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Calibrate and save",
+      "subtitle": "Move the whole print",
+      "short": "calibrate",
+      "clips": [
+        {
+          "id": "07-calibrate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cal-1",
+              "text": "To calibrate, print a check on plain paper and hold it against the stock. If everything sits too far left or too high, enter Move right and Move down in points. Negative values move the other way."
+            },
+            {
+              "id": "cal-2",
+              "text": "The designer moves with the calibration. Click Save. The list shows the layout with its paper, and a warning badge while the check line font is missing."
+            },
+            {
+              "id": "cal-3",
+              "text": "Edit opens a layout again, and Delete, under Actions, removes it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The account's default layout",
+      "subtitle": "The Checks card of a bank account",
+      "short": "default-layout",
+      "clips": [
+        {
+          "id": "08-default",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "def-1",
+              "text": "Open Banking, Bank Accounts, and edit one of the business's own accounts. With Checks on, the page has a Checks card."
+            },
+            {
+              "id": "def-2",
+              "text": "Default check layout is the layout this account's checks print with when nobody chooses one, such as the layout of the pre-printed checks you load for it. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One layout for each kind of paper and printer, calibrated once, and every check prints where it should. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
