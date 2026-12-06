@@ -1,0 +1,209 @@
+{
+  "title": "Learning Gradebook and Grade Scales",
+  "output": "learning-gradebook-and-grade-scales",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning Gradebook and Grade Scales",
+      "subtitle": "Every learner, every graded item, one table",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The gradebook shows every learner of a course with the result of each graded item. This video shows how to make grade scales, read the gradebook, show grades as letters, and find the quiz reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a gradebook",
+      "subtitle": "One table for the grades of a course",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Grades are spread over quizzes, coursework and other graded items, each with its own page."
+            },
+            {
+              "id": "why-2",
+              "text": "An instructor wants one table: every learner, every graded item, and the course grade they add up to."
+            },
+            {
+              "id": "why-3",
+              "text": "And a percentage is not how every school reports. A grade scale turns it into a letter, or into pass and fail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Gradebook, grade scales and what counts",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Gradebook and Grade Scales are under Learning, with the Learning Gradebook feature."
+            },
+            {
+              "id": "how-2",
+              "text": "The course grade is the weighted mean of the items that count toward it, grouped by the course's grade categories."
+            },
+            {
+              "id": "how-3",
+              "text": "A grade scale is a list of bands. Each band starts at a percentage, has a grade, and says whether it passes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Grade scales",
+      "subtitle": "Letters, or pass and fail",
+      "short": "scales",
+      "clips": [
+        {
+          "id": "03-scales",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "gs-1",
+              "text": "Open Learning, Grade Scales and click Add a Grade Scale. In the General card, give the scale a Name."
+            },
+            {
+              "id": "gs-2",
+              "text": "The Bands card starts with A to F. Each row has From, the percentage the band starts at, the Grade, and Passes. A band runs up to the next one."
+            },
+            {
+              "id": "gs-3",
+              "text": "The lowest band must start at zero, so every percentage has a grade. Leave a row empty to remove it. Click Save."
+            },
+            {
+              "id": "gs-4",
+              "text": "The list shows each scale with its bands. A scale with two bands gives pass and fail. Edit and Delete are on each row."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Read the gradebook",
+      "subtitle": "Learners, items, categories and the course grade",
+      "short": "gradebook",
+      "clips": [
+        {
+          "id": "04-gradebook",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "gb-1",
+              "text": "Open Learning, Gradebook and choose a course. Each row is a learner with their enrollment number; each column is a graded item with its weight and its grade category."
+            },
+            {
+              "id": "gb-2",
+              "text": "A score in red did not reach the pass mark, and a dash means the learner has no result for that item yet."
+            },
+            {
+              "id": "gb-3",
+              "text": "After the items come the category columns, with each category's weight and the learner's score in it, and last the Course grade."
+            },
+            {
+              "id": "gb-4",
+              "text": "When a category drops its lowest scores, a dropped score is struck through and tagged dropped: it is left out of the category score."
+            },
+            {
+              "id": "gb-5",
+              "text": "The second select shows the grades through a scale. Choose Letter Grades, and every cell reads as a grade with its percentage."
+            },
+            {
+              "id": "gb-6",
+              "text": "People who may view learner records see every course here. Course staff see the courses they teach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What counts",
+      "subtitle": "Set on each item and on the course",
+      "short": "counts",
+      "clips": [
+        {
+          "id": "05-counts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ct-1",
+              "text": "What appears here is set on each item. On a quiz's Course item card, Counts toward the course grade puts it in the gradebook, with its Weight and its Grade category."
+            },
+            {
+              "id": "ct-2",
+              "text": "The categories, their weights and Drop lowest are on the course's Grade categories card, which the course videos cover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Quiz reports and moving scales",
+      "subtitle": "Reports and deployment",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "06-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rp-1",
+              "text": "Quiz results are in the Surveys reports. Open Reports, Quiz Results and choose the quiz's survey: how scores spread, how many passed, and each person's best and latest score."
+            },
+            {
+              "id": "rp-2",
+              "text": "Item Analysis shows each scored question's difficulty and how well it tells strong learners from weak ones. A question that does this poorly may have a wrong key."
+            },
+            {
+              "id": "rp-3",
+              "text": "To move grade scales to another site, add the Learning grade scales step to a deployment plan. It exports every scale with its bands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Grade scales turn percentages into grades, and the gradebook puts every learner, every graded item and the course grade in one table. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
