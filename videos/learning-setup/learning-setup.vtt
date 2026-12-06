@@ -1,0 +1,185 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:07.854
+Learning turns an Orchard Core site into a school, with courses, lessons, enrollments and learner pages.
+
+00:00:07.854 --> 00:00:12.216
+This video shows how to turn it on, give people their roles, set
+
+00:00:12.216 --> 00:00:15.830
+up course categories, and keep lesson files private.
+
+00:00:20.430 --> 00:00:23.124
+Training often lives in three places:
+
+00:00:23.124 --> 00:00:29.890
+lessons in shared folders, sign-up sheets in a spreadsheet, and completion records in someone's inbox.
+
+00:00:30.640 --> 00:00:36.660
+Nobody can say who finished which course, and a file link passed around opens for anyone.
+
+00:00:37.410 --> 00:00:42.392
+Learning keeps courses, enrollments and results in the site you already run, with
+
+00:00:42.392 --> 00:00:46.000
+roles that decide who writes, who teaches and who learns.
+
+00:00:50.200 --> 00:00:53.506
+The Learning features are under Tools, Features.
+
+00:00:53.506 --> 00:00:59.139
+Learning holds courses and enrollments, Learner Pages adds the pages learners use, and
+
+00:00:59.139 --> 00:01:02.200
+Self Enrollment lets them enroll themselves.
+
+00:01:02.950 --> 00:01:04.608
+Recipes do the setup.
+
+00:01:04.608 --> 00:01:10.870
+Learning setup turns on the features, creates the suggested roles and builds the course catalog.
+
+00:01:11.620 --> 00:01:16.395
+After that, the Learning menu in the admin has Courses and Enrollments, and
+
+00:01:16.395 --> 00:01:19.520
+each role sees only what its permissions allow.
+
+00:01:23.702 --> 00:01:26.864
+Open Tools, Recipes and find Learning setup.
+
+00:01:26.864 --> 00:01:29.710
+Its description lists what it turns on:
+
+00:01:29.710 --> 00:01:36.476
+the learner pages, self-enrollment, notifications, Secure Media for lesson files, the suggested roles
+
+00:01:36.476 --> 00:01:38.310
+and the course catalog.
+
+00:01:38.310 --> 00:01:39.322
+Click Run.
+
+00:01:41.352 --> 00:01:45.408
+Under Tools, Features, the Learning category shows what is on:
+
+00:01:45.408 --> 00:01:48.391
+Learning, Learner Pages and Self Enrollment.
+
+00:01:48.391 --> 00:01:53.162
+Enrollment by Cohort and Course Categories stay off until you enable them.
+
+00:01:57.958 --> 00:02:02.372
+The admin menu has a Learning section with Courses and Enrollments.
+
+00:02:02.372 --> 00:02:07.028
+Other Learning features add their own entries here as you turn them on.
+
+00:02:11.196 --> 00:02:13.518
+Open Access Control, Roles.
+
+00:02:13.518 --> 00:02:15.981
+The recipe created six roles:
+
+00:02:15.981 --> 00:02:22.596
+Learning Administrator, Course Author, Instructor, Grader, Training Manager and Learner.
+
+00:02:23.047 --> 00:02:24.508
+Edit Course Author.
+
+00:02:24.508 --> 00:02:28.365
+Manage courses lets a person write and publish every course.
+
+00:02:28.365 --> 00:02:32.923
+Manage the courses you teach limits that to the courses where the person
+
+00:02:32.923 --> 00:02:34.617
+is on the course staff.
+
+00:02:36.449 --> 00:02:40.454
+Manage enrollments enrolls people and changes their enrollments.
+
+00:02:40.454 --> 00:02:44.059
+View enrollments and View learner records only read them.
+
+00:02:46.059 --> 00:02:51.866
+View learning reports opens the reports, Export learner records allows exports, and Access
+
+00:02:51.866 --> 00:02:54.225
+learning opens the learner pages.
+
+00:02:54.225 --> 00:02:58.519
+Every signed-in user has Access learning unless you take it away.
+
+00:02:58.970 --> 00:03:04.458
+A Training Manager enrolls people and follows their progress without editing courses.
+
+00:03:04.458 --> 00:03:06.147
+An Instructor teaches:
+
+00:03:06.147 --> 00:03:10.610
+they edit only their own courses and manage those courses' learners.
+
+00:03:21.993 --> 00:03:27.944
+To give someone a role, open Access Control, Users, edit the person, and tick the role.
+
+00:03:27.944 --> 00:03:30.823
+Here Priya Patel becomes an Instructor.
+
+00:03:35.015 --> 00:03:38.163
+Course Categories is a feature of its own.
+
+00:03:38.163 --> 00:03:44.130
+Enable it under Tools, Features, and a taxonomy named Course categories appears under
+
+00:03:44.130 --> 00:03:47.475
+Content, Content Items, in the Taxonomy type.
+
+00:04:00.919 --> 00:04:06.687
+Edit the taxonomy and add a category for each subject, such as Safety and Compliance.
+
+00:04:06.687 --> 00:04:10.109
+Drag one category under another to build a tree.
+
+00:04:25.531 --> 00:04:29.760
+Each course then has a Category field, and the list of courses under
+
+00:04:29.760 --> 00:04:32.731
+Learning, Courses can be filtered by category.
+
+00:04:36.912 --> 00:04:39.681
+The setup recipe turns on Secure Media.
+
+00:04:39.681 --> 00:04:43.864
+A file attached to a lesson opens only for people who may open
+
+00:04:43.864 --> 00:04:46.632
+the lesson; anyone else gets Not found.
+
+00:04:51.231 --> 00:04:54.351
+Secure Media protects the whole media library.
+
+00:04:54.351 --> 00:05:00.051
+If pictures elsewhere on the site must stay public, run the Learning public media recipe:
+
+00:05:00.051 --> 00:05:05.391
+everyone can then view files in the root folder, while lesson files stay protected.
+
+00:05:06.965 --> 00:05:11.634
+The Learning course catalog recipe, which the setup already ran, builds a search
+
+00:05:11.634 --> 00:05:16.249
+index named courses that holds every published course, so people can search for
+
+00:05:16.249 --> 00:05:17.715
+a course on the site.
+
+00:05:19.715 --> 00:05:24.149
+One recipe turns Learning on, six roles say who does what, and categories
+
+00:05:24.149 --> 00:05:27.686
+and Secure Media get the site ready for its first course.
+
+00:05:27.686 --> 00:05:29.145
+Thanks for watching.
+

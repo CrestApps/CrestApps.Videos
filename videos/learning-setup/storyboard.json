@@ -1,0 +1,209 @@
+{
+  "title": "Learning: Setup, Roles and Course Categories",
+  "output": "learning-setup",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning: Setup, Roles and Course Categories",
+      "subtitle": "Turn a site into a school",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Learning turns an Orchard Core site into a school, with courses, lessons, enrollments and learner pages. This video shows how to turn it on, give people their roles, set up course categories, and keep lesson files private."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why Learning",
+      "subtitle": "Turn a site into a school",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Training often lives in three places: lessons in shared folders, sign-up sheets in a spreadsheet, and completion records in someone's inbox."
+            },
+            {
+              "id": "why-2",
+              "text": "Nobody can say who finished which course, and a file link passed around opens for anyone."
+            },
+            {
+              "id": "why-3",
+              "text": "Learning keeps courses, enrollments and results in the site you already run, with roles that decide who writes, who teaches and who learns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Features, recipes and the Learning menu",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Learning features are under Tools, Features. Learning holds courses and enrollments, Learner Pages adds the pages learners use, and Self Enrollment lets them enroll themselves."
+            },
+            {
+              "id": "how-2",
+              "text": "Recipes do the setup. Learning setup turns on the features, creates the suggested roles and builds the course catalog."
+            },
+            {
+              "id": "how-3",
+              "text": "After that, the Learning menu in the admin has Courses and Enrollments, and each role sees only what its permissions allow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn Learning on",
+      "subtitle": "The Learning setup recipe",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "03-recipe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Open Tools, Recipes and find Learning setup. Its description lists what it turns on: the learner pages, self-enrollment, notifications, Secure Media for lesson files, the suggested roles and the course catalog. Click Run."
+            },
+            {
+              "id": "rec-2",
+              "text": "Under Tools, Features, the Learning category shows what is on: Learning, Learner Pages and Self Enrollment. Enrollment by Cohort and Course Categories stay off until you enable them."
+            },
+            {
+              "id": "rec-3",
+              "text": "The admin menu has a Learning section with Courses and Enrollments. Other Learning features add their own entries here as you turn them on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Roles and permissions",
+      "subtitle": "Who writes, who teaches, who learns",
+      "short": "roles",
+      "clips": [
+        {
+          "id": "04-roles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "role-1",
+              "text": "Open Access Control, Roles. The recipe created six roles: Learning Administrator, Course Author, Instructor, Grader, Training Manager and Learner."
+            },
+            {
+              "id": "role-2",
+              "text": "Edit Course Author. Manage courses lets a person write and publish every course. Manage the courses you teach limits that to the courses where the person is on the course staff."
+            },
+            {
+              "id": "role-3",
+              "text": "Manage enrollments enrolls people and changes their enrollments. View enrollments and View learner records only read them."
+            },
+            {
+              "id": "role-4",
+              "text": "View learning reports opens the reports, Export learner records allows exports, and Access learning opens the learner pages. Every signed-in user has Access learning unless you take it away."
+            },
+            {
+              "id": "role-5",
+              "text": "A Training Manager enrolls people and follows their progress without editing courses. An Instructor teaches: they edit only their own courses and manage those courses' learners."
+            },
+            {
+              "id": "role-6",
+              "text": "To give someone a role, open Access Control, Users, edit the person, and tick the role. Here Priya Patel becomes an Instructor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Course categories",
+      "subtitle": "A tree of subjects for the catalog",
+      "short": "categories",
+      "clips": [
+        {
+          "id": "05-categories",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cat-1",
+              "text": "Course Categories is a feature of its own. Enable it under Tools, Features, and a taxonomy named Course categories appears under Content, Content Items, in the Taxonomy type."
+            },
+            {
+              "id": "cat-2",
+              "text": "Edit the taxonomy and add a category for each subject, such as Safety and Compliance. Drag one category under another to build a tree."
+            },
+            {
+              "id": "cat-3",
+              "text": "Each course then has a Category field, and the list of courses under Learning, Courses can be filtered by category."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Lesson files and the catalog",
+      "subtitle": "Private files, searchable courses",
+      "short": "files",
+      "clips": [
+        {
+          "id": "06-media",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "med-1",
+              "text": "The setup recipe turns on Secure Media. A file attached to a lesson opens only for people who may open the lesson; anyone else gets Not found."
+            },
+            {
+              "id": "med-2",
+              "text": "Secure Media protects the whole media library. If pictures elsewhere on the site must stay public, run the Learning public media recipe: everyone can then view files in the root folder, while lesson files stay protected."
+            },
+            {
+              "id": "med-3",
+              "text": "The Learning course catalog recipe, which the setup already ran, builds a search index named courses that holds every published course, so people can search for a course on the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One recipe turns Learning on, six roles say who does what, and categories and Secure Media get the site ready for its first course. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
