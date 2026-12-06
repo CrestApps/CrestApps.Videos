@@ -1,0 +1,261 @@
+{
+  "title": "Courses: Create a Course",
+  "output": "learning-courses",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Courses: Create a Course",
+      "subtitle": "Details, dates, enrollment, completion and staff",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A course is a page on your site with lessons in it. This video shows how to create a course: its details, its dates, how learners enroll, what completes it, and who is on its staff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why course settings",
+      "subtitle": "Details, dates, enrollment, completion and staff",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A course is more than its lessons. Someone has to decide who gets in, when it runs, and what counts as finishing it."
+            },
+            {
+              "id": "why-2",
+              "text": "When those rules live in emails and in memory, every enrollment and every completion becomes a question for the training team."
+            },
+            {
+              "id": "why-3",
+              "text": "The course editor keeps the rules with the content, so the site applies them the same way for every learner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Learning, Courses and the cards of the editor",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Courses are under Learning, Courses. A course is a content item, so it has drafts, versions and a Publish button like any other page."
+            },
+            {
+              "id": "how-2",
+              "text": "The editor is a series of cards: Course, Dates, Order of the items, Enrollment, Completion and grade, Grade categories, Course staff and Outline."
+            },
+            {
+              "id": "how-3",
+              "text": "This video fills in the cards that describe the course. Lessons, the outline and the grading rules have their own videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create the course",
+      "subtitle": "Title, cover, code and summary",
+      "short": "create",
+      "clips": [
+        {
+          "id": "03-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "crs-1",
+              "text": "Open Learning, Courses and create a Course. Enter the Title, write the description in the body, and choose a Cover image, the picture shown in the catalog and at the top of the course page."
+            },
+            {
+              "id": "crs-2",
+              "text": "With Course Categories on, choose the Category the course is listed in."
+            },
+            {
+              "id": "crs-3",
+              "text": "On the Course card, Course code is a short code such as SAFE-101, shown in lists and on transcripts. Summary is one or two sentences shown in the catalog."
+            },
+            {
+              "id": "crs-4",
+              "text": "Level is free text, for example Beginner, and Estimated effort is the number of minutes a learner should plan for."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Dates",
+      "subtitle": "When the course starts and ends",
+      "short": "dates",
+      "clips": [
+        {
+          "id": "04-dates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "date-1",
+              "text": "On the Dates card, Starts and Ends are optional and in your time zone. Before the start, learners see the course and may enroll, but cannot open its items."
+            },
+            {
+              "id": "date-2",
+              "text": "The end date does not lock the course. Learners keep their access, and the course is shown as ended instead of in progress."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Enrollment",
+      "subtitle": "How learners get in",
+      "short": "enrollment",
+      "clips": [
+        {
+          "id": "05-enrollment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "enr-1",
+              "text": "On the Enrollment card, How learners enroll has four choices. Closed means staff, pipelines and workflows enroll learners. Open lets a signed-in learner enroll at once."
+            },
+            {
+              "id": "enr-2",
+              "text": "Enrollment key asks the learner for the key you type in the field below. A key has at least six characters and is stored only as a hash, so keep a copy to share."
+            },
+            {
+              "id": "enr-3",
+              "text": "Approval lets a learner ask and wait for approval. Whatever you choose, people with the Manage enrollments permission can always enroll a learner."
+            },
+            {
+              "id": "enr-4",
+              "text": "Access length is how many days a self enrollment gives access; leave it empty for no end. Prerequisite courses are courses a learner must have completed before enrolling: search by title to add one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Completion and grade",
+      "subtitle": "What counts as finishing",
+      "short": "completion",
+      "clips": [
+        {
+          "id": "06-completion",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "comp-1",
+              "text": "Under Completion and grade, a learner completes the course when every required item is completed and every rule on this card is met."
+            },
+            {
+              "id": "comp-2",
+              "text": "Pass mark is the percentage of the course grade that passes; leave it empty for a course without a grade. Minimum course grade is a grade the learner must reach to complete the course."
+            },
+            {
+              "id": "comp-3",
+              "text": "Minimum time is the total time on the course items the learner must reach, and Final assessment to pass names one graded item the learner must pass."
+            },
+            {
+              "id": "comp-4",
+              "text": "Tick A member of the course staff approves each completion to hold every completion for a person to confirm. Who approves limits that to one staff role, or leaves it to anyone who manages the enrollments."
+            },
+            {
+              "id": "comp-5",
+              "text": "No completion criteria is for a course people read without finishing. They still see their progress, but the course never moves to their transcript."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Course staff",
+      "subtitle": "Instructors, assistants, graders, observers",
+      "short": "staff",
+      "clips": [
+        {
+          "id": "07-staff",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "staff-1",
+              "text": "On the Course staff card, choose people for each role. Instructors and Assistants edit the course and see its learners' records."
+            },
+            {
+              "id": "staff-2",
+              "text": "Graders mark work, and Observers see the course and its learners' progress without changing anything."
+            },
+            {
+              "id": "staff-3",
+              "text": "Click Publish. Learners see only published courses, and Save Draft keeps your work private until it is ready."
+            },
+            {
+              "id": "staff-4",
+              "text": "Only a course manager, or an instructor of the published course, can change the staff, how learners enroll and the key. For anyone else who edits the course, these settings are locked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Find a course",
+      "subtitle": "The list of courses",
+      "short": "list",
+      "clips": [
+        {
+          "id": "08-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Back on Learning, Courses, the list shows every course with its status. Search by title, filter by status, and with Course Categories on, filter by category."
+            },
+            {
+              "id": "list-2",
+              "text": "People with Manage the courses you teach open this same list, and edit the courses where they are on the staff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A course holds its own rules: who gets in, when it runs, what completes it, and who teaches it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
