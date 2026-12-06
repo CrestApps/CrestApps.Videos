@@ -1,0 +1,326 @@
+{
+  "title": "Tax Form Fields and Formulas",
+  "output": "tax-form-fields-and-formulas",
+  "spoken": {
+    "US-941": "U.S. nine forty-one",
+    "US-WA": "U.S. W.A.",
+    "US-FIT": "U.S. F.I.T.",
+    "941": "nine forty-one",
+    "5a": "5 A",
+    "HASLINES": "has lines",
+    "LINEAMOUNT": "line amount",
+    "LINETAX": "line tax",
+    "DAYSLATE": "days late",
+    "MONTHSLATE": "months late",
+    "ONTIME": "on time",
+    "PAIDEARLIER": "paid earlier",
+    "ISACCOUNT": "is account",
+    "FILINGYEAR": "filing year",
+    "FILINGQUARTER": "filing quarter",
+    "HEADCOUNT": "head count",
+    "PAYKIND": "pay kind",
+    "HASTAX": "has tax",
+    "GrossSales": "gross sales",
+    "TaxableSales": "taxable sales",
+    "AmountDue": "amount due",
+    "IncomeTax": "income tax"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Tax Form Fields and Formulas",
+      "subtitle": "Every box and line, worked out by a formula",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Every box and line of a tax form is a field with a formula. This video builds a state sales tax return field by field, and shows how formulas read records, other fields and functions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why formulas",
+      "subtitle": "Arithmetic you can read and correct",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A tax form is arithmetic over your records: gross sales, less exempt sales, the tax on the rest, plus a penalty when you file late."
+            },
+            {
+              "id": "why-2",
+              "text": "When that arithmetic is fixed in the software, a changed line means waiting. When it is a formula you can read, you check it against the agency's instructions and correct it."
+            },
+            {
+              "id": "why-3",
+              "text": "You type a formula into the form editor, and it is checked as you type, before the form is saved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Fields, formulas and functions",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A field has a box or line number, a label and a formula. Other formulas read the field by its number in square brackets."
+            },
+            {
+              "id": "how-2",
+              "text": "A formula uses numbers, text in single quotes, plus, minus, times and divide, comparisons, and functions such as ROUND, IF, LEAST and GREATEST."
+            },
+            {
+              "id": "how-3",
+              "text": "Each source adds functions that read its records: Sales tax returns reads the figures of a return, and Payroll reads pay statements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Start a form",
+      "subtitle": "A return form for one state",
+      "short": "start-a-form",
+      "clips": [
+        {
+          "id": "03-start",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "start-1",
+              "text": "Open Commerce, Taxation, Tax Forms, click Add Tax Form and choose Prepared From Sales tax returns. Enter a Title, a Name and the Jurisdiction, here US-WA for Washington."
+            },
+            {
+              "id": "start-2",
+              "text": "The Fields card is empty. A return form has one list, because every field is on the filing. Click Add Field."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a field",
+      "subtitle": "Box or line, label and formula",
+      "short": "add-a-field",
+      "clips": [
+        {
+          "id": "04-field",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "field-1",
+              "text": "In the dialog, Box or line is the agency's number, here 1, and Label is what is shown, here 1 Gross sales."
+            },
+            {
+              "id": "field-2",
+              "text": "Under Formula are the functions of this source. Click AMOUNT to insert it, type GrossSales in single quotes, and close the parenthesis. It adds up the gross sales of the return's period."
+            },
+            {
+              "id": "field-3",
+              "text": "Under the box, the editor answers: The formula works. Click Done, and the field is in the list with its number, label and formula."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Read other fields",
+      "subtitle": "A number in square brackets",
+      "short": "read-other-fields",
+      "clips": [
+        {
+          "id": "05-read",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "read-1",
+              "text": "Line 2 is exempt sales, with AMOUNT again. Line 3 is taxable sales: line 1 minus line 2, each written as its number in square brackets."
+            },
+            {
+              "id": "read-2",
+              "text": "Type a number that no field has, and the check says so: The field 22 does not exist. Correct it, and the formula works again."
+            },
+            {
+              "id": "read-3",
+              "text": "A formula can't read its own field, directly or through other fields. The editor answers that the field reads itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Functions",
+      "subtitle": "What a formula can call",
+      "short": "functions",
+      "clips": [
+        {
+          "id": "06-functions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fun-1",
+              "text": "Line 4 is the sales tax: TAX with TaxableSales gives the tax of those lines. Line 5 is the use tax, and line 6 adds lines 4 and 5."
+            },
+            {
+              "id": "fun-2",
+              "text": "Open Every function a formula can call. Each function is listed with what it takes, what it gives and its group: Sales tax, Tax form, or the general number, text, date and logical functions."
+            },
+            {
+              "id": "fun-3",
+              "text": "The Sales tax functions read the return. AMOUNT and TAX add up lines by kind, HASLINES tests for a kind, and LINEAMOUNT and LINETAX read the figures given for one line of the form."
+            },
+            {
+              "id": "fun-4",
+              "text": "REGISTRATION gives the registration's number. DAYSLATE, MONTHSLATE and ONTIME serve penalties, interest and discounts, PAID, PAIDEARLIER and AMENDMENT serve amended returns, and ISRECONCILIATION and PERIODMONTHS tell a yearly return from a monthly one."
+            },
+            {
+              "id": "fun-5",
+              "text": "The Tax form functions work on every form: VALUE reads a yearly value, ISACCOUNT tests the shape of a number, and FILINGYEAR and FILINGQUARTER give the period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "A late penalty",
+      "subtitle": "IF, LEAST and ROUND in one formula",
+      "short": "late-penalty",
+      "clips": [
+        {
+          "id": "07-penalty",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pen-1",
+              "text": "Line 7 is a late penalty. The formula starts with IF and ONTIME: a return filed on or before its due date has a penalty of zero."
+            },
+            {
+              "id": "pen-2",
+              "text": "Otherwise the penalty is five percent of line 6 for each month late. MONTHSLATE counts a month begun as a whole one, and LEAST keeps the penalty at or under a quarter of line 6."
+            },
+            {
+              "id": "pen-3",
+              "text": "ROUND with 2 rounds the result to cents. A draft past its due date counts as filed today, so it shows its penalty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The amount due, and saving",
+      "subtitle": "The field a return reads its amount from",
+      "short": "amount-due",
+      "clips": [
+        {
+          "id": "08-save",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "save-1",
+              "text": "Line 8 is the amount due: line 6 plus line 7. Click Save, and the form is refused: a return's amount due is read from field AmountDue, which this form doesn't have."
+            },
+            {
+              "id": "save-2",
+              "text": "On the Sales Tax Return card, set Amount due field to 8 and save again. The form is added, and a tax registration can choose it as its return form."
+            },
+            {
+              "id": "save-3",
+              "text": "A form whose formulas don't work isn't saved either. The page says which field is wrong and why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Payroll's functions",
+      "subtitle": "Formulas over pay statements",
+      "short": "payroll-functions",
+      "clips": [
+        {
+          "id": "09-payroll",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "payf-1",
+              "text": "A form prepared from Payroll has other functions. Open Form 941. Line 1 is HEADCOUNT with 12: the people paid for the period that includes the twelfth of the quarter's last month."
+            },
+            {
+              "id": "payf-2",
+              "text": "WAGES gives the wages of a tax category, such as IncomeTax. TAX gives the amount of the taxes with a code, such as US-FIT, and TAXABLE gives the wages those taxes were worked out on."
+            },
+            {
+              "id": "payf-3",
+              "text": "Line 5a takes tips off Social Security wages and, with GREATEST, never goes below zero. Line 13 is DEPOSITS, the deposits recorded for the quarter."
+            },
+            {
+              "id": "payf-4",
+              "text": "Edit a field to see the rest: GROSS, PAYKIND, HASTAX, RULE for a figure of an income tax rule, ACCOUNT for a registration's account number, and the state and local wages and taxes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Order, removal and changes",
+      "subtitle": "The list is only how the form is shown",
+      "short": "order-and-changes",
+      "clips": [
+        {
+          "id": "10-order",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ord-1",
+              "text": "The arrows move a field up or down, and the trash button removes it. Fields are worked out in the order their formulas need, so the order is only how the form is shown."
+            },
+            {
+              "id": "ord-2",
+              "text": "When you change a form, drafts are worked out again the next time they are prepared. Filed forms keep their amounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A field is a number, a label and a formula, checked as you type. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

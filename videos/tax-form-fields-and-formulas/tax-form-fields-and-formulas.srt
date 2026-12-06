@@ -1,0 +1,352 @@
+1
+00:00:01,000 --> 00:00:05,099
+Every box and line of a tax form is a field with a formula.
+
+2
+00:00:05,099 --> 00:00:09,766
+This video builds a state sales tax return field by field, and shows
+
+3
+00:00:09,766 --> 00:00:13,550
+how formulas read records, other fields and functions.
+
+4
+00:00:18,150 --> 00:00:21,327
+A tax form is arithmetic over your records:
+
+5
+00:00:21,327 --> 00:00:26,059
+gross sales, less exempt sales, the tax on the rest, plus a penalty
+
+6
+00:00:26,059 --> 00:00:27,680
+when you file late.
+
+7
+00:00:28,430 --> 00:00:33,143
+When that arithmetic is fixed in the software, a changed line means waiting.
+
+8
+00:00:33,143 --> 00:00:36,879
+When it is a formula you can read, you check it against the
+
+9
+00:00:36,879 --> 00:00:39,350
+agency's instructions and correct it.
+
+10
+00:00:40,100 --> 00:00:43,760
+You type a formula into the form editor, and it is checked as
+
+11
+00:00:43,760 --> 00:00:46,000
+you type, before the form is saved.
+
+12
+00:00:50,200 --> 00:00:54,460
+A field has a box or line number, a label and a formula.
+
+13
+00:00:54,460 --> 00:00:59,200
+Other formulas read the field by its number in square brackets.
+
+14
+00:00:59,950 --> 00:01:06,493
+A formula uses numbers, text in single quotes, plus, minus, times and divide,
+
+15
+00:01:06,493 --> 00:01:12,090
+comparisons, and functions such as ROUND, IF, LEAST and GREATEST.
+
+16
+00:01:12,840 --> 00:01:16,209
+Each source adds functions that read its records:
+
+17
+00:01:16,209 --> 00:01:21,600
+Sales tax returns reads the figures of a return, and Payroll reads pay statements.
+
+18
+00:01:25,806 --> 00:01:33,819
+Open Commerce, Taxation, Tax Forms, click Add Tax Form and choose Prepared From Sales tax returns.
+
+19
+00:01:33,819 --> 00:01:39,676
+Enter a Title, a Name and the Jurisdiction, here US-WA for Washington.
+
+20
+00:01:41,667 --> 00:01:43,719
+The Fields card is empty.
+
+21
+00:01:43,719 --> 00:01:48,420
+A return form has one list, because every field is on the filing.
+
+22
+00:01:48,420 --> 00:01:49,877
+Click Add Field.
+
+23
+00:01:54,085 --> 00:01:58,282
+In the dialog, Box or line is the agency's number, here 1, and
+
+24
+00:01:58,282 --> 00:02:01,305
+Label is what is shown, here 1 Gross sales.
+
+25
+00:02:01,757 --> 00:02:04,987
+Under Formula are the functions of this source.
+
+26
+00:02:04,987 --> 00:02:10,655
+Click AMOUNT to insert it, type GrossSales in single quotes, and close the parenthesis.
+
+27
+00:02:10,655 --> 00:02:14,067
+It adds up the gross sales of the return's period.
+
+28
+00:02:14,519 --> 00:02:17,103
+Under the box, the editor answers:
+
+29
+00:02:17,103 --> 00:02:18,653
+The formula works.
+
+30
+00:02:18,653 --> 00:02:23,949
+Click Done, and the field is in the list with its number, label and formula.
+
+31
+00:02:28,117 --> 00:02:31,681
+Line 2 is exempt sales, with AMOUNT again.
+
+32
+00:02:31,681 --> 00:02:33,908
+Line 3 is taxable sales:
+
+33
+00:02:33,908 --> 00:02:39,327
+line 1 minus line 2, each written as its number in square brackets.
+
+34
+00:02:41,243 --> 00:02:45,219
+Type a number that no field has, and the check says so:
+
+35
+00:02:45,219 --> 00:02:47,435
+The field 22 does not exist.
+
+36
+00:02:47,435 --> 00:02:50,433
+Correct it, and the formula works again.
+
+37
+00:02:50,885 --> 00:02:55,737
+A formula can't read its own field, directly or through other fields.
+
+38
+00:02:55,737 --> 00:02:59,165
+The editor answers that the field reads itself.
+
+39
+00:03:03,429 --> 00:03:05,669
+Line 4 is the sales tax:
+
+40
+00:03:05,669 --> 00:03:09,924
+TAX with TaxableSales gives the tax of those lines.
+
+41
+00:03:09,924 --> 00:03:14,329
+Line 5 is the use tax, and line 6 adds lines 4 and 5.
+
+42
+00:03:19,560 --> 00:03:22,579
+Open Every function a formula can call.
+
+43
+00:03:22,579 --> 00:03:27,811
+Each function is listed with what it takes, what it gives and its group:
+
+44
+00:03:27,811 --> 00:03:33,380
+Sales tax, Tax form, or the general number, text, date and logical functions.
+
+45
+00:03:33,832 --> 00:03:36,846
+The Sales tax functions read the return.
+
+46
+00:03:36,846 --> 00:03:41,366
+AMOUNT and TAX add up lines by kind, HASLINES tests for a kind,
+
+47
+00:03:41,366 --> 00:03:46,672
+and LINEAMOUNT and LINETAX read the figures given for one line of the form.
+
+48
+00:03:47,123 --> 00:03:50,858
+REGISTRATION gives the registration's number.
+
+49
+00:03:50,858 --> 00:03:58,915
+DAYSLATE, MONTHSLATE and ONTIME serve penalties, interest and discounts, PAID, PAIDEARLIER and AMENDMENT
+
+50
+00:03:58,915 --> 00:04:06,753
+serve amended returns, and ISRECONCILIATION and PERIODMONTHS tell a yearly return from a monthly one.
+
+51
+00:04:07,204 --> 00:04:10,213
+The Tax form functions work on every form:
+
+52
+00:04:10,213 --> 00:04:14,977
+VALUE reads a yearly value, ISACCOUNT tests the shape of a number, and
+
+53
+00:04:14,977 --> 00:04:18,174
+FILINGYEAR and FILINGQUARTER give the period.
+
+54
+00:04:22,374 --> 00:04:24,503
+Line 7 is a late penalty.
+
+55
+00:04:24,503 --> 00:04:27,525
+The formula starts with IF and ONTIME:
+
+56
+00:04:27,525 --> 00:04:32,264
+a return filed on or before its due date has a penalty of zero.
+
+57
+00:04:32,716 --> 00:04:37,474
+Otherwise the penalty is five percent of line 6 for each month late.
+
+58
+00:04:37,474 --> 00:04:42,168
+MONTHSLATE counts a month begun as a whole one, and LEAST keeps the
+
+59
+00:04:42,168 --> 00:04:45,126
+penalty at or under a quarter of line 6.
+
+60
+00:04:45,577 --> 00:04:48,573
+ROUND with 2 rounds the result to cents.
+
+61
+00:04:48,573 --> 00:04:53,717
+A draft past its due date counts as filed today, so it shows its penalty.
+
+62
+00:04:57,918 --> 00:04:59,997
+Line 8 is the amount due:
+
+63
+00:04:59,997 --> 00:05:01,674
+line 6 plus line 7.
+
+64
+00:05:01,674 --> 00:05:04,492
+Click Save, and the form is refused:
+
+65
+00:05:04,492 --> 00:05:10,328
+a return's amount due is read from field AmountDue, which this form doesn't have.
+
+66
+00:05:13,683 --> 00:05:18,936
+On the Sales Tax Return card, set Amount due field to 8 and save again.
+
+67
+00:05:18,936 --> 00:05:24,463
+The form is added, and a tax registration can choose it as its return form.
+
+68
+00:05:24,921 --> 00:05:28,553
+A form whose formulas don't work isn't saved either.
+
+69
+00:05:28,553 --> 00:05:31,621
+The page says which field is wrong and why.
+
+70
+00:05:35,794 --> 00:05:39,292
+A form prepared from Payroll has other functions.
+
+71
+00:05:39,292 --> 00:05:40,564
+Open Form 941.
+
+72
+00:05:40,564 --> 00:05:42,727
+Line 1 is HEADCOUNT with 12:
+
+73
+00:05:42,727 --> 00:05:48,514
+the people paid for the period that includes the twelfth of the quarter's last month.
+
+74
+00:05:49,067 --> 00:05:53,502
+WAGES gives the wages of a tax category, such as IncomeTax.
+
+75
+00:05:53,502 --> 00:05:58,142
+TAX gives the amount of the taxes with a code, such as US-FIT,
+
+76
+00:05:58,142 --> 00:06:02,577
+and TAXABLE gives the wages those taxes were worked out on.
+
+77
+00:06:03,027 --> 00:06:10,079
+Line 5a takes tips off Social Security wages and, with GREATEST, never goes below zero.
+
+78
+00:06:10,079 --> 00:06:15,007
+Line 13 is DEPOSITS, the deposits recorded for the quarter.
+
+79
+00:06:15,458 --> 00:06:17,772
+Edit a field to see the rest:
+
+80
+00:06:17,772 --> 00:06:22,930
+GROSS, PAYKIND, HASTAX, RULE for a figure of an income tax rule, ACCOUNT
+
+81
+00:06:22,930 --> 00:06:28,418
+for a registration's account number, and the state and local wages and taxes.
+
+82
+00:06:32,635 --> 00:06:36,757
+The arrows move a field up or down, and the trash button removes it.
+
+83
+00:06:36,757 --> 00:06:40,879
+Fields are worked out in the order their formulas need, so the order
+
+84
+00:06:40,879 --> 00:06:42,885
+is only how the form is shown.
+
+85
+00:06:49,791 --> 00:06:54,928
+When you change a form, drafts are worked out again the next time they are prepared.
+
+86
+00:06:54,928 --> 00:06:57,041
+Filed forms keep their amounts.
+
+87
+00:06:59,041 --> 00:07:03,576
+A field is a number, a label and a formula, checked as you type.
+
+88
+00:07:03,576 --> 00:07:05,261
+Thanks for watching.
+

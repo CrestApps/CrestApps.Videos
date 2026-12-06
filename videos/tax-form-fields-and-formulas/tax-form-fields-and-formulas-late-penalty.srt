@@ -1,0 +1,32 @@
+1
+00:00:03,200 --> 00:00:05,329
+Line 7 is a late penalty.
+
+2
+00:00:05,329 --> 00:00:08,351
+The formula starts with IF and ONTIME:
+
+3
+00:00:08,351 --> 00:00:13,090
+a return filed on or before its due date has a penalty of zero.
+
+4
+00:00:13,542 --> 00:00:18,301
+Otherwise the penalty is five percent of line 6 for each month late.
+
+5
+00:00:18,301 --> 00:00:22,995
+MONTHSLATE counts a month begun as a whole one, and LEAST keeps the
+
+6
+00:00:22,995 --> 00:00:25,952
+penalty at or under a quarter of line 6.
+
+7
+00:00:26,403 --> 00:00:29,399
+ROUND with 2 rounds the result to cents.
+
+8
+00:00:29,399 --> 00:00:34,543
+A draft past its due date counts as filed today, so it shows its penalty.
+
