@@ -1,0 +1,215 @@
+{
+  "title": "Service Desk Notifications",
+  "output": "service-desk-notifications",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk Notifications",
+      "subtitle": "Who is told what, and in which words",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A service desk only works when the right person hears about a ticket in time. This video shows what agents and requesters are told, how each person chooses the way they get it, and how to write the messages requesters receive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why notifications",
+      "subtitle": "Nobody refreshes a list all day",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An agent who has to watch the ticket list misses the reply that came in during lunch, and the customer waits."
+            },
+            {
+              "id": "why-2",
+              "text": "The Service Desk tells each agent about their own tickets: an assignment, a reply, a note, a status change, a target that is about to be missed."
+            },
+            {
+              "id": "why-3",
+              "text": "Requesters are told too, when their request is received, answered and solved, in words you write once for the whole desk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Types, preferences, desks and templates",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each kind of notice is a notification type. Notices arrive in the notification center, and by e-mail unless a person turns that off."
+            },
+            {
+              "id": "how-2",
+              "text": "Each person sets, in their profile, which types they get by which method."
+            },
+            {
+              "id": "how-3",
+              "text": "A desk decides whether its requesters and its assignees are told at all."
+            },
+            {
+              "id": "how-4",
+              "text": "Settings, Service Desk holds the templates of the messages requesters get."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "What agents are told",
+      "subtitle": "The notification center",
+      "short": "What agents are told",
+      "clips": [
+        {
+          "id": "03-agent",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "agent-1",
+              "text": "Assign a ticket to a colleague, here Priya Patel. Priya's notification center shows A ticket was assigned to you, with the subject, the ticket's number and its desk."
+            },
+            {
+              "id": "agent-2",
+              "text": "Clicking the notice opens the ticket. The same happens when a ticket is given to a team you are on, and when a requester replies on your ticket."
+            },
+            {
+              "id": "agent-3",
+              "text": "Agents are also told about an internal note on their ticket, a status change someone else made, a ticket merged into theirs, and a service-level target that is due soon or missed."
+            },
+            {
+              "id": "agent-4",
+              "text": "Write an at sign and a user name in a note, and that person gets a mention instead, even when the ticket is not theirs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Choose how you get each one",
+      "subtitle": "Your profile",
+      "short": "Choose how you get each one",
+      "clips": [
+        {
+          "id": "04-prefs",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prefs-1",
+              "text": "Open your profile from the user menu. The notification section lists every type with its description, from Tickets assigned to you to Ticket workflow notices."
+            },
+            {
+              "id": "prefs-2",
+              "text": "Clear a type under a method, such as e-mail, to stop getting it that way, and save. The notification center still lists every notice, so nothing is lost."
+            },
+            {
+              "id": "prefs-3",
+              "text": "Requesters who sign in have their own types: Your requests received, Replies to your requests, Your requests solved and Rating your solved requests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What a desk sends",
+      "subtitle": "Tell the requester, tell the assignee",
+      "short": "What a desk sends",
+      "clips": [
+        {
+          "id": "05-desk",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "desk-1",
+              "text": "Open Service Desk, Desks, and edit a desk. Tell the requester sends the messages when a ticket is received, answered and solved."
+            },
+            {
+              "id": "desk-2",
+              "text": "A requester with an account on the site gets them as notifications. Anyone else gets them by e-mail, each with a View your request link."
+            },
+            {
+              "id": "desk-3",
+              "text": "Tell the assignee covers assignments and tickets given to a team. Clear it to keep a desk quiet for its agents."
+            },
+            {
+              "id": "desk-4",
+              "text": "When a reply's e-mail cannot be sent, the reply on the ticket says Not delivered, with the reason, and the site tries again several times before it gives up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Notification templates",
+      "subtitle": "The words requesters read",
+      "short": "Notification templates",
+      "clips": [
+        {
+          "id": "06-templates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tpl-1",
+              "text": "Open Settings, Service Desk. The Notification Layout card holds an optional Layout: content around every message, such as your logo and address."
+            },
+            {
+              "id": "tpl-2",
+              "text": "Below it, each message has a card of its own: Ticket received, Reply from an agent, Ticket solved, and Rate a solved ticket."
+            },
+            {
+              "id": "tpl-3",
+              "text": "Turn on Use my template to write the Subject and the Body yourself. Off sends the message as the Service Desk builds it, with the layout around it."
+            },
+            {
+              "id": "tpl-4",
+              "text": "A template can use the ticket's number, subject, status, category and requester's name, and a reply's message and author. The card lists the placeholders. Click Save."
+            },
+            {
+              "id": "tpl-5",
+              "text": "A guest who used the request form on a page only ever gets the request's number, never what was written, because anyone can type someone else's address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Agents hear about their tickets, requesters hear about their requests, and each person chooses how. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
