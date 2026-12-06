@@ -1,0 +1,92 @@
+{
+  "title": "Learning: Notifications, Reminders and Enrollment Workflows | CrestApps for Orchard Core",
+  "description": "A request nobody sees is never approved, and a due date nobody is reminded of is missed. CrestApps Learning for Orchard Core sends notifications to learners and course staff, raises reminders from an hourly upkeep task, and gives the workflow editor Learning events and tasks, so routine follow-up on enrollments happens by itself.\n\nIn this video:\n• Why notifications and workflows, and how they are organized\n• Notifications: enrollment requests, enrolled, declined, due soon, overdue and reviews\n• Reminders and the hourly Learning upkeep task\n• Workflow events: enrolled, requested, status changed, started, completed, access expiring, inactive\n• Workflow tasks: enroll, approve, reject, change status, extend and mark an item complete\n• Learning events on webhooks",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "learning management system",
+    "LMS",
+    "workflows",
+    "notifications",
+    "reminders",
+    "enrollment automation",
+    "webhooks",
+    "course completion",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why notifications and workflows"
+    },
+    {
+      "time": "0:44",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:18",
+      "title": "Notifications"
+    },
+    {
+      "time": "2:00",
+      "title": "Reminders"
+    },
+    {
+      "time": "2:28",
+      "title": "Workflow events"
+    },
+    {
+      "time": "3:22",
+      "title": "Workflow tasks"
+    },
+    {
+      "time": "4:31",
+      "title": "Webhooks"
+    },
+    {
+      "time": "4:47",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Enrollments (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/enrollments"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/enrollments.md",
+    "src/CrestApps.Docs/docs/modules/learning.md"
+  ],
+  "length": "4:58"
+}

@@ -1,0 +1,230 @@
+{
+  "title": "Learning Notifications, Reminders and Workflows",
+  "output": "learning-enrollment-workflows-and-notifications",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning Notifications, Reminders and Workflows",
+      "subtitle": "Tell the right person, and let the site act",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Learning tells people when something needs them, and it can act by itself. This video shows the notifications learners and staff receive, the reminders the site raises, and the workflow events and tasks for enrollments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why notifications and workflows",
+      "subtitle": "Nothing waits for someone to look",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A request that nobody sees is never approved, and a due date that nobody is reminded of is missed."
+            },
+            {
+              "id": "why-2",
+              "text": "Much of the follow-up is routine: enroll people in the next course, extend an access, tell a manager who has gone quiet."
+            },
+            {
+              "id": "why-3",
+              "text": "Notifications bring each event to the person it concerns, and workflows turn the same events into steps the site takes for you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Notifications, upkeep and the workflow editor",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Notifications need the Notifications feature, which the Learning setup recipe turns on. They arrive in each person's notification list."
+            },
+            {
+              "id": "how-2",
+              "text": "Once an hour, an upkeep task ends access that has run out and raises the reminders: due soon, access expiring and inactive learners."
+            },
+            {
+              "id": "how-3",
+              "text": "With the Workflows feature on, the workflow editor has a Learning category, with events that start a workflow and tasks that change an enrollment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Notifications",
+      "subtitle": "Who is told what",
+      "short": "notifications",
+      "clips": [
+        {
+          "id": "03-notifications",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "not-1",
+              "text": "Priya Patel teaches Forklift Operation, a course that enrolls by approval. Her notifications hold a request to enroll that waits for approval, and it opens the enrollment."
+            },
+            {
+              "id": "not-2",
+              "text": "She approves it, and the learner is told: You are enrolled in Forklift Operation. A declined request sends its own notice, which leads to My Learning."
+            },
+            {
+              "id": "not-3",
+              "text": "A learner with a due date gets a notice a few days before it, that the course is due soon, and another once it has passed, that the course is overdue."
+            },
+            {
+              "id": "not-4",
+              "text": "Instructors also get a notice when a completion needs review, because a result it rests on changed afterwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Reminders",
+      "subtitle": "The hourly upkeep",
+      "short": "reminders",
+      "clips": [
+        {
+          "id": "04-upkeep",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "up-1",
+              "text": "The reminders come from a background task named Learning upkeep, which runs every hour. It also ends the access of enrollments whose date has passed."
+            },
+            {
+              "id": "up-2",
+              "text": "Due soon comes a few days before the due date, access expiring about a week before the end, and inactive after about two weeks without activity. Your administrator sets these periods in the site's configuration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Workflow events",
+      "subtitle": "What starts a workflow",
+      "short": "events",
+      "clips": [
+        {
+          "id": "05-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "Open Workflows and create a workflow. In the activity list, open the Learning category, and it lists the events."
+            },
+            {
+              "id": "ev-2",
+              "text": "Learner Enrolled, Enrollment Requested and Enrollment Status Changed follow an enrollment. Course Started, Course Item Completed and Course Completed follow the learner's progress."
+            },
+            {
+              "id": "ev-3",
+              "text": "Access Expiring and Learner Inactive start once for an enrollment: when its access ends soon, or when the learner has not worked on the course for a while."
+            },
+            {
+              "id": "ev-4",
+              "text": "Choose Course Completed. Under Trigger, Courses limits the event to the courses you pick. Choose none for every course."
+            },
+            {
+              "id": "ev-5",
+              "text": "Also start for changes a workflow made is off by default, so a workflow that changes an enrollment does not start itself again. Click Apply."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Workflow tasks",
+      "subtitle": "What a workflow can do to an enrollment",
+      "short": "tasks",
+      "clips": [
+        {
+          "id": "06-tasks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tk-1",
+              "text": "Click Tasks to list the tasks. The Learning category has Enroll User, Approve Enrollment, Reject Enrollment, Change Enrollment Status, Extend Access or Due Date, and Mark Course Item Complete."
+            },
+            {
+              "id": "tk-2",
+              "text": "Enroll User takes the user and the course, and optionally when access ends and when the course is due. The hint under each field shows how to take the value from the event."
+            },
+            {
+              "id": "tk-3",
+              "text": "The other tasks take an enrollment and a reason, which is kept on the enrollment. Change Enrollment Status also takes the status, and Extend Access or Due Date the dates."
+            },
+            {
+              "id": "tk-4",
+              "text": "Enroll User ends in Done or Failed, and the tasks on an enrollment also in NotFound, so the workflow can go on either way. Connect the event to the task, check that the workflow is enabled, and publish it."
+            },
+            {
+              "id": "tk-5",
+              "text": "Here, completing Forklift Operation enrolls the learner in First Aid Refresher. Approve Daniel Okafor's completion, and his next enrollment appears, with a workflow as the source of its access."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Webhooks",
+      "subtitle": "Tell another system",
+      "clips": [
+        {
+          "id": "07-webhooks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wh-1",
+              "text": "With the Webhooks feature on, two Learning events can be sent to another system: Learner enrolled and Course completed. Tick them on a webhook, and each one is posted to its address as it happens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Notifications and reminders reach the person who has to act, and workflows take the routine steps for you. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
