@@ -1,0 +1,179 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.294
+Some requests need a yes before anyone works on them.
+
+00:00:04.294 --> 00:00:06.528
+This video shows Ticket Approvals:
+
+00:00:06.528 --> 00:00:10.604
+how to give a ticket type its approval steps, what a waiting ticket
+
+00:00:10.604 --> 00:00:15.350
+looks like, how an approver decides, and what a refusal or a cancellation does.
+
+00:00:19.950 --> 00:00:23.777
+A laptop, a license, access to a system, a refund:
+
+00:00:23.777 --> 00:00:29.450
+some requests cost money or carry a risk, and should not start without a yes.
+
+00:00:30.200 --> 00:00:34.611
+When that yes travels by e-mail or in a hallway, the agent waits,
+
+00:00:34.611 --> 00:00:37.780
+and later nobody can say who agreed, or when.
+
+00:00:38.530 --> 00:00:41.533
+With Ticket Approvals, the ticket itself waits.
+
+00:00:41.533 --> 00:00:47.030
+The right people are asked, in order, and their decisions are part of the ticket's history.
+
+00:00:51.230 --> 00:00:53.725
+The steps belong to a ticket type.
+
+00:00:53.725 --> 00:00:59.213
+Under Design, Content Definition, the type's Ticket part has an Approval card with
+
+00:00:59.213 --> 00:01:00.710
+up to three steps.
+
+00:01:01.460 --> 00:01:03.624
+Each step has its approvers:
+
+00:01:03.624 --> 00:01:09.480
+users you choose, or the requester's manager, taken from the requester's staff record.
+
+00:01:10.230 --> 00:01:12.507
+One approver decides for a step.
+
+00:01:12.507 --> 00:01:16.882
+An approval moves to the next step, and a refusal solves the ticket
+
+00:01:16.882 --> 00:01:18.920
+and tells the requester why.
+
+00:01:23.122 --> 00:01:26.047
+A waiting ticket needs a status to wait in.
+
+00:01:26.047 --> 00:01:31.241
+Under Service Desk, Statuses, this site has a status called Waiting for approval,
+
+00:01:31.241 --> 00:01:33.032
+in the Pending category.
+
+00:01:33.483 --> 00:01:40.410
+Open Design, Content Definition, Content Types, edit the ticket type, and edit its Ticket part.
+
+00:01:40.410 --> 00:01:43.291
+The Approval card explains the rule:
+
+00:01:43.291 --> 00:01:48.503
+steps one after the other, and leave every step empty for no approval.
+
+00:01:53.971 --> 00:01:57.572
+Status while waiting is the status the ticket takes.
+
+00:01:57.572 --> 00:02:04.151
+Name Step 1 Manager and tick The requester's manager, which comes from the requester's staff record.
+
+00:02:04.602 --> 00:02:10.570
+Name Step 2 Finance, click Choose approvers and pick the people who may decide it.
+
+00:02:10.570 --> 00:02:12.741
+Any one of them is enough.
+
+00:02:12.741 --> 00:02:15.522
+Leave Step 3 empty, and click Save.
+
+00:02:19.715 --> 00:02:24.183
+Open a ticket of that type, here a laptop request from Marcus Hill.
+
+00:02:24.183 --> 00:02:27.855
+As soon as it is created, it takes the waiting status.
+
+00:02:54.082 --> 00:02:58.875
+The Approval card, at the top of the right column, lists the steps.
+
+00:02:58.875 --> 00:03:02.158
+Manager is Waiting, and Finance reads Later.
+
+00:03:02.158 --> 00:03:06.492
+A step with no approver is skipped, and the history says so.
+
+00:03:06.944 --> 00:03:10.839
+While it waits, the status cannot be changed any other way:
+
+00:03:10.839 --> 00:03:15.394
+the ticket says it waits for approval until it is decided or canceled.
+
+00:03:19.594 --> 00:03:23.903
+Each approver of the waiting step is told in their notifications:
+
+00:03:23.903 --> 00:03:26.331
+A request waits for your approval.
+
+00:03:26.331 --> 00:03:30.034
+Priya Patel is Marcus's manager, so she is asked first.
+
+00:03:30.484 --> 00:03:36.006
+The notification opens the request's approval page, even for an approver who cannot
+
+00:03:36.006 --> 00:03:37.930
+see the ticket otherwise.
+
+00:03:37.930 --> 00:03:42.024
+It shows the subject, who it is from, and the first message.
+
+00:03:42.475 --> 00:03:46.356
+In the Approval card, a Comment is optional for a yes.
+
+00:03:46.356 --> 00:03:47.649
+Click Approve.
+
+00:03:47.649 --> 00:03:51.595
+The page confirms it, and the step moves on to Finance.
+
+00:03:53.454 --> 00:03:58.655
+An approver who is also an agent decides on the ticket page, in the same card.
+
+00:03:58.655 --> 00:04:04.474
+After the last step, the ticket goes back to work, and the history keeps every decision.
+
+00:04:08.673 --> 00:04:12.747
+To say no, an approver writes a Comment and clicks Refuse.
+
+00:04:12.747 --> 00:04:16.693
+The comment is required, because the requester reads it.
+
+00:04:28.147 --> 00:04:30.206
+A refusal solves the ticket.
+
+00:04:30.206 --> 00:04:33.053
+The requester gets the reason as a reply:
+
+00:04:33.053 --> 00:04:36.687
+Your request wasn't approved, followed by the comment.
+
+00:04:40.694 --> 00:04:44.868
+If an approver cannot decide, because they are away or have left, someone
+
+00:04:44.868 --> 00:04:49.624
+with the Cancel ticket approvals permission opens Cancel the approval on the ticket.
+
+00:04:52.488 --> 00:04:56.729
+Give the reason under Why and click Cancel and Send It to Work.
+
+00:04:56.729 --> 00:05:02.998
+The ticket leaves the waiting status, the steps read Canceled, and the history keeps the reason.
+
+00:05:04.998 --> 00:05:08.886
+Give a ticket type its steps once, and every request of that type
+
+00:05:08.886 --> 00:05:11.734
+waits for the right people before work starts.
+
+00:05:11.734 --> 00:05:13.158
+Thanks for watching.
+

@@ -1,0 +1,209 @@
+{
+  "title": "Ticket Approvals",
+  "output": "service-desk-approvals",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Ticket Approvals",
+      "subtitle": "A yes before the work starts",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Some requests need a yes before anyone works on them. This video shows Ticket Approvals: how to give a ticket type its approval steps, what a waiting ticket looks like, how an approver decides, and what a refusal or a cancellation does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why approvals",
+      "subtitle": "Not every request should go straight to work",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A laptop, a license, access to a system, a refund: some requests cost money or carry a risk, and should not start without a yes."
+            },
+            {
+              "id": "why-2",
+              "text": "When that yes travels by e-mail or in a hallway, the agent waits, and later nobody can say who agreed, or when."
+            },
+            {
+              "id": "why-3",
+              "text": "With Ticket Approvals, the ticket itself waits. The right people are asked, in order, and their decisions are part of the ticket's history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Steps on the ticket type, decisions on the ticket",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The steps belong to a ticket type. Under Design, Content Definition, the type's Ticket part has an Approval card with up to three steps."
+            },
+            {
+              "id": "how-2",
+              "text": "Each step has its approvers: users you choose, or the requester's manager, taken from the requester's staff record."
+            },
+            {
+              "id": "how-3",
+              "text": "One approver decides for a step. An approval moves to the next step, and a refusal solves the ticket and tells the requester why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Set up the steps",
+      "subtitle": "On the ticket type's Ticket part",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "03-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "setup-1",
+              "text": "A waiting ticket needs a status to wait in. Under Service Desk, Statuses, this site has a status called Waiting for approval, in the Pending category."
+            },
+            {
+              "id": "setup-2",
+              "text": "Open Design, Content Definition, Content Types, edit the ticket type, and edit its Ticket part. The Approval card explains the rule: steps one after the other, and leave every step empty for no approval."
+            },
+            {
+              "id": "setup-3",
+              "text": "Status while waiting is the status the ticket takes. Name Step 1 Manager and tick The requester's manager, which comes from the requester's staff record."
+            },
+            {
+              "id": "setup-4",
+              "text": "Name Step 2 Finance, click Choose approvers and pick the people who may decide it. Any one of them is enough. Leave Step 3 empty, and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A ticket that waits",
+      "subtitle": "Held until every step is decided",
+      "short": "waiting",
+      "clips": [
+        {
+          "id": "04-wait",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wait-1",
+              "text": "Open a ticket of that type, here a laptop request from Marcus Hill. As soon as it is created, it takes the waiting status."
+            },
+            {
+              "id": "wait-2",
+              "text": "The Approval card, at the top of the right column, lists the steps. Manager is Waiting, and Finance reads Later. A step with no approver is skipped, and the history says so."
+            },
+            {
+              "id": "wait-3",
+              "text": "While it waits, the status cannot be changed any other way: the ticket says it waits for approval until it is decided or canceled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Approve a request",
+      "subtitle": "From the notification, or on the ticket",
+      "short": "approve",
+      "clips": [
+        {
+          "id": "05-approve",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "appr-1",
+              "text": "Each approver of the waiting step is told in their notifications: A request waits for your approval. Priya Patel is Marcus's manager, so she is asked first."
+            },
+            {
+              "id": "appr-2",
+              "text": "The notification opens the request's approval page, even for an approver who cannot see the ticket otherwise. It shows the subject, who it is from, and the first message."
+            },
+            {
+              "id": "appr-3",
+              "text": "In the Approval card, a Comment is optional for a yes. Click Approve. The page confirms it, and the step moves on to Finance."
+            },
+            {
+              "id": "appr-4",
+              "text": "An approver who is also an agent decides on the ticket page, in the same card. After the last step, the ticket goes back to work, and the history keeps every decision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Refuse or cancel",
+      "subtitle": "A reason the requester reads",
+      "short": "refuse",
+      "clips": [
+        {
+          "id": "06-refuse",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ref-1",
+              "text": "To say no, an approver writes a Comment and clicks Refuse. The comment is required, because the requester reads it."
+            },
+            {
+              "id": "ref-2",
+              "text": "A refusal solves the ticket. The requester gets the reason as a reply: Your request wasn't approved, followed by the comment."
+            },
+            {
+              "id": "ref-3",
+              "text": "If an approver cannot decide, because they are away or have left, someone with the Cancel ticket approvals permission opens Cancel the approval on the ticket."
+            },
+            {
+              "id": "ref-4",
+              "text": "Give the reason under Why and click Cancel and Send It to Work. The ticket leaves the waiting status, the steps read Canceled, and the history keeps the reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give a ticket type its steps once, and every request of that type waits for the right people before work starts. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
