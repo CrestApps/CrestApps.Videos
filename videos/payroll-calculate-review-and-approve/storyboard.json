@@ -1,0 +1,263 @@
+{
+  "title": "Payroll: Calculate, Review and Approve",
+  "output": "payroll-calculate-review-and-approve",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Calculate, Review and Approve",
+      "subtitle": "Check the pay before it is paid",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A pay run is calculated and checked before anyone is paid. This video calculates a run, fixes what blocks it, reads the register, and has a second person approve it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why review and approve",
+      "subtitle": "A second pair of eyes",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A pay mistake is expensive to undo: money already sent has to be recovered, and taxes already reported have to be corrected."
+            },
+            {
+              "id": "why-2",
+              "text": "Payroll works out every statement before any money moves, and lists what stops a person from being paid, such as a missing tax id."
+            },
+            {
+              "id": "why-3",
+              "text": "Then someone other than the person who prepared the run approves it. Only an approved run can be processed and paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Calculate, submit, decide",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Calculate works out a draft statement for each person, the run's totals, and the blockers and warnings. You can calculate as often as you need."
+            },
+            {
+              "id": "how-2",
+              "text": "Submit for Approval sends the run to Approvals, under the policy Pay run approval. The run then waits for approval."
+            },
+            {
+              "id": "how-3",
+              "text": "People with the Approve pay runs permission approve or reject it on the run's page. A rejected run goes back to Calculated."
+            },
+            {
+              "id": "how-4",
+              "text": "The statuses are Draft, Calculated, Waiting for approval and Approved. A run you don't need any more is cancelled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Calculate the run",
+      "subtitle": "Totals for the whole run",
+      "short": "calculate",
+      "clips": [
+        {
+          "id": "03-calculate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "calc-1",
+              "text": "Open Payroll, Pay Runs, open the regular run, and confirm your password. Its inputs are entered, so click Calculate."
+            },
+            {
+              "id": "calc-2",
+              "text": "A message confirms the run was calculated, and its status is Calculated. The first card says when it was calculated and by whom."
+            },
+            {
+              "id": "calc-3",
+              "text": "The Totals card adds up every statement: Gross, Employees' taxes, Deductions and Net pay, then Employer's taxes and Employer contributions."
+            },
+            {
+              "id": "calc-4",
+              "text": "Cash needed is what the employer must have in the bank on the pay date: net pay, plus the taxes and contributions it pays."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Blockers and warnings",
+      "subtitle": "Fix what stops a person's pay",
+      "short": "issues",
+      "clips": [
+        {
+          "id": "04-issues",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "iss-1",
+              "text": "Below the totals, a yellow box lists what was found. A line with a stop sign is a blocker: here, Sam Rivera's pay profile has no tax id."
+            },
+            {
+              "id": "iss-2",
+              "text": "While a blocker is there, Submit for Approval stays disabled. Fix it where it comes from: enter the tax id on Sam's pay profile and save."
+            },
+            {
+              "id": "iss-3",
+              "text": "Back on the run, click Calculate again, and the blocker is gone. A line without a stop sign is a warning: read it, but it does not stop the run."
+            },
+            {
+              "id": "iss-4",
+              "text": "A change to an input after calculating, such as more hours, calculates that one person again on its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The register",
+      "subtitle": "One draft statement per person",
+      "short": "register",
+      "clips": [
+        {
+          "id": "05-register",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "reg-1",
+              "text": "The Register lists a draft statement for each person, with the employee number and badges for gross and net pay. A statement with warnings shows how many."
+            },
+            {
+              "id": "reg-2",
+              "text": "Click Open on Jordan Smith. The draft has the 80 regular hours and the 4 overtime hours at time and a half, then each tax and deduction."
+            },
+            {
+              "id": "reg-3",
+              "text": "Check a few statements against what you expect before you submit. The video on pay statements explains every part of this page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Submit for approval",
+      "subtitle": "Hand the run to an approver",
+      "short": "submit",
+      "clips": [
+        {
+          "id": "06-submit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "Back on the run, click Submit for Approval. The status changes to Waiting for approval, and the first card links to the approval request."
+            },
+            {
+              "id": "sub-2",
+              "text": "You prepared this run, so the page says you asked for this approval and can't decide it. Approve and Reject show only to someone else."
+            },
+            {
+              "id": "sub-3",
+              "text": "Settings, Payroll has a Separation of Duties card. The person who prepared a pay run may approve it is off by default: turn it on only where one person runs payroll."
+            },
+            {
+              "id": "sub-4",
+              "text": "The same card keeps people from changing their own pay, and can ask employees to review their coming pay before a run is submitted. My Pay has its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Reject or approve",
+      "subtitle": "The approver's decision",
+      "short": "decide",
+      "clips": [
+        {
+          "id": "07-decide",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dec-1",
+              "text": "Priya Patel approves pay runs. She opens the run and, under Your approval, types a Note: check Jordan's overtime. She clicks Reject."
+            },
+            {
+              "id": "dec-2",
+              "text": "The run goes back to Calculated, and the reason is listed with the issues. The preparer checks it and clicks Submit for Approval again."
+            },
+            {
+              "id": "dec-3",
+              "text": "Priya opens the run again and clicks Approve. The status turns green: Approved. The run can now be processed and paid."
+            },
+            {
+              "id": "dec-4",
+              "text": "If anything changes after approval, Calculate Again asks first, because the approval is withdrawn and the run must be submitted again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Cancel a run",
+      "subtitle": "A run you no longer need",
+      "short": "cancel",
+      "clips": [
+        {
+          "id": "08-cancel",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "can-1",
+              "text": "The Quarterly bonus run is not needed this time. Open it and click Cancel the Run. The dialog explains that its draft statements are removed."
+            },
+            {
+              "id": "can-2",
+              "text": "Click Cancel the Run to confirm, or Keep It to go back. A cancelled run can't be calculated again, and a processed run is never cancelled: its statements are voided instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Calculate, fix the blockers, check the register, and let a second person approve: only then is anyone paid. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
