@@ -1,0 +1,274 @@
+{
+  "title": "Invoicing: Recurring Invoices",
+  "output": "invoicing-recurring-invoices",
+  "spoken": {
+    "USD": "U.S.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Recurring invoices",
+      "subtitle": "An invoice on a schedule",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A recurring plan makes an invoice on a schedule, such as monthly IT support or a yearly maintenance contract. This video shows the plan editor, starting a plan, its runs, and pausing or canceling it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why recurring invoices",
+      "subtitle": "The same bill, every period, on time",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Retainers and support contracts bill the same customer the same thing every month. By hand, that means remembering, copying last month's invoice and changing the dates."
+            },
+            {
+              "id": "why-2",
+              "text": "Miss a month and it is money you don't collect. Copy the wrong month, and the customer is billed twice for it."
+            },
+            {
+              "id": "why-3",
+              "text": "A recurring plan makes each invoice on its day, with the period written into its lines, and can issue it, e-mail it or charge a saved payment method."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Plans, runs and statuses",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on Invoicing Recurring. Plans are under Commerce, Recurring Invoices. Changing them needs Manage recurring invoices; seeing them needs View invoices."
+            },
+            {
+              "id": "how-2",
+              "text": "A plan starts as a Draft. Once started it is Active, and it can be Paused, Completed when its schedule ends, or Canceled for good."
+            },
+            {
+              "id": "how-3",
+              "text": "Each run makes one invoice. Runs happen by themselves, and a plan's page shows its next runs and every run it made."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The plans list",
+      "subtitle": "Find any plan",
+      "short": "The recurring plans list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Commerce, Recurring Invoices. Each row shows the plan, its status, its schedule, the customer, the total of each invoice and the next run."
+            },
+            {
+              "id": "list-2",
+              "text": "Search by name, customer or reference, and filter by status. View opens a plan's page, and Edit opens the editor. Click New Recurring Plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The schedule",
+      "subtitle": "How often, from when, and what each run does",
+      "short": "The schedule of a plan",
+      "clips": [
+        {
+          "id": "04-schedule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sch-1",
+              "text": "The Schedule card comes first. Name is what the plan bills, such as Managed IT support; the invoices carry it as their reference. Repeats is every so many weeks, months or years."
+            },
+            {
+              "id": "sch-2",
+              "text": "Runs are counted from Starts: a plan starting on the 1st runs on the 1st. Ends and Number of invoices are optional limits. A Custom schedule takes a recurrence rule instead, such as the last day of each month."
+            },
+            {
+              "id": "sch-3",
+              "text": "Each run says what a run does: make a draft invoice for you to check, issue the invoice, issue it and e-mail it, or issue it and charge the customer's saved payment method."
+            },
+            {
+              "id": "sch-4",
+              "text": "Price rise raises the prices by a percent every so many runs, such as 5 percent every 12. Also bill the customer's unbilled charges adds the charges kept to bill them later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Who and what it bills",
+      "subtitle": "The Bill To and Lines cards",
+      "short": "Who and what a plan bills",
+      "clips": [
+        {
+          "id": "05-lines",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bl-1",
+              "text": "Under Bill To, find the customer: a user, a customer or a business account. Name on the invoices and E-mail say who receives them; fill in just these to bill someone by name."
+            },
+            {
+              "id": "bl-2",
+              "text": "The Lines card works like an invoice's lines. Put a period placeholder from the hint into a line's name, such as the period's month and year, and each invoice prints the month it bills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Bill usage",
+      "subtitle": "The Usage card and its tiers",
+      "short": "Bill usage on a plan",
+      "clips": [
+        {
+          "id": "06-usage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "With Invoicing Billing on, the Usage card bills what a usage meter recorded. Choose the Meter, and a Line name when the meter's own name should not be printed."
+            },
+            {
+              "id": "use-2",
+              "text": "Tiers price the usage. Enter each tier's Up to quantity and its Price of each, and leave the last tier's limit empty. Click Update for another empty row."
+            },
+            {
+              "id": "use-3",
+              "text": "Graduated prices each band at its own price; Volume prices all of it at the price of the tier it reaches. Each run bills the period that just ended, so the first run bills none."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The invoice details",
+      "subtitle": "Currency, terms and printed text",
+      "clips": [
+        {
+          "id": "07-invoice",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inv-1",
+              "text": "The Invoice card holds the Currency, the Payment term that sets each due date, and Prices include tax. Purchase order and Reference are printed on every invoice."
+            },
+            {
+              "id": "inv-2",
+              "text": "Notes, Terms and an Internal note for staff complete the plan. Left empty, the defaults from the invoicing settings are printed. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Start the plan",
+      "subtitle": "Next runs, runs and their invoices",
+      "short": "Start a plan and see its runs",
+      "clips": [
+        {
+          "id": "08-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "The plan's page shows its schedule, what each run does, who it bills and the total of each invoice. As a Draft, it lists its First runs once started."
+            },
+            {
+              "id": "run-2",
+              "text": "Click Start the Plan. It reads Active, and Next runs lists the coming days. A plan needs a line or a usage charge, and someone to bill, before it starts."
+            },
+            {
+              "id": "run-3",
+              "text": "This plan starts two months back, so runs are due. Runs happen by themselves; Run What Is Due Now makes them at once, catching up to twelve at a time."
+            },
+            {
+              "id": "run-4",
+              "text": "The Runs card lists each run with its day, a link to its invoice and a badge: Issued, Draft made, Issued and sent, Skipped, or Failed with the reason."
+            },
+            {
+              "id": "run-5",
+              "text": "Open the latest invoice. Its line prints the month it bills, and the usage of the month before is priced band by band, each band on a line of its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Pause, resume and cancel",
+      "subtitle": "Looking after a running plan",
+      "short": "Pause, resume or cancel a plan",
+      "clips": [
+        {
+          "id": "09-life",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "life-1",
+              "text": "Pause stops the runs. Resume From Today carries on without billing what was missed while paused. A change to the plan applies to the runs after it."
+            },
+            {
+              "id": "life-2",
+              "text": "Cancel the Plan stops it for good, and the invoices it made stay as they are. Only a draft plan can be deleted."
+            },
+            {
+              "id": "life-3",
+              "text": "With Workflows on, the events Recurring Invoice Generated and Recurring Run Failed let you tell someone when a run made an invoice, or when it could not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set the schedule and the lines once, and every invoice is made on its day, for the right period. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

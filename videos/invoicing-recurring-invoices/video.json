@@ -1,0 +1,101 @@
+{
+  "title": "Recurring Invoices: Bill Customers on a Schedule | CrestApps for Orchard Core",
+  "description": "Retainers and support contracts bill the same customer every month, and by hand a month gets missed or billed twice. A CrestApps recurring plan makes each invoice on its day, with the period written into its lines, and can issue it, e-mail it or charge a saved payment method, including usage priced by tiers.\n\nIn this video:\n• Why recurring invoices, and how plans, runs and statuses fit together\n• The recurring plans list: search and the status filter\n• The schedule: repeats, starts, ends, number of invoices, what each run does and price rises\n• Who the plan bills, and lines that print the period they bill\n• Billing usage with graduated or volume tiers\n• Currency, payment term and printed text\n• Starting a plan, running what is due and reading its runs\n• Pausing, resuming and canceling a plan, and its workflow events",
+  "hashtags": [
+    "OrchardCore",
+    "Invoicing",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "invoicing",
+    "recurring invoices",
+    "recurring billing",
+    "subscription billing",
+    "retainer invoices",
+    "usage based billing",
+    "tiered pricing",
+    "automatic invoices",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Subscriptions, Memberships and Fundraising"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why recurring invoices"
+    },
+    {
+      "time": "0:50",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:24",
+      "title": "The plans list"
+    },
+    {
+      "time": "1:52",
+      "title": "The schedule"
+    },
+    {
+      "time": "2:49",
+      "title": "Who and what it bills"
+    },
+    {
+      "time": "3:18",
+      "title": "Bill usage"
+    },
+    {
+      "time": "3:55",
+      "title": "The invoice details"
+    },
+    {
+      "time": "4:21",
+      "title": "Start the plan"
+    },
+    {
+      "time": "5:21",
+      "title": "Pause, resume and cancel"
+    },
+    {
+      "time": "5:52",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Invoicing (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/invoicing"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/invoicing"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Invoicing.Recurring"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/invoicing.md",
+    "src/CrestApps.Docs/docs/modules/invoicing.md"
+  ],
+  "length": "6:03"
+}
