@@ -1,0 +1,95 @@
+{
+  "title": "Service Desk: AI Assistant for Suggested Replies and Triage | CrestApps for Orchard Core",
+  "description": "Agents spend much of their day writing answers that are nearly the same, and reading long conversations to decide what is urgent. In the CrestApps Service Desk, an AI profile of your choice suggests the next reply from the ticket's conversation and triages a ticket with a short summary and a suggested priority. Nothing is sent until an agent checks it, the priority only moves within limits you allow, and protected information is never sent to the AI service.\n\nIn this video:\n• Why an assistant, and how profiles, desks and tickets fit together\n• Choose the AI profile for the service desk, and for one desk\n• Suggest a Reply: a draft in the reply box that you check, edit and send\n• Triage: a summary and a suggested priority as an internal note\n• Triage every ticket as it arrives with a workflow\n• Ticket tools for a chat assistant\n• What is sent to the AI service, and what never is",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service desk",
+    "help desk",
+    "tickets",
+    "AI assistant",
+    "suggested replies",
+    "ticket triage",
+    "Azure OpenAI",
+    "customer support",
+    "AI tools",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Contact Center",
+    "Artificial Intelligence",
+    "CRM and Omnichannel"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why an assistant"
+    },
+    {
+      "time": "0:44",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:12",
+      "title": "Choose the profile"
+    },
+    {
+      "time": "2:15",
+      "title": "Suggest a reply"
+    },
+    {
+      "time": "3:04",
+      "title": "Triage a ticket"
+    },
+    {
+      "time": "3:55",
+      "title": "Ticket tools for chat"
+    },
+    {
+      "time": "4:47",
+      "title": "What it sends"
+    },
+    {
+      "time": "5:17",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "AI assistant for tickets (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/service-desk/ai-assistant"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tickets/ai"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Tickets"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/service-desk/ai-assistant.md",
+    "src/CrestApps.Docs/docs/modules/tickets/ai.md"
+  ],
+  "length": "5:27"
+}

@@ -1,0 +1,203 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.360
+An AI profile can draft replies for your agents and triage tickets.
+
+00:00:05.360 --> 00:00:09.721
+This video shows how to choose the profile, how Suggest a Reply and
+
+00:00:09.721 --> 00:00:14.320
+Triage work on a ticket, and the ticket tools a chat assistant can use.
+
+00:00:18.920 --> 00:00:23.145
+Agents write many answers that are nearly the same, and each one still
+
+00:00:23.145 --> 00:00:25.980
+has to fit the conversation in front of them.
+
+00:00:26.730 --> 00:00:28.389
+Sorting is slow too:
+
+00:00:28.389 --> 00:00:33.620
+someone reads a long thread to decide what it is about and how urgent it is.
+
+00:00:34.370 --> 00:00:38.419
+The assistant writes a draft of the next reply, and a short summary
+
+00:00:38.419 --> 00:00:40.194
+with a suggested priority.
+
+00:00:40.194 --> 00:00:43.800
+An agent checks both before anything reaches the requester.
+
+00:00:48.000 --> 00:00:53.770
+The assistant is a chat AI profile, with its instructions, its knowledge and its model.
+
+00:00:53.770 --> 00:00:56.810
+You choose it under Settings, Service Desk.
+
+00:00:57.560 --> 00:01:03.730
+Every desk uses that profile, unless the desk names another one or turns the assistant off.
+
+00:01:04.480 --> 00:01:09.735
+Tickets on a desk with a profile show an AI Assistant card with two buttons:
+
+00:01:09.735 --> 00:01:11.850
+Suggest a Reply and Triage.
+
+00:01:16.061 --> 00:01:18.398
+Open Settings, Service Desk.
+
+00:01:18.398 --> 00:01:23.897
+Under AI Assistant, AI profile for replies is the chat profile that writes
+
+00:01:23.897 --> 00:01:30.221
+suggested replies and triages tickets, on every desk that names no profile of its own.
+
+00:01:30.672 --> 00:01:33.065
+The hint says what leaves the site:
+
+00:01:33.065 --> 00:01:39.895
+the ticket's conversation, internal notes and the requester's name included, goes to the profile's AI provider.
+
+00:01:39.895 --> 00:01:43.922
+Choose a provider whose terms fit your tickets, and click Save.
+
+00:01:44.372 --> 00:01:47.831
+Now open Service Desk, Desks and edit a desk.
+
+00:01:47.831 --> 00:01:52.239
+Its AI Assistant card starts on The service desk's profile.
+
+00:01:52.239 --> 00:01:56.782
+Choose another profile here, or No AI assistant on this desk.
+
+00:02:00.761 --> 00:02:06.778
+A triage sets the priority it suggests lets a triage change the priority, within limits:
+
+00:02:06.778 --> 00:02:12.155
+it may lower it, or raise it at most one step above the ticket type's default.
+
+00:02:12.155 --> 00:02:14.011
+Tick it and click Save.
+
+00:02:18.198 --> 00:02:20.193
+Open a ticket on that desk.
+
+00:02:20.193 --> 00:02:23.276
+The AI Assistant card is in the right column.
+
+00:02:23.276 --> 00:02:24.968
+Click Suggest a Reply.
+
+00:02:29.981 --> 00:02:35.174
+The assistant reads the conversation and writes the next reply into the reply box.
+
+00:02:35.174 --> 00:02:36.355
+The card says:
+
+00:02:36.355 --> 00:02:38.479
+Check the reply, then send it.
+
+00:02:38.479 --> 00:02:40.131
+Nothing has been sent.
+
+00:02:41.114 --> 00:02:43.427
+Read it, and change what does not fit.
+
+00:02:43.427 --> 00:02:47.212
+Whether it goes out as Reply to the Requester or stays an Internal
+
+00:02:47.212 --> 00:02:48.894
+Note is still your choice.
+
+00:02:50.666 --> 00:02:52.910
+Click Send, as for any reply.
+
+00:02:52.910 --> 00:02:57.655
+If the profile, its model or the connection fails, the card says the
+
+00:02:57.655 --> 00:03:02.976
+assistant isn't available right now, and the rest of the page works as usual.
+
+00:03:07.145 --> 00:03:10.202
+Triage is for a ticket nobody has read yet.
+
+00:03:10.202 --> 00:03:13.695
+Open it and click Triage in the AI Assistant card.
+
+00:03:20.500 --> 00:03:24.052
+The assistant adds an internal note to the conversation:
+
+00:03:24.052 --> 00:03:27.891
+a short summary of the request, and the priority it suggests.
+
+00:03:27.891 --> 00:03:29.840
+The requester never sees it.
+
+00:03:30.291 --> 00:03:35.894
+Because this desk lets a triage set the priority, the ticket's priority follows
+
+00:03:35.894 --> 00:03:38.530
+the suggestion, within the limits.
+
+00:03:38.530 --> 00:03:44.331
+When the suggestion goes beyond them, the note says Not set, and an agent decides.
+
+00:03:44.781 --> 00:03:49.706
+To triage every ticket as it arrives, open Workflows, add a workflow that
+
+00:03:49.706 --> 00:03:54.881
+starts with the event Ticket Created, and add the task Triage Ticket With AI.
+
+00:03:59.064 --> 00:04:02.660
+Tickets also come as tools for any chat AI profile.
+
+00:04:02.660 --> 00:04:09.284
+Open Artificial Intelligence, Profiles, edit a profile, and on Capabilities find the Tickets tools.
+
+00:04:22.202 --> 00:04:26.258
+List ticket options, Search tickets and Get ticket read.
+
+00:04:26.258 --> 00:04:31.492
+Create ticket, Add ticket reply and Update ticket write, so give them only
+
+00:04:31.492 --> 00:04:34.960
+to a profile whose users should change tickets.
+
+00:04:34.960 --> 00:04:36.072
+Click Save.
+
+00:04:36.523 --> 00:04:40.840
+In a chat with that profile, ask about your tickets in plain words.
+
+00:04:40.840 --> 00:04:46.103
+The assistant searches with your permissions, so it only finds tickets you may see.
+
+00:04:50.303 --> 00:04:54.801
+For a reply or a triage, the assistant sends the ticket's number and
+
+00:04:54.801 --> 00:04:59.663
+subject and its latest replies and internal notes, with the names in them.
+
+00:05:00.413 --> 00:05:04.032
+They go to the AI service of the profile you chose, so pick
+
+00:05:04.032 --> 00:05:07.373
+a service whose data terms fit what your tickets hold.
+
+00:05:08.123 --> 00:05:13.504
+Protected information, such as a login a requester shared, is kept apart from
+
+00:05:13.504 --> 00:05:16.163
+the conversation and is never sent.
+
+00:05:18.163 --> 00:05:22.188
+The assistant drafts and sorts, and an agent checks and sends:
+
+00:05:22.188 --> 00:05:24.734
+that is how the Service Desk uses AI.
+
+00:05:24.734 --> 00:05:26.273
+Thanks for watching.
+
