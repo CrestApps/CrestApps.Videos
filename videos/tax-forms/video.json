@@ -1,0 +1,102 @@
+{
+  "title": "Tax Forms: Payroll Forms and Sales Tax Returns as Records You Can Edit | CrestApps for Orchard Core",
+  "description": "Agencies change their forms: a line is added, a threshold moves, a rate changes in January. The CrestApps Tax Forms feature keeps every form as a record: its boxes and lines are fields worked out by formulas, and the module that files the form (Payroll, or Tax Returns for sales and use tax) prepares it from its own records. This video shows where the forms are, the forms that come ready, and every setting of a form outside its fields.\n\nIn this video:\n• Why tax forms are records, and how a form is organized\n• The list of forms: titles, names and tags\n• Forms that come ready: Forms 941, 940, 945, W-2 and W-3, 1099-NEC and 1096, the T4 and RL-1, the generic return, and their recipes\n• The form: title, name, jurisdiction, source, period, and turning it on or off\n• The Payroll card: whose pay a form reports, state and local rows, the pay code prefix\n• A sales tax return form and its amount due field\n• Turning a form off, and why a form in use can't be deleted\n• The Tax forms deployment step and the Manage tax forms permission",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "SalesTax",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "tax forms",
+    "payroll",
+    "Form 941",
+    "W-2",
+    "1099-NEC",
+    "sales tax return",
+    "taxation",
+    "deployment",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why tax forms"
+    },
+    {
+      "time": "1:01",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:43",
+      "title": "The list of forms"
+    },
+    {
+      "time": "2:18",
+      "title": "Forms that come ready"
+    },
+    {
+      "time": "3:20",
+      "title": "The form"
+    },
+    {
+      "time": "4:12",
+      "title": "The Payroll card"
+    },
+    {
+      "time": "5:04",
+      "title": "A sales tax return form"
+    },
+    {
+      "time": "5:47",
+      "title": "Turn off or delete a form"
+    },
+    {
+      "time": "6:15",
+      "title": "Deployment and permission"
+    },
+    {
+      "time": "6:58",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Tax forms and their formulas (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/tax-forms"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/taxation"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Taxation.TaxForms"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/tax-forms.md",
+    "src/CrestApps.Docs/docs/modules/taxation.md"
+  ],
+  "produced": "2026-12-05",
+  "length": "7:10"
+}

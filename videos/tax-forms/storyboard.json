@@ -1,0 +1,298 @@
+{
+  "title": "Tax Forms",
+  "output": "tax-forms",
+  "spoken": {
+    "US-941": "U.S. nine forty-one",
+    "1099-NEC": "ten ninety-nine N.E.C.",
+    "1096": "ten ninety-six",
+    "941": "nine forty-one",
+    "940": "nine forty",
+    "945": "nine forty-five",
+    "W-2": "W 2",
+    "W-3": "W 3",
+    "T4": "T 4",
+    "RL-1": "R.L. 1",
+    "CA-QC": "C.A. Q.C.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Tax Forms",
+      "subtitle": "The forms you file, as records you can edit",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A tax form is the list of boxes and lines an agency asks for, each worked out by a formula. This video shows where tax forms are kept, the forms that come ready, and every setting of a form outside its fields."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why tax forms",
+      "subtitle": "The forms you file, as records you can edit",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Agencies change their forms: a line is added, a threshold moves, a rate changes in January. A form built into the software waits for an update before it is right again."
+            },
+            {
+              "id": "why-2",
+              "text": "Tax Forms keeps each form as a record you can edit. Its boxes and lines are fields, and each field has a formula that says how it is worked out."
+            },
+            {
+              "id": "why-3",
+              "text": "The module that files the form prepares it from its own records with your formulas: Payroll from pay statements, Tax Returns from the figures of a return's period."
+            },
+            {
+              "id": "why-4",
+              "text": "So you change a form when the agency changes it, or add a form of your own, on a page of the admin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The list, the form and its cards",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The forms are under Commerce, Taxation, Tax Forms. The feature is called Tax Forms, and Payroll and Tax Returns each turn it on."
+            },
+            {
+              "id": "how-2",
+              "text": "A form has a card for the form itself and a card for its source, then Fields, Yearly Values and Checks."
+            },
+            {
+              "id": "how-3",
+              "text": "A form prepared from Payroll also has Recipients and A Recipient's Statement, for the people who each get a copy, such as a W-2."
+            },
+            {
+              "id": "how-4",
+              "text": "This video covers the list, the ready forms and the settings of a form. Two other videos cover fields and formulas, and statements, yearly values and checks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The list of forms",
+      "subtitle": "Titles, names and tags",
+      "short": "list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Commerce, Taxation, Tax Forms. Each row is a form, with its title and the short name that filings keep, such as US-941."
+            },
+            {
+              "id": "list-2",
+              "text": "The tags show the jurisdiction, the module the form is prepared from, whether it is filed every quarter or every year, and how many fields it has."
+            },
+            {
+              "id": "list-3",
+              "text": "A statement per recipient marks a form that gives each person a copy. Type in Search to find a form by its name, title or jurisdiction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Forms that come ready",
+      "subtitle": "Payroll's forms, the generic return and their recipes",
+      "short": "ready-forms",
+      "clips": [
+        {
+          "id": "04-ready",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ready-1",
+              "text": "You don't build the common forms yourself. United States Payroll Filings adds Forms 941, 940 and 945, W-2 and W-3, and 1099-NEC and 1096. Tax Returns adds Generic return, for sales and use tax."
+            },
+            {
+              "id": "ready-2",
+              "text": "The ready forms are also recipes. Open Tools, Recipes and look for tax forms: United States Payroll: federal tax forms, Canada Payroll: T4 and RL-1 tax forms, and Tax Returns: generic return form."
+            },
+            {
+              "id": "ready-3",
+              "text": "Run puts a recipe's forms back as shipped. It replaces your changes to those forms and leaves your other forms alone. Check rates and yearly maximums against the agency's instructions before you file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The form",
+      "subtitle": "Title, name, jurisdiction, source and period",
+      "short": "the-form",
+      "clips": [
+        {
+          "id": "05-form",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "form-1",
+              "text": "Back on the list, click Edit on Form 941. Under The Form, Title is what people see, and Name is the short name filings keep: letters, digits and dashes. Once a filing was prepared from the form, the name can't change."
+            },
+            {
+              "id": "form-2",
+              "text": "Description is for your team. Jurisdiction says who files the form: a filer registered in that jurisdiction, such as US, or CA-QC for Quebec."
+            },
+            {
+              "id": "form-3",
+              "text": "Prepared from is the module that prepares and files the form from its own records. It decides which functions the formulas can call. Filed for is A year or A quarter."
+            },
+            {
+              "id": "form-4",
+              "text": "Filers can prepare it keeps the form on offer. Untick it to stop offering a form without deleting it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Payroll card",
+      "subtitle": "Whose pay a payroll form reports",
+      "short": "payroll-card",
+      "clips": [
+        {
+          "id": "06-payroll",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "A form prepared from Payroll has a Payroll card. Open Forms W-2 and W-3. Pay of says whose pay the form reports: Employees, Contractors, or Employees and contractors."
+            },
+            {
+              "id": "pay-2",
+              "text": "Only people taxed in limits the form to people with a tax line in one jurisdiction or under it. Leave it empty to report everyone."
+            },
+            {
+              "id": "pay-3",
+              "text": "List the income taxes below the country prints the wages and income tax of each state and locality as rows, as boxes 15 to 20 of a W-2 do."
+            },
+            {
+              "id": "pay-4",
+              "text": "Pay code prefix is the start of the name a pay code keeps when it reports to a field of this form. Left empty, it is the form's name and a colon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "A sales tax return form",
+      "subtitle": "No recipients, and an amount due field",
+      "short": "sales-tax-return-form",
+      "clips": [
+        {
+          "id": "07-sales",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sales-1",
+              "text": "A form prepared from Sales tax returns is a return form. Open Generic return. It has no recipients and no period, because the registration's filing frequency decides the periods, and Jurisdiction may stay empty."
+            },
+            {
+              "id": "sales-2",
+              "text": "Its Sales Tax Return card has Amount due field: the box or line that holds what the return says is due. Payments recorded on the return are taken off it for the balance."
+            },
+            {
+              "id": "sales-3",
+              "text": "To start a form, click Add Tax Form and choose Prepared From Sales tax returns or Prepared From Payroll. The page opens with the cards and functions of that source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Turn off or delete a form",
+      "subtitle": "A form in use is kept",
+      "short": "turn-off",
+      "clips": [
+        {
+          "id": "08-off",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "off-1",
+              "text": "To retire a form, edit it, untick Filers can prepare it and save. The list tags it Off, and filers can't prepare it."
+            },
+            {
+              "id": "off-2",
+              "text": "Delete is under Actions. A form that filings were prepared from can't be deleted, because they keep its name: turn it off instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Deployment and permission",
+      "subtitle": "Copy forms to another site, and who may edit them",
+      "short": "deployment-and-permission",
+      "clips": [
+        {
+          "id": "09-admin",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "adm-1",
+              "text": "To copy your forms to another site, add the Tax forms step to a deployment plan. It exports every tax form with its fields, formulas, yearly values, checks and statement texts."
+            },
+            {
+              "id": "adm-2",
+              "text": "On the other site, an imported form replaces the form of the same name, fields included."
+            },
+            {
+              "id": "adm-3",
+              "text": "One permission decides who can open Tax Forms: Manage tax forms. Administrators have it. Grant it to another role under Access Control, Roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tax forms are records you can read and change: the list, the forms that come ready, and the settings of each form. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
