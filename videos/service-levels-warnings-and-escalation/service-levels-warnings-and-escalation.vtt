@@ -1,0 +1,197 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.857
+A target helps only when someone hears about it in time.
+
+00:00:04.857 --> 00:00:10.394
+This video shows what happens when a ticket nears or misses a service-level target:
+
+00:00:10.394 --> 00:00:16.740
+the warning, the notification, workflows that escalate, the compliance report, and the AI tools.
+
+00:00:21.340 --> 00:00:24.872
+A missed target found the next morning is only a statistic.
+
+00:00:24.872 --> 00:00:28.730
+The team needs to hear about it while there is still time to act.
+
+00:00:29.480 --> 00:00:32.861
+Nobody can watch every clock on every ticket.
+
+00:00:32.861 --> 00:00:38.430
+The site checks them every minute, and raises each warning and each miss once.
+
+00:00:39.180 --> 00:00:41.674
+From there you decide what follows:
+
+00:00:41.674 --> 00:00:47.270
+a notification, a higher priority, another team, and a report at the end of the month.
+
+00:00:51.470 --> 00:00:55.426
+Each policy has a warning point, a share of the target.
+
+00:00:55.426 --> 00:00:59.057
+When that share has passed, the target is at risk.
+
+00:00:59.057 --> 00:01:02.170
+When all of it has passed, it is breached.
+
+00:01:02.920 --> 00:01:07.670
+Both moments notify the ticket's assignee, or the members of its team, and
+
+00:01:07.670 --> 00:01:09.570
+both can start a workflow.
+
+00:01:10.320 --> 00:01:14.486
+The Ticket Service Level Compliance report counts what was met and what was
+
+00:01:14.486 --> 00:01:18.190
+breached, and two AI tools answer questions about targets at risk.
+
+00:01:22.379 --> 00:01:25.862
+Open Content, Service Levels, and edit a policy.
+
+00:01:25.862 --> 00:01:29.926
+Warn at is the share of a target that may pass before the
+
+00:01:29.926 --> 00:01:32.119
+warning, here fifty percent.
+
+00:01:39.027 --> 00:01:41.050
+Open a ticket on that policy.
+
+00:01:41.050 --> 00:01:44.923
+Its resolution is still due, but the badge has turned yellow:
+
+00:01:44.923 --> 00:01:46.947
+the warning point has passed.
+
+00:01:51.407 --> 00:01:53.895
+The first response went further.
+
+00:01:53.895 --> 00:01:58.347
+No agent replied in time, so it reads Past its target, in red.
+
+00:02:02.508 --> 00:02:05.850
+The ticket's assignee gets a notification each time:
+
+00:02:05.850 --> 00:02:10.863
+A service-level target is due soon, and later, A service-level target was missed.
+
+00:02:10.863 --> 00:02:14.608
+A ticket without an assignee tells the members of its team.
+
+00:02:15.060 --> 00:02:18.032
+Click a notification to open its ticket.
+
+00:02:18.032 --> 00:02:22.620
+Each warning and each miss is told once, so the list stays short.
+
+00:02:26.808 --> 00:02:29.144
+A workflow can act on its own.
+
+00:02:29.144 --> 00:02:35.372
+The Help desk starter recipe brings one, named Escalate a ticket whose target is breached.
+
+00:02:35.372 --> 00:02:37.318
+Open it under Workflows.
+
+00:02:39.677 --> 00:02:43.535
+It starts with the event Ticket Service Level Breached.
+
+00:02:43.535 --> 00:02:48.406
+Desks, Ticket types and Ticket categories limit which tickets start it.
+
+00:02:48.406 --> 00:02:50.937
+Leave them empty for every ticket.
+
+00:02:52.141 --> 00:02:56.886
+The Escalate Ticket task raises the ticket's escalation level by one.
+
+00:02:56.886 --> 00:03:01.251
+It can also move the ticket to another Team and set a Priority.
+
+00:03:01.251 --> 00:03:04.161
+A second task adds a note that says why.
+
+00:03:05.786 --> 00:03:07.291
+Turn the workflow on.
+
+00:03:07.291 --> 00:03:11.638
+The next ticket that misses a target shows Escalation level one, and the
+
+00:03:11.638 --> 00:03:13.366
+note in its conversation.
+
+00:03:17.528 --> 00:03:22.327
+To act earlier, start a workflow with the event Ticket Service Level Warning.
+
+00:03:22.327 --> 00:03:25.738
+It starts when a ticket is close to missing a target.
+
+00:03:36.190 --> 00:03:41.959
+The task Check Ticket Service Level looks at a ticket at any point of a workflow.
+
+00:03:41.959 --> 00:03:44.943
+Its outcomes say how the ticket stands:
+
+00:03:44.943 --> 00:03:49.850
+on track, warning, breached, paused, or none when it has no targets.
+
+00:03:50.584 --> 00:03:54.992
+Connect each outcome to what should follow, such as a note for the
+
+00:03:54.992 --> 00:03:58.604
+team lead on a warning and an escalation on a breach.
+
+00:04:02.791 --> 00:04:06.553
+Open Reports, and the report Ticket Service Level Compliance.
+
+00:04:06.553 --> 00:04:10.821
+The Summary shows the targets that ended in the period, the share that
+
+00:04:10.821 --> 00:04:15.651
+was met, the number breached, and those running now that are breached or warned.
+
+00:04:16.106 --> 00:04:21.145
+By target has a row for first response, next response and resolution, with
+
+00:04:21.145 --> 00:04:25.366
+Compliance as a percentage and the Median business time used.
+
+00:04:25.816 --> 00:04:29.965
+A second table shows the same per account, with the accounts that had
+
+00:04:29.965 --> 00:04:31.956
+the most missed targets first.
+
+00:04:32.407 --> 00:04:37.199
+For reports of your own, the Report Builder has a Service levels data
+
+00:04:37.199 --> 00:04:39.372
+set, with one row per timer:
+
+00:04:39.372 --> 00:04:44.357
+its metric, when it was due, and whether it was met, warned or breached.
+
+00:04:48.547 --> 00:04:55.259
+With the AI agent feature on, an AI profile's Capabilities tab offers two Service Levels tools:
+
+00:04:55.259 --> 00:04:59.247
+List service level risks and Get service level timers.
+
+00:05:07.839 --> 00:05:11.689
+Ask which tickets are past a target or close to one, and the
+
+00:05:11.689 --> 00:05:16.529
+assistant lists them, most overdue first, limited to the records you may see.
+
+00:05:18.529 --> 00:05:23.301
+Set the warning point, let notifications and workflows carry the news, and read
+
+00:05:23.301 --> 00:05:26.670
+the compliance report to see how the promise was kept.
+
+00:05:26.670 --> 00:05:28.129
+Thanks for watching.
+
