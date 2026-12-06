@@ -1,0 +1,44 @@
+1
+00:00:03,202 --> 00:00:07,312
+If the order is refunded in full or canceled, the pool is marked
+
+2
+00:00:07,312 --> 00:00:11,657
+Refunded on the Course seats page, every seat is taken back, and the
+
+3
+00:00:11,657 --> 00:00:13,712
+enrollments made from it end.
+
+4
+00:00:14,165 --> 00:00:16,261
+Workflows can follow the seats.
+
+5
+00:00:16,261 --> 00:00:18,979
+Three events are in the Learning category:
+
+6
+00:00:18,979 --> 00:00:23,906
+Course Seats Purchased, Course Seat Given, and Licence Pool Running Low, for when
+
+7
+00:00:23,906 --> 00:00:26,455
+a tenth of the seats or fewer are left.
+
+8
+00:01:02,131 --> 00:01:05,919
+The task Give Course Seat gives a seat from a workflow.
+
+9
+00:01:05,919 --> 00:01:09,831
+It takes the Licence pool id and the User id of a member.
+
+10
+00:01:12,472 --> 00:01:17,343
+For reports, the Report Builder has the data source Learning commerce, with the
+
+11
+00:01:17,343 --> 00:01:22,502
+data sets Licence pools and Seat holders, for people who hold View learning reports.
+
