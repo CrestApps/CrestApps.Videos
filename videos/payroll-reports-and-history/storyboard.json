@@ -1,0 +1,235 @@
+{
+  "title": "Payroll: Reports and History",
+  "output": "payroll-reports-and-history",
+  "spoken": {
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Reports and History",
+      "subtitle": "What pay cost, who changed what, and the year's history",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Payroll keeps every pay it makes. This video shows the payroll reports, emailing a report on a schedule, the dashboard and calendar, the audit trail of who did what, and moving pay history to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why reports and history",
+      "subtitle": "Questions after payday",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "After payday come the questions: what did this payroll cost, how much cash do the next runs need, what was withheld for each plan, and who approved the run."
+            },
+            {
+              "id": "why-2",
+              "text": "Answering from pay statements one at a time takes hours, and a change to someone's tax id or net pay should never go unnoticed."
+            },
+            {
+              "id": "why-3",
+              "text": "The payroll reports add up the final statements for any dates, the audit trail records each sensitive change, and the pay history moves the year's totals when you change sites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Reports, subscriptions, audit trail and history",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The reports are under Reports, Workforce & Payroll. Seeing one takes View pay runs. Exporting it, or attaching it to an email, takes Export payroll data."
+            },
+            {
+              "id": "how-2",
+              "text": "Report Subscriptions email a report on a schedule, and two widgets put payroll figures on the admin dashboard."
+            },
+            {
+              "id": "how-3",
+              "text": "With the Audit Trail feature on, payroll's sensitive changes are recorded in a Payroll category of their own."
+            },
+            {
+              "id": "how-4",
+              "text": "The Payroll data source feeds data pipelines and the Report Builder, which has its own videos. The Pay history deployment step copies final statements to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The payroll reports",
+      "subtitle": "Six reports over the final statements",
+      "short": "reports",
+      "clips": [
+        {
+          "id": "03-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "Open Reports, Workforce & Payroll, Payroll Register. It lists each pay statement paid in the dates you choose, with gross pay, the person's taxes, deductions and net pay, and the totals."
+            },
+            {
+              "id": "rep-2",
+              "text": "Choose the Date range and click Show. The Summary counts the statements and the people paid. Only the employers whose pay runs you may see are included."
+            },
+            {
+              "id": "rep-3",
+              "text": "Payroll Summary totals each earning, deduction, tax and contribution. Cash Requirement shows what each pay run needs in the bank by its pay date: net pay, and the employer's taxes and contributions."
+            },
+            {
+              "id": "rep-4",
+              "text": "Deductions and Contributions lists, per pay code, what was taken from people and what the employer adds, to pay to plans and agencies. Labor Distribution splits gross pay and hours by department and work site."
+            },
+            {
+              "id": "rep-5",
+              "text": "Year-to-date Earnings gives each person's gross pay, taxes, deductions and net pay for the year. Export downloads the report as a file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Subscriptions, dashboard and calendar",
+      "subtitle": "Reports by email, figures at a glance",
+      "short": "subscriptions",
+      "clips": [
+        {
+          "id": "04-subscribe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "Open Reports, Subscriptions and click Add Subscription. Under General, enter a Name and choose the Report, Payroll Summary."
+            },
+            {
+              "id": "sub-2",
+              "text": "Under Schedule, choose Every week, for the 7 days before, then the Day of the week and the Hour. Under Delivery, enter the addresses under Email to, choose how to attach the report, and click Save."
+            },
+            {
+              "id": "sub-3",
+              "text": "The report is sent as the person who saved the subscription, and stops once that person may not see the report. Reports are emailed once the site's email is set up."
+            }
+          ]
+        },
+        {
+          "id": "04-dashboard",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dash-1",
+              "text": "On the admin dashboard, add the widget Payroll Cash Requirement for the cash the coming pay runs need, or Payroll Summary for the totals of the last pay."
+            },
+            {
+              "id": "dash-2",
+              "text": "With Calendars on, each person sees their own pay days on their calendar. Here are Riley Chen's, one on each pay date of her pay schedule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The audit trail",
+      "subtitle": "Who did what, and when",
+      "short": "audit-trail",
+      "clips": [
+        {
+          "id": "05-audit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "aud-1",
+              "text": "With Audit Trail on, open Settings, Audit Trail. The Payroll events are a tax id shown or changed, a tax election or net pay split changed, a pay profile saved, and each step of a pay run."
+            },
+            {
+              "id": "aud-2",
+              "text": "All of them are on except Pay profile saved, which records every save of a profile. Tick it if you need it, and save."
+            },
+            {
+              "id": "aud-3",
+              "text": "Open Audit Trail and look at the Payroll entries. Each says who did what and when: who submitted, approved and processed a run, and who was shown a person's full tax id."
+            },
+            {
+              "id": "aud-4",
+              "text": "Open an entry to see its category, the event, who triggered it and when. The entry keeps the run or statement number, and only the last characters of a tax id. It never holds a person's pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Pay history",
+      "subtitle": "The year's statements, on another site",
+      "short": "pay-history",
+      "clips": [
+        {
+          "id": "06-history",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "his-1",
+              "text": "When payroll moves to another site in the middle of a year, the year's totals must come along. Open Tools, Deployments, Plans, open a plan, and click Add Step."
+            },
+            {
+              "id": "his-2",
+              "text": "The Payroll group has a step for each kind of record. Pay history exports the final pay statements of the employers you may export, for the other site to import."
+            },
+            {
+              "id": "his-3",
+              "text": "Bank accounts, pay runs, disbursements and checks stay behind. The file holds people's pay, so keep it safe and delete it after the import."
+            },
+            {
+              "id": "his-4",
+              "text": "The other site imports the file under Tools, Deployments. The statements land in a historical pay run for each employer and pay date: paid, read only, and counted in the year's totals."
+            },
+            {
+              "id": "his-5",
+              "text": "Only a user who may export payroll data for every employer can add the step, and statements already on the other site are skipped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The payroll reports say what pay cost, the audit trail says who changed what, and pay history keeps the year's totals when you move. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
