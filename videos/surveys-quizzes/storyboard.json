@@ -1,0 +1,245 @@
+{
+  "title": "Surveys: build a quiz",
+  "output": "surveys-quizzes",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: build a quiz",
+      "subtitle": "Points, right answers and a pass mark",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A quiz is a survey whose answers earn points. This video shows how to turn on scoring, set a pass mark, mark the right answers of each kind of question, limit attempts, and see the score a respondent gets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why quizzes",
+      "subtitle": "Check what people know",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "After a training, a safety briefing or a course, you want to know what people understood, not only what they thought of it."
+            },
+            {
+              "id": "why-2",
+              "text": "Marking answers by hand is slow, and two markers rarely score the same answer the same way."
+            },
+            {
+              "id": "why-3",
+              "text": "A quiz gives every question points and a right answer, so each response is scored the moment it is submitted."
+            },
+            {
+              "id": "why-4",
+              "text": "A pass mark turns the score into passed or not passed, and the respondent can see the result right away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One switch, then each question",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Scoring is a setting of the survey. It sits in the designer, under Survey Settings, on the Scoring tab."
+            },
+            {
+              "id": "how-2",
+              "text": "With scoring on, every question gets a Scoring card for its points and its right answer."
+            },
+            {
+              "id": "how-3",
+              "text": "Choices are ticked as right, text answers are compared with a list, numbers allow a margin, and written answers go to a grader."
+            },
+            {
+              "id": "how-4",
+              "text": "Attempts are limited on the Access and Settings page, and the score shows on the page a respondent ends on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn on scoring",
+      "subtitle": "Survey Settings, Scoring",
+      "short": "Turn on scoring",
+      "clips": [
+        {
+          "id": "03-scoring",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "on-1",
+              "text": "Open Surveys, Surveys and click Design on the quiz. Scroll down to Survey Settings and open the Scoring tab."
+            },
+            {
+              "id": "on-2",
+              "text": "Tick Score responses, then click Save Draft. Saving is what adds the scoring fields to every question. A survey made from the Quiz template starts with scoring on."
+            },
+            {
+              "id": "on-3",
+              "text": "Pass mark is the percent a response needs to pass. Default points is what a question is worth when you give it no points of its own."
+            },
+            {
+              "id": "on-4",
+              "text": "Take points away for wrong choices turns on penalties. Show respondents their score when the review allows lets the score appear to them."
+            },
+            {
+              "id": "on-5",
+              "text": "Answers are checked stays on At the end. Decimals rounds the score that is stored and shown, and Total score formula is optional: leave it empty to add up the points."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Right answers for choices",
+      "subtitle": "Tick them, or give each its points",
+      "short": "Right answers",
+      "clips": [
+        {
+          "id": "04-choices",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ch-1",
+              "text": "Pick a single choice question in the outline. Its editor has a Scoring card. Points is what the question is worth: empty uses the default, and zero leaves the question unscored."
+            },
+            {
+              "id": "ch-2",
+              "text": "Under Right answers, every choice of the question is a row. Tick the right one. The box next to it gives that choice its own points, which may be negative."
+            },
+            {
+              "id": "ch-3",
+              "text": "On a multiple choice question, tick every right choice. Give part of the points for partly right answers rewards a respondent who finds some of them."
+            },
+            {
+              "id": "ch-4",
+              "text": "Penalty for each wrong choice is what a wrong tick costs. It counts only when the survey takes points away for wrong choices. Click Save Question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Text, numbers and pairs",
+      "subtitle": "Accepted answers and a margin",
+      "clips": [
+        {
+          "id": "05-text",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tx-1",
+              "text": "A short text question has Accepted answers instead: one per line, every spelling you accept. Compare with case makes capital letters count."
+            },
+            {
+              "id": "tx-2",
+              "text": "A number question has Right number and, after the plus or minus sign, how far an answer may be from it and still be right."
+            },
+            {
+              "id": "tx-3",
+              "text": "A matching question lists Right pairs. For each row, pick the answer that belongs to it."
+            },
+            {
+              "id": "tx-4",
+              "text": "A long text or file upload question has no key. Guidance for graders tells the person who scores it what to look for, and respondents never see it. Grading has its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Attempts",
+      "subtitle": "How many times a person may try",
+      "clips": [
+        {
+          "id": "06-attempts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "att-1",
+              "text": "Open Access and Settings in the side menu. In the Limits card, In total is the number of attempts each person gets, and Wait between responses sets the minutes before the next try."
+            },
+            {
+              "id": "att-2",
+              "text": "Recognize respondents by decides who counts as the same person. Their user account or Their invitation are the reliable choices for a quiz. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Take the quiz",
+      "subtitle": "The score and the result",
+      "short": "The score a respondent sees",
+      "clips": [
+        {
+          "id": "07-take",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tk-1",
+              "text": "Back in the designer, click Preview to answer the draft as a respondent. A preview response is left out of results and limits."
+            },
+            {
+              "id": "tk-2",
+              "text": "Answer the questions and click Submit. The last page shows Your score, the points earned out of the most points, and the percent."
+            },
+            {
+              "id": "tk-3",
+              "text": "A badge next to it says Passed or Not passed, from the pass mark. A response that waits for a grader shows no score until it is graded."
+            },
+            {
+              "id": "tk-4",
+              "text": "When the quiz is right, click Publish. Respondents answer the published version, and what they see of their answers afterwards is set in What Respondents See."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick Score responses, give each question its points and its right answer, set a pass mark, and every response is scored as it comes in. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
