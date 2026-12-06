@@ -1,0 +1,250 @@
+{
+  "title": "Surveys: choice and text questions",
+  "output": "surveys-question-types-choice-and-text",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: choice and text questions",
+      "subtitle": "Pick one, pick several, rank, or write",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "This video goes through the choice and text question types of Surveys: single choice, multiple choice, yes or no, ranking, short text, long text, multiple text and contact information, each with its settings, then the checks you can add to an answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why the type matters",
+      "subtitle": "The right question for the answer you need",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every answer has a shape: one pick from a list, several picks, an order, a few words, or a whole paragraph."
+            },
+            {
+              "id": "why-2",
+              "text": "Ask with the wrong type and you get answers you cannot count, or respondents who give up halfway."
+            },
+            {
+              "id": "why-3",
+              "text": "Surveys has a question type for each shape. Each type has its own settings card in the editor, under the Question card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Question, choices, type settings, validation",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Every question starts with the same Question card: its text, code, description and whether an answer is required."
+            },
+            {
+              "id": "how-2",
+              "text": "Types that list things add a Choices card, a Rows card, or both. The designer video covers them."
+            },
+            {
+              "id": "how-3",
+              "text": "Then comes the card named after the type, such as Single Choice Settings or Short Text Settings. That card is the subject here."
+            },
+            {
+              "id": "how-4",
+              "text": "Text and number questions also have a Validation card, for checks on what the respondent typed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Single and multiple choice",
+      "subtitle": "One pick, or several",
+      "short": "Single and multiple choice",
+      "clips": [
+        {
+          "id": "03-choice",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sc-1",
+              "text": "Open a single choice question. In Single Choice Settings, Show the options as picks radio buttons, buttons, a drop-down list for long lists, or image tiles that use each choice's image."
+            },
+            {
+              "id": "sc-2",
+              "text": "Columns sets how many columns radio buttons use on a wide screen, from one to four. It keeps a long list short on the page."
+            },
+            {
+              "id": "mc-1",
+              "text": "A multiple choice question shows as check boxes, image tiles or tags. Fewest options and Most options limit how many a respondent may tick."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Yes or no, and ranking",
+      "subtitle": "A single decision, or an order",
+      "clips": [
+        {
+          "id": "04-yesno",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "yn-1",
+              "text": "A yes or no question shows as Yes and No, True and False, a switch, or a consent check box, the kind people tick to agree to something."
+            },
+            {
+              "id": "yn-2",
+              "text": "Label of yes and Label of no replace the words, for example I agree and I do not agree. Leave them empty for the usual words."
+            },
+            {
+              "id": "rk-1",
+              "text": "A ranking question asks respondents to put its choices in order. Items to rank limits it to the top few; leave it empty to rank them all."
+            },
+            {
+              "id": "rk-2",
+              "text": "Answer with chooses between a list with move buttons and a rank number for each item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Short and long text",
+      "subtitle": "A line, or a paragraph",
+      "short": "Short and long text",
+      "clips": [
+        {
+          "id": "05-text",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "st-1",
+              "text": "Short text takes one line. Expect tells the browser what kind: any text, an e-mail address, a web address or a phone number, so a phone shows the right keyboard."
+            },
+            {
+              "id": "st-2",
+              "text": "Most characters caps the length; empty means five hundred. Pattern is a regular expression the browser checks while the respondent types."
+            },
+            {
+              "id": "lt-1",
+              "text": "Long text is for a paragraph or an essay. Visible lines sets the height of the box, and Fewest words and Most words set how much to write."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Multiple text and contact information",
+      "subtitle": "Several boxes in one question",
+      "clips": [
+        {
+          "id": "06-contact",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mt-1",
+              "text": "Multiple text asks for several short answers in one question, one box for each row. Most characters of each item caps each box, and Every item must be filled applies when the question is required."
+            },
+            {
+              "id": "ci-1",
+              "text": "Contact information is a ready-made block: name, e-mail, phone, company and address. Set each part to Not asked, Optional or Required."
+            },
+            {
+              "id": "ci-2",
+              "text": "The box next to each part renames it for respondents, so Phone can read Mobile number. Click Save Question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Validation",
+      "subtitle": "Checks before an answer is accepted",
+      "short": "Validation",
+      "clips": [
+        {
+          "id": "07-validation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "val-1",
+              "text": "The Validation card adds checks to a text or number answer. Click Add Check and pick one: a length, a number range, a pattern, an e-mail address, a web address, or a formula."
+            },
+            {
+              "id": "val-2",
+              "text": "Value holds the number, pattern or formula the check needs. Message is optional: write what the respondent should read when the check fails."
+            },
+            {
+              "id": "val-3",
+              "text": "Checks run on the server when the page is sent, so they hold even if the browser is bypassed. Click Save Question, then Save Draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "As a respondent",
+      "subtitle": "What each type looks like",
+      "clips": [
+        {
+          "id": "08-preview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pre-1",
+              "text": "Click Preview. The plan shows as buttons, the activities as check boxes, the rules as a consent box, and the ranking as a list with move buttons."
+            },
+            {
+              "id": "pre-2",
+              "text": "On the second page, type a wrong e-mail address and send the page. The message you wrote shows under the question, and the answer is not accepted until it is right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Pick the type that fits the answer you need, set its card, and add a check where a wrong answer would cost you. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
