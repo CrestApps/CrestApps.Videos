@@ -1,0 +1,245 @@
+{
+  "title": "Approvals: Policies and Stages",
+  "output": "approvals-policies",
+  "spoken": {
+    "USD": "U.S. dollars"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Approvals: Policies and Stages",
+      "subtitle": "Who decides, in which order, how many",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An approval policy says who decides a kind of request, in which stages, and how many approvals each stage needs. This video shows the policy list, every part of the policy form, and a request that passes two stages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why policies",
+      "subtitle": "The rule is written down once",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Who may approve a pay run? If the answer lives in people's heads, it changes with whoever is asked."
+            },
+            {
+              "id": "why-2",
+              "text": "Large amounts often need more than one yes: first the team's approver, then finance."
+            },
+            {
+              "id": "why-3",
+              "text": "A policy writes the rule down once. Every request of its type follows it, and the people it names are asked by themselves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Type, conditions, stages, rules",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A policy belongs to one approval type, such as a pay run. The type is chosen when the policy is added and cannot change."
+            },
+            {
+              "id": "how-2",
+              "text": "Conditions, such as an amount range or a scope, say which requests the policy is chosen for."
+            },
+            {
+              "id": "how-3",
+              "text": "Stages are decided one after the other. Each stage has rules that name its approvers, and a number of approvals it needs."
+            },
+            {
+              "id": "how-4",
+              "text": "Built-in rules keep duties apart: by default nobody approves their own request, or decides two stages of the same one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The policy list",
+      "subtitle": "Approvals, Policies",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Approvals, Policies. You need the Manage approval policies permission. Each row is a policy, with its title and its technical name."
+            },
+            {
+              "id": "list-2",
+              "text": "The badges show the approval type, each stage with the approvals it needs, and the due time. Point at a stage badge to see who decides it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a policy",
+      "subtitle": "Type, title, order and conditions",
+      "short": "Add a policy",
+      "clips": [
+        {
+          "id": "04-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Click Add Approval Policy. The dialog asks What does the policy approve, and lists the approval types of the features that are on. Click Add on Pay run."
+            },
+            {
+              "id": "add-2",
+              "text": "In the card The Policy, enter the Title approvers see, and a Technical name. A feature can ask for a policy by that name, as Payroll does for its pay runs."
+            },
+            {
+              "id": "add-3",
+              "text": "When It Is Used decides the rest. With Choose this policy for requests that name none ticked, the policy competes for those requests, and Order says which policy is tried first: lower comes first."
+            },
+            {
+              "id": "add-4",
+              "text": "Conditions narrow it down. Amount takes a range and a currency, here from 50,000 USD, and Scope limits the policy to one employer. Empty conditions match every request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Stages and approvers",
+      "subtitle": "Who decides, and how many",
+      "short": "Stages",
+      "clips": [
+        {
+          "id": "05-stages",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stage-1",
+              "text": "Under Stages, give Stage 1 a Title, then choose Who decides: Anyone with the permission, Anyone in the role, Named users, The staff member's manager, or Named staff members."
+            },
+            {
+              "id": "stage-2",
+              "text": "Choose Anyone in the role, and pick the role, here Payroll approver. Everyone in that role may decide this stage."
+            },
+            {
+              "id": "stage-3",
+              "text": "Add a Rule names more people for the same stage. For a permission, search the list by its description, such as Approve pay runs."
+            },
+            {
+              "id": "stage-4",
+              "text": "Named users opens a user picker. The staff member's manager means the manager of the person the request is about, and the managers above. The trash button removes a rule."
+            },
+            {
+              "id": "stage-5",
+              "text": "Approvals needed is how many different approvers must approve the stage. One rejection, at any stage, rejects the whole request."
+            },
+            {
+              "id": "stage-6",
+              "text": "Add a Stage adds a stage that starts when the one before it is approved. Remove Stage takes it away, and a stage without rules is not kept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Built-in rules",
+      "subtitle": "Due time and separation of duties",
+      "clips": [
+        {
+          "id": "06-rules",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rules-1",
+              "text": "In Built-in Rules, Due after sets the hours a request may wait. The due time shows on the request, and a reminder workflow can use it."
+            },
+            {
+              "id": "rules-2",
+              "text": "Three checkboxes are off by default: letting the person who asked approve their own request, letting a person decide a request about themselves, and letting one person decide more than one stage. Turn one on only when the team is too small."
+            },
+            {
+              "id": "rules-3",
+              "text": "Click Save. If a stage needs more approvals than people can give today, a warning says so. The list shows the policy with its badges."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Two stages at work",
+      "subtitle": "Payroll approver, then Finance",
+      "short": "Two stages",
+      "clips": [
+        {
+          "id": "07-two-stages",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "two-1",
+              "text": "To change a policy, click Edit. Here, Pay run approval gets a second stage, Finance, decided by a named user, Marcus. Requests already made keep the approvals they needed."
+            },
+            {
+              "id": "two-2",
+              "text": "A pay run is submitted. Priya finds it under Waiting for me, at stage 1 of 2. The Stages card on the request shows each stage and how far it is."
+            },
+            {
+              "id": "two-3",
+              "text": "She clicks Approve. The message reads Your approval is recorded. The request moves to stage 2: Finance."
+            },
+            {
+              "id": "two-4",
+              "text": "Only then is Marcus asked. He sees stage 1 marked Approved, clicks Approve, and the request has the approvals it needs."
+            },
+            {
+              "id": "two-5",
+              "text": "Delete, in a policy's Actions menu, removes a policy. Requests already made keep their decisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A policy writes down who decides, in which order, and how many must agree, and every request of its type follows it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

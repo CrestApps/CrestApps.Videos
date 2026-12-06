@@ -1,0 +1,242 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.816
+An approval policy says who decides a kind of request, in which stages,
+
+00:00:05.816 --> 00:00:08.693
+and how many approvals each stage needs.
+
+00:00:08.693 --> 00:00:13.321
+This video shows the policy list, every part of the policy form, and
+
+00:00:13.321 --> 00:00:15.760
+a request that passes two stages.
+
+00:00:20.360 --> 00:00:22.414
+Who may approve a pay run?
+
+00:00:22.414 --> 00:00:27.420
+If the answer lives in people's heads, it changes with whoever is asked.
+
+00:00:28.170 --> 00:00:31.239
+Large amounts often need more than one yes:
+
+00:00:31.239 --> 00:00:34.120
+first the team's approver, then finance.
+
+00:00:34.870 --> 00:00:37.422
+A policy writes the rule down once.
+
+00:00:37.422 --> 00:00:43.150
+Every request of its type follows it, and the people it names are asked by themselves.
+
+00:00:47.350 --> 00:00:51.332
+A policy belongs to one approval type, such as a pay run.
+
+00:00:51.332 --> 00:00:55.630
+The type is chosen when the policy is added and cannot change.
+
+00:00:56.380 --> 00:01:00.859
+Conditions, such as an amount range or a scope, say which requests the
+
+00:01:00.859 --> 00:01:02.450
+policy is chosen for.
+
+00:01:03.200 --> 00:01:05.999
+Stages are decided one after the other.
+
+00:01:05.999 --> 00:01:11.410
+Each stage has rules that name its approvers, and a number of approvals it needs.
+
+00:01:12.160 --> 00:01:14.823
+Built-in rules keep duties apart:
+
+00:01:14.823 --> 00:01:20.970
+by default nobody approves their own request, or decides two stages of the same one.
+
+00:01:25.159 --> 00:01:27.117
+Open Approvals, Policies.
+
+00:01:27.117 --> 00:01:30.590
+You need the Manage approval policies permission.
+
+00:01:30.590 --> 00:01:34.759
+Each row is a policy, with its title and its technical name.
+
+00:01:35.215 --> 00:01:39.802
+The badges show the approval type, each stage with the approvals it needs,
+
+00:01:39.802 --> 00:01:41.120
+and the due time.
+
+00:01:41.120 --> 00:01:44.045
+Point at a stage badge to see who decides it.
+
+00:01:48.236 --> 00:01:50.145
+Click Add Approval Policy.
+
+00:01:50.145 --> 00:01:54.917
+The dialog asks What does the policy approve, and lists the approval types
+
+00:01:54.917 --> 00:01:56.946
+of the features that are on.
+
+00:01:56.946 --> 00:01:58.556
+Click Add on Pay run.
+
+00:01:59.007 --> 00:02:04.138
+In the card The Policy, enter the Title approvers see, and a Technical name.
+
+00:02:04.138 --> 00:02:08.267
+A feature can ask for a policy by that name, as Payroll does
+
+00:02:08.267 --> 00:02:09.707
+for its pay runs.
+
+00:02:11.949 --> 00:02:14.275
+When It Is Used decides the rest.
+
+00:02:14.275 --> 00:02:19.343
+With Choose this policy for requests that name none ticked, the policy competes
+
+00:02:19.343 --> 00:02:23.458
+for those requests, and Order says which policy is tried first:
+
+00:02:23.458 --> 00:02:24.889
+lower comes first.
+
+00:02:25.339 --> 00:02:27.577
+Conditions narrow it down.
+
+00:02:27.577 --> 00:02:32.754
+Amount takes a range and a currency, here from 50,000 USD, and Scope
+
+00:02:32.754 --> 00:02:35.551
+limits the policy to one employer.
+
+00:02:35.551 --> 00:02:38.559
+Empty conditions match every request.
+
+00:02:42.761 --> 00:02:47.035
+Under Stages, give Stage 1 a Title, then choose Who decides:
+
+00:02:47.035 --> 00:02:52.540
+Anyone with the permission, Anyone in the role, Named users, The staff member's
+
+00:02:52.540 --> 00:02:55.001
+manager, or Named staff members.
+
+00:02:55.454 --> 00:03:00.067
+Choose Anyone in the role, and pick the role, here Payroll approver.
+
+00:03:00.067 --> 00:03:03.184
+Everyone in that role may decide this stage.
+
+00:03:03.636 --> 00:03:07.141
+Add a Rule names more people for the same stage.
+
+00:03:07.141 --> 00:03:12.656
+For a permission, search the list by its description, such as Approve pay runs.
+
+00:03:16.618 --> 00:03:18.938
+Named users opens a user picker.
+
+00:03:18.938 --> 00:03:23.761
+The staff member's manager means the manager of the person the request is
+
+00:03:23.761 --> 00:03:25.959
+about, and the managers above.
+
+00:03:25.959 --> 00:03:28.278
+The trash button removes a rule.
+
+00:03:28.729 --> 00:03:33.970
+Approvals needed is how many different approvers must approve the stage.
+
+00:03:33.970 --> 00:03:38.069
+One rejection, at any stage, rejects the whole request.
+
+00:03:38.519 --> 00:03:43.459
+Add a Stage adds a stage that starts when the one before it is approved.
+
+00:03:43.459 --> 00:03:48.019
+Remove Stage takes it away, and a stage without rules is not kept.
+
+00:03:52.220 --> 00:03:56.560
+In Built-in Rules, Due after sets the hours a request may wait.
+
+00:03:56.560 --> 00:04:01.340
+The due time shows on the request, and a reminder workflow can use it.
+
+00:04:01.791 --> 00:04:04.174
+Three checkboxes are off by default:
+
+00:04:04.174 --> 00:04:08.997
+letting the person who asked approve their own request, letting a person decide
+
+00:04:08.997 --> 00:04:13.763
+a request about themselves, and letting one person decide more than one stage.
+
+00:04:13.763 --> 00:04:16.601
+Turn one on only when the team is too small.
+
+00:04:17.051 --> 00:04:18.125
+Click Save.
+
+00:04:18.125 --> 00:04:23.430
+If a stage needs more approvals than people can give today, a warning says so.
+
+00:04:23.430 --> 00:04:26.461
+The list shows the policy with its badges.
+
+00:04:30.642 --> 00:04:33.092
+To change a policy, click Edit.
+
+00:04:33.092 --> 00:04:39.116
+Here, Pay run approval gets a second stage, Finance, decided by a named user, Marcus.
+
+00:04:39.116 --> 00:04:43.022
+Requests already made keep the approvals they needed.
+
+00:04:52.344 --> 00:04:54.276
+A pay run is submitted.
+
+00:04:54.276 --> 00:04:58.207
+Priya finds it under Waiting for me, at stage 1 of 2.
+
+00:04:58.207 --> 00:05:03.004
+The Stages card on the request shows each stage and how far it is.
+
+00:05:07.728 --> 00:05:09.349
+She clicks Approve.
+
+00:05:09.349 --> 00:05:12.591
+The message reads Your approval is recorded.
+
+00:05:12.591 --> 00:05:14.861
+The request moves to stage 2:
+
+00:05:14.861 --> 00:05:15.768
+Finance.
+
+00:05:16.219 --> 00:05:18.240
+Only then is Marcus asked.
+
+00:05:18.240 --> 00:05:24.429
+He sees stage 1 marked Approved, clicks Approve, and the request has the approvals it needs.
+
+00:05:27.909 --> 00:05:31.936
+Delete, in a policy's Actions menu, removes a policy.
+
+00:05:31.936 --> 00:05:35.279
+Requests already made keep their decisions.
+
+00:05:37.279 --> 00:05:41.755
+A policy writes down who decides, in which order, and how many must
+
+00:05:41.755 --> 00:05:45.065
+agree, and every request of its type follows it.
+
+00:05:45.065 --> 00:05:46.659
+Thanks for watching.
+
