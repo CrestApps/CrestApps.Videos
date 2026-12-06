@@ -1,0 +1,247 @@
+{
+  "title": "Service Desk: Answer a Ticket",
+  "output": "service-desk-answer-a-ticket",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: Answer a Ticket",
+      "subtitle": "Replies, notes and templates",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A ticket's page holds everything about one request: what was said, who asked, and where it stands. This video shows how an agent reads a ticket, replies, writes internal notes, uses reply templates, and changes the ticket until it is solved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why the ticket page",
+      "subtitle": "Everything about one request",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Answering a request well takes context: what the person asked, what was already tried, and what your colleagues know about it."
+            },
+            {
+              "id": "why-2",
+              "text": "The ticket page keeps that together. The conversation with the requester and the notes between agents are in one thread, and only the replies reach the requester."
+            },
+            {
+              "id": "why-3",
+              "text": "Every change, such as a status or an assignee, is kept in the ticket's history, so anyone can pick the ticket up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A thread, and cards at the side",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Open a ticket from the list. The bar on top shows its status and priority, with Merge and Delete, and an Actions menu when your administrator set actions up."
+            },
+            {
+              "id": "how-2",
+              "text": "On the left are the Details the ticket type asks for, the reply box, the Conversation, the Files and the History."
+            },
+            {
+              "id": "how-3",
+              "text": "At the side are cards: Ticket, with its status, desk, team and assignee, then Planning, Requester, Service Levels and Links."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Read the ticket",
+      "subtitle": "What was asked, and by whom",
+      "short": "Read the ticket",
+      "clips": [
+        {
+          "id": "03-read",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "read-1",
+              "text": "Open Service Desk, Tickets and click a ticket. The top bar shows the status, the priority and when the ticket was opened."
+            },
+            {
+              "id": "read-2",
+              "text": "Details holds the subject and the answers the ticket type asks for. If you may edit the ticket, change them here and click Save."
+            },
+            {
+              "id": "read-3",
+              "text": "Conversation shows what people wrote. Files lists every file of the ticket in one place, and History lists every change made to it."
+            },
+            {
+              "id": "read-4",
+              "text": "The Requester card shows who asked, with their e-mail address. For a known contact, it also shows their account, the people also following, and their other tickets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Reply to the requester",
+      "subtitle": "The answer they will read",
+      "short": "Reply",
+      "clips": [
+        {
+          "id": "04-reply",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "The reply box has two modes. Reply to the Requester is for the answer the requester will read. Write the message."
+            },
+            {
+              "id": "rep-2",
+              "text": "Drop files on the box to attach them. Then set the status to moves the ticket as you send, for example to Waiting for the requester. Click Send."
+            },
+            {
+              "id": "rep-3",
+              "text": "The reply is in the Conversation, and the requester is told, by notification or by e-mail. When an e-mail could not be delivered, the reply says so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Internal notes",
+      "subtitle": "For the agents only",
+      "short": "Internal notes",
+      "clips": [
+        {
+          "id": "05-note",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "note-1",
+              "text": "Internal Note is for the agents only: the requester never sees it. Mention a colleague with an at sign and their user name to tell them."
+            },
+            {
+              "id": "note-2",
+              "text": "A note carries the Internal badge. Redact removes the text and files of an entry for good, for something that should never have been written down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Reply templates",
+      "subtitle": "Saved answers that also act",
+      "short": "Reply templates",
+      "clips": [
+        {
+          "id": "06-templates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tpl-1",
+              "text": "Reply templates save typing. With the messaging workspace on, open Messaging, Templates and click Add Template. Enter a Name and the Body, and set Used for to Tickets."
+            },
+            {
+              "id": "tpl-2",
+              "text": "The card On a Ticket, Also says what using the template changes besides the text: Set the status, Set the priority, and Move to the team. Save it."
+            },
+            {
+              "id": "tpl-3",
+              "text": "On a ticket, choose it under Insert a reply template. The text goes into the reply box, and the status is chosen for you. Check it, then send."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Change the ticket",
+      "subtitle": "Status, desk, team and assignee",
+      "short": "Change the ticket",
+      "clips": [
+        {
+          "id": "07-change",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chg-1",
+              "text": "The Ticket card changes the ticket's values: Status, Priority, Desk, Team and Assignee. Click Save. Assign to Me takes the ticket in one click."
+            },
+            {
+              "id": "chg-2",
+              "text": "Changing the Category changes only the category. When that category routes tickets elsewhere, Apply the Category's Routing says what it would change, and moves the ticket when you click it."
+            },
+            {
+              "id": "chg-3",
+              "text": "Under the buttons, the card counts the replies, and shows when the first response was sent and when the ticket was solved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Together, solved and closed",
+      "subtitle": "Until the request is finished",
+      "short": "Solved and closed",
+      "clips": [
+        {
+          "id": "08-life",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "live-1",
+              "text": "While you have a ticket open, a note on top says who else is viewing it and who is writing, so two people don't answer the same request. If the ticket changes meanwhile, the note offers Reload."
+            },
+            {
+              "id": "life-1",
+              "text": "Set the status to Solved when the request is answered. A reply from the requester inside the desk's reopen window reopens the ticket."
+            },
+            {
+              "id": "life-2",
+              "text": "A closed ticket is read-only: a later reply from the requester opens a follow-up ticket. Delete, for those who may, removes a ticket with its replies, notes and files."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "On a ticket's page an agent reads the request, replies or adds a note, and moves the ticket along until it is solved. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
