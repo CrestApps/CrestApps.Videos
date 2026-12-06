@@ -12,8 +12,15 @@ Everything kept here is what's needed to make a video again, or to change how it
 <!-- videos:start -->
 | Video | Length | YouTube | Source |
 | --- | --- | --- | --- |
+| [Accounts: One Record for Every Business You Work With](videos/accounts) | 7:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Accounts and B2B for Administrators: Permissions, Reports, Deployment](videos/accounts-b2b-administration) | 6:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: Structured Data for Search Engines and AI](videos/advanced-seo) | 5:57 | [https://youtu.be/pTG4X6c5GkI](https://youtu.be/pTG4X6c5GkI) | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: AI Assistant, Permissions and Deployment](videos/advanced-seo-assistant-and-administration) | 5:25 | [https://youtu.be/AnmQJE5NXeU](https://youtu.be/AnmQJE5NXeU) | CrestApps/CrestApps.OrchardCore |
+| [Agentic Commerce for Administrators: Features, Permissions and Recipes](videos/agentic-commerce-administration) | 7:15 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [AI Agent Checkout, Payments and Orders in Your Store](videos/agentic-commerce-checkout-and-orders) | 6:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Product Feeds for AI Agents and ChatGPT, and Your Own AI Assistant](videos/agentic-commerce-product-feeds) | 5:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Agentic Commerce Protocols Explained: UCP, ACP and AP2 Mandates](videos/agentic-commerce-protocols) | 6:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Sell Through AI Agents: Set Up Your Store for Gemini and ChatGPT](videos/agentic-commerce-setup) | 5:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Agent-to-Agent (A2A): Specialist AI Agents Across Systems](videos/ai-a2a) | 5:16 | [https://youtu.be/Yf0FfborI2o](https://youtu.be/Yf0FfborI2o) | CrestApps/CrestApps.OrchardCore |
 | [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
 | [AI API Keys: Let Programs and Web Pages Use Your AI](videos/ai-api-keys) | 5:17 | [https://youtu.be/l4hJI6NkMLw](https://youtu.be/l4hJI6NkMLw) | CrestApps/CrestApps.OrchardCore |
@@ -25,6 +32,8 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Connections and Deployments: Connect Your Site to an AI Service](videos/ai-connections-deployments) | 5:56 | [https://youtu.be/X0tP_6Bdzs4](https://youtu.be/X0tP_6Bdzs4) | CrestApps/CrestApps.OrchardCore |
 | [AI Contact Memory, Signed Webhooks and Integrations](videos/ai-contact-memory-and-integrations) | 6:51 | [https://youtu.be/p5zziSBSpaY](https://youtu.be/p5zziSBSpaY) | CrestApps/CrestApps.OrchardCore |
 | [Route, Decline and Follow AI Conversations with Workflows](videos/ai-conversation-routing-and-events) | 6:22 | [https://youtu.be/771yNbhy2A8](https://youtu.be/771yNbhy2A8) | CrestApps/CrestApps.OrchardCore |
+| [AI Conversation Scoring: QA Cohorts, a Dashboard and Alert Rules](videos/ai-conversation-scoring) | 7:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [AI Conversation Testing: Profile Versions and Simulated Customers](videos/ai-conversation-testing) | 6:49 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [AI Conversation Workflows: Look Up, Act and Guide Every Chat and Call](videos/ai-conversation-workflows) | 6:46 | [https://youtu.be/o-gvgt-1te0](https://youtu.be/o-gvgt-1te0) | CrestApps/CrestApps.OrchardCore |
 | [AI Data Extraction and Post-Session Processing: Learn From Every Chat](videos/ai-data-extraction-post-session) | 3:34 | [https://youtu.be/JiL7Sa_1x1I](https://youtu.be/JiL7Sa_1x1I) | CrestApps/CrestApps.OrchardCore |
 | [AI Data Sources: Answers From Your Site's Content](videos/ai-data-sources) | 5:26 | [https://youtu.be/LDs71B6_6m8](https://youtu.be/LDs71B6_6m8) | CrestApps/CrestApps.OrchardCore |
@@ -40,10 +49,12 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [MCP Resources: Share Files and Data with AI Apps](videos/ai-mcp-resources) | 4:32 | [https://youtu.be/HVynNqdNys8](https://youtu.be/HVynNqdNys8) | CrestApps/CrestApps.OrchardCore |
 | [AI Memory: Assistants That Remember Each User](videos/ai-memory) | 5:35 | [https://youtu.be/bE4Y1NkpU0E](https://youtu.be/bE4Y1NkpU0E) | CrestApps/CrestApps.OrchardCore |
 | [AI Orchestrators: Default, GitHub Copilot and Claude](videos/ai-orchestrators) | 3:42 | [https://youtu.be/b3LZEgiQ_hU](https://youtu.be/b3LZEgiQ_hU) | CrestApps/CrestApps.OrchardCore |
+| [AI at a Glance: A Tour of the Artificial Intelligence Menu](videos/ai-overview) | 5:02 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [AI Profile Builder: Train Your AI Assistant by Role-Play and Feedback](videos/ai-profile-builder) | 4:40 | [https://youtu.be/UOKvEY-kID4](https://youtu.be/UOKvEY-kID4) | [CrestApps/CrestApps.OrchardCore#910](https://github.com/CrestApps/CrestApps.OrchardCore/pull/910) |
 | [AI Profiles, Personas and Templates: Build and Reuse Your Assistants](videos/ai-profiles-personas-templates) | 10:51 | [https://youtu.be/AfIqxjZidec](https://youtu.be/AfIqxjZidec) | CrestApps/CrestApps.OrchardCore |
 | [AI Prompt Security: Protect Your Public AI Assistants](videos/ai-prompt-security) | 4:43 | [https://youtu.be/kXEgtCFMwM4](https://youtu.be/kXEgtCFMwM4) | CrestApps/CrestApps.OrchardCore |
 | [Other AI Providers: OpenAI-Compatible Endpoints, Ollama and Azure AI Inference](videos/ai-providers-other) | 3:27 | [https://youtu.be/UWB_pxbz9CI](https://youtu.be/UWB_pxbz9CI) | CrestApps/CrestApps.OrchardCore |
+| [AI Quality in Workflows: Scheduled Tests, Alerts, Tools and Reports](videos/ai-quality-workflows-and-tools) | 8:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Realtime Voice: Set Up a Spoken Conversation With Your AI Assistant](videos/ai-realtime-voice) | 4:42 | [https://youtu.be/-cuUgCEB_wc](https://youtu.be/-cuUgCEB_wc) | CrestApps/CrestApps.OrchardCore |
 | [AI Roles and Permissions: Who Can Do What With AI](videos/ai-roles-permissions) | 3:31 | [https://youtu.be/M7qNeIcrasU](https://youtu.be/M7qNeIcrasU) | CrestApps/CrestApps.OrchardCore |
 | [AI Site Settings: A Tour of Settings, Artificial Intelligence](videos/ai-site-settings) | 3:40 | [https://youtu.be/MhyG13Wmmuk](https://youtu.be/MhyG13Wmmuk) | CrestApps/CrestApps.OrchardCore |
@@ -55,12 +66,29 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Walkthroughs: Providers, Chat, Knowledge, Agents and Widgets](videos/ai-walkthroughs) | 11:34 | [https://youtu.be/rgGJJM3-u2c](https://youtu.be/rgGJJM3-u2c) | CrestApps/CrestApps.OrchardCore |
 | [AI Web Crawlers: Answers From Your Website, With Links](videos/ai-web-crawlers) | 5:15 | [https://youtu.be/tdW6KZU7df4](https://youtu.be/tdW6KZU7df4) | CrestApps/CrestApps.OrchardCore |
 | [AI Webhooks: Tell Other Systems About Every AI Conversation](videos/ai-webhooks) | 6:19 | [https://youtu.be/pL8blDaqit4](https://youtu.be/pL8blDaqit4) | CrestApps/CrestApps.OrchardCore |
+| [WebMCP: Let Browser AI Assistants Use Your Site's Tools](videos/ai-webmcp) | 6:56 | [https://youtu.be/2CJQVb-BKK8](https://youtu.be/2CJQVb-BKK8) | CrestApps/CrestApps.OrchardCore |
 | [AI in Workflows: Automate with AI Tasks and Chat Events](videos/ai-workflows) | 4:44 | [https://youtu.be/ERmm2L9vZyA](https://youtu.be/ERmm2L9vZyA) | CrestApps/CrestApps.OrchardCore |
+| [Approvals: Approve, Reject and Follow Requests](videos/approvals-deciding-requests) | 4:47 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Approvals: Policies, Stages and Approver Rules](videos/approvals-policies) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Approvals: Reminder Workflows, Events and Tasks](videos/approvals-reminders-and-automation) | 6:09 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [B2B Accounts: Buyers, Payment Terms and Pay on Account](videos/b2b-accounts) | 6:36 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [B2B Price Lists, Order Approvals, Budgets and Punchout](videos/b2b-price-lists-approvals-quotes) | 6:34 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Banking Automation: Workflows, Audit Trail and Deployment](videos/banking-automation-and-deployment) | 6:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Bank Accounts: Protected Numbers, Verified Before Payment](videos/banking-bank-accounts) | 6:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Check Layouts: Design, Sign and Calibrate Your Checks](videos/banking-check-layouts) | 5:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Check Register: Clear, Void, Stop and Reissue Checks](videos/banking-check-register) | 7:00 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Direct Deposit: ACH Bank Files, Prenotes and Returns](videos/banking-direct-deposit) | 6:54 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Disbursements: Record, Batch and Release Outgoing Payments](videos/banking-disbursements) | 5:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Plaid: Link Bank Accounts and Send ACH With Plaid Transfer](videos/banking-plaid) | 7:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Writing and Printing Checks: Numbers, Print Runs and Reprints](videos/banking-writing-and-printing-checks) | 6:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Bookings: Sell Tours, Rooms and Appointments by Date](videos/bookings) | 6:59 | [https://youtu.be/XjLNpgWezec](https://youtu.be/XjLNpgWezec) | CrestApps/CrestApps.OrchardCore |
 | [Bookings on the Calendar: See Every Booking and Block Dates](videos/bookings-on-the-calendar) | 3:12 | [https://youtu.be/6JXKZB01bN0](https://youtu.be/6JXKZB01bN0) | CrestApps/CrestApps.OrchardCore |
+| [Bookings in Workflows: React to Bookings, Payments and Refunds](videos/bookings-workflows) | 5:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Business Hours Schedules: Weekly Hours, Lunch Breaks and Holidays](videos/business-hours-schedules) | 5:32 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Buyer Account and Guest Orders: Find an Order With or Without an Account](videos/buyer-account-guest-orders) | 5:25 | [https://youtu.be/m2D3rtOm1e4](https://youtu.be/m2D3rtOm1e4) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Color-Code Events with Categories](videos/calendars-categories-and-colors) | 3:05 | [https://youtu.be/VBxA0Nt7iQ0](https://youtu.be/VBxA0Nt7iQ0) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Create a Calendar and Share It with the Right People](videos/calendars-create-and-share) | 3:39 | [https://youtu.be/B4kW2MzzHss](https://youtu.be/B4kW2MzzHss) | CrestApps/CrestApps.OrchardCore |
+| [Calendars: Dashboard Widget, Follow-Ups on Your Calendar and Reports](videos/calendars-dashboard-follow-ups-and-reports) | 4:54 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Which Features to Turn On, and How to Copy Calendars](videos/calendars-deployment-and-features) | 4:05 | [https://youtu.be/HgFlNjeYSvY](https://youtu.be/HgFlNjeYSvY) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Repeating Events, Attendees and Invitations](videos/calendars-events-recurrence-attendees) | 4:28 | [https://youtu.be/Hcaog-jIK3s](https://youtu.be/Hcaog-jIK3s) | CrestApps/CrestApps.OrchardCore |
 | [External Calendars: Show an iCalendar Feed Read-Only](videos/calendars-external) | 3:30 | [https://youtu.be/h8a__H_Gq1s](https://youtu.be/h8a__H_Gq1s) | CrestApps/CrestApps.OrchardCore |
@@ -95,7 +123,10 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Dialer Reports: See What the Dialer Did and Why](videos/contact-center-dialer-reports) | 5:54 | [https://youtu.be/tH_YHeMKIDU](https://youtu.be/tH_YHeMKIDU) | CrestApps/CrestApps.OrchardCore |
 | [Dispositions: The Outcome of Every Activity](videos/contact-center-dispositions) | 5:02 | [https://youtu.be/TwLaVmopCYg](https://youtu.be/TwLaVmopCYg) | CrestApps/CrestApps.OrchardCore |
 | [Inbound Entry Points: Route Calls and Texts to the Right Queue](videos/contact-center-entry-points-ivr) | 7:02 | [https://youtu.be/OwaVP2rRMsQ](https://youtu.be/OwaVP2rRMsQ) | CrestApps/CrestApps.OrchardCore |
+| [Finding Your Way: The Admin Menu of the Contact Center and CRM](videos/contact-center-finding-your-way) | 5:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Interval Statistics: 15-Minute Queue and Agent Numbers](videos/contact-center-interval-statistics) | 4:26 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [IVR Menus: Let Callers Press a Key to Reach the Right Team](videos/contact-center-ivr-menus) | 6:29 | [https://youtu.be/jnAvSGOVroQ](https://youtu.be/jnAvSGOVroQ) | CrestApps/CrestApps.OrchardCore |
+| [Supervise Live AI Calls: Follow, Listen, Guide and Take Over](videos/contact-center-live-ai-calls) | 4:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [The Live Dashboard: Watch Queues and Agents in Real Time](videos/contact-center-live-dashboard) | 5:42 | [https://youtu.be/Ort2ROejF7s](https://youtu.be/Ort2ROejF7s) | CrestApps/CrestApps.OrchardCore |
 | [Numbers Not In Service: Skip Dead Numbers Automatically](videos/contact-center-numbers-not-in-service) | 5:24 | [https://youtu.be/F_-vZDykP84](https://youtu.be/F_-vZDykP84) | CrestApps/CrestApps.OrchardCore |
 | [Queues: Decide Who Takes the Next Call, and What Callers Hear](videos/contact-center-queues) | 5:53 | [https://youtu.be/Mnn9Xkm1KGY](https://youtu.be/Mnn9Xkm1KGY) | CrestApps/CrestApps.OrchardCore |
@@ -127,15 +158,35 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Do Not Call Lists: Never Call a Number You Must Not Call](videos/do-not-call-lists) | 7:56 | [https://youtu.be/_TpY5tEpzBc](https://youtu.be/_TpY5tEpzBc) | CrestApps/CrestApps.OrchardCore |
 | [Digital Downloads: Sell Files and Deliver Them Safely](videos/downloads) | 5:11 | [https://youtu.be/Nq_HJ8uxs8k](https://youtu.be/Nq_HJ8uxs8k) | CrestApps/CrestApps.OrchardCore |
 | [Field Service: Features, Sample Data, Permissions and Deployment](videos/field-service-administration) | 6:41 | [https://youtu.be/yP68MeDORz0](https://youtu.be/yP68MeDORz0) | CrestApps/CrestApps.OrchardCore |
+| [Assets: Track the Equipment You Service, Its Owners and Warranty](videos/field-service-assets) | 5:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Schedule Visits and Run the Dispatch Board](videos/field-service-dispatch-board) | 6:23 | [https://youtu.be/9HlXZUkrnLY](https://youtu.be/9HlXZUkrnLY) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Customer Notices, Visits at Risk, KPIs and Settings](videos/field-service-dispatch-in-the-field) | 6:09 | [https://youtu.be/xA-T3hNH4p0](https://youtu.be/xA-T3hNH4p0) | CrestApps/CrestApps.OrchardCore |
+| [Fleet: Book Vehicles and Equipment, and Keep Van Stock](videos/field-service-fleet-and-van-stock) | 4:49 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Technician Field Page: Visits, Checklists and Signatures on a Phone](videos/field-service-technician-field-page) | 5:09 | [https://youtu.be/xh6Q8iJUssw](https://youtu.be/xh6Q8iJUssw) | CrestApps/CrestApps.OrchardCore |
+| [Work Orders: Create a Job and Work It to Completion](videos/field-service-work-orders) | 6:02 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Work Orders from Bookings, Calls and Service Agreements](videos/field-service-work-orders-from-bookings-and-agreements) | 5:33 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Work Orders: Set Up Service Levels, Checklists and Job Types](videos/field-service-work-orders-setup) | 6:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Fundraising: Run a Donation Campaign With Tax Receipts](videos/fundraising) | 5:14 | [https://youtu.be/cadjonCpk1k](https://youtu.be/cadjonCpk1k) | CrestApps/CrestApps.OrchardCore |
+| [Territories and Maps: Service Areas, Geocoding and Travel Times](videos/geo-territories) | 6:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Gift Cards: Sell, Issue and Pay with a Code](videos/gift-cards) | 6:21 | [https://youtu.be/eXgOhLnrcYg](https://youtu.be/eXgOhLnrcYg) | CrestApps/CrestApps.OrchardCore |
 | [Headless Commerce API: Admin Setup for Your Own Storefront, App or Integration](videos/headless-api) | 6:42 | [https://youtu.be/_bFQhJF-o7Q](https://youtu.be/_bFQhJF-o7Q) | CrestApps/CrestApps.OrchardCore |
+| [Income Tax Rules: Withholding and Payroll Taxes as Dated Rules](videos/income-tax-rules) | 8:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Installment Plans: Sell on a Payment Plan with a Down Payment and Scheduled Payments](videos/installment-plans) | 6:54 | [https://youtu.be/g620lrumKBQ](https://youtu.be/g620lrumKBQ) | CrestApps/CrestApps.OrchardCore |
 | [Inventory: Count Stock, Locations and Purchase Orders](videos/inventory) | 6:22 | [https://youtu.be/qEK6G7kwt1U](https://youtu.be/qEK6G7kwt1U) | CrestApps/CrestApps.OrchardCore |
 | [Invoices and Receipts: Pay Links, Branding, Numbers and Refund Notices](videos/invoices-receipts) | 5:00 | [https://youtu.be/Xp0unBwsDBc](https://youtu.be/Xp0unBwsDBc) | CrestApps/CrestApps.OrchardCore |
+| [Invoicing Billing: Bill Expenses, Tracked Time and Usage](videos/invoicing-billing-time-expenses-and-usage) | 5:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing: Credit Notes, Voids, Write-Offs and Revisions](videos/invoicing-credit-notes-and-corrections) | 4:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing Estimates: Quotes Customers Accept Online, Then Invoice](videos/invoicing-estimates) | 6:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing: Create and Issue Invoices With Lines, Tax and Payment Terms](videos/invoicing-invoices) | 6:41 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing Collections: Late Fees and Customer Statements](videos/invoicing-late-fees-and-statements) | 4:55 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Recurring Invoices: Bill Customers on a Schedule](videos/invoicing-recurring-invoices) | 6:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing: Send Invoices, Share Pay Links, Record Payments and Deposits](videos/invoicing-sending-and-payments) | 6:01 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing Settings and Automation: Approvals, Workflows, AI and Reports](videos/invoicing-settings-and-automation) | 6:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Courses: Create a Course With Enrollment, Completion and Staff](videos/learning-courses) | 5:44 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning (LMS): Setup, Roles, Permissions and Course Categories](videos/learning-setup) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Marketing: Email Your Customers by What They Bought](videos/marketing) | 5:59 | [https://youtu.be/Z1LdW9YGNB4](https://youtu.be/Z1LdW9YGNB4) | CrestApps/CrestApps.OrchardCore |
 | [Marketplace and Classifieds: Let Other People Sell on Your Site](videos/marketplace-classifieds) | 8:16 | [https://youtu.be/jopsy233MWw](https://youtu.be/jopsy233MWw) | CrestApps/CrestApps.OrchardCore |
 | [Markets: Sell Abroad in the Shopper's Currency](videos/markets) | 5:20 | [https://youtu.be/PlR1IpEAn8E](https://youtu.be/PlR1IpEAn8E) | CrestApps/CrestApps.OrchardCore |
@@ -143,6 +194,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 5:43 | [https://youtu.be/Tk8ChfZiVNs](https://youtu.be/Tk8ChfZiVNs) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Setup: Connect SMS and Start Receiving Texts](videos/messaging-setup) | 5:59 | [https://youtu.be/qglLcS_dp8s](https://youtu.be/qglLcS_dp8s) | CrestApps/CrestApps.OrchardCore |
+| [Text Messages with Telnyx: Set Up the Telnyx SMS Provider](videos/messaging-telnyx-sms) | 5:16 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Messaging Templates and Broadcasts: Canned Replies and Group Texts](videos/messaging-templates-broadcasts) | 5:32 | [https://youtu.be/nBWsEwCUFsQ](https://youtu.be/nBWsEwCUFsQ) | CrestApps/CrestApps.OrchardCore |
 | [NLWeb: Let People and AI Agents Ask Your Site Questions](videos/nlweb) | 6:53 | [https://youtu.be/I_1vV8Tr-1w](https://youtu.be/I_1vV8Tr-1w) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Management 2.0 Walkthroughs](videos/omnichannel-2-walkthroughs) | 6:43 | [https://youtu.be/YPLb7Wf9f-4](https://youtu.be/YPLb7Wf9f-4) | CrestApps/CrestApps.OrchardCore |
@@ -163,10 +215,34 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Omnichannel Workflows: Contact Center and CRM Automation](videos/omnichannel-workflows) | 7:02 | [https://youtu.be/VaRSjW6yL1A](https://youtu.be/VaRSjW6yL1A) | CrestApps/CrestApps.OrchardCore |
 | [Orders: Find, Refund, Cancel and Create Orders](videos/orders) | 7:03 | [https://youtu.be/HzERrW-lhiA](https://youtu.be/HzERrW-lhiA) | CrestApps/CrestApps.OrchardCore |
 | [Quotes, Order Bump, Add Items and Disputes in Your Store](videos/orders-quotes-disputes) | 5:24 | [https://youtu.be/KPJZuiGCjkY](https://youtu.be/KPJZuiGCjkY) | CrestApps/CrestApps.OrchardCore |
+| [Payment Terms: Net Days, End of Month and Early-Payment Discounts](videos/payment-terms) | 6:01 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payments: Stripe, Offline Payments, Refunds and Webhooks](videos/payments) | 6:53 | [https://youtu.be/s2T5Wkvik8c](https://youtu.be/s2T5Wkvik8c) | CrestApps/CrestApps.OrchardCore |
+| [Payment Issues: Finish Failed Refunds and Subscription Changes by Hand](videos/payments-issues) | 4:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Automation: Workflows, Journal Export, Webhooks and AI](videos/payroll-automation-and-deployment) | 8:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll: Calculate a Pay Run, Fix Blockers and Approve It](videos/payroll-calculate-review-and-approve) | 5:34 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll for Canada: Source Deductions, Remittances and T4 Slips](videos/payroll-canada) | 8:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Company Setup: Tax Registrations, Rates and Funding Account](videos/payroll-company-setup) | 5:51 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Filings: Prepare, File and Amend Payroll Tax Forms](videos/payroll-filings) | 5:08 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Garnishments: Withhold Support, Levies and Creditor Orders](videos/payroll-garnishments) | 6:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Tax Liabilities: What You Owe, When It Is Due, and Deposits](videos/payroll-liabilities-and-deposits) | 5:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll for Multiple Employers: Several Companies on One Site](videos/payroll-multiple-employers) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [My Pay: Pay Statements, Tax Forms and Pay Details for Every Employee](videos/payroll-my-pay) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Pay Items and the Pay Preview: Recurring Pay and Deductions](videos/payroll-pay-items) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Pay Profiles: Set Up a Staff Member to Be Paid](videos/payroll-pay-profiles) | 5:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Pay Runs: Add a Run, Choose Who Is Paid and Enter Hours](videos/payroll-pay-runs) | 6:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Pay Schedules and Pay Codes: Periods, Pay Dates and Pay Rules](videos/payroll-pay-schedules-and-pay-codes) | 6:34 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll: Read a Pay Statement and Stub, Take-Home Bonus and Retro Pay](videos/payroll-pay-statements) | 5:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll: Process a Pay Run, Pay by Deposit and Check, Reissue or Void](videos/payroll-process-and-pay) | 4:47 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Reports, Audit Trail and Pay History](videos/payroll-reports-and-history) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Settings, Teams and Access: Duties, Journal and Roles](videos/payroll-settings-teams-and-access) | 6:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Tax Elections and Net Pay: Form W-4 and Where Pay Goes](videos/payroll-tax-elections-and-pay-distribution) | 5:26 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll: US State and Local Income Taxes, from the Rule to Form W-2](videos/payroll-us-state-and-local-taxes) | 7:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Year End: Close the Year, W-2 and 1099 Statements](videos/payroll-year-end) | 6:32 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Phone Number Verification: Know Which Numbers Are Real](videos/phone-number-verification) | 7:01 | [https://youtu.be/QOQuK-uZCqE](https://youtu.be/QOQuK-uZCqE) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale: Sell at the Counter with the Same Store](videos/point-of-sale) | 7:07 | [https://youtu.be/LpA6cG-NbIo](https://youtu.be/LpA6cG-NbIo) | CrestApps/CrestApps.OrchardCore |
+| [Point of Sale Departments: Sell by Amount With Department Keys](videos/point-of-sale-departments) | 6:10 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale: A Day at the Till, Step by Step, and What the Manager Sees](videos/point-of-sale-till) | 3:48 | [https://youtu.be/HNvneGREEaE](https://youtu.be/HNvneGREEaE) | CrestApps/CrestApps.OrchardCore |
+| [Point of Sale Web Register: Ring Up Sales in the Browser](videos/point-of-sale-web-register) | 6:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Product Bundles, Grouped Products, Upsells and Compare](videos/product-bundles-and-recommendations) | 5:15 | [https://youtu.be/_1Ai16kiVbs](https://youtu.be/_1Ai16kiVbs) | CrestApps/CrestApps.OrchardCore |
 | [Product Import, Export and Feeds: CSV, Shopify and Google Shopping](videos/product-import-and-feeds) | 4:40 | [https://youtu.be/uiXMfW_OLXQ](https://youtu.be/uiXMfW_OLXQ) | CrestApps/CrestApps.OrchardCore |
 | [Product Listings and Attributes: Filters, Sorts, Search and Layout](videos/product-listings-and-attributes) | 5:11 | [https://youtu.be/vdcHsYrEa1s](https://youtu.be/vdcHsYrEa1s) | CrestApps/CrestApps.OrchardCore |
@@ -197,12 +273,32 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Reports: Run, Filter and Export to CSV, Excel and PDF](videos/reports-run-and-export) | 6:37 | [https://youtu.be/HNpqiUj_gNE](https://youtu.be/HNpqiUj_gNE) | CrestApps/CrestApps.OrchardCore |
 | [Returns and Exchanges: Approve, Receive and Refund](videos/returns) | 5:00 | [https://youtu.be/P3Fi92V5thM](https://youtu.be/P3Fi92V5thM) | CrestApps/CrestApps.OrchardCore |
 | [Product Reviews: Let Buyers Rate What They Bought](videos/reviews) | 5:29 | [https://youtu.be/bFGcjOY0htU](https://youtu.be/bFGcjOY0htU) | CrestApps/CrestApps.OrchardCore |
+| [Sales Tax Settings: Rounding, Origin, Product Codes and Use Tax](videos/sales-tax-settings-and-use-tax) | 5:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Book, Confirm, Move and Cancel Appointments](videos/scheduling-book-and-manage) | 3:32 | [https://youtu.be/4a-UeJOTCxg](https://youtu.be/4a-UeJOTCxg) | CrestApps/CrestApps.OrchardCore |
+| [Scheduling: Resource Groups and Booking Rules for Online Booking](videos/scheduling-booking-policies-and-resource-groups) | 5:52 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Online Booking and the Waitlist](videos/scheduling-online-booking-and-waitlist) | 3:30 | [https://youtu.be/3QgBemXGSlI](https://youtu.be/3QgBemXGSlI) | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: How Open Times Are Worked Out](videos/scheduling-open-times) | 4:10 | [https://youtu.be/xtl8h87a-rE](https://youtu.be/xtl8h87a-rE) | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Resources and Appointment Types for Bookable Time](videos/scheduling-people-rooms-appointment-types) | 4:25 | [https://youtu.be/eyv91yZlgyA](https://youtu.be/eyv91yZlgyA) | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Workflows, the AI Assistant and Deployment](videos/scheduling-workflows-and-ai) | 3:42 | [https://youtu.be/c8jBlDySw2c](https://youtu.be/c8jBlDySw2c) | CrestApps/CrestApps.OrchardCore |
 | [Selling Sites: Sell a Whole Website as a Subscription](videos/selling-sites) | 5:32 | [https://youtu.be/0bnu2jU3qHM](https://youtu.be/0bnu2jU3qHM) | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: AI Assistant for Suggested Replies and Triage](videos/service-desk-ai-assistant) | 5:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Answer a Ticket with Replies, Notes and Templates](videos/service-desk-answer-a-ticket) | 7:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Ticket Approvals by a Manager or Named Approvers](videos/service-desk-approvals) | 5:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk Desks: Routing, Hours and the Priority Matrix](videos/service-desk-desks) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Getting Started with Tickets, Desks and Permissions](videos/service-desk-getting-started) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk Notifications and Notification Templates](videos/service-desk-notifications) | 4:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Plan, Link and Merge Tickets, Problems and Incidents](videos/service-desk-plan-link-and-merge-tickets) | 5:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tickets Portal: Let Customers Open and Follow Requests](videos/service-desk-portal) | 5:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Protected Information for Logins and Secrets on Tickets](videos/service-desk-protected-information) | 6:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk Reports: Volume, Response Times, Performance and Time](videos/service-desk-reports) | 4:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Ticket Statuses, Priorities and Saved Views](videos/service-desk-statuses-priorities-and-views) | 4:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: The Ticket List, Filters, Bulk Actions and New Tickets](videos/service-desk-ticket-list-and-new-tickets) | 6:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Ticket Types, Categories and Conditional Questions](videos/service-desk-ticket-types-and-categories) | 6:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Time on Tickets, Support Agreements and Work Orders](videos/service-desk-time-agreements-and-work-orders) | 6:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Ticket Web Form and Contact Center Routing for the Service Desk](videos/service-desk-web-form-and-contact-center-routing) | 4:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Automate Tickets with Workflow Events, Tasks and Actions](videos/service-desk-workflows-and-automation) | 8:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Levels on Tickets: Due Times, Pauses and What Is Late](videos/service-levels-on-tickets) | 5:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Level Policies: Response and Resolution Targets by Priority](videos/service-levels-policies) | 5:36 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Set Up Your Store: From a New Site to a First Sale](videos/set-up-your-store) | 5:00 | [https://youtu.be/HBnPwzZLVEg](https://youtu.be/HBnPwzZLVEg) | CrestApps/CrestApps.OrchardCore |
 | [Shipments and Labels: Ship, Track and Deliver Orders](videos/shipments-and-labels) | 4:52 | [https://youtu.be/iDdgzTXOKhw](https://youtu.be/iDdgzTXOKhw) | CrestApps/CrestApps.OrchardCore |
 | [Shipping: Zones, Methods, Pickup and Shipments for Your Store](videos/shipping) | 5:33 | [https://youtu.be/Ik7CZJ5HBxI](https://youtu.be/Ik7CZJ5HBxI) | CrestApps/CrestApps.OrchardCore |
@@ -212,9 +308,16 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Staff: Leave, Leavers, Pay Rates and Badge PINs](videos/staff-employment-pay-and-badges) | 5:00 | [https://youtu.be/6XAa7SnTbCk](https://youtu.be/6XAa7SnTbCk) | CrestApps/CrestApps.OrchardCore |
 | [Staff, Teams and Skills: Reports, Workflows, AI Tools and Deployment](videos/staff-reports-workflows-and-deployment) | 6:37 | [https://youtu.be/X9Ie07xD_DM](https://youtu.be/X9Ie07xD_DM) | CrestApps/CrestApps.OrchardCore |
 | [Store Credit, Loyalty Points and Referrals](videos/store-credit-loyalty-referrals) | 5:40 | [https://youtu.be/Fj5tPfvyvt4](https://youtu.be/Fj5tPfvyvt4) | CrestApps/CrestApps.OrchardCore |
+| [Store Profile: Name, Logo, Tax ID, Policies and Address in One Place](videos/store-profile) | 4:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Stripe: Cards, Apple Pay, Google Pay, Saved Cards and Disputes](videos/stripe-wallets-cards-disputes) | 4:37 | [https://youtu.be/Risxpz0rhnI](https://youtu.be/Risxpz0rhnI) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions and Memberships: Plans, Sign-up and Agreements](videos/subscriptions) | 5:23 | [https://youtu.be/et7VwbG0KWk](https://youtu.be/et7VwbG0KWk) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions: Pause, Resume, Cancel and the Whole Lifecycle](videos/subscriptions-lifecycle) | 4:33 | [https://youtu.be/Lr63-rmJiII](https://youtu.be/Lr63-rmJiII) | CrestApps/CrestApps.OrchardCore |
+| [Tax E-Filing: File Returns and Record the Agency's Answer](videos/tax-e-filing) | 6:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tax Form Fields and Formulas: Build a Return Line by Line](videos/tax-form-fields-and-formulas) | 7:06 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tax Form Statements, Yearly Values and Checks: W-2s, 1099s and Returns](videos/tax-form-statements-and-checks) | 7:02 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tax Forms: Payroll Forms and Sales Tax Returns as Records You Can Edit](videos/tax-forms) | 7:10 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tax Registrations: Collect Where You Must, File on Time](videos/tax-registrations-and-filing-schedules) | 5:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tax Returns: Prepare, File, Pay and Amend Sales Tax Returns](videos/tax-returns) | 5:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Taxation: Categories, Jurisdictions and Rules for Your Store](videos/taxation) | 6:35 | [https://youtu.be/5v3INq6Fo20](https://youtu.be/5v3INq6Fo20) | CrestApps/CrestApps.OrchardCore |
 | [Teams: Build One Team Tree for Regions, Sites and Crews](videos/teams) | 5:07 | [https://youtu.be/QyoZp-G-89A](https://youtu.be/QyoZp-G-89A) | CrestApps/CrestApps.OrchardCore |
 | [Telephony: Make and Take Calls from the Browser](videos/telephony) | 9:10 | [https://youtu.be/ZcXiZ1Vuu54](https://youtu.be/ZcXiZ1Vuu54) | CrestApps/CrestApps.OrchardCore |
@@ -223,11 +326,15 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Soft Phone Apps: Browser Extension and Windows App](videos/telephony-phone-apps) | 4:57 | [https://youtu.be/BubjVXgP9KQ](https://youtu.be/BubjVXgP9KQ) | CrestApps/CrestApps.OrchardCore |
 | [Where Call Recordings Are Stored: Local Encryption and Azure Blob Storage](videos/telephony-recording-storage) | 2:32 | [https://youtu.be/RK8RXKEB5S4](https://youtu.be/RK8RXKEB5S4) | CrestApps/CrestApps.OrchardCore |
 | [Soft Phone Administration: Provider, Diagnostics and Click to Dial](videos/telephony-soft-phone-administration) | 3:23 | [https://youtu.be/3_ucRcACvm4](https://youtu.be/3_ucRcACvm4) | CrestApps/CrestApps.OrchardCore |
+| [Telnyx Numbers: Buy, Name and Release Phone Numbers from the Admin](videos/telephony-telnyx-numbers) | 4:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Telnyx Settings: Connect, Noise Suppression and Answering Machine Detection](videos/telephony-telnyx-settings) | 3:35 | [https://youtu.be/519b6PC2mnI](https://youtu.be/519b6PC2mnI) | CrestApps/CrestApps.OrchardCore |
 | [Tenant Hierarchy: Parent Tenants That Create and Open Their Own Sites](videos/tenant-hierarchy) | 8:53 | [https://youtu.be/eL-gcGqRWxw](https://youtu.be/eL-gcGqRWxw) | [CrestApps/CrestApps.OrchardCore#818](https://github.com/CrestApps/CrestApps.OrchardCore/pull/818) |
 | [Tenant Hierarchy Operations: Filter, Fix and Manage Client Sites](videos/tenant-hierarchy-operations) | 4:44 | [https://youtu.be/LodfOgtrUcA](https://youtu.be/LodfOgtrUcA) | CrestApps/CrestApps.OrchardCore |
 | [Time Tracker: Clock In, Switch Stage and Report Hours by Category](videos/time-tracker) | 6:32 | [https://youtu.be/vYjfate-nt0](https://youtu.be/vYjfate-nt0) | CrestApps/CrestApps.OrchardCore |
+| [Time Tracker: Time From the Time Clock, Time Off and the Contact Center](videos/time-tracker-other-clocks) | 4:15 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Time Zones: Friendly Names Instead of Hundreds of Technical Ones](videos/time-zones) | 4:13 | [https://youtu.be/c6G6YLfq-Po](https://youtu.be/c6G6YLfq-Po) | CrestApps/CrestApps.OrchardCore |
+| [Transactions: Reminders, Customer Pages and Automation](videos/transactions-automation) | 6:20 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Transactions: Payments, Customer Credit, Adjustments and Reminders](videos/transactions-ledger) | 6:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Use case: Let the AI Answer Your Customers](videos/use-case-ai-answers-customers) | 4:50 | [https://youtu.be/VGCOV9dY_o8](https://youtu.be/VGCOV9dY_o8) | CrestApps/CrestApps.OrchardCore |
 | [Use case: Follow Up Automatically](videos/use-case-automatic-follow-ups) | 4:45 | [https://youtu.be/V-SnzurggXc](https://youtu.be/V-SnzurggXc) | CrestApps/CrestApps.OrchardCore |
 | [Run an Inbound Call Center: Numbers, Queues, Routing and Agents](videos/use-case-inbound-call-center) | 6:38 | [https://youtu.be/XBzWoylBsyw](https://youtu.be/XBzWoylBsyw) | CrestApps/CrestApps.OrchardCore |
@@ -238,8 +345,16 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Commerce Webhooks: Tell Another System When Orders, Shipments and Stock Change](videos/webhooks) | 5:53 | [https://youtu.be/0oMUwHf6pOs](https://youtu.be/0oMUwHf6pOs) | CrestApps/CrestApps.OrchardCore |
 | [The CrestApps Wizard: Settings, Resuming, Access and Workflow Events](videos/wizard) | 4:04 | [https://youtu.be/KSx8kzxY204](https://youtu.be/KSx8kzxY204) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Attendance: Late Starts, No-Shows and Attendance Points](videos/workforce-attendance) | 4:27 | [https://youtu.be/JQ3a3b5cgjU](https://youtu.be/JQ3a3b5cgjU) | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Adherence: Do Agents Follow Their Schedule?](videos/workforce-contact-center-adherence) | 6:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Forecasting: Staff Every 15 Minutes to Your Service Goal](videos/workforce-contact-center-forecasting) | 6:34 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Intraday: Watch the Day, Offer Hours, Plan Headcount](videos/workforce-contact-center-intraday) | 5:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Open Shifts and Shift Trades: Fill Gaps and Swap Shifts](videos/workforce-open-shifts-and-trades) | 5:30 | [https://youtu.be/dr_u8mtM4II](https://youtu.be/dr_u8mtM4II) | CrestApps/CrestApps.OrchardCore |
 | [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
+| [Workforce Reports, Workflows and AI Tools: Put Workforce Data to Work](videos/workforce-reports-and-automation) | 6:46 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Workforce Roles and Permissions: Managers, Payroll and Planners](videos/workforce-roles-and-permissions) | 5:08 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Shift Planning: Plan, Auto-Schedule and Publish a Team's Shifts](videos/workforce-shift-planning) | 6:35 | [https://youtu.be/l8DCIftz-00](https://youtu.be/l8DCIftz-00) | CrestApps/CrestApps.OrchardCore |
 | [Shift Templates, Rotations and Coverage: Building Blocks of a Schedule](videos/workforce-shift-templates-and-coverage) | 5:13 | [https://youtu.be/_fb2kSbonx0](https://youtu.be/_fb2kSbonx0) | CrestApps/CrestApps.OrchardCore |
 | [Skills and Certifications: Who Can Do What, and Until When](videos/workforce-skills-and-certifications) | 6:18 | [https://youtu.be/BLeuSLqD1eY](https://youtu.be/BLeuSLqD1eY) | CrestApps/CrestApps.OrchardCore |
