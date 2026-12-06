@@ -1,0 +1,60 @@
+1
+00:00:03,264 --> 00:00:05,504
+Line 4 is the sales tax:
+
+2
+00:00:05,504 --> 00:00:09,759
+TAX with TaxableSales gives the tax of those lines.
+
+3
+00:00:09,759 --> 00:00:14,164
+Line 5 is the use tax, and line 6 adds lines 4 and 5.
+
+4
+00:00:19,395 --> 00:00:22,414
+Open Every function a formula can call.
+
+5
+00:00:22,414 --> 00:00:27,646
+Each function is listed with what it takes, what it gives and its group:
+
+6
+00:00:27,646 --> 00:00:33,215
+Sales tax, Tax form, or the general number, text, date and logical functions.
+
+7
+00:00:33,667 --> 00:00:36,681
+The Sales tax functions read the return.
+
+8
+00:00:36,681 --> 00:00:41,201
+AMOUNT and TAX add up lines by kind, HASLINES tests for a kind,
+
+9
+00:00:41,201 --> 00:00:46,507
+and LINEAMOUNT and LINETAX read the figures given for one line of the form.
+
+10
+00:00:46,958 --> 00:00:50,693
+REGISTRATION gives the registration's number.
+
+11
+00:00:50,693 --> 00:00:58,750
+DAYSLATE, MONTHSLATE and ONTIME serve penalties, interest and discounts, PAID, PAIDEARLIER and AMENDMENT
+
+12
+00:00:58,750 --> 00:01:06,588
+serve amended returns, and ISRECONCILIATION and PERIODMONTHS tell a yearly return from a monthly one.
+
+13
+00:01:07,039 --> 00:01:10,048
+The Tax form functions work on every form:
+
+14
+00:01:10,048 --> 00:01:14,812
+VALUE reads a yearly value, ISACCOUNT tests the shape of a number, and
+
+15
+00:01:14,812 --> 00:01:18,009
+FILINGYEAR and FILINGQUARTER give the period.
+

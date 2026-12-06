@@ -1,0 +1,105 @@
+{
+  "title": "Tax Form Fields and Formulas: Build a Return Line by Line | CrestApps for Orchard Core",
+  "description": "A tax form is arithmetic over your records: gross sales, less exempt sales, the tax on the rest, plus a penalty when you file late. In CrestApps Tax Forms every box and line is a field with a formula you type into the form editor, and the editor checks the formula as you type. This video builds a state sales tax return field by field, then reads the formulas of a payroll form.\n\nIn this video:\n• Why formulas, and how fields, formulas and functions fit together\n• Starting a return form for one state\n• Adding a field: box or line, label and formula, and the check as you type\n• Reading other fields by their number in square brackets\n• The functions a formula can call: for sales tax returns and for every form\n• A late penalty with IF, ONTIME, MONTHSLATE, LEAST and ROUND\n• The amount due field, and what stops a form from being saved\n• Payroll's functions on Form 941: HEADCOUNT, WAGES, TAX, TAXABLE, DEPOSITS and more\n• Moving and removing fields, and what a change does to drafts and filed forms",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "SalesTax",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "tax forms",
+    "formulas",
+    "sales tax return",
+    "use tax",
+    "late penalty",
+    "Form 941",
+    "payroll",
+    "taxation",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Commerce and Store"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why formulas"
+    },
+    {
+      "time": "0:47",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Start a form"
+    },
+    {
+      "time": "1:50",
+      "title": "Add a field"
+    },
+    {
+      "time": "2:25",
+      "title": "Read other fields"
+    },
+    {
+      "time": "3:00",
+      "title": "Functions"
+    },
+    {
+      "time": "4:19",
+      "title": "A late penalty"
+    },
+    {
+      "time": "4:54",
+      "title": "The amount due, and saving"
+    },
+    {
+      "time": "5:32",
+      "title": "Payroll's functions"
+    },
+    {
+      "time": "6:29",
+      "title": "Order, removal and changes"
+    },
+    {
+      "time": "6:58",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Tax forms and their formulas (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/tax-forms"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/taxation"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Taxation.TaxForms"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/tax-forms.md"
+  ],
+  "length": "7:06",
+  "produced": "2026-12-05"
+}

@@ -1,0 +1,32 @@
+1
+00:00:03,201 --> 00:00:05,280
+Line 8 is the amount due:
+
+2
+00:00:05,280 --> 00:00:06,957
+line 6 plus line 7.
+
+3
+00:00:06,957 --> 00:00:09,775
+Click Save, and the form is refused:
+
+4
+00:00:09,775 --> 00:00:15,611
+a return's amount due is read from field AmountDue, which this form doesn't have.
+
+5
+00:00:18,966 --> 00:00:24,219
+On the Sales Tax Return card, set Amount due field to 8 and save again.
+
+6
+00:00:24,219 --> 00:00:29,746
+The form is added, and a tax registration can choose it as its return form.
+
+7
+00:00:30,204 --> 00:00:33,836
+A form whose formulas don't work isn't saved either.
+
+8
+00:00:33,836 --> 00:00:36,904
+The page says which field is wrong and why.
+
