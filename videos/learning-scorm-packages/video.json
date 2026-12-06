@@ -1,0 +1,98 @@
+{
+  "title": "Learning Packages: Run SCORM Lessons in Your Courses | CrestApps for Orchard Core",
+  "description": "Much training content already exists as SCORM packages, built in an authoring tool with their own pages, questions and scoring. A package only works when the site that plays it answers its calls, keeps its place and takes its result. The Learning package course item of CrestApps Learning imports SCORM 1.2 and SCORM 2004 packages into a course, runs them for enrolled learners in a sandboxed frame, checks every value on the server, and counts the result in the learner's progress and grade.\n\nIn this video:\n• Why learning packages, and how the item, its settings and the course player fit together\n• Import a package: the Learning package item, Import a Package, and what the manifest tells the site\n• Attempts, score and completion: a window of its own, Attempts allowed, Score from, and when the lesson counts as done\n• What learners see: Launch, the result, Launch Again and Resume\n• The result on the learner's enrollment, marked Self-reported\n• IMS content packages, and the package content host for Articulate Rise and Storyline 360\n• Permissions, and the deployment step for learners' runtime states",
+  "hashtags": [
+    "OrchardCore",
+    "SCORM",
+    "eLearning",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "SCORM",
+    "SCORM 1.2",
+    "SCORM 2004",
+    "learning management system",
+    "LMS",
+    "eLearning",
+    "learning package",
+    "Articulate Rise",
+    "Storyline 360",
+    "course authoring",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why learning packages"
+    },
+    {
+      "time": "0:52",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "Import a package"
+    },
+    {
+      "time": "2:29",
+      "title": "Attempts, score and completion"
+    },
+    {
+      "time": "3:41",
+      "title": "What learners see"
+    },
+    {
+      "time": "4:31",
+      "title": "The result on the enrollment"
+    },
+    {
+      "time": "4:48",
+      "title": "Other packages and the content host"
+    },
+    {
+      "time": "5:32",
+      "title": "Permissions and moving a site"
+    },
+    {
+      "time": "6:01",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Learning packages (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/learning-packages"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-packages"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Packages.Scorm"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/learning-packages.md",
+    "src/CrestApps.Docs/docs/modules/learning-packages.md"
+  ],
+  "length": "6:14"
+}

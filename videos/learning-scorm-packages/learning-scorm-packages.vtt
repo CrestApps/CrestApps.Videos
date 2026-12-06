@@ -1,0 +1,257 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.513
+A learning package is a lesson made in an authoring tool and exported
+
+00:00:05.513 --> 00:00:07.017
+as a SCORM package.
+
+00:00:07.017 --> 00:00:11.349
+This video shows how to import one into a course, set attempts and
+
+00:00:11.349 --> 00:00:15.140
+scoring, what learners see, and where the result is kept.
+
+00:00:19.740 --> 00:00:23.744
+Much training content already exists as SCORM packages:
+
+00:00:23.744 --> 00:00:29.390
+lessons built in an authoring tool, with their own pages, questions and scoring.
+
+00:00:30.140 --> 00:00:34.613
+A package expects the site that plays it to answer its calls, keep
+
+00:00:34.613 --> 00:00:36.849
+its place and take its result.
+
+00:00:36.849 --> 00:00:40.390
+Without that, the lesson is only a folder of files.
+
+00:00:41.140 --> 00:00:46.195
+The Learning package course item imports the package, runs it for enrolled learners
+
+00:00:46.195 --> 00:00:51.080
+in a frame that cannot reach their session, and counts its result in the course.
+
+00:00:55.280 --> 00:01:00.233
+A package is one more kind of course item, beside pages, videos and files.
+
+00:01:00.233 --> 00:01:04.690
+It is added to a course like any lesson and placed in the outline.
+
+00:01:05.440 --> 00:01:09.796
+The item's editor imports the zip file and holds how learners run it:
+
+00:01:09.796 --> 00:01:14.850
+in the page or in a window, how many attempts, and which attempt gives the score.
+
+00:01:15.600 --> 00:01:18.265
+Learners launch it in the course player.
+
+00:01:18.265 --> 00:01:23.884
+An administrator has one setting, under Settings, Learning Packages, for packages that need
+
+00:01:23.884 --> 00:01:25.390
+a host of their own.
+
+00:01:29.564 --> 00:01:34.218
+Open Learning, Courses, and the list of Workplace Safety Basics.
+
+00:01:34.218 --> 00:01:39.670
+Create a Learning package, give it a title and an introduction, and save it.
+
+00:01:39.670 --> 00:01:42.064
+The package itself comes next.
+
+00:01:42.514 --> 00:01:47.204
+The Learning package card says that no package is imported yet, and that
+
+00:01:47.204 --> 00:01:50.270
+learners cannot launch the item until one is.
+
+00:01:50.270 --> 00:01:52.014
+Click Import a Package.
+
+00:01:52.465 --> 00:01:55.642
+Choose the zip file under Package file.
+
+00:01:55.642 --> 00:02:00.724
+It needs its manifest at the root, and it may hold pages, scripts,
+
+00:02:00.724 --> 00:02:04.254
+pictures, fonts, audio, video and documents.
+
+00:02:04.254 --> 00:02:05.595
+Click Import.
+
+00:02:06.046 --> 00:02:09.602
+The files are checked and kept in a private store.
+
+00:02:09.602 --> 00:02:14.745
+The card shows the package's title and version, read from its manifest, the
+
+00:02:14.745 --> 00:02:18.746
+launched SCO, the mastery score and when it was imported.
+
+00:02:19.197 --> 00:02:23.479
+The import goes into a draft, so learners keep what was published until
+
+00:02:23.479 --> 00:02:25.314
+you publish the item again.
+
+00:02:25.314 --> 00:02:28.817
+Import Another Package replaces the package the same way.
+
+00:02:32.990 --> 00:02:36.176
+The card How learners run it has three settings.
+
+00:02:36.176 --> 00:02:39.834
+Open in a new window runs the package in a window of its
+
+00:02:39.834 --> 00:02:44.200
+own, and the course page shows the progress when that window closes.
+
+00:02:44.651 --> 00:02:49.461
+Attempts allowed limits how often a learner may take the package; leave it
+
+00:02:49.461 --> 00:02:50.964
+empty for no limit.
+
+00:02:50.964 --> 00:02:54.991
+Once the attempts are used, the package opens only to review.
+
+00:02:55.441 --> 00:02:58.617
+Score from chooses which attempts give the score:
+
+00:02:58.617 --> 00:03:03.410
+the attempt in progress, which is one attempt that resumes, the best attempt,
+
+00:03:03.410 --> 00:03:06.701
+the average of the attempts, the first or the last.
+
+00:03:07.152 --> 00:03:11.559
+On the Course item card, Completed says when the lesson counts as done:
+
+00:03:11.559 --> 00:03:16.309
+when the package reports it complete, when the learner passes, when the score
+
+00:03:16.309 --> 00:03:21.002
+reaches the pass mark, when the learner marks it done, or when they open it.
+
+00:03:21.452 --> 00:03:26.275
+Counts toward the course grade puts the package's score in the course grade,
+
+00:03:26.275 --> 00:03:28.392
+with a Weight and a Pass mark.
+
+00:03:28.843 --> 00:03:33.730
+A package reports its result in the browser, where a learner could change it.
+
+00:03:33.730 --> 00:03:39.558
+One checkbox, off by default, decides whether such a result may count toward a certification.
+
+00:03:39.558 --> 00:03:40.913
+Publish the item.
+
+00:03:45.115 --> 00:03:47.804
+Jamie Chen is enrolled in the course.
+
+00:03:47.804 --> 00:03:52.681
+In the course player, the package item shows the status Not started, the
+
+00:03:52.681 --> 00:03:55.245
+attempts used, and a Launch button.
+
+00:03:55.696 --> 00:03:58.581
+Launch opens the package inside the page.
+
+00:03:58.581 --> 00:04:00.728
+It runs in a sandboxed frame:
+
+00:04:00.728 --> 00:04:06.496
+it cannot read the learner's sign-in, and every value it sends is checked on the server.
+
+00:04:06.947 --> 00:04:11.291
+When Jamie finishes, the panel shows Passed, the score and the time.
+
+00:04:11.291 --> 00:04:15.753
+The note under it says the package reports the progress itself, so its
+
+00:04:15.753 --> 00:04:18.807
+results are marked as reported by the browser.
+
+00:04:19.257 --> 00:04:23.648
+The button reads Launch Again, because this item counts attempts:
+
+00:04:23.648 --> 00:04:26.493
+the next launch starts a second attempt.
+
+00:04:26.493 --> 00:04:30.637
+A package with one attempt that resumes shows Resume instead.
+
+00:04:34.843 --> 00:04:38.207
+Staff see the result on the learner's enrollment.
+
+00:04:38.207 --> 00:04:41.694
+Open Learning, Enrollments, and Jamie's enrollment.
+
+00:04:41.694 --> 00:04:47.873
+In the Progress table, the package has its state, score and time, with the Self-reported badge.
+
+00:04:52.058 --> 00:04:55.922
+An IMS content package is a zip file of web pages with a
+
+00:04:55.922 --> 00:04:57.854
+manifest and no tracking.
+
+00:04:57.854 --> 00:04:59.661
+Import it the same way.
+
+00:04:59.661 --> 00:05:05.208
+The message says it plays without tracking and completes when the learner opens it.
+
+00:05:05.658 --> 00:05:10.924
+Packages made with Articulate Rise or Storyline 360 run in several frames that
+
+00:05:10.924 --> 00:05:12.679
+must reach each other.
+
+00:05:12.679 --> 00:05:18.258
+Without a package content host they show a blank page, and the import page says so.
+
+00:05:18.718 --> 00:05:21.258
+Open Settings, Learning Packages.
+
+00:05:21.258 --> 00:05:27.445
+Package content host takes the address of a separate host that serves only package files.
+
+00:05:27.445 --> 00:05:31.678
+Leave it empty to run every package on the site's own host.
+
+00:05:35.887 --> 00:05:38.093
+Two permissions go with packages:
+
+00:05:38.093 --> 00:05:43.921
+Import learning packages, for the people who build courses, and Manage learning package settings.
+
+00:05:43.921 --> 00:05:46.637
+Give them to a role under Security, Roles.
+
+00:05:47.089 --> 00:05:52.691
+For moving a site, a deployment plan has the step Learning package runtime states.
+
+00:05:52.691 --> 00:05:57.275
+It exports every learner's status, score and time on the packages.
+
+00:05:57.275 --> 00:05:59.949
+The package files stay on this site.
+
+00:06:01.949 --> 00:06:05.801
+A learning package brings a SCORM lesson into a course:
+
+00:06:05.801 --> 00:06:11.106
+imported once, run safely for each learner, with its result in their progress.
+
+00:06:11.106 --> 00:06:12.749
+Thanks for watching.
+
