@@ -1,0 +1,91 @@
+{
+  "title": "Learning Record Store: Find and Read xAPI Learning Statements | CrestApps for Orchard Core",
+  "description": "Learning happens in many places: a packaged course, a simulator, a mobile app. The xAPI standard lets each of them report what a learner did as a statement: who did what, to what, with which result. The Learning Record Store of CrestApps Learning receives those statements on your Orchard Core site and keeps them unchanged. Each tool is an OpenID application with its own permissions, and cmi5 courses launched from the site get short-lived access of their own.\n\nIn this video:\n• Why a learning record store, and how the feature, the list and the clients fit together\n• Find statements: search by actor, and filter by verb, activity, registration and day\n• Open a statement: its details, its registration, the statement as stored, and voided statements\n• Who can send statements: a role with the store's permissions and an OpenID application for each tool\n• The Learning Statement Stored workflow event, the deployment step and the Report Builder data set",
+  "hashtags": [
+    "OrchardCore",
+    "xAPI",
+    "LRS",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "xAPI",
+    "Experience API",
+    "learning record store",
+    "LRS",
+    "learning statements",
+    "cmi5",
+    "learning management system",
+    "LMS",
+    "eLearning",
+    "OpenID",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Reports and Data",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why a learning record store"
+    },
+    {
+      "time": "0:54",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "Find statements"
+    },
+    {
+      "time": "2:31",
+      "title": "Open a statement"
+    },
+    {
+      "time": "3:27",
+      "title": "Who can send statements"
+    },
+    {
+      "time": "4:32",
+      "title": "Workflows, export and reports"
+    },
+    {
+      "time": "5:17",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Learning statements (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/learning-statements"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-xapi"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Xapi"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/learning-statements.md",
+    "src/CrestApps.Docs/docs/modules/learning-xapi.md"
+  ],
+  "length": "5:28"
+}

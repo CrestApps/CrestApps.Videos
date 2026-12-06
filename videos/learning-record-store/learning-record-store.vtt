@@ -1,0 +1,230 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.314
+The Learning Record Store keeps learning statements:
+
+00:00:04.314 --> 00:00:08.770
+short records of what a learner did, sent by courses and learning tools.
+
+00:00:08.770 --> 00:00:13.340
+This video shows how to find and read statements, and how an administrator
+
+00:00:13.340 --> 00:00:14.940
+lets a tool send them.
+
+00:00:19.540 --> 00:00:21.824
+Learning happens in many places:
+
+00:00:21.824 --> 00:00:24.890
+a packaged course, a simulator, a mobile app.
+
+00:00:24.890 --> 00:00:29.760
+Each of them knows what a learner did, and none of them is the course site.
+
+00:00:30.510 --> 00:00:34.231
+The xAPI standard gives them one sentence to report it:
+
+00:00:34.231 --> 00:00:37.099
+who did what, to what, with which result.
+
+00:00:37.099 --> 00:00:41.430
+A learning record store receives those statements and keeps them.
+
+00:00:42.180 --> 00:00:44.089
+The site is such a store.
+
+00:00:44.089 --> 00:00:49.323
+Statements cannot be changed or deleted, each client is an application with its
+
+00:00:49.323 --> 00:00:53.510
+own permissions, and a person's sign-in never opens the store.
+
+00:00:57.710 --> 00:01:00.302
+The feature is Learning Record Store.
+
+00:01:00.302 --> 00:01:05.486
+Tools send statements to the site's xAPI address, and cmi5 courses launched from
+
+00:01:05.486 --> 00:01:08.560
+the site get short-lived access of their own.
+
+00:01:09.310 --> 00:01:14.851
+Staff read statements under Learning, Learning Statements, with the permission Read all learning
+
+00:01:14.851 --> 00:01:17.350
+statements of the Learning Record Store.
+
+00:01:18.100 --> 00:01:23.009
+An administrator registers each tool as an OpenID application, and gives it a
+
+00:01:23.009 --> 00:01:25.730
+role that holds the store's permissions.
+
+00:01:30.022 --> 00:01:32.648
+Open Learning, Learning Statements.
+
+00:01:32.648 --> 00:01:35.146
+The latest statements come first.
+
+00:01:35.146 --> 00:01:37.388
+Each row reads as a sentence:
+
+00:01:37.388 --> 00:01:42.192
+the actor, the verb and the object, with the verb's full id under it.
+
+00:01:42.673 --> 00:01:44.853
+The Result column has badges:
+
+00:01:44.853 --> 00:01:49.834
+Success or No success, Complete, the scaled score as a percentage, and the
+
+00:01:49.834 --> 00:01:52.511
+first characters of the registration.
+
+00:01:52.511 --> 00:01:55.873
+Stored is when the store received the statement.
+
+00:01:56.333 --> 00:01:59.370
+The search box finds statements by actor:
+
+00:01:59.370 --> 00:02:02.988
+a user name, an e-mail address or an account name.
+
+00:02:02.988 --> 00:02:07.833
+Type a user name and search, and only that learner's statements stay.
+
+00:02:08.286 --> 00:02:13.378
+In the toolbar, Verb filters by what was done, such as passed or completed.
+
+00:02:13.378 --> 00:02:18.471
+Activity IRI is the address that names an activity, and Registration is one
+
+00:02:18.471 --> 00:02:20.986
+enrollment's run through a course.
+
+00:02:21.436 --> 00:02:25.545
+Stored from and Stored to limit the days, in your time zone.
+
+00:02:25.545 --> 00:02:30.776
+Click Filter to apply the text and date filters, and Clear to remove them all.
+
+00:02:34.962 --> 00:02:36.808
+Click View on a statement.
+
+00:02:36.808 --> 00:02:39.058
+The heading repeats the sentence.
+
+00:02:39.058 --> 00:02:43.153
+Below it are the Statement id, the Verb and the Object with their
+
+00:02:43.153 --> 00:02:47.422
+ids, when it was Stored, the Timestamp the tool gave, and Stored by.
+
+00:02:47.872 --> 00:02:49.692
+Registration is a link:
+
+00:02:49.692 --> 00:02:54.461
+it opens the list filtered to that registration, so you follow one run
+
+00:02:54.461 --> 00:02:56.531
+from launched to satisfied.
+
+00:02:56.531 --> 00:03:01.362
+Attachments, when a tool sent any, are listed with their type and size.
+
+00:03:01.814 --> 00:03:07.780
+The lower card, Statement as stored, holds the whole statement as the tool sent it.
+
+00:03:07.780 --> 00:03:12.874
+The times inside it are in UTC; the times above are in your time zone.
+
+00:03:13.326 --> 00:03:15.407
+A statement cannot be edited.
+
+00:03:15.407 --> 00:03:19.331
+To cancel one, a tool sends another statement that voids it.
+
+00:03:19.331 --> 00:03:23.255
+The voided one gets a Voided badge in the list, and its page
+
+00:03:23.255 --> 00:03:26.406
+links to the voiding statement under Voided by.
+
+00:03:30.612 --> 00:03:33.330
+A tool never uses a person's sign-in.
+
+00:03:33.330 --> 00:03:37.818
+It gets a role of its own under Security, Roles, here LRS Client,
+
+00:03:37.818 --> 00:03:40.472
+with the store's permissions ticked.
+
+00:03:40.923 --> 00:03:46.213
+Write learning statements to the Learning Record Store lets the client store statements.
+
+00:03:46.213 --> 00:03:50.885
+Read the learning statements the client stored returns only its own, and Read
+
+00:03:50.885 --> 00:03:53.643
+all learning statements returns everyone's.
+
+00:03:54.094 --> 00:03:58.835
+Manage the documents of the Learning Record Store covers the state and profile
+
+00:03:58.835 --> 00:04:01.713
+documents a tool keeps beside its statements.
+
+00:04:01.713 --> 00:04:04.874
+The Administrator role holds all four permissions.
+
+00:04:05.334 --> 00:04:11.906
+The tool itself is an application under Security, OpenID Connect, Management, Applications.
+
+00:04:11.906 --> 00:04:16.920
+It has a client id and a secret, allows the client credentials flow,
+
+00:04:16.920 --> 00:04:20.714
+and holds the role under Client Credentials Roles.
+
+00:04:21.170 --> 00:04:26.925
+Give the tool's provider the client id, the secret and the store's address on your site.
+
+00:04:26.925 --> 00:04:31.150
+On a statement's page, Stored by names the client that sent it.
+
+00:04:35.317 --> 00:04:37.754
+Statements can start automation.
+
+00:04:37.754 --> 00:04:43.974
+In a workflow, the event Learning Statement Stored starts when the store keeps a statement.
+
+00:04:43.974 --> 00:04:48.206
+Verbs lists the verb ids that start it, one a line; leave it
+
+00:04:48.206 --> 00:04:49.937
+empty for every verb.
+
+00:04:50.389 --> 00:04:55.457
+In a deployment plan, the step Learning statements exports every statement as it
+
+00:04:55.457 --> 00:04:57.756
+was stored, with its voided mark.
+
+00:04:57.756 --> 00:05:02.529
+It needs the Export learner records permission, and the export is recorded.
+
+00:05:02.980 --> 00:05:09.736
+In the Report Builder, the data set Learning statements offers the same records for reports:
+
+00:05:09.736 --> 00:05:16.010
+the actor account, verb, object, registration, success, completion, scores and dates.
+
+00:05:18.010 --> 00:05:22.534
+The Learning Record Store keeps what learners did as statements nobody can change,
+
+00:05:22.534 --> 00:05:25.413
+and shows them to the people allowed to read them.
+
+00:05:25.413 --> 00:05:26.750
+Thanks for watching.
+
