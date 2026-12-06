@@ -12,7 +12,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 <!-- videos:start -->
 | Video | Length | YouTube | Source |
 | --- | --- | --- | --- |
-| [Accounts: One Record for Every Business You Work With](videos/accounts) | 7:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Accounts: One Record for Every Business You Work With](videos/accounts) | 7:31 | [https://youtu.be/owrqjsPpXgw](https://youtu.be/owrqjsPpXgw) | CrestApps/CrestApps.OrchardCore |
 | [Accounts and B2B for Administrators: Permissions, Reports, Deployment](videos/accounts-b2b-administration) | 6:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: Structured Data for Search Engines and AI](videos/advanced-seo) | 5:57 | [https://youtu.be/pTG4X6c5GkI](https://youtu.be/pTG4X6c5GkI) | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: AI Assistant, Permissions and Deployment](videos/advanced-seo-assistant-and-administration) | 5:25 | [https://youtu.be/AnmQJE5NXeU](https://youtu.be/AnmQJE5NXeU) | CrestApps/CrestApps.OrchardCore |
