@@ -1,0 +1,44 @@
+1
+00:00:03,189 --> 00:00:06,218
+Add a second term, named Due on receipt.
+
+2
+00:00:06,218 --> 00:00:10,431
+With Due on receipt chosen in Due, no number is asked for:
+
+3
+00:00:10,431 --> 00:00:13,459
+the bill is due on the day it is issued.
+
+4
+00:00:15,514 --> 00:00:19,451
+End of the month, plus a number of days counts from the last
+
+5
+00:00:19,451 --> 00:00:22,135
+day of the month the bill is issued in.
+
+6
+00:00:22,135 --> 00:00:27,324
+Zero days means that last day itself, and ten means the tenth of the month after.
+
+7
+00:00:31,715 --> 00:00:35,868
+A day of the next month asks for a day from 1 to 31.
+
+8
+00:00:35,868 --> 00:00:40,235
+With 15, every bill issued in March is due on April 15.
+
+9
+00:00:40,235 --> 00:00:44,315
+A day the month does not have becomes its last day.
+
+10
+00:00:48,631 --> 00:00:52,588
+Dates are counted in the site's time zone, so a term never moves
+
+11
+00:00:52,588 --> 00:00:54,171
+a bill to another day.
+
