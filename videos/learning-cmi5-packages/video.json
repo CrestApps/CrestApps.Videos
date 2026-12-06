@@ -1,0 +1,85 @@
+{
+  "title": "cmi5 Courses: Packaged Lessons That Report xAPI Statements | CrestApps for Orchard Core",
+  "description": "A SCORM package talks only to the page that plays it. A cmi5 course is a list of assignable units that report what the learner did as xAPI statements, and a unit may live on another server. With the Learning cmi5 Packages feature of CrestApps Learning, the Learning package course item imports cmi5 courses: each enrollment gets a registration in the site's Learning Record Store, the cmi5 statement rules are enforced, and the item completes when the course is satisfied.\n\nIn this video:\n• Why cmi5, and how the feature, the Learning package item and the record store fit together\n• Import a cmi5 course: the course id, the assignable units, mastery scores, Frame and Own window\n• What learners see: one row and one Launch button for each unit, Satisfied, and abandoned sessions\n• The statements: launched, initialized, passed, completed, terminated and satisfied under Learning, Learning Statements",
+  "hashtags": [
+    "OrchardCore",
+    "cmi5",
+    "xAPI",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "cmi5",
+    "xAPI",
+    "Experience API",
+    "learning record store",
+    "LRS",
+    "learning management system",
+    "LMS",
+    "eLearning",
+    "assignable unit",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why cmi5"
+    },
+    {
+      "time": "0:54",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "Import a cmi5 course"
+    },
+    {
+      "time": "2:31",
+      "title": "What learners see"
+    },
+    {
+      "time": "3:24",
+      "title": "The statements"
+    },
+    {
+      "time": "4:08",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Learning packages (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/learning-packages"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-packages"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Packages.Cmi5"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/learning-packages.md",
+    "src/CrestApps.Docs/docs/modules/learning-packages.md"
+  ],
+  "length": "4:21"
+}

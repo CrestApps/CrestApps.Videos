@@ -1,0 +1,48 @@
+1
+00:00:03,181 --> 00:00:06,364
+Jamie Chen opens the item in the course player.
+
+2
+00:00:06,364 --> 00:00:11,531
+Each assignable unit is a row with its status, Not started, and a Launch button.
+
+3
+00:00:11,982 --> 00:00:14,528
+Launch starts a session for this unit.
+
+4
+00:00:14,528 --> 00:00:18,812
+The unit gets a short-lived key that opens the record store only for
+
+5
+00:00:18,812 --> 00:00:21,822
+this learner, this registration and this unit.
+
+6
+00:00:22,273 --> 00:00:24,613
+Jamie finishes the first unit.
+
+7
+00:00:24,613 --> 00:00:28,838
+Its row reads Satisfied, and its button reads Launch Again.
+
+8
+00:00:28,838 --> 00:00:31,633
+The second unit is still Not started.
+
+9
+00:00:32,084 --> 00:00:36,047
+When the last unit is satisfied, the course is satisfied.
+
+10
+00:00:36,047 --> 00:00:42,024
+The item counts in Jamie's progress, and its result is marked as reported by the browser.
+
+11
+00:00:42,475 --> 00:00:47,012
+If a learner closes a unit without finishing, its session stays open.
+
+12
+00:00:47,012 --> 00:00:52,215
+The next launch records the earlier session as abandoned and starts another one.
+
