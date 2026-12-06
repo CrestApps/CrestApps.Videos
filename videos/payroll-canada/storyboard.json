@@ -1,0 +1,281 @@
+{
+  "title": "Payroll: Canada",
+  "output": "payroll-canada",
+  "spoken": {
+    "CA-ON": "C.A. O.N.",
+    "CA-QC": "C.A. Q.C.",
+    "TD1": "T.D. 1",
+    "TP-1015.3": "T.P. ten fifteen point three",
+    "T4": "T 4",
+    "RL-1": "R.L. 1",
+    "CPP2": "C.P.P. 2",
+    "CPP": "C.P.P.",
+    "CRA": "C.R.A.",
+    "RP0001": "R.P. zero zero zero one",
+    "CAD": "C.A.D.",
+    "XML": "X.M.L.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Canada",
+      "subtitle": "Source deductions, remittances and T4 slips",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Canada Income Tax and Canada Payroll Filings pay people in Canada by the published formulas. This video sets up a Canadian employer, enters a person's claims, and follows the deductions to the remittance and the T4 slip."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why Canadian payroll",
+      "subtitle": "Formulas that change every year",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every Canadian pay deducts federal and provincial tax, the Canada Pension Plan and Employment Insurance, and the employer adds its own share of the pension and the insurance."
+            },
+            {
+              "id": "why-2",
+              "text": "The formulas change every January, some provinces change again in July, and Quebec has its own tax, pension plan and parental insurance. A spreadsheet falls behind."
+            },
+            {
+              "id": "why-3",
+              "text": "Here each deduction is an income tax rule that follows the published formulas, worked out from each person's claims, remitted on your schedule and reported on T4 and RL-1 slips."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two features, registrations and claims",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Canada Income Tax, in Taxation, works out the deductions. Its rules for a year come as a recipe under Tools, Recipes."
+            },
+            {
+              "id": "how-2",
+              "text": "Canada Payroll Filings, in Payroll, adds the T4 and RL-1 forms, a Canada card on the employer, and the T4 XML file."
+            },
+            {
+              "id": "how-3",
+              "text": "The employer registers with the CRA as CA and, for people in Quebec, with Revenu Québec as CA-QC. Taxes go by the province of employment, never by the home address."
+            },
+            {
+              "id": "how-4",
+              "text": "Each person gives you a federal TD1 and a provincial one, or a TP-1015.3 in Quebec. They are tax elections on the pay profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The year's rules",
+      "subtitle": "A recipe for every year",
+      "short": "rules",
+      "clips": [
+        {
+          "id": "03-rules",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rul-1",
+              "text": "Open Tools, Recipes, find Canada Income Tax: 2026 rules, and click Run. It adds the rules and their tax tables for pay dates in 2026."
+            },
+            {
+              "id": "rul-2",
+              "text": "Open Commerce, Taxation, Income Tax Rules. Federal income tax has the kind Federal income tax (TD1), and each province and territory has a rule of the kind Provincial or territorial income tax (TD1), such as CA-ON."
+            },
+            {
+              "id": "rul-3",
+              "text": "The Canada Pension Plan, the second contribution CPP2 and Employment Insurance are flat rate rules with a yearly maximum. Each employer's share is a share of the employee's, 1.4 times for Employment Insurance."
+            },
+            {
+              "id": "rul-4",
+              "text": "British Columbia, Newfoundland and Labrador and Prince Edward Island have a second version from July 1. Every rule starts Not verified: check it against the CRA's publications before the year's first pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Canadian employer",
+      "subtitle": "Registrations, remitter type and the Canada card",
+      "short": "employer",
+      "clips": [
+        {
+          "id": "04-employer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "emp-1",
+              "text": "With Multiple Employers on, open Payroll, Management, Employers and click Add Employer. Enter the Name, Contoso Canada, CA as the Country pack, and CAD as the Currency."
+            },
+            {
+              "id": "emp-2",
+              "text": "Under Tax Registrations, click Add Registration and choose CA. Enter the Agency, and as Account id the business number with its payroll program account, ending in RP0001."
+            },
+            {
+              "id": "emp-3",
+              "text": "Deposits is your remitter type: Monthly for a regular remitter, or Quarterly by the 15th, Twice a month or Four times a month."
+            },
+            {
+              "id": "emp-4",
+              "text": "For people in Quebec, add CA-QC with the Revenu Québec number. Where people work, CA-ON here, is the province of employment of anyone whose pay profile names no work site."
+            },
+            {
+              "id": "emp-5",
+              "text": "On the Canada card, choose the Dental benefits code that box 45 of every T4 reports. Fill in the contact, the address and the account to pay from, and click Save."
+            },
+            {
+              "id": "emp-6",
+              "text": "Assigned Rates then lists Employment Insurance for the employer. Add Multiplier is for a reduced rate the CRA approved. In Quebec, the health services fund rate goes here too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Each person's claims",
+      "subtitle": "The social insurance number and the TD1",
+      "short": "claims",
+      "clips": [
+        {
+          "id": "05-claims",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "clm-1",
+              "text": "On Noah Martin's staff profile, add a pay profile with the employer Contoso Canada. Under Tax ID, a social insurance number that fails its check digit is refused."
+            },
+            {
+              "id": "clm-2",
+              "text": "Under New Tax Election, enter CA and the day it starts. The federal TD1 asks for the Total claim amount, empty for the basic personal amount, and any additional tax to deduct each pay."
+            },
+            {
+              "id": "clm-3",
+              "text": "Save, and add a second election, CA-ON, from the Ontario TD1. In Quebec, the CA-QC election follows the TP-1015.3, with its claim amount, deductions and exemption."
+            },
+            {
+              "id": "clm-4",
+              "text": "A person whose work site names no province, or several, can't be paid until it names one. Pay net pay by check: direct deposit writes US dollar bank files only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "On the pay statement",
+      "subtitle": "What each pay withholds",
+      "short": "statement",
+      "clips": [
+        {
+          "id": "06-statement",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Noah's statement from a processed pay run of Contoso Canada shows federal income tax, Ontario income tax, the Canada Pension Plan and Employment Insurance, each with its taxable wages."
+            },
+            {
+              "id": "pay-2",
+              "text": "The employer's lines add its pension contribution and insurance premium. Once a yearly maximum is reached, nothing more is taken. A bonus is taxed as the year's tax with it, less the year's tax without it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Remit the source deductions",
+      "subtitle": "What you owe the CRA, and when",
+      "short": "remit",
+      "clips": [
+        {
+          "id": "07-remit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rem-1",
+              "text": "Open Payroll, Liabilities and Filings, Liabilities, and choose Contoso Canada. The CA row holds federal and provincial tax, the pension plan and the insurance, both shares, due by your remitter type."
+            },
+            {
+              "id": "rem-2",
+              "text": "After you pay the CRA, fill in Record a deposit: the Jurisdiction CA, the period, the Amount, Paid on and the Confirmation number, and click Record. Revenu Québec's deposits go under CA-QC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "T4 and RL-1 slips",
+      "subtitle": "The year's slips and summaries",
+      "short": "t4",
+      "clips": [
+        {
+          "id": "08-t4",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "t4-1",
+              "text": "Open Filings, choose Contoso Canada, then the form T4 slips and T4 Summary and the year, and click Prepare. Each person paid Canadian deductions has a slip for each province they worked in."
+            },
+            {
+              "id": "t4-2",
+              "text": "The Fields card is the Summary: the employer's pension and insurance, the total deductions, the remittances you recorded and the balance due. Boxes 24 and 26 stop at the year's maximums."
+            },
+            {
+              "id": "t4-3",
+              "text": "Under Statements of each person, PDF opens Noah's T4 slip. RL-1 slips and RL-1 Summary are prepared the same way for people in Quebec, with the health services fund."
+            },
+            {
+              "id": "t4-4",
+              "text": "To file over the Internet, the recipe Canada Payroll: T4 slips as a T4 XML file adds a draft data pipeline. Once you mark the filing as filed, people see their slips in My Pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Canadian payroll follows the published formulas, from each person's claims to the remittance and the T4 slip. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
