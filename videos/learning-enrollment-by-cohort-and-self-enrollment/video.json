@@ -1,0 +1,92 @@
+{
+  "title": "Learning: Enrollment by Cohort and Self Enrollment | CrestApps for Orchard Core",
+  "description": "Enrolling people one at a time does not work for a team that changes all year, and some courses are for anyone who wants them. In CrestApps Learning for Orchard Core, a cohort linked to a course enrolls its people and follows every change, and self enrollment lets a signed-in learner enroll on the course page: at once, with an enrollment key, or by asking for approval.\n\nIn this video:\n• Why cohorts and self enrollment, and the two features behind them\n• Make a cohort and add people to it\n• Link a cohort to a course with the Cohorts card\n• What happens when people join and leave a cohort\n• Self enrollment in an open course, and what a closed course shows\n• Enrollment keys, approval requests and prerequisites",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "learning management system",
+    "LMS",
+    "cohorts",
+    "self enrollment",
+    "enrollment key",
+    "course enrollment",
+    "onboarding training",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why enroll without doing it by hand"
+    },
+    {
+      "time": "0:47",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Make a cohort"
+    },
+    {
+      "time": "1:54",
+      "title": "Link a cohort to a course"
+    },
+    {
+      "time": "2:30",
+      "title": "People who join and leave"
+    },
+    {
+      "time": "3:02",
+      "title": "Self enrollment in an open course"
+    },
+    {
+      "time": "3:30",
+      "title": "Enrollment keys and approval"
+    },
+    {
+      "time": "4:13",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Enrollments (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/enrollments"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Cohorts"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/enrollments.md",
+    "src/CrestApps.Docs/docs/user-manual/learning/learner-pages.md",
+    "src/CrestApps.Docs/docs/modules/learning.md"
+  ],
+  "length": "4:23"
+}
