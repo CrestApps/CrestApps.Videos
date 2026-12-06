@@ -49,7 +49,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [MCP Resources: Share Files and Data with AI Apps](videos/ai-mcp-resources) | 4:32 | [https://youtu.be/HVynNqdNys8](https://youtu.be/HVynNqdNys8) | CrestApps/CrestApps.OrchardCore |
 | [AI Memory: Assistants That Remember Each User](videos/ai-memory) | 5:35 | [https://youtu.be/bE4Y1NkpU0E](https://youtu.be/bE4Y1NkpU0E) | CrestApps/CrestApps.OrchardCore |
 | [AI Orchestrators: Default, GitHub Copilot and Claude](videos/ai-orchestrators) | 3:42 | [https://youtu.be/b3LZEgiQ_hU](https://youtu.be/b3LZEgiQ_hU) | CrestApps/CrestApps.OrchardCore |
-| [AI at a Glance: A Tour of the Artificial Intelligence Menu](videos/ai-overview) | 5:02 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [AI at a Glance: A Tour of the Artificial Intelligence Menu](videos/ai-overview) | 5:02 | [https://youtu.be/7vLaE7BFGTA](https://youtu.be/7vLaE7BFGTA) | CrestApps/CrestApps.OrchardCore |
 | [AI Profile Builder: Train Your AI Assistant by Role-Play and Feedback](videos/ai-profile-builder) | 4:40 | [https://youtu.be/UOKvEY-kID4](https://youtu.be/UOKvEY-kID4) | [CrestApps/CrestApps.OrchardCore#910](https://github.com/CrestApps/CrestApps.OrchardCore/pull/910) |
 | [AI Profiles, Personas and Templates: Build and Reuse Your Assistants](videos/ai-profiles-personas-templates) | 10:51 | [https://youtu.be/AfIqxjZidec](https://youtu.be/AfIqxjZidec) | CrestApps/CrestApps.OrchardCore |
 | [AI Prompt Security: Protect Your Public AI Assistants](videos/ai-prompt-security) | 4:43 | [https://youtu.be/kXEgtCFMwM4](https://youtu.be/kXEgtCFMwM4) | CrestApps/CrestApps.OrchardCore |
