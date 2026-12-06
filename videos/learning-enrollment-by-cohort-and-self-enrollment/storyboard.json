@@ -1,0 +1,235 @@
+{
+  "title": "Enrollment by Cohort and Self Enrollment",
+  "output": "learning-enrollment-by-cohort-and-self-enrollment",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Enrollment by Cohort and Self Enrollment",
+      "subtitle": "Enroll groups, and let learners enroll themselves",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Not every enrollment is made by hand. This video shows how a cohort enrolls a group of people and keeps them enrolled, and how learners enroll themselves in an open course, with an enrollment key, or by asking for approval."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why enroll without doing it by hand",
+      "subtitle": "Groups change, and learners can ask",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Enrolling people one at a time works for a handful. It does not work for a whole team, where people join and leave all year."
+            },
+            {
+              "id": "why-2",
+              "text": "Some courses are for anyone who wants them, and a training manager should not stand in the way."
+            },
+            {
+              "id": "why-3",
+              "text": "A cohort linked to a course enrolls its people and follows every change. Self enrollment lets a signed-in learner enroll on the course page, as the course allows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two features and one setting on the course",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Enrollment by Cohort feature adds a Cohorts card to the course editor. Cohorts themselves are kept under Content, Cohorts."
+            },
+            {
+              "id": "how-2",
+              "text": "The Self Enrollment feature puts an Enroll button on the course page. Without it, only staff, cohorts, workflows and data pipelines enroll people."
+            },
+            {
+              "id": "how-3",
+              "text": "Each course chooses how learners enroll: Closed, Open, with an Enrollment key, or by Approval. The course editor is covered in the courses video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Make a cohort",
+      "subtitle": "A named group of people",
+      "short": "cohort",
+      "clips": [
+        {
+          "id": "03-cohort",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "coh-1",
+              "text": "Open Content, Cohorts and click Add Cohort. Give it a Name, such as Warehouse Team, and a Description, and click Save."
+            },
+            {
+              "id": "coh-2",
+              "text": "On the cohort's page, under Add people, click Choose people, pick the users, and click Add to Cohort. The list shows each person with their e-mail and the day they were added."
+            },
+            {
+              "id": "coh-3",
+              "text": "Many at once takes a pasted list of user names or e-mail addresses. People who are already in the cohort are skipped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Link a cohort to a course",
+      "subtitle": "The Cohorts card",
+      "short": "link",
+      "clips": [
+        {
+          "id": "04-link",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lnk-1",
+              "text": "Edit the course and find the Cohorts card. It shows only to people who may manage enrollments."
+            },
+            {
+              "id": "lnk-2",
+              "text": "Under Enroll the people in, choose one or more cohorts. Nothing happens until the course is published."
+            },
+            {
+              "id": "lnk-3",
+              "text": "Click Publish. Linked now lists each cohort with the number of people in it, and all of them are enrolled."
+            },
+            {
+              "id": "lnk-4",
+              "text": "In Learning, Enrollments, each of them has an active enrollment, and its access grants name the source: Cohort. This works for a closed course too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "People who join and leave",
+      "subtitle": "The cohort keeps the course up to date",
+      "short": "change",
+      "clips": [
+        {
+          "id": "05-change",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chg-1",
+              "text": "Add a person to a linked cohort, and they are enrolled in its courses without anyone opening the course."
+            },
+            {
+              "id": "chg-2",
+              "text": "Remove a person, and the enrollment the cohort gave them is withdrawn. An enrollment they also have from another source stays, and so does a completed one."
+            },
+            {
+              "id": "chg-3",
+              "text": "The withdrawn enrollment keeps its history. Once an hour the site checks every linked cohort again, so nobody is missed. A learning path has the same Cohorts card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Self enrollment in an open course",
+      "subtitle": "The Enroll button on the course page",
+      "short": "self",
+      "clips": [
+        {
+          "id": "06-self",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "self-1",
+              "text": "On the page of an open course, a visitor sees Sign In to Enroll."
+            },
+            {
+              "id": "self-2",
+              "text": "A signed-in learner sees Enroll. They need the Access learning permission, which the Learner role has."
+            },
+            {
+              "id": "self-3",
+              "text": "One click enrolls them and opens the course player on the first lesson."
+            },
+            {
+              "id": "self-4",
+              "text": "A closed course has no button. Its page says that enrollment in this course is arranged by your organization."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Enrollment keys and approval",
+      "subtitle": "Courses that are not open to everyone",
+      "short": "key",
+      "clips": [
+        {
+          "id": "07-key",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "key-1",
+              "text": "A course that enrolls with a key shows an Enrollment key box. A wrong key is refused, and after too many wrong keys the learner waits fifteen minutes."
+            },
+            {
+              "id": "key-2",
+              "text": "With the right key, the learner is enrolled at once. Share the key only with the people the course is for."
+            },
+            {
+              "id": "key-3",
+              "text": "A course that enrolls by approval shows Ask to Enroll. A learner who has not completed the prerequisite courses is told to complete them first."
+            },
+            {
+              "id": "key-4",
+              "text": "After asking, the course page and My learning say the request waits for approval. The course's instructors get a notice, and one of them, or a training manager, approves it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Cohorts keep groups enrolled, and self enrollment lets learners join the courses you open to them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
