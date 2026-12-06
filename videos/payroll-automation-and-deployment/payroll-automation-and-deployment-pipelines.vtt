@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:03.167 --> 00:00:05.060
+Run the recipe Payroll:
+
+00:00:05.060 --> 00:00:08.126
+export the payroll journal to a CSV file.
+
+00:00:08.126 --> 00:00:13.607
+It adds a draft pipeline, Payroll journal export, under Tools, Data Pipelines.
+
+00:00:41.185 --> 00:00:45.448
+It reads the Journal entries of the Payroll data source, a debit and
+
+00:00:45.448 --> 00:00:51.265
+a credit for every line of the final statements, with the accounts set under Settings, Payroll.
+
+00:01:03.894 --> 00:01:09.553
+Then it groups the rows by pay date, employer, account and department, sorts
+
+00:01:09.553 --> 00:01:11.900
+them and creates a CSV file.
+
+00:01:11.900 --> 00:01:17.214
+Add a delivery step, publish it, and schedule it with a workflow timer.
+
+00:01:26.034 --> 00:01:27.018
+Payroll:
+
+00:01:27.018 --> 00:01:33.412
+export pay inputs to a CSV file sends locked timesheets to an outside payroll system.
+
+00:01:33.412 --> 00:01:38.894
+Its step Mark pay inputs exported marks them only when the run succeeds.
+
+00:01:57.093 --> 00:02:00.738
+The other way round, the step Save pay inputs saves the rows of
+
+00:02:00.738 --> 00:02:03.697
+a file as the inputs of a pay run, and sends a row
+
+00:02:03.697 --> 00:02:06.233
+it can't save to Rejected with the reason.
+
