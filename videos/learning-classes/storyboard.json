@@ -1,0 +1,221 @@
+{
+  "title": "Learning Classes: Sessions Learners Attend",
+  "output": "learning-classes",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning Classes: Sessions Learners Attend",
+      "subtitle": "Dated sessions inside a course",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A class is a course item that learners attend, in a room or online. This video shows how to add a class to a course, give it dated sessions, read the sessions list, and cancel a session."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why classes",
+      "subtitle": "Training that happens at a set time",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some training cannot be read or watched. A fire drill, a forklift test or a live workshop happens at a set time, in a room or in an online meeting, with a limited number of places."
+            },
+            {
+              "id": "why-2",
+              "text": "Tracked outside the course, somebody keeps a sign-up sheet, chases a waiting list, and then ticks the lesson off by hand for everyone who came."
+            },
+            {
+              "id": "why-3",
+              "text": "A class keeps all of that in the course. Learners register for a session themselves, the waitlist fills free places, and attendance completes the item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Class, sessions, meetings and Scheduling",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A class is one kind of course item, added to a course like a page or a video. People with the Manage learning classes permission manage it, and so do the instructors and assistants of the course."
+            },
+            {
+              "id": "how-2",
+              "text": "Each class has dated sessions. A session has one or more meetings, a capacity, a location or a meeting link, and a registration window. Sessions is a button on the class editor."
+            },
+            {
+              "id": "how-3",
+              "text": "Places, the waitlist and offers are kept by Scheduling. The class follows an appointment type from Calendars, Appointment Types, and uses instructors and rooms from Calendars, Scheduling Resources."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a class",
+      "subtitle": "The class item and its defaults",
+      "short": "class",
+      "clips": [
+        {
+          "id": "03-class",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "class-1",
+              "text": "Open Learning, Courses, open Workplace Safety Basics, and in its list of items create a Class. Enter the title, Hands-On Fire Drill."
+            },
+            {
+              "id": "class-2",
+              "text": "On the Class card, choose the Appointment type. Registrations follow its rules, such as confirmation and cancel notice. Sessions cannot be saved without one."
+            },
+            {
+              "id": "class-3",
+              "text": "Instructors and rooms are the Scheduling resources that sessions use. Choose Priya Patel and Training Room A. The calendar of the first one holds each session."
+            },
+            {
+              "id": "class-4",
+              "text": "Defaults of new sessions fill in each session you add. Capacity is how many learners a session takes. Location is a room or an address, and Meeting link is an online meeting that only learners with a place see."
+            },
+            {
+              "id": "class-5",
+              "text": "When a session is full has three choices: offer the place to the next person and hold it for a while, tell the next person so they register themselves, or no waitlist."
+            },
+            {
+              "id": "class-6",
+              "text": "Under Attendance, Minimum minutes lets a partial attendance of at least that long complete the class. Leave it empty and only full attendance completes it."
+            },
+            {
+              "id": "class-7",
+              "text": "On the Course item card, Completed reads When the learner attends. Publish the class."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a session",
+      "subtitle": "Meetings, place and registration",
+      "short": "sessions",
+      "clips": [
+        {
+          "id": "04-session",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sess-1",
+              "text": "Open the class again and click Sessions on the Class card. The Sessions page lists the dated sessions of this class. Click Add Session."
+            },
+            {
+              "id": "sess-2",
+              "text": "On the Session card, Name is what learners see, such as the class name with its month. Left empty, it uses the class name."
+            },
+            {
+              "id": "sess-3",
+              "text": "Under Meetings, enter the Date, when it Starts and when it Ends, in your time zone. Add a Meeting adds a row for a session that meets more than once. One registration covers every meeting."
+            },
+            {
+              "id": "sess-4",
+              "text": "The Where card holds the Capacity, the Location and the Meeting link, filled from the defaults of the class. Change them here for this session only."
+            },
+            {
+              "id": "sess-5",
+              "text": "On the Registration card, Opens and Closes set the registration window. Left empty, registration opens at once and closes when the first meeting starts."
+            },
+            {
+              "id": "sess-6",
+              "text": "When it is full chooses the waitlist for this session. Offer held for, in hours, is how long an offered place waits before it passes to the next person. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The sessions list",
+      "subtitle": "Dates, places and status",
+      "short": "sessions-list",
+      "clips": [
+        {
+          "id": "05-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Each row shows the session, its Dates, its Places and its Status. Places counts the places taken out of the capacity, and shows how many people are waiting."
+            },
+            {
+              "id": "list-2",
+              "text": "Status is Scheduled, Full once every place is taken, or Cancelled. Edit opens the session, and Roster opens its registered learners and its waitlist."
+            },
+            {
+              "id": "list-3",
+              "text": "When you edit a session and move its meetings to other times, every learner with a place gets a notification that the session has moved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Cancel a session",
+      "subtitle": "With a reason the learners see",
+      "short": "cancel",
+      "clips": [
+        {
+          "id": "06-cancel",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cancel-1",
+              "text": "To cancel a session, open its Actions menu and choose Cancel the Session. The page warns how many learners lose their place, and that it cannot be undone."
+            },
+            {
+              "id": "cancel-2",
+              "text": "Enter the Reason; it is kept on each cancelled registration, and the learners are told. Click Cancel the Session. Every place is cancelled, the waitlist is emptied, and the row reads Cancelled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A class puts dated sessions, places and a waitlist inside the course, so attending is all it takes to complete the item. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
