@@ -1,0 +1,263 @@
+{
+  "title": "Surveys: survey settings and endings",
+  "output": "surveys-settings-and-endings",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: survey settings and endings",
+      "subtitle": "How a survey feels to answer",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Survey Settings holds what applies to a whole survey. This video shows the General, Presentation and Navigation cards, the options of a single page, and the endings respondents reach after the last page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why survey settings",
+      "subtitle": "How a survey feels to answer",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Good questions are half of a survey. The other half is how they are presented: all on one page, or one at a time, with or without a way back."
+            },
+            {
+              "id": "why-2",
+              "text": "Respondents want to know how far along they are, whether they can change an answer, and whether they can stop and finish later."
+            },
+            {
+              "id": "why-3",
+              "text": "In the designer, Survey Settings answers those questions once, for the whole survey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Survey Settings, the page editor, the draft",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Survey Settings sits under the outline and the editor. Its General tab has three cards: General, Presentation and Navigation."
+            },
+            {
+              "id": "how-2",
+              "text": "The Endings tab holds what respondents see after the last page. The Scoring, Variables and Quotas tabs have their own videos."
+            },
+            {
+              "id": "how-3",
+              "text": "A few options belong to one page, and they are in the page editor: going back from that page, and a time limit."
+            },
+            {
+              "id": "how-4",
+              "text": "All of it is part of the draft. Save Draft keeps it, and respondents see it once you publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Title and introduction",
+      "subtitle": "What respondents read first",
+      "short": "General",
+      "clips": [
+        {
+          "id": "03-general",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "gen-1",
+              "text": "Open Surveys, Surveys, click Design on the survey and scroll to Survey Settings. In the General card, Title respondents see can differ from the title staff see in the list."
+            },
+            {
+              "id": "gen-2",
+              "text": "Introduction shows on the start page, before the first question. Say what the survey is for and how long it takes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Presentation",
+      "subtitle": "Titles, numbers, progress and pages",
+      "short": "Presentation",
+      "clips": [
+        {
+          "id": "04-presentation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pres-1",
+              "text": "The Presentation card starts with four boxes: Show the title, Number the questions, Show page titles and Show a progress bar."
+            },
+            {
+              "id": "pres-2",
+              "text": "Progress counts sets what the bar measures: Pages or Questions. Go straight to the first page skips the start page, so the introduction is not shown."
+            },
+            {
+              "id": "pres-3",
+              "text": "Questions per screen changes how the pages break. Zero keeps the pages as designed, and one shows a single question at a time, which suits a phone."
+            },
+            {
+              "id": "pres-4",
+              "text": "Page order can be As designed or Shuffled. Shuffling keeps the first and last pages in place, and works only with more than three pages and no page that branches."
+            },
+            {
+              "id": "pres-5",
+              "text": "CSS class is for your designer to style this survey. After the ending, go to sends respondents to a page of this site, or of a host your administrator allows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Navigation",
+      "subtitle": "Back, resume, confirm and change",
+      "short": "Navigation",
+      "clips": [
+        {
+          "id": "05-navigation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "nav-1",
+              "text": "In the Navigation card, Respondents may go back shows a back button. Forward only, page by page makes every page be answered in order."
+            },
+            {
+              "id": "nav-2",
+              "text": "Move on when a single-choice page is answered goes to the next page as soon as the respondent picks, without a click on a button."
+            },
+            {
+              "id": "nav-3",
+              "text": "Respondents may leave and come back keeps an unfinished response, so the same person continues where they stopped."
+            },
+            {
+              "id": "nav-4",
+              "text": "Ask respondents to confirm before they finish adds a last check. Respondents may change a finished response lets them reopen their answers afterward."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Options of one page",
+      "subtitle": "Going back and a time limit",
+      "clips": [
+        {
+          "id": "06-page",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pg-1",
+              "text": "Some options belong to a single page. Click a page in the outline. Respondents may go back from this page can be cleared for one page, even when the survey allows going back."
+            },
+            {
+              "id": "pg-2",
+              "text": "Time on the page is a limit in seconds; leave it empty for no limit. Question order, on the same card, is covered with pools and random order. Click Save Page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Endings",
+      "subtitle": "A message, an outcome and a rule",
+      "short": "Endings",
+      "clips": [
+        {
+          "id": "07-endings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "end-1",
+              "text": "Open the Endings tab of Survey Settings. An ending is what a respondent sees after the last page. Each has a Title, a Code and a Message."
+            },
+            {
+              "id": "end-2",
+              "text": "Outcome is Completed or Screened out. A screened-out response is kept apart from the completed ones, for people the survey was not meant for."
+            },
+            {
+              "id": "end-3",
+              "text": "Redirect to is optional: it sends the respondent to another page after this ending, in place of the address set in the Presentation card."
+            },
+            {
+              "id": "end-4",
+              "text": "Click Add Ending for a second one, and open Use this ending when to build its rule. After the last page, the first ending whose rule holds is used."
+            },
+            {
+              "id": "end-5",
+              "text": "The round button in front of an ending marks the Default ending, the one used when no rule holds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Save and preview",
+      "subtitle": "Keep the draft, then try it",
+      "clips": [
+        {
+          "id": "08-save",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "save-1",
+              "text": "Click Save Draft at the bottom. Save and Publish is covered in the video on publishing."
+            },
+            {
+              "id": "save-2",
+              "text": "Click Preview. The first page shows the survey title, the question numbers and the progress bar."
+            },
+            {
+              "id": "save-3",
+              "text": "Give the lowest rating, pick a purchase and submit. The survey finishes on the second ending, with its own message."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Survey Settings decides how a survey looks, how respondents move through it and where they end up, all in the draft until you publish. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
