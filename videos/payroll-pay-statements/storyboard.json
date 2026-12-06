@@ -1,0 +1,235 @@
+{
+  "title": "Payroll: Pay Statements",
+  "output": "payroll-pay-statements",
+  "spoken": {
+    "PDF": "P.D.F.",
+    "COMM": "comm",
+    "401(k)": "four oh one K",
+    "DRAFT": "draft",
+    "VOID": "void"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Pay Statements",
+      "subtitle": "Every line of a pay, and the amounts that need care",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A pay statement shows how one person's pay was worked out. This video reads a statement and its pay stub, then pays a take-home bonus, a commission earned in weeks already paid, and retro pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why pay statements",
+      "subtitle": "What was paid, and why",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "When someone asks why their pay is what it is, the answer has to be on one page: what they earned, what was taken off, and what the employer paid on top."
+            },
+            {
+              "id": "why-2",
+              "text": "Some amounts are hard to get right by hand: a bonus promised as take-home money, a commission earned weeks ago, or a raise that reaches back to pay already sent."
+            },
+            {
+              "id": "why-3",
+              "text": "Payroll writes each line with its pay code or tax code, and works those amounts out from inputs and from the pay already on file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The page, the stub and the inputs",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each statement opens from the Register of its pay run. A draft changes until the run is processed; a final statement never changes."
+            },
+            {
+              "id": "how-2",
+              "text": "Download the Stub gives the statement as a PDF, with year-to-date totals once it is final."
+            },
+            {
+              "id": "how-3",
+              "text": "Take-home amounts and amounts earned in earlier weeks are entered as inputs of a run. Retro pay is found on its own by the next regular run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Read a statement",
+      "subtitle": "Lines, types and totals",
+      "short": "read",
+      "clips": [
+        {
+          "id": "03-read",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "read-1",
+              "text": "Open Payroll, Pay Runs, open the paid run, and in the Register click Open on Riley Chen. The header gives the pay date, the status Paid, the statement number and the period."
+            },
+            {
+              "id": "read-2",
+              "text": "Each line starts with its code. Earnings come first: the salary and the bonus. The Type column says Earning, Deduction, Tax or Employer contribution."
+            },
+            {
+              "id": "read-3",
+              "text": "Taxable wages shows what each tax was worked out on. A tax marked employer is paid by the company on top of pay, and is not taken from Riley's pay."
+            },
+            {
+              "id": "read-4",
+              "text": "The 401(k) is a deduction, and the employer match is an employer contribution. The child support line is the garnishment order."
+            },
+            {
+              "id": "read-5",
+              "text": "Gross and Net pay close the table. A line cut because net pay was too small shows a cut badge, and warnings show at the top of the page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The pay stub",
+      "subtitle": "A PDF for the person",
+      "short": "stub",
+      "clips": [
+        {
+          "id": "04-stub",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stub-1",
+              "text": "Click Download the Stub. The PDF lists the same lines, with a Current column and a Year to date column."
+            },
+            {
+              "id": "stub-2",
+              "text": "What the employer pays on top is listed apart, under Paid by your employer, and the stub ends with how net pay was paid."
+            },
+            {
+              "id": "stub-3",
+              "text": "A draft statement's stub is marked DRAFT and has no year-to-date column, and a voided statement's stub is marked VOID."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "A take-home bonus",
+      "subtitle": "The gross worked out from the net",
+      "short": "take-home",
+      "clips": [
+        {
+          "id": "05-take-home",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "net-1",
+              "text": "The next period's regular run is open. Riley was promised a bonus of 500 in hand, after taxes."
+            },
+            {
+              "id": "net-2",
+              "text": "Choose Riley Chen and BONUS, type 500 under Amount, then open A take-home amount, or an amount earned in earlier weeks, and tick The amount is what the person takes home. Click Add."
+            },
+            {
+              "id": "net-3",
+              "text": "Click Calculate and open Riley's statement. The bonus line is larger than 500: Payroll worked out the gross so that the taxes on it are paid too. Only one take-home amount a person a run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Earned in earlier weeks",
+      "subtitle": "A commission that raises the overtime rate",
+      "short": "earned",
+      "clips": [
+        {
+          "id": "06-earned",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ern-1",
+              "text": "Jordan Smith earned a commission of 400 during the last period, which is already paid and had overtime."
+            },
+            {
+              "id": "ern-2",
+              "text": "Choose Jordan and COMM, type 400 under Amount, open the same line, and enter the last period's first and last days under Earned from and Earned to. Click Add."
+            },
+            {
+              "id": "ern-3",
+              "text": "Jordan's statement now has the commission and a second line: the overtime premium on the regular rate the commission raised in those weeks, paid again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Retro pay",
+      "subtitle": "A raise back to a day already paid",
+      "short": "retro",
+      "clips": [
+        {
+          "id": "07-retro",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ret-1",
+              "text": "Sam Rivera's raise was added on his staff Pay card from the first day of the last period, which was already paid."
+            },
+            {
+              "id": "ret-2",
+              "text": "The regular run finds it on its own. Sam's statement has a retro pay line for the earlier period: the difference between the raised salary and what was paid."
+            },
+            {
+              "id": "ret-3",
+              "text": "Retro pay is paid once. It reaches back only to the day under Retro pay from on the pay profile, when one is set."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Every statement shows its lines, its stub keeps the year's totals, and take-home, earlier and retro amounts are worked out for you. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
