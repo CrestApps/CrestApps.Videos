@@ -1,0 +1,101 @@
+{
+  "title": "Writing and Printing Checks: Numbers, Print Runs and Reprints | CrestApps for Orchard Core",
+  "description": "A check typed into a document leaves no trace of which numbers were used or what was printed twice, and pre-printed checks already carry their numbers. With Checks in the CrestApps Banking module, every check is written into one register, numbered for its bank account, printed with your layout as a PDF with vouchers, and each sheet of a print run is recorded, including the ones that misprint.\n\nIn this video:\n• Why print checks from the site, and the three ways a check gets its number\n• Next Numbers: the next check number of each account, and loading fresh check stock\n• Write a check: bank account, check number, payee, amount, date, memo and the payee's address\n• Record a check that was written by hand\n• Edit a check before it prints\n• Print checks from the register as one PDF, with vouchers\n• Print queued checks: a print run on pre-printed checks, misprinted sheets and spoiled checks\n• Reprint a printed check with a reason",
+  "hashtags": [
+    "OrchardCore",
+    "Accounting",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "banking",
+    "check printing",
+    "write a check",
+    "check register",
+    "pre-printed checks",
+    "print run",
+    "check numbers",
+    "vouchers",
+    "accounts payable",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why print checks here"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Check numbers and stock"
+    },
+    {
+      "time": "1:58",
+      "title": "Write a check"
+    },
+    {
+      "time": "2:57",
+      "title": "A check written by hand"
+    },
+    {
+      "time": "3:34",
+      "title": "Edit a check before it prints"
+    },
+    {
+      "time": "4:18",
+      "title": "Print checks"
+    },
+    {
+      "time": "4:52",
+      "title": "Print queued checks"
+    },
+    {
+      "time": "6:13",
+      "title": "Reprint a check"
+    },
+    {
+      "time": "6:43",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Checks (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/checks"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/banking"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Banking.Checks"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/checks.md",
+    "src/CrestApps.Docs/docs/modules/banking.md"
+  ],
+  "length": "6:53"
+}
