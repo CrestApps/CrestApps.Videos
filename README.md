@@ -242,7 +242,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Payroll Year End: Close the Year, W-2 and 1099 Statements](videos/payroll-year-end) | 6:32 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Phone Number Verification: Know Which Numbers Are Real](videos/phone-number-verification) | 7:01 | [https://youtu.be/QOQuK-uZCqE](https://youtu.be/QOQuK-uZCqE) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale: Sell at the Counter with the Same Store](videos/point-of-sale) | 7:07 | [https://youtu.be/LpA6cG-NbIo](https://youtu.be/LpA6cG-NbIo) | CrestApps/CrestApps.OrchardCore |
-| [Point of Sale Departments: Sell by Amount With Department Keys](videos/point-of-sale-departments) | 6:10 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Point of Sale Departments: Sell by Amount With Department Keys](videos/point-of-sale-departments) | 6:10 | [https://youtu.be/BBZ-etWnnNs](https://youtu.be/BBZ-etWnnNs) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale: A Day at the Till, Step by Step, and What the Manager Sees](videos/point-of-sale-till) | 3:48 | [https://youtu.be/HNvneGREEaE](https://youtu.be/HNvneGREEaE) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale Web Register: Ring Up Sales in the Browser](videos/point-of-sale-web-register) | 6:03 | [https://youtu.be/sDO2f7dTRNs](https://youtu.be/sDO2f7dTRNs) | CrestApps/CrestApps.OrchardCore |
 | [Product Bundles, Grouped Products, Upsells and Compare](videos/product-bundles-and-recommendations) | 5:15 | [https://youtu.be/_1Ai16kiVbs](https://youtu.be/_1Ai16kiVbs) | CrestApps/CrestApps.OrchardCore |
