@@ -1,0 +1,248 @@
+{
+  "title": "Lessons: Pages, Videos, Files, Links and Acknowledgements",
+  "output": "learning-lessons",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Lessons: Pages, Videos, Files, Links and Acknowledgements",
+      "subtitle": "What a course is made of",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Lessons are the items of a course: pages, videos, files, links, acknowledgements and text. This video shows how to add each kind, and how to say when a lesson counts as done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why lesson kinds",
+      "subtitle": "What a course is made of",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Training material comes in many shapes: a page to read, a video to watch, a handbook to download, a policy to confirm."
+            },
+            {
+              "id": "why-2",
+              "text": "If the site cannot tell whether a learner opened, watched or confirmed something, completion is a matter of trust."
+            },
+            {
+              "id": "why-3",
+              "text": "Each lesson kind in Learning knows how it is completed, and the site records that for every learner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The course's list and the Course item card",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Lessons are content items that belong to one course. You create them from the course's own list of items."
+            },
+            {
+              "id": "how-2",
+              "text": "Every lesson has a Course item card: how it is completed, its estimated time, and whether it is a free preview."
+            },
+            {
+              "id": "how-3",
+              "text": "Each kind adds its own fields: files for a page, the video and its captions, a link, or the statement to confirm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "A page lesson",
+      "subtitle": "Text to read, with files",
+      "short": "page",
+      "clips": [
+        {
+          "id": "03-page",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "page-1",
+              "text": "Open Learning, Courses and click the title of the course to open its list of items. From the create menu, choose Page lesson."
+            },
+            {
+              "id": "page-2",
+              "text": "Enter a Title and write the lesson in the body. Attached files are files the learner can open with the lesson; only people who may open the lesson can open them."
+            },
+            {
+              "id": "page-3",
+              "text": "On the Course item card, Completed says when the lesson counts as done: When the learner opens it, When the learner marks it done, or After a minimum time on it."
+            },
+            {
+              "id": "page-4",
+              "text": "For a minimum time, enter Minimum time in minutes. Estimated time tells learners how long to plan for."
+            },
+            {
+              "id": "page-5",
+              "text": "Free preview lets anyone open this item and its files, enrolled or not. Publish the lesson, and it is part of the course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A video lesson",
+      "subtitle": "A file or a link, captions and a transcript",
+      "short": "video",
+      "clips": [
+        {
+          "id": "04-video",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "vid-1",
+              "text": "Create a Video lesson. Video file takes an MP4 or WebM file, and large files upload in parts. Captions takes a WebVTT file with the captions of the video."
+            },
+            {
+              "id": "vid-2",
+              "text": "Instead of a file, enter a Video-site link to play a video hosted on a video site."
+            },
+            {
+              "id": "vid-3",
+              "text": "On the Video card, Share to watch is how much of the video file the learner must watch for the item to be completed by watching."
+            },
+            {
+              "id": "vid-4",
+              "text": "Enter the Length in minutes, and the share a learner watched is checked against the time since they opened the video. Without it, the share is what the browser reports, and reports mark it so."
+            },
+            {
+              "id": "vid-5",
+              "text": "Transcript is shown under the player, for people who cannot hear or prefer to read. A video completes When the learner has watched enough of the video, when they open it, or when they mark it done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "File and link lessons",
+      "subtitle": "Something to download, somewhere to go",
+      "short": "files",
+      "clips": [
+        {
+          "id": "05-file-link",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "file-1",
+              "text": "A File lesson holds the Files of the lesson, such as a handbook. Learners see each file under the name it had when you uploaded it."
+            },
+            {
+              "id": "file-2",
+              "text": "A Link lesson has one required field, Link: the page the learner opens. Both kinds complete when the learner opens them, or when the learner marks them done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "An acknowledgement",
+      "subtitle": "A statement the learner confirms",
+      "short": "acknowledgement",
+      "clips": [
+        {
+          "id": "06-ack",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ack-1",
+              "text": "An Acknowledgement asks the learner to confirm a statement. Write the Statement to confirm; the editor proposes I have read and understood this policy."
+            },
+            {
+              "id": "ack-2",
+              "text": "The learner ticks the statement to complete the item, and their confirmation keeps the statement and the version they saw."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Text between lessons",
+      "subtitle": "Shown in place, never tracked",
+      "short": "text",
+      "clips": [
+        {
+          "id": "07-text",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "text-1",
+              "text": "A Text item holds text, pictures or video shown in place in the course outline and in the player, before the next item. Use it to introduce a section."
+            },
+            {
+              "id": "text-2",
+              "text": "Text is never completed, graded or required, so its Course item card has no completion setting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The course's items",
+      "subtitle": "Drafts and published lessons",
+      "clips": [
+        {
+          "id": "08-items",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "itm-1",
+              "text": "Back in the course's list, every item is shown with its kind and its status. Learners see only published items, so a lesson in draft stays hidden from them."
+            },
+            {
+              "id": "itm-2",
+              "text": "A lesson belongs to the course as soon as it is created. Until you place it in a section on the course's Outline card, it is in the course but not in the outline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Six kinds of items, each with its own way of being completed, make up a course. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
