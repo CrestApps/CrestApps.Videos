@@ -1,0 +1,253 @@
+{
+  "title": "Course Surveys: Feedback Surveys and Choices",
+  "output": "learning-course-surveys",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Course Surveys: Feedback Surveys and Choices",
+      "subtitle": "Ask learners what they think, inside the course",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A course can ask its learners questions. This video shows how to add a feedback survey and a choice to a course, design and publish their questions, make a survey anonymous, see what learners see, and read the totals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why course surveys",
+      "subtitle": "Feedback where the learning happens",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "You want to know what learners thought of a course: whether the content was clear, whether the instructor helped, what to improve."
+            },
+            {
+              "id": "why-2",
+              "text": "A form sent afterwards reaches few people, and nothing ties its answers to the course or tells you who still has to answer."
+            },
+            {
+              "id": "why-3",
+              "text": "A feedback survey or a choice is an item of the course itself. Learners answer it in the course, and answering completes the item like any other lesson."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two course items, each with a survey of its own",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Learning Surveys feature adds two kinds of course item: the Feedback survey, with as many questions as you like, and the Choice, one question answered as a poll."
+            },
+            {
+              "id": "how-2",
+              "text": "Each item owns a survey of the Surveys module. Its questions, its anonymity, its close date and its totals are that survey's, and you reach them from the item's editor."
+            },
+            {
+              "id": "how-3",
+              "text": "Learners answer through their enrollment, so only people who may open the item can answer, and each learner answers once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a feedback survey",
+      "subtitle": "A course item that creates its survey when saved",
+      "short": "feedback-survey",
+      "clips": [
+        {
+          "id": "03-feedback",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fb-1",
+              "text": "Open Learning, Courses, open Workplace Safety Basics, and in its list of items create a Feedback survey. Enter a Title, and an Introduction that learners read before they answer."
+            },
+            {
+              "id": "fb-2",
+              "text": "The Survey card says to save the item first, because saving creates its survey. On the Course item card, Completed is set to when the learner hands in work: for a survey, that is when they answer."
+            },
+            {
+              "id": "fb-3",
+              "text": "Publish the item and open it again. The Survey card shows the survey's status, the questions in the draft, and a warning: learners can answer once the survey is published."
+            },
+            {
+              "id": "fb-4",
+              "text": "Three buttons lead to the survey: Edit Questions, Access and Settings, and Totals. Then place the item in a section on the course's Outline card, like any other item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Design and publish the questions",
+      "subtitle": "Start from the course feedback template",
+      "short": "questions",
+      "clips": [
+        {
+          "id": "04-design",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "q-1",
+              "text": "Click Edit Questions. The survey designer opens with the course feedback template: three star ratings, for the course overall, the content and the instructor, and a question that asks what to improve."
+            },
+            {
+              "id": "q-2",
+              "text": "Pick a question in the outline to change it, or add one with Add a Question. Every question type and logic rule of Surveys is available here; the Surveys videos cover the designer."
+            },
+            {
+              "id": "q-3",
+              "text": "Click Publish, look over the checks, and publish the first version. Later changes stay in a draft until you publish again, and the item's editor shows an Unpublished changes badge until then."
+            },
+            {
+              "id": "q-4",
+              "text": "The designer links back to the course item. Its Survey card shows the status Open, the number of questions and the published version, and the warning is gone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Anonymity and closing",
+      "subtitle": "The survey's own access settings",
+      "short": "anonymity",
+      "clips": [
+        {
+          "id": "05-access",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Click Access and Settings. Under Responses, choose Anonymous: record nobody, so the course staff see answers without names. Choose before the first response: anonymity cannot change once the survey has responses."
+            },
+            {
+              "id": "acc-2",
+              "text": "Minimum group size hides totals of groups smaller than that number. Closes sets the date after which nobody can answer, and Statement asks each learner to accept a sentence before they start."
+            },
+            {
+              "id": "acc-3",
+              "text": "For an anonymous survey, the learner's progress records only the day they answered, not the time, so the time cannot tie a person to a response. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Add a choice",
+      "subtitle": "One question, answered as a poll",
+      "short": "choice",
+      "clips": [
+        {
+          "id": "06-choice",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ch-1",
+              "text": "Back in the course, create a Choice. It has the same Title and Introduction, and its card is named Choice. Publish it: its survey starts as a poll with one question."
+            },
+            {
+              "id": "ch-2",
+              "text": "Click Edit Questions, write the question and its choices, and open Survey Settings. Under Totals of all responses, choose After they answer, so learners see how everyone answered. Then publish the survey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "What learners see",
+      "subtitle": "Answer in the course, once",
+      "short": "learners",
+      "clips": [
+        {
+          "id": "07-learner",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lr-1",
+              "text": "Jamie Chen is enrolled in the course and opens Course Feedback in the course player. A line says the answers are anonymous: the course staff see them without a name."
+            },
+            {
+              "id": "lr-2",
+              "text": "Jamie clicks Answer the Survey. The questions open on the survey page; Jamie rates the course, writes a suggestion and clicks Submit. The last page links back to the course."
+            },
+            {
+              "id": "lr-3",
+              "text": "Back in the player the item is completed, and it counts in Jamie's course progress. A survey gives no grade, so it never changes the course grade."
+            },
+            {
+              "id": "lr-4",
+              "text": "On the choice, Jamie picks an option, submits, and sees how everyone answered. A survey that is closed or not yet published says This survey is not open instead of showing the button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Read the totals",
+      "subtitle": "The Surveys reports, filtered to this survey",
+      "short": "totals",
+      "clips": [
+        {
+          "id": "08-totals",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tot-1",
+              "text": "As course staff, open the feedback survey's editor and click Totals. The Survey Results report opens for this survey: how many answered, the average of each rating, the share of each choice, and the written answers."
+            },
+            {
+              "id": "tot-2",
+              "text": "The Survey Responses report lists each response, with its answers beside it. Both reports open to the course's staff, and an anonymous survey shows no names in either."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Feedback surveys and choices put your questions inside the course, complete when the learner answers, and send their totals to the Surveys reports. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
