@@ -345,7 +345,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Commerce Webhooks: Tell Another System When Orders, Shipments and Stock Change](videos/webhooks) | 5:53 | [https://youtu.be/0oMUwHf6pOs](https://youtu.be/0oMUwHf6pOs) | CrestApps/CrestApps.OrchardCore |
 | [The CrestApps Wizard: Settings, Resuming, Access and Workflow Events](videos/wizard) | 4:04 | [https://youtu.be/KSx8kzxY204](https://youtu.be/KSx8kzxY204) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Attendance: Late Starts, No-Shows and Attendance Points](videos/workforce-attendance) | 4:27 | [https://youtu.be/JQ3a3b5cgjU](https://youtu.be/JQ3a3b5cgjU) | CrestApps/CrestApps.OrchardCore |
-| [Contact Center Adherence: Do Agents Follow Their Schedule?](videos/workforce-contact-center-adherence) | 6:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Adherence: Do Agents Follow Their Schedule?](videos/workforce-contact-center-adherence) | 6:48 | [https://youtu.be/HUH7QuFiSZY](https://youtu.be/HUH7QuFiSZY) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Forecasting: Staff Every 15 Minutes to Your Service Goal](videos/workforce-contact-center-forecasting) | 6:34 | [https://youtu.be/1HLP2nHaPWo](https://youtu.be/1HLP2nHaPWo) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Intraday: Watch the Day, Offer Hours, Plan Headcount](videos/workforce-contact-center-intraday) | 5:42 | [https://youtu.be/KR7k9rV_4Do](https://youtu.be/KR7k9rV_4Do) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
