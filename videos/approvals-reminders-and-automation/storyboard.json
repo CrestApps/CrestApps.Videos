@@ -1,0 +1,257 @@
+{
+  "title": "Approvals: Reminders and Automation",
+  "output": "approvals-reminders-and-automation",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Approvals: Reminders and Automation",
+      "subtitle": "Workflows, notices, permissions and reports",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A request that waits too long holds up the work behind it. This video shows the reminder workflow for approvers, the approval events and tasks for your own workflows, and the permissions, audit trail, report data and deployment steps of Approvals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automate approvals",
+      "subtitle": "Nothing waits unnoticed",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An approver is told once, when the request is made. On a busy day that notice is read and forgotten."
+            },
+            {
+              "id": "why-2",
+              "text": "Meanwhile a pay run cannot be processed, and the person who asked has to chase the answer."
+            },
+            {
+              "id": "why-3",
+              "text": "A workflow can remind the approvers while a request waits, and other workflows can react when a request is approved, rejected or withdrawn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Events, tasks and records",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With Workflows on, Approvals adds events that start a workflow, and tasks that ask for, read, approve or reject a request."
+            },
+            {
+              "id": "how-2",
+              "text": "A recipe adds a ready-made reminder workflow, turned off until you enable it."
+            },
+            {
+              "id": "how-3",
+              "text": "With Notifications on, each person chooses how they are told. Roles, the audit trail, the Report Builder and deployment plans cover the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add the reminder workflow",
+      "subtitle": "A recipe adds it, turned off",
+      "short": "Remind approvers",
+      "clips": [
+        {
+          "id": "03-recipe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Open Tools, Recipes, and search for remind. The recipe Automation: remind approvers adds a workflow that reminds the approvers of a request while it waits. Click Run."
+            },
+            {
+              "id": "rec-2",
+              "text": "Open Design, Workflows. The workflow Remind approvers of pending requests is there, and it is turned off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "How the reminder works",
+      "subtitle": "A loop that ends with the decision",
+      "clips": [
+        {
+          "id": "04-workflow",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "Click Edit. The workflow starts with the event Approval requested, then waits for a timer, Every morning at 9."
+            },
+            {
+              "id": "wf-2",
+              "text": "Still waiting reads where the request is. Only when it is Pending does Remind the approvers send a notification, and the workflow goes back to the timer."
+            },
+            {
+              "id": "wf-3",
+              "text": "The timer runs on weekdays at nine, in the site's time. Open it to choose another schedule."
+            },
+            {
+              "id": "wf-4",
+              "text": "The workflow does nothing until you turn it on: open its Workflow tab, tick Enabled, and publish."
+            },
+            {
+              "id": "wf-5",
+              "text": "From then on, the approvers of a waiting request get a notice each morning, Waiting for your approval, with a link to the request."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Approval events",
+      "subtitle": "Start a workflow when something happens",
+      "short": "Workflow events",
+      "clips": [
+        {
+          "id": "05-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "In a workflow of your own, open Approvals in the Activities list. There are six events: Approval Requested, Approval Partly Approved, Approval Stage Approved, Approval Approved, Approval Rejected and Approval Canceled."
+            },
+            {
+              "id": "ev-2",
+              "text": "Partly Approved starts when a stage has an approval and needs more. Stage Approved starts when a stage is complete and the next one begins."
+            },
+            {
+              "id": "ev-3",
+              "text": "Each event has one setting, Approval type. Enter a type's name, such as PayRun, to react to that type only, or leave it empty for every type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Approval tasks",
+      "subtitle": "Ask, read, approve or reject",
+      "short": "Workflow tasks",
+      "clips": [
+        {
+          "id": "06-tasks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "On the Tasks tab, Approvals lists four tasks: Request Approval, Approve Request, Reject Request and Get Approval Request."
+            },
+            {
+              "id": "task-2",
+              "text": "Request Approval asks for an approval from a workflow. It takes the Approval type, a Policy or none, the Subject id, a Title, the Subject page, and an Amount for policies chosen by amount."
+            },
+            {
+              "id": "task-3",
+              "text": "Approve Request and Reject Request decide as the person the workflow runs for, and a rejection needs a note. Get Approval Request branches on the status: Pending, Approved, Rejected or Canceled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Choose how you are told",
+      "subtitle": "Two kinds of notification",
+      "clips": [
+        {
+          "id": "07-preferences",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pref-1",
+              "text": "On a user's page, Notifications lists the kinds of notice. Approvals adds two: Approvals to decide, when someone asks for your approval, and Approval decisions, when a request you made is approved or rejected. Each person chooses how each kind reaches them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Permissions and audit trail",
+      "subtitle": "Who may see and change what",
+      "clips": [
+        {
+          "id": "08-control",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ctl-1",
+              "text": "Under Access Control, Roles, Approvals has three permissions. Manage approval policies is for the policy pages. View approval requests opens the All requests tab, and Manage approval requests also lets a person withdraw any request."
+            },
+            {
+              "id": "ctl-2",
+              "text": "Deciding needs none of them: being named by the policy is enough. With Audit Trail on, every policy that is added, changed or removed is recorded with who did it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Reports and deployment",
+      "subtitle": "Use the data, move the setup",
+      "clips": [
+        {
+          "id": "09-data",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "data-1",
+              "text": "The Report Builder gets an Approvals source with one data set, Approval requests: a row per request, with its policy, status, who asked, who decided, and the hours it took to decide."
+            },
+            {
+              "id": "data-2",
+              "text": "A deployment plan has a step for the requests too. Approval requests exports them with their decisions as history, which the other site never decides again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Reminders keep requests moving, and events and tasks tie approvals into your own workflows. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
