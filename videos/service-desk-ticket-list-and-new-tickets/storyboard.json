@@ -1,0 +1,241 @@
+{
+  "title": "Service Desk: The Ticket List and New Tickets",
+  "output": "service-desk-ticket-list-and-new-tickets",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: The Ticket List and New Tickets",
+      "subtitle": "Find your work, and open a ticket",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The ticket list is where agents find their work, and New Ticket is how they open a ticket for someone who calls, writes or stops by. This video covers saved views, search, filters, actions on several tickets, and the whole ticket form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why the ticket list",
+      "subtitle": "What should I work on next?",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An agent's day starts with one question: what should I work on next? Without a good list, the answer is whatever someone shouted about last."
+            },
+            {
+              "id": "why-2",
+              "text": "The ticket list shows only the tickets you may see, with their status, priority, people and next due time, and narrows them down with views, search and filters."
+            },
+            {
+              "id": "why-3",
+              "text": "And when a request doesn't arrive by itself, an agent opens the ticket for the requester, with the right type, category and desk from the start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Views, filters, actions and a form",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The list is under Service Desk, Tickets. Saved views run across the top, and the search and the filters are above the rows."
+            },
+            {
+              "id": "how-2",
+              "text": "Tick rows to act on several tickets at once: assign them to yourself, set a status, merge them or delete them."
+            },
+            {
+              "id": "how-3",
+              "text": "New Ticket opens a form in four parts: the requester, the routing, the ticket type's own questions, and the first message."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Read the list",
+      "subtitle": "Rows, badges and saved views",
+      "short": "The ticket list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Service Desk, Tickets. The list starts on Still being worked on: every ticket you may see that is not solved or closed."
+            },
+            {
+              "id": "list-2",
+              "text": "Each row shows the ticket's number and subject, then its status, priority and desk. People shows the requester, the assignee and the team."
+            },
+            {
+              "id": "list-3",
+              "text": "Due shows the next service-level target, or Past its target in red, and when the ticket last changed. A Protected badge marks a ticket that holds protected information."
+            },
+            {
+              "id": "list-4",
+              "text": "Click a saved view, such as Unassigned, to fill in the filters in one click. Search finds tickets by number or by words of the subject."
+            },
+            {
+              "id": "list-5",
+              "text": "The layout buttons switch between a list of rows and a grid, with the columns Ticket, Status, People and Due."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Filter and sort",
+      "subtitle": "Narrow the list down",
+      "short": "Filters",
+      "clips": [
+        {
+          "id": "04-filters",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "flt-1",
+              "text": "The filters narrow the list. State chooses between Still being worked on, Solved, Closed and Every state. Status and Priority pick one exactly."
+            },
+            {
+              "id": "flt-2",
+              "text": "Assignee offers Anyone, Me and Nobody. Team, Desk and Type limit the list to one team, one desk or one ticket type."
+            },
+            {
+              "id": "flt-3",
+              "text": "Category takes a category with the ones under it. Service level keeps the tickets that are Past a target, or Due within 4 hours."
+            },
+            {
+              "id": "flt-4",
+              "text": "Sort orders the result: Last changed, Newest, Due first or Highest priority. Filters add up, and each agent still sees only the tickets their permissions allow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Several tickets at once",
+      "subtitle": "Tick rows, choose an action",
+      "short": "Bulk actions",
+      "clips": [
+        {
+          "id": "05-bulk",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bulk-1",
+              "text": "To act on several tickets, tick their boxes. The action menu offers Assign to me, a Set status action for every status, Merge into the oldest, and Delete."
+            },
+            {
+              "id": "bulk-2",
+              "text": "Choose Assign to me. Each ticket is checked on its own: one you may not change is left as it was, with a message."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Open a ticket",
+      "subtitle": "For someone who calls or writes",
+      "short": "Open a ticket",
+      "clips": [
+        {
+          "id": "06-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "new-1",
+              "text": "Click New Ticket and choose the kind of ticket. With one ticket type, the form opens directly."
+            },
+            {
+              "id": "new-2",
+              "text": "In the Requester card, choose who the ticket is for. For someone who is not on the site yet, leave the picker empty and write their Name and E-mail."
+            },
+            {
+              "id": "new-3",
+              "text": "In the Routing card, choose the Category, one level at a time. The category decides which questions apply, and where the ticket goes when Desk is left on The category's desk."
+            },
+            {
+              "id": "new-4",
+              "text": "Priority can stay on The ticket type's default. Then enter the Subject, and answer the questions of the type, such as the laptop model."
+            },
+            {
+              "id": "new-5",
+              "text": "In the Message card, What it is about is the first message of the ticket, as the requester would write it. The requester sees it. Drop files on the box to attach them."
+            },
+            {
+              "id": "new-6",
+              "text": "A login or another secret goes under Protected Information, not in the message; a separate video covers it. Click Create."
+            },
+            {
+              "id": "new-7",
+              "text": "The ticket opens with its number. The desk's routing gave it to a team and, when the desk assigns tickets, to one of the team's members."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "An account's tickets",
+      "subtitle": "From the account's page",
+      "short": "An account's tickets",
+      "clips": [
+        {
+          "id": "07-account",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "With Accounts on, an account's page has a Tickets tab: its latest tickets, how many are open, and New Ticket, which opens the form for that account."
+            },
+            {
+              "id": "acc-2",
+              "text": "View all in the ticket list opens the list with an Account filter, in every state. With the messaging workspace on, Open a Ticket on a conversation starts a ticket from its latest messages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The ticket list narrows every ticket you may see down to the ones to work on next, and New Ticket opens one for anyone who asks. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
