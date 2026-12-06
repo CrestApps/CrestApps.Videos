@@ -1,0 +1,248 @@
+{
+  "title": "Banking Automation and Deployment",
+  "output": "banking-automation-and-deployment",
+  "spoken": {
+    "CRON": "cron"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Banking Automation and Deployment",
+      "subtitle": "Workflows, the Audit Trail and moving to another site",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Banking can run by itself and leave a record of everything sensitive. This video schedules the daily check and batch tasks, starts workflows on banking events, reads the Audit Trail, moves banking to another site, and names its report data sets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automate banking",
+      "subtitle": "Daily chores done, sensitive moments recorded",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some banking chores come back every day: marking checks too old to cash, and recording bank file payments as paid once the bank had time to return them."
+            },
+            {
+              "id": "why-2",
+              "text": "Other moments need a trace: who saw a full account number, who changed one, who edited a check, and who downloaded a bank file."
+            },
+            {
+              "id": "why-3",
+              "text": "Workflows do the daily chores and react to changes, the Audit Trail keeps the trace, and deployment plans move accounts and history to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three admin tools you already know",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Workflows offers banking events in three categories, Banking, Checks and Disbursements, and two tasks: Mark Stale Checks and Settle Disbursement Batches."
+            },
+            {
+              "id": "how-2",
+              "text": "The Audit Trail records banking events when the Audit Trail feature is on. Every banking event is recorded unless an administrator turns it off."
+            },
+            {
+              "id": "how-3",
+              "text": "Deployment plans export bank accounts, check layouts, the check register and disbursements, and the Report Builder reads three banking data sets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Mark stale checks every day",
+      "subtitle": "A timer and one task",
+      "short": "stale-checks",
+      "clips": [
+        {
+          "id": "03-stale",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stale-1",
+              "text": "Open Workflows. The workflow Mark stale checks daily starts with a Timer Event, whose CRON Expression runs it every day at six in the morning."
+            },
+            {
+              "id": "stale-2",
+              "text": "Its task is Mark Stale Checks. Days until a check is stale is one hundred eighty: a printed check dated longer ago than that becomes Stale, too old for the bank to pay."
+            },
+            {
+              "id": "stale-3",
+              "text": "The number of checks it marked is kept as the workflow's output. Instances lists each run, so you can see when it ran and what it did."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Settle batches every day",
+      "subtitle": "Bank file payments marked paid",
+      "short": "settle-batches",
+      "clips": [
+        {
+          "id": "04-settle",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Click Create Workflow and name it Settle bank file batches. Start it with a Timer Event that runs once a day."
+            },
+            {
+              "id": "set-2",
+              "text": "Add the task Settle Disbursement Batches. Days after release is how long the bank has to return a payment, such as three days."
+            },
+            {
+              "id": "set-3",
+              "text": "Each day, a released batch older than that is settled: its payments the bank did not return are recorded as paid, and a test entry that settles verifies its bank account. Save the workflow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "React to banking events",
+      "subtitle": "Start a workflow when something changes",
+      "short": "banking-events",
+      "clips": [
+        {
+          "id": "05-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "evt-1",
+              "text": "Create another workflow and add an event. Banking has Bank Account Changed, for an account added, changed or removed, and Bank Account Status Changed."
+            },
+            {
+              "id": "evt-2",
+              "text": "Bank Account Status Changed can start only for one status. Choose Verified, then follow it with any task, such as an email to the payroll team. Events never carry an account number."
+            },
+            {
+              "id": "evt-3",
+              "text": "Checks has an event for each step of a check's life, such as Check Printed, Check Voided and Check Stale. Disbursements has events for payments and batches, such as Disbursement Returned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Audit Trail",
+      "subtitle": "Who saw, changed and downloaded what",
+      "short": "audit-trail",
+      "clips": [
+        {
+          "id": "06-audit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "aud-1",
+              "text": "Open Audit Trail and filter by the category Banking. Bank account number shown records each time someone saw a full number, with who and when."
+            },
+            {
+              "id": "aud-2",
+              "text": "Other Banking events record an account added, changed, given another number, verified or closed, and removed. The entries never hold the number itself."
+            },
+            {
+              "id": "aud-3",
+              "text": "The category Checks has Check edited, with what changed on a check before it printed. Disbursements has Bank file sent, for each download or delivery of a bank file."
+            },
+            {
+              "id": "aud-4",
+              "text": "Under Settings, Audit Trail, the events to record are listed by category. Every banking event is on by default."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move banking to another site",
+      "subtitle": "Deployment plans and their banking steps",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "07-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "Open Tools, Deployments, create a plan, and click Add Step. Bank accounts exports every account, with only the last digits of its number."
+            },
+            {
+              "id": "dep-2",
+              "text": "Include the account numbers writes the routing and account numbers in clear text, so the other site can protect them. Each exported number is recorded in the Audit Trail, so keep the file safe."
+            },
+            {
+              "id": "dep-3",
+              "text": "Add Check register and Disbursements. They export the history: the other site never prints or sends it again."
+            },
+            {
+              "id": "dep-4",
+              "text": "Run the plan to download the file and import it on the other site. Accounts imported without their numbers arrive Unverified, and their numbers are entered there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Report on banking",
+      "subtitle": "Three data sets for the Report Builder",
+      "clips": [
+        {
+          "id": "08-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "In the Report Builder, a report can read three banking data sets: Bank accounts, from the source Banking, Check register, from Checks, and Disbursements. The Report Builder videos show how to build one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Let workflows do the daily banking chores, let the Audit Trail keep the record, and move it all with a deployment plan. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

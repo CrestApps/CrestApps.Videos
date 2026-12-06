@@ -1,0 +1,272 @@
+1
+00:00:01,000 --> 00:00:05,675
+Banking can run by itself and leave a record of everything sensitive.
+
+2
+00:00:05,675 --> 00:00:11,099
+This video schedules the daily check and batch tasks, starts workflows on banking
+
+3
+00:00:11,099 --> 00:00:17,270
+events, reads the Audit Trail, moves banking to another site, and names its report data sets.
+
+4
+00:00:21,870 --> 00:00:24,570
+Some banking chores come back every day:
+
+5
+00:00:24,570 --> 00:00:29,148
+marking checks too old to cash, and recording bank file payments as paid
+
+6
+00:00:29,148 --> 00:00:31,730
+once the bank had time to return them.
+
+7
+00:00:32,480 --> 00:00:34,407
+Other moments need a trace:
+
+8
+00:00:34,407 --> 00:00:38,670
+who saw a full account number, who changed one, who edited a check,
+
+9
+00:00:38,670 --> 00:00:40,830
+and who downloaded a bank file.
+
+10
+00:00:41,580 --> 00:00:46,231
+Workflows do the daily chores and react to changes, the Audit Trail keeps
+
+11
+00:00:46,231 --> 00:00:50,940
+the trace, and deployment plans move accounts and history to another site.
+
+12
+00:00:55,140 --> 00:01:02,298
+Workflows offers banking events in three categories, Banking, Checks and Disbursements, and two tasks:
+
+13
+00:01:02,298 --> 00:01:06,010
+Mark Stale Checks and Settle Disbursement Batches.
+
+14
+00:01:06,760 --> 00:01:11,555
+The Audit Trail records banking events when the Audit Trail feature is on.
+
+15
+00:01:11,555 --> 00:01:16,050
+Every banking event is recorded unless an administrator turns it off.
+
+16
+00:01:16,800 --> 00:01:23,015
+Deployment plans export bank accounts, check layouts, the check register and disbursements, and
+
+17
+00:01:23,015 --> 00:01:26,400
+the Report Builder reads three banking data sets.
+
+18
+00:01:30,559 --> 00:01:31,828
+Open Workflows.
+
+19
+00:01:31,828 --> 00:01:36,663
+The workflow Mark stale checks daily starts with a Timer Event, whose CRON
+
+20
+00:01:36,663 --> 00:01:40,109
+Expression runs it every day at six in the morning.
+
+21
+00:01:51,340 --> 00:01:53,453
+Its task is Mark Stale Checks.
+
+22
+00:01:53,453 --> 00:01:56,739
+Days until a check is stale is one hundred eighty:
+
+23
+00:01:56,739 --> 00:02:01,139
+a printed check dated longer ago than that becomes Stale, too old for
+
+24
+00:02:01,139 --> 00:02:02,430
+the bank to pay.
+
+25
+00:02:03,270 --> 00:02:07,349
+The number of checks it marked is kept as the workflow's output.
+
+26
+00:02:07,349 --> 00:02:11,720
+Instances lists each run, so you can see when it ran and what it did.
+
+27
+00:02:15,904 --> 00:02:20,026
+Click Create Workflow and name it Settle bank file batches.
+
+28
+00:02:20,026 --> 00:02:23,514
+Start it with a Timer Event that runs once a day.
+
+29
+00:02:42,358 --> 00:02:45,099
+Add the task Settle Disbursement Batches.
+
+30
+00:02:45,099 --> 00:02:49,180
+Days after release is how long the bank has to return a payment,
+
+31
+00:02:49,180 --> 00:02:50,638
+such as three days.
+
+32
+00:02:51,090 --> 00:02:54,661
+Each day, a released batch older than that is settled:
+
+33
+00:02:54,661 --> 00:02:58,828
+its payments the bank did not return are recorded as paid, and a
+
+34
+00:02:58,828 --> 00:03:02,161
+test entry that settles verifies its bank account.
+
+35
+00:03:02,161 --> 00:03:03,590
+Save the workflow.
+
+36
+00:03:07,774 --> 00:03:10,594
+Create another workflow and add an event.
+
+37
+00:03:10,594 --> 00:03:15,694
+Banking has Bank Account Changed, for an account added, changed or removed, and
+
+38
+00:03:15,694 --> 00:03:17,734
+Bank Account Status Changed.
+
+39
+00:03:31,158 --> 00:03:35,088
+Bank Account Status Changed can start only for one status.
+
+40
+00:03:35,088 --> 00:03:40,616
+Choose Verified, then follow it with any task, such as an email to the payroll team.
+
+41
+00:03:40,616 --> 00:03:43,258
+Events never carry an account number.
+
+42
+00:03:43,719 --> 00:03:47,543
+Checks has an event for each step of a check's life, such as
+
+43
+00:03:47,543 --> 00:03:50,439
+Check Printed, Check Voided and Check Stale.
+
+44
+00:03:50,439 --> 00:03:55,479
+Disbursements has events for payments and batches, such as Disbursement Returned.
+
+45
+00:03:59,667 --> 00:04:03,389
+Open Audit Trail and filter by the category Banking.
+
+46
+00:04:03,389 --> 00:04:09,487
+Bank account number shown records each time someone saw a full number, with who and when.
+
+47
+00:04:16,532 --> 00:04:24,042
+Other Banking events record an account added, changed, given another number, verified or closed, and removed.
+
+48
+00:04:24,042 --> 00:04:27,112
+The entries never hold the number itself.
+
+49
+00:04:27,565 --> 00:04:33,035
+The category Checks has Check edited, with what changed on a check before it printed.
+
+50
+00:04:33,035 --> 00:04:38,145
+Disbursements has Bank file sent, for each download or delivery of a bank file.
+
+51
+00:04:40,191 --> 00:04:45,429
+Under Settings, Audit Trail, the events to record are listed by category.
+
+52
+00:04:45,429 --> 00:04:48,281
+Every banking event is on by default.
+
+53
+00:04:52,473 --> 00:04:56,878
+Open Tools, Deployments, create a plan, and click Add Step.
+
+54
+00:04:56,878 --> 00:05:02,503
+Bank accounts exports every account, with only the last digits of its number.
+
+55
+00:05:13,210 --> 00:05:18,397
+Include the account numbers writes the routing and account numbers in clear text,
+
+56
+00:05:18,397 --> 00:05:20,841
+so the other site can protect them.
+
+57
+00:05:20,841 --> 00:05:25,670
+Each exported number is recorded in the Audit Trail, so keep the file safe.
+
+58
+00:05:26,122 --> 00:05:28,788
+Add Check register and Disbursements.
+
+59
+00:05:28,788 --> 00:05:30,648
+They export the history:
+
+60
+00:05:30,648 --> 00:05:33,872
+the other site never prints or sends it again.
+
+61
+00:05:49,573 --> 00:05:53,776
+Run the plan to download the file and import it on the other site.
+
+62
+00:05:53,776 --> 00:05:59,673
+Accounts imported without their numbers arrive Unverified, and their numbers are entered there.
+
+63
+00:06:03,862 --> 00:06:08,155
+In the Report Builder, a report can read three banking data sets:
+
+64
+00:06:08,155 --> 00:06:13,777
+Bank accounts, from the source Banking, Check register, from Checks, and Disbursements.
+
+65
+00:06:13,777 --> 00:06:17,042
+The Report Builder videos show how to build one.
+
+66
+00:06:19,042 --> 00:06:23,020
+Let workflows do the daily banking chores, let the Audit Trail keep the
+
+67
+00:06:23,020 --> 00:06:25,759
+record, and move it all with a deployment plan.
+
+68
+00:06:25,759 --> 00:06:27,102
+Thanks for watching.
+
