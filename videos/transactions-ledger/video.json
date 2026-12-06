@@ -1,0 +1,105 @@
+{
+  "title": "Transactions: Payments, Customer Credit, Adjustments and Reminders | CrestApps for Orchard Core",
+  "description": "An order paid later, an invoice, a payment of an installment plan: each is money a customer owes, and each can be paid in parts, late, or not at all. In CrestApps for Orchard Core every such balance is a transaction. Its page shows the total, what was paid, what was taken off and what is still outstanding, with a timeline of everything that was done, and it is where you record a payment, keep an overpayment as customer credit, adjust or waive an amount, take an entry back, send or pause reminders, and close the balance.\n\nIn this video:\n• Why a ledger, and how the list, the Summary, the Timeline and the actions fit together\n• Find a transaction: search, the status filter and the source filter\n• Read a transaction: the Summary and the Timeline\n• Record a payment that arrived outside the site\n• Overpayments and customer credit\n• Adjust or waive what is owed, and take back a payment or an adjustment\n• Send a reminder, send the invoice, and pause the scheduled reminders\n• A balance charged to a saved card\n• Notes, Mark as Paid, and Cancel Transaction",
+  "hashtags": [
+    "OrchardCore",
+    "Payments",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "transactions",
+    "accounts receivable",
+    "ledger",
+    "record payment",
+    "store credit",
+    "payment reminders",
+    "write-off",
+    "invoicing",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Commerce and Store"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why a ledger"
+    },
+    {
+      "time": "0:54",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:27",
+      "title": "Find a transaction"
+    },
+    {
+      "time": "2:05",
+      "title": "Read a transaction"
+    },
+    {
+      "time": "2:33",
+      "title": "Record a payment"
+    },
+    {
+      "time": "3:13",
+      "title": "Overpayments and customer credit"
+    },
+    {
+      "time": "3:55",
+      "title": "Adjust, waive, and take back"
+    },
+    {
+      "time": "4:48",
+      "title": "Reminders and the invoice"
+    },
+    {
+      "time": "5:24",
+      "title": "A balance charged to a saved card"
+    },
+    {
+      "time": "5:53",
+      "title": "Notes, Mark as Paid, and Cancel"
+    },
+    {
+      "time": "6:31",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Transactions (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/transactions"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/transactions"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Transactions"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/transactions.md",
+    "src/CrestApps.Docs/docs/modules/transactions.md"
+  ],
+  "length": "6:39"
+}
