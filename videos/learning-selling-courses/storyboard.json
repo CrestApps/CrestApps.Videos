@@ -1,0 +1,241 @@
+{
+  "title": "Learning: Selling Courses",
+  "output": "learning-selling-courses",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "SAFE-101": "safe one oh one",
+    "PRIV-101": "priv one oh one"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning: Selling Courses",
+      "subtitle": "A price on a course, and an order that enrolls",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A course can be sold in the store like any other product. This video shows how to price a course, choose what buying it grants, follow a buyer to the first lesson, and see what a canceled order takes back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why sell courses in the store",
+      "subtitle": "One order, one enrollment",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Training is often something people pay for: a public course, a certification track, a year of access to a library of lessons."
+            },
+            {
+              "id": "why-2",
+              "text": "When the store and the school are separate, someone reads each order and enrolls each buyer by hand, and takes the access away again after a refund."
+            },
+            {
+              "id": "why-3",
+              "text": "Learning Commerce joins the two. A course is a product, a paid order enrolls the buyer, and a full refund or a cancellation ends that access."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two sections on the course, and the store you have",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With Learning Commerce on, every course and every learning path has a Product section and a Learning Product section in its editor."
+            },
+            {
+              "id": "how-2",
+              "text": "A course with a price shows that price and Add to Cart on its own page. A course without a price is not for sale, and its page keeps its Enroll button."
+            },
+            {
+              "id": "how-3",
+              "text": "The rest is the store you already have: the cart, checkout, payments and orders, each covered in its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Put a price on a course",
+      "subtitle": "The Product section of the course",
+      "short": "price",
+      "clips": [
+        {
+          "id": "03-price",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "price-1",
+              "text": "Open Learning, Courses, and edit Data Privacy Essentials. Scroll to the Product section. Price is empty, so the course is not for sale yet: the hint under the field says the product is not sold online."
+            },
+            {
+              "id": "price-2",
+              "text": "Enter a Price of 49 and leave the currency on the store's default. SKU is optional; here it is the course code."
+            },
+            {
+              "id": "price-3",
+              "text": "The other product fields work as on any product: a sale price with its dates, volume discounts, role discounts. A course is for the buyer alone, so the cart never takes more than one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "What buying it grants",
+      "subtitle": "The Learning Product section",
+      "short": "grants",
+      "clips": [
+        {
+          "id": "04-grants",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "grant-1",
+              "text": "Below it is the Learning Product section, with the card What buying it grants. With no row ticked, buying the course enrolls the buyer in it, with access that never ends."
+            },
+            {
+              "id": "grant-2",
+              "text": "To grant something else, tick Use on a row. Grants is Enrollment, Learning path, or Seats for an account. Course is This item, or another course you search by its title."
+            },
+            {
+              "id": "grant-3",
+              "text": "Access, in days, ends the access that long after the purchase: 365 for a year. Leave it empty for access with no end. Each row has its own length."
+            },
+            {
+              "id": "grant-4",
+              "text": "Once one row is ticked, the ticked rows are everything the product grants. For a bundle, tick a row for This item and a row for each other course."
+            },
+            {
+              "id": "grant-5",
+              "text": "This course asks for an enrollment key, and a purchase never asks for a key or an approval. Tick Buying it enrolls without the enrollment key or approval, or the cart refuses the course. Then click Publish."
+            },
+            {
+              "id": "grant-6",
+              "text": "A learning path is sold the same way. Its editor has the same two sections, and buying it starts the buyer on the path."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The buyer's side",
+      "subtitle": "From the course page to the first lesson",
+      "short": "buy",
+      "clips": [
+        {
+          "id": "05-buy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "buy-1",
+              "text": "On the site, the course page shows the price and Add to Cart. A visitor who is not signed in is asked to sign in first, because the course goes to their account."
+            },
+            {
+              "id": "buy-2",
+              "text": "Jamie Chen is signed in. Jamie adds the course to the cart and checks out as for any other product."
+            },
+            {
+              "id": "buy-3",
+              "text": "When the order is paid, Jamie is enrolled. The course is on My Learning, and Jamie opens the first lesson."
+            },
+            {
+              "id": "buy-4",
+              "text": "The cart checks the course's rules too. Forklift Operation needs an approval and its box is not ticked, so the cart refuses it and says why. The same happens when the buyer has not completed a prerequisite course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "What the order did",
+      "subtitle": "The order, and the grant on the enrollment",
+      "short": "order",
+      "clips": [
+        {
+          "id": "06-order",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "order-1",
+              "text": "In the admin, open Commerce, Orders. Jamie's order is paid, with the course as its line."
+            },
+            {
+              "id": "order-2",
+              "text": "Open Learning, Enrollments, and Jamie's enrollment in the course. Under Access grants, the purchase is listed as a grant, with the day it was given and, for a product with access days, the day it ends."
+            },
+            {
+              "id": "order-3",
+              "text": "If a grant cannot be made, for example because the course was unpublished after it went in the cart, the reason is added to the order as a note, where staff see it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Refunds and cancellations",
+      "subtitle": "What a canceled order takes back",
+      "short": "refunds",
+      "clips": [
+        {
+          "id": "07-refund",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "refund-1",
+              "text": "A canceled order, or one refunded in full, takes the access back. Open the order and, under Cancel the order, say why and click Cancel Order. Keep Refund everything paid ticked for an online payment. This order was paid by bank transfer, so it is unticked and the money goes back outside the site."
+            },
+            {
+              "id": "refund-2",
+              "text": "Jamie's enrollment loses the grant of the purchase and is withdrawn, because that was its only grant. A partial refund keeps everything."
+            },
+            {
+              "id": "refund-3",
+              "text": "Two things stay. A buyer who already completed the course keeps the completion and its certificate, and a learning path bought in the store is not taken back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Learning Commerce sells a course as a product: a price on the course, a paid order that enrolls the buyer, and a refund that ends the access. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
