@@ -1,0 +1,94 @@
+{
+  "title": "Learning Quizzes: Add a Scored Quiz to a Course | CrestApps for Orchard Core",
+  "description": "At the end of a lesson you want to know what each learner understood, and a separate test tool means a second sign-in and scores copied by hand. A CrestApps Learning quiz is a course item: it owns a scored survey with the questions, the pass mark, the time limit and the attempts, it is scored as each attempt is submitted, and passing it completes the item and feeds the course grade.\n\nIn this video:\n• Why quizzes belong in the course, and how the quiz, its survey and the course item fit together\n• Add a Quiz item to a course and save it to create its survey\n• Write the questions in the survey designer, with right answers and question pools\n• Pass mark, what learners may review, the time limit, and publishing the questions\n• Access code, honor statement, how attempts combine into the grade, completion and weight\n• Attempts, the wait between them, and the dates the quiz opens and closes",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "quiz",
+    "online quiz",
+    "course quiz",
+    "pass mark",
+    "question pools",
+    "timed quiz",
+    "exam",
+    "LMS",
+    "learning management system",
+    "online courses",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why quizzes in a course"
+    },
+    {
+      "time": "0:43",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Add the quiz"
+    },
+    {
+      "time": "2:05",
+      "title": "Write the questions"
+    },
+    {
+      "time": "3:19",
+      "title": "Pass mark, review and time"
+    },
+    {
+      "time": "4:07",
+      "title": "The quiz's own settings"
+    },
+    {
+      "time": "5:12",
+      "title": "Attempts and window"
+    },
+    {
+      "time": "5:56",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Quizzes (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/quizzes"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-assessments"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Assessments"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/quizzes.md",
+    "src/CrestApps.Docs/docs/modules/learning-assessments.md"
+  ],
+  "length": "6:09"
+}

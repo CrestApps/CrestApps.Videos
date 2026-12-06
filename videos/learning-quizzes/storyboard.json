@@ -1,0 +1,243 @@
+{
+  "title": "Learning Quizzes: Add a Quiz to a Course",
+  "output": "learning-quizzes",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning Quizzes: Add a Quiz to a Course",
+      "subtitle": "Scored questions inside the course",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A quiz is a course item with scored questions. This video shows how to add a quiz to a course, write its questions, set the pass mark, the time limit and the attempts, and choose how attempts become a grade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why quizzes in a course",
+      "subtitle": "Know what each learner understood",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "At the end of a lesson you want to know what each learner understood, and the course should not complete until they show it."
+            },
+            {
+              "id": "why-2",
+              "text": "A separate test tool means a second sign-in, scores copied by hand, and a course that cannot tell who passed."
+            },
+            {
+              "id": "why-3",
+              "text": "A quiz sits in the course outline like any lesson. Its attempts are scored as they are submitted, and passing it completes the item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The quiz, its survey and the course item",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each quiz owns a scored survey of the Surveys module. The quiz is the course item; the survey holds the questions and the rules of an attempt."
+            },
+            {
+              "id": "how-2",
+              "text": "The quiz editor links to four pages of that survey: Edit Questions, Attempts and Window, Accommodations and Attempts."
+            },
+            {
+              "id": "how-3",
+              "text": "The quiz itself keeps the access code, the honor statement, how attempts combine into a grade, and its Course item card for completion and weight."
+            },
+            {
+              "id": "how-4",
+              "text": "Quizzes come with the Learning Assessments feature, which turns on Surveys."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add the quiz",
+      "subtitle": "A Quiz item in the course",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Learning, Courses and open the course. In its list of items, create a Quiz. Enter a Title and, in the body, what learners should know before they start."
+            },
+            {
+              "id": "add-2",
+              "text": "The Quiz card says to save the quiz first, because saving creates its survey. Click Save Draft."
+            },
+            {
+              "id": "add-3",
+              "text": "The card then shows the Questions row: the survey's status, how many questions each attempt shows, and a warning that learners can attempt the quiz only once its survey is published."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Write the questions",
+      "subtitle": "The survey designer",
+      "short": "questions",
+      "clips": [
+        {
+          "id": "04-questions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "q-1",
+              "text": "Click Edit Questions. The survey designer opens with two sample questions to start from. Pick the first one in the outline and replace its Text and its choices with your own."
+            },
+            {
+              "id": "q-2",
+              "text": "On its Scoring card, tick the right answer under Right answers, then click Save Question. Do the same for every question, and delete a sample you do not need."
+            },
+            {
+              "id": "q-3",
+              "text": "Add a Question adds more, of any type. A choice, number or text question is scored by the site; a long text answer waits for a grader. The Surveys quiz video covers each kind of answer key."
+            },
+            {
+              "id": "q-4",
+              "text": "To draw questions at random, put a question pool on a page. On each attempt it takes a number of questions from a question bank, so learners get different sets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Pass mark, review and time",
+      "subtitle": "The Scoring tab of the survey",
+      "short": "scoring",
+      "clips": [
+        {
+          "id": "05-scoring",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sc-1",
+              "text": "Scroll to Survey Settings and open the Scoring tab. Score responses is already ticked for a quiz. Pass mark is the percent an attempt needs to pass; here it is seventy."
+            },
+            {
+              "id": "sc-2",
+              "text": "What Respondents See decides when learners may see their score, their answers and the right answers: while answering, right after, later while the quiz is open, and after it closes."
+            },
+            {
+              "id": "sc-3",
+              "text": "In the Time Limit card, Time to finish is the minutes an attempt gets. The site keeps the time, and an unfinished attempt is submitted when it runs out."
+            },
+            {
+              "id": "sc-4",
+              "text": "Click Save and Publish, check what the Publish page lists, and click its Publish button to make the first version. Learners always answer the published version."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The quiz's own settings",
+      "subtitle": "Access code, honor statement and grade",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "06-quiz",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Back on the quiz, the Quiz card has Access code: a code learners enter to start an attempt, such as one given out in an exam room. After five wrong codes, a learner waits fifteen minutes."
+            },
+            {
+              "id": "set-2",
+              "text": "Honor statement is a sentence learners must accept before each attempt. The time each learner accepted it is kept on their attempt. Both apply as soon as you save."
+            },
+            {
+              "id": "set-3",
+              "text": "The quiz grade is says how the scores of a learner's attempts combine: The highest score, The average score, The first attempt or The latest attempt."
+            },
+            {
+              "id": "set-4",
+              "text": "On the Course item card, Completed is When the learner passes. Tick Counts toward the course grade and give the quiz a Weight. Whether a score passes is decided by the survey's pass mark."
+            },
+            {
+              "id": "set-5",
+              "text": "If the survey has no pass mark, or is anonymous while the quiz is graded, the Quiz card warns you here. Click Publish to put the quiz in front of learners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Attempts and window",
+      "subtitle": "How often, and between which dates",
+      "short": "attempts",
+      "clips": [
+        {
+          "id": "07-attempts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "att-1",
+              "text": "Open the quiz again and click Attempts and Window. On the Access and Settings page, in the Limits card, In total is the number of attempts each learner gets."
+            },
+            {
+              "id": "att-2",
+              "text": "Wait between responses is the minutes a learner waits before the next attempt. In the When card, Opens and Closes set the dates between which the quiz can be started."
+            },
+            {
+              "id": "att-3",
+              "text": "The Anonymity card carries a notice from Learning: a quiz that counts toward the course grade must stay identified, because an anonymous quiz records no score. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Add a Quiz to the course, write its questions and publish them, set the pass mark, time and attempts, and choose how attempts become the grade. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
