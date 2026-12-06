@@ -1,0 +1,246 @@
+{
+  "title": "Business Documents",
+  "output": "business-documents",
+  "spoken": {
+    "PDF": "P.D.F.",
+    "PDFs": "P.D.F.s",
+    "PNG": "P.N.G.",
+    "JPEG": "jay-peg",
+    "INV": "I.N.V.",
+    "A4": "A four"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Business Documents",
+      "subtitle": "One look and one numbering for what you send",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Receipts, invoices, estimates and credit notes are the papers your business sends. This video shows how a document template gives them your logo, color and footer, and how number series decide how their numbers are written."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why business documents",
+      "subtitle": "Every paper looks like yours",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An invoice with no logo, a receipt in another layout, and numbers that follow no pattern look careless to a customer."
+            },
+            {
+              "id": "why-2",
+              "text": "Setting the look in every feature that prints something means doing the same work several times, and keeping it in step."
+            },
+            {
+              "id": "why-3",
+              "text": "Business Documents prints every kind of document the same way, on screen, in e-mail and as a PDF, from one template and one place for numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Templates and number series",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The features that issue documents, such as Invoicing and Receipts, turn Business Documents on. It has no documents of its own."
+            },
+            {
+              "id": "how-2",
+              "text": "Settings, Business Documents has two pages. Document Templates holds the look: logo, accent color, paper size and footer."
+            },
+            {
+              "id": "how-3",
+              "text": "Number Series holds how the numbers of each kind of document are written, and when they start again."
+            },
+            {
+              "id": "how-4",
+              "text": "The Business Documents PDF feature makes the PDF files, with page numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a document template",
+      "subtitle": "Name, kinds and the default",
+      "short": "Add a template",
+      "clips": [
+        {
+          "id": "03-templates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tpl-1",
+              "text": "Open Settings, Business Documents, Document Templates, and click Add Template. Until a template exists, documents are printed with their own look, or with none."
+            },
+            {
+              "id": "tpl-2",
+              "text": "Give the template a Name your staff recognize, such as Standard. Notes are for your team and are not printed."
+            },
+            {
+              "id": "tpl-3",
+              "text": "Used for lists the kinds of documents of the features that are on, here Invoices and Credit notes. Tick the kinds the template is for, or none to use it for every kind."
+            },
+            {
+              "id": "tpl-4",
+              "text": "Default template makes it the one used by documents of its kinds that name no template. Saving a default replaces the earlier default for the same kinds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The look",
+      "subtitle": "Logo, color, paper and footer",
+      "short": "The look",
+      "clips": [
+        {
+          "id": "04-look",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "look-1",
+              "text": "Under Look, Logo takes the address of a PNG or JPEG image in the media library. PDFs show only an image from the media library."
+            },
+            {
+              "id": "look-2",
+              "text": "Tick Use an accent color and pick the Accent color. The title, the header of the line table and the total are printed in it."
+            },
+            {
+              "id": "look-3",
+              "text": "Paper size is Letter or A4, for PDFs and printed pages. The first option leaves the choice to the document, and prints on Letter when it has none."
+            },
+            {
+              "id": "look-4",
+              "text": "Footer is text printed at the bottom, such as a registration number or a thank-you note. Click Save. The list shows the template with its badges: Default, what it is used for, and the paper size."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Number series",
+      "subtitle": "How document numbers are written",
+      "short": "Number series",
+      "clips": [
+        {
+          "id": "05-numbers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "num-1",
+              "text": "Open Settings, Business Documents, Number Series. After a card that explains patterns, every series of the features that are on has a card of its own, such as Receipts, Invoices and Credit notes."
+            },
+            {
+              "id": "num-2",
+              "text": "Pattern is text with tokens: one for the number, with or without leading zeros, and tokens for the year and the month. The hint shows the pattern the series started with."
+            },
+            {
+              "id": "num-3",
+              "text": "First number is where the series starts. Start again restarts it Never, Each year or Each month, and the pattern must then contain the year, or the month too. Example shows the first number written with today's date."
+            },
+            {
+              "id": "num-4",
+              "text": "Click Save. A series you changed gets the badge Customized. Numbers already issued do not change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "See it on a document",
+      "subtitle": "An invoice, printed and as a PDF",
+      "clips": [
+        {
+          "id": "06-print",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "print-1",
+              "text": "Now issue an invoice. A draft has no number. When it is issued, it takes the next number of the Invoices series, written with the pattern."
+            },
+            {
+              "id": "print-2",
+              "text": "Click Print. The invoice shows the logo, the accent color and the footer of the default template. A document that has its own logo or footer keeps it: the template fills only what the document leaves empty."
+            },
+            {
+              "id": "print-3",
+              "text": "Download PDF gives the same document as a file, on the template's paper size, with page numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Manage templates",
+      "subtitle": "Several defaults, permissions, deployment",
+      "clips": [
+        {
+          "id": "07-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "man-1",
+              "text": "You can have a template per kind. A default made for one kind, such as Invoices, wins over a default for every kind."
+            },
+            {
+              "id": "man-2",
+              "text": "Delete, on a template's row, removes it. Documents of its kinds are then printed with another default, or with none."
+            },
+            {
+              "id": "man-3",
+              "text": "Two permissions guard these pages: Manage business document templates, and Manage number series."
+            },
+            {
+              "id": "man-4",
+              "text": "A deployment plan has a Document templates step, which exports the templates to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One template and one place for numbers give every document you send the same look. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
