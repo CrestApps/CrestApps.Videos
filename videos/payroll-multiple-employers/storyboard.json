@@ -1,0 +1,250 @@
+{
+  "title": "Payroll for Multiple Employers",
+  "output": "payroll-multiple-employers",
+  "spoken": {
+    "LLC": "L.L.C."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll for Multiple Employers",
+      "subtitle": "One site, several companies",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "One site can run payroll for several employers, such as the companies of a group. This video shows the Multiple Employers feature: the employers list, the employer on pay runs and pay profiles, the filters, and permissions for each employer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why multiple employers",
+      "subtitle": "One site, several companies",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Payroll starts as your own company's payroll: one employer, set up once and never chosen again."
+            },
+            {
+              "id": "why-2",
+              "text": "A group with several companies, or a payroll service, pays people for several legal entities, each with its own tax ID, registrations, bank account and filings."
+            },
+            {
+              "id": "why-3",
+              "text": "They can't be mixed: a pay run belongs to one employer, and a clerk of one company must not see another company's pay."
+            },
+            {
+              "id": "why-4",
+              "text": "The Multiple Employers feature puts the employer on every payroll page, and gives each employer its own copy of the payroll permissions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Employers, filters and permissions",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on Multiple Employers under Tools, Features. Payroll, Management, Company becomes Payroll, Management, Employers: a list with your company on it."
+            },
+            {
+              "id": "how-2",
+              "text": "A pay run and a pay profile get an Employer field, and Pay Runs, Liabilities, Filings and Year End get an employer filter."
+            },
+            {
+              "id": "how-3",
+              "text": "Settings, Payroll gets a New Employers card, and the role editor gets a group of permissions for each employer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The employers list",
+      "subtitle": "Add an employer",
+      "short": "employers",
+      "clips": [
+        {
+          "id": "03-employers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "emp-1",
+              "text": "Open Payroll, Management, Employers. Each row shows the name, the legal name, the country pack, the currency and the number of registrations. The site's own company carries the badge Your company."
+            },
+            {
+              "id": "emp-2",
+              "text": "Click Add Employer. The editor is the one of the Company page, with its first card named Employer: name, legal name, employer tax id, country pack, currency and logo."
+            },
+            {
+              "id": "emp-3",
+              "text": "Country pack and Currency start from the New Employers card of Settings, Payroll. Runs payroll is ticked: clear it later for an employer that pays nobody any more, and its history stays."
+            },
+            {
+              "id": "emp-4",
+              "text": "Fill in the signatory, the registrations, the address and the funding account as for your own company, and click Save. Only people who manage payroll settings for every employer can add or delete one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Pay runs and pay profiles",
+      "subtitle": "Each one belongs to an employer",
+      "short": "pay-runs",
+      "clips": [
+        {
+          "id": "04-runs",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Open Payroll, Pay Runs and click Add Pay Run. The Pay Run card starts with Employer, the legal entity that pays the people of the run. It lists the employers you may prepare pay runs for."
+            },
+            {
+              "id": "run-2",
+              "text": "On the list, each run carries a badge with its employer, and the toolbar has a filter that starts on Every employer."
+            },
+            {
+              "id": "run-3",
+              "text": "A pay profile has the Employer field too. A person has one pay profile with each employer, so nobody is paid twice by the same one."
+            },
+            {
+              "id": "run-4",
+              "text": "On a staff member's profile, the Payroll card names the employer of each pay profile, and Add Pay Profile stays until the person has one with every active employer you manage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Liabilities, filings and year end",
+      "subtitle": "Choose the employer first",
+      "clips": [
+        {
+          "id": "05-filters",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fil-1",
+              "text": "Under Payroll, Liabilities and Filings, the Liabilities page has an Employer list among its filters. Until you choose one, it asks you to choose the employer whose payroll taxes you want to see."
+            },
+            {
+              "id": "fil-2",
+              "text": "Filings has an Employer card with a Show button, and Year End has the Employer list as well. Every deposit, return and year-end form belongs to one employer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Permissions for each employer",
+      "subtitle": "A clerk of one company",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "06-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "per-1",
+              "text": "Open Access Control, Roles and edit a role. The permissions under Payroll cover every employer. Each employer also has a group of its own, such as Payroll: Contoso Logistics, with a copy of them."
+            },
+            {
+              "id": "per-2",
+              "text": "Tick Prepare pay runs for Contoso Logistics and Manage pay profiles for Contoso Logistics. A clerk in this role sees only that employer in the lists and the filters, and every page of another employer is refused."
+            },
+            {
+              "id": "per-3",
+              "text": "View own pay, Manage own pay details and View the pay of managed staff have no copy for each employer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "An employer that stops paying",
+      "subtitle": "Inactive instead of deleted",
+      "clips": [
+        {
+          "id": "07-inactive",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "del-1",
+              "text": "An employer in use can't be deleted. Delete in the row's Actions menu refuses, names what uses it, and tells you to make it inactive instead."
+            },
+            {
+              "id": "del-2",
+              "text": "Edit the employer and clear Runs payroll. The row gets the badge Inactive, and its pay runs, statements and filings stay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Use cases",
+      "subtitle": "Three ways to use it",
+      "clips": [
+        {
+          "id": "08-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A group of companies: one site, an employer for each company, and one payroll team with the permissions for every employer."
+            },
+            {
+              "id": "use-2",
+              "text": "A payroll service: an employer for each client, and a role for each client's clerk with that employer's permissions only."
+            },
+            {
+              "id": "use-3",
+              "text": "A person who works for two companies of the group: one staff member, with a pay profile for each employer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "With Multiple Employers, each company keeps its own pay runs, filings and access on one site. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
