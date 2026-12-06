@@ -1,0 +1,253 @@
+{
+  "title": "Surveys in your pages",
+  "output": "surveys-pages-widgets-and-shortcodes",
+  "spoken": {
+    "QR": "Q.R."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys in your pages",
+      "subtitle": "Ask where people already are",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "People answer a survey more readily when it is on the page they are already reading. This video shows the Survey Embedding feature: the Survey part on a content type, the Survey widget in a zone, and a survey button inside a text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why put a survey in a page",
+      "subtitle": "Reach the visitors of your site",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A survey link sent by e-mail reaches the people on your list. The visitors who are on your site today never see it."
+            },
+            {
+              "id": "why-2",
+              "text": "Pasting an address into a page works until the link is closed or replaced. Then the page keeps a link that leads nowhere."
+            },
+            {
+              "id": "why-3",
+              "text": "With Survey Embedding, an editor picks a survey from a list, and the page shows a card, a button or a link to it."
+            },
+            {
+              "id": "why-4",
+              "text": "When the survey or its link closes, the page shows nothing in its place, and no visitor lands on a closed survey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A part, a widget and a shortcode",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on Survey Embedding under Tools, Features. It adds a content part and a widget, both named Survey."
+            },
+            {
+              "id": "how-2",
+              "text": "The part goes on any content type, such as a page or an article. The widget goes into a zone of the site, such as the footer or a sidebar."
+            },
+            {
+              "id": "how-3",
+              "text": "Both use one of the survey's web links, so responses from the page are counted under that link. Kiosk links and invitation lists are not offered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add the Survey part",
+      "subtitle": "On a content type",
+      "short": "Add the part",
+      "clips": [
+        {
+          "id": "03-part",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "par-1",
+              "text": "Open Design, Content Definition, Content Types, and edit the type that should carry a survey, here Page. Click Add Parts."
+            },
+            {
+              "id": "par-2",
+              "text": "Tick Survey and save. From here on, every item of this type has a Survey card in its editor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Pick the survey and its link",
+      "subtitle": "In the editor of a page",
+      "short": "Pick a survey",
+      "clips": [
+        {
+          "id": "04-pick",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pic-1",
+              "text": "Open Content, Content Items and edit the page Tell us how we did. The Survey card has four fields."
+            },
+            {
+              "id": "pic-2",
+              "text": "Survey lists the surveys that are open, so a draft or a closed survey cannot be picked. Choose Customer satisfaction and save the page once."
+            },
+            {
+              "id": "pic-3",
+              "text": "After that first save, Link lists the web links of that survey. Give the page its own link, here Website, and the responses list can tell where each answer came from."
+            },
+            {
+              "id": "pic-4",
+              "text": "Leave Link empty to use the survey's default link."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Three ways to show it",
+      "subtitle": "A card, a button or a link",
+      "short": "Show as",
+      "clips": [
+        {
+          "id": "05-show",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sho-1",
+              "text": "Show as decides what the visitor sees. The survey in the page shows a card with the survey's title, its introduction and a Start button."
+            },
+            {
+              "id": "sho-2",
+              "text": "Publish and view the page. Start opens the survey on its own page, on the first question, with no second click."
+            },
+            {
+              "id": "sho-3",
+              "text": "A button shows one button and nothing else. Button or link text is its wording; leave it empty to show the survey title."
+            },
+            {
+              "id": "sho-4",
+              "text": "A link shows the same wording as a plain text link, for a line at the end of an article."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Survey widget",
+      "subtitle": "In a zone of the site",
+      "short": "The widget",
+      "clips": [
+        {
+          "id": "06-widget",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wid-1",
+              "text": "For a survey on every page, use the widget. Open Design, Widgets, and in the Footer zone click Add Widget, then Survey."
+            },
+            {
+              "id": "wid-2",
+              "text": "The widget has a title and a layer, as every widget does, and the same Survey card. Pick the survey and publish."
+            },
+            {
+              "id": "wid-2b",
+              "text": "Edit the widget again to pick the link, and choose A button."
+            },
+            {
+              "id": "wid-3",
+              "text": "The button shows in the footer of every page the layer covers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "A survey button inside a text",
+      "subtitle": "The survey shortcode",
+      "short": "Shortcode",
+      "clips": [
+        {
+          "id": "07-shortcode",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sc-1",
+              "text": "With the Shortcodes feature on, an editor can also place a survey in the middle of a text. On Collect Responses, copy the last part of a web link's address, after the letter s and the slash."
+            },
+            {
+              "id": "sc-2",
+              "text": "In the text, type the word survey in square brackets, followed by that last part. The published page shows a button with the survey title in that spot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "When the survey closes",
+      "subtitle": "Nothing is left behind",
+      "short": "Closed surveys",
+      "clips": [
+        {
+          "id": "08-closed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cls-1",
+              "text": "Close the Website link on the Collect Responses page, and view the page again. The card is gone, and the rest of the page is unchanged."
+            },
+            {
+              "id": "cls-2",
+              "text": "The same happens when the whole survey is closed or archived. Open the link again and the card is back, with nothing to edit on the page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A part for single pages, a widget for every page and a shortcode for a spot in a text: each one shows an open survey, and steps aside when it closes. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

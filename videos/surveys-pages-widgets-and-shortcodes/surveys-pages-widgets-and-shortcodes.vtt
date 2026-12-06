@@ -1,0 +1,191 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.353
+People answer a survey more readily when it is on the page they are already reading.
+
+00:00:06.353 --> 00:00:09.446
+This video shows the Survey Embedding feature:
+
+00:00:09.446 --> 00:00:13.551
+the Survey part on a content type, the Survey widget in a zone,
+
+00:00:13.551 --> 00:00:15.930
+and a survey button inside a text.
+
+00:00:20.530 --> 00:00:24.157
+A survey link sent by e-mail reaches the people on your list.
+
+00:00:24.157 --> 00:00:27.350
+The visitors who are on your site today never see it.
+
+00:00:28.100 --> 00:00:32.888
+Pasting an address into a page works until the link is closed or replaced.
+
+00:00:32.888 --> 00:00:36.000
+Then the page keeps a link that leads nowhere.
+
+00:00:36.750 --> 00:00:41.274
+With Survey Embedding, an editor picks a survey from a list, and the
+
+00:00:41.274 --> 00:00:44.330
+page shows a card, a button or a link to it.
+
+00:00:45.080 --> 00:00:49.351
+When the survey or its link closes, the page shows nothing in its
+
+00:00:49.351 --> 00:00:52.540
+place, and no visitor lands on a closed survey.
+
+00:00:56.740 --> 00:01:00.199
+Turn on Survey Embedding under Tools, Features.
+
+00:01:00.199 --> 00:01:04.180
+It adds a content part and a widget, both named Survey.
+
+00:01:04.930 --> 00:01:09.149
+The part goes on any content type, such as a page or an article.
+
+00:01:09.149 --> 00:01:13.910
+The widget goes into a zone of the site, such as the footer or a sidebar.
+
+00:01:14.660 --> 00:01:18.815
+Both use one of the survey's web links, so responses from the page
+
+00:01:18.815 --> 00:01:20.776
+are counted under that link.
+
+00:01:20.776 --> 00:01:23.950
+Kiosk links and invitation lists are not offered.
+
+00:01:28.154 --> 00:01:34.065
+Open Design, Content Definition, Content Types, and edit the type that should carry
+
+00:01:34.065 --> 00:01:35.792
+a survey, here Page.
+
+00:01:35.792 --> 00:01:37.254
+Click Add Parts.
+
+00:01:37.706 --> 00:01:39.619
+Tick Survey and save.
+
+00:01:39.619 --> 00:01:45.006
+From here on, every item of this type has a Survey card in its editor.
+
+00:01:49.197 --> 00:01:53.997
+Open Content, Content Items and edit the page Tell us how we did.
+
+00:01:53.997 --> 00:01:56.567
+The Survey card has four fields.
+
+00:01:58.510 --> 00:02:02.790
+Survey lists the surveys that are open, so a draft or a closed
+
+00:02:02.790 --> 00:02:04.679
+survey cannot be picked.
+
+00:02:04.679 --> 00:02:08.330
+Choose Customer satisfaction and save the page once.
+
+00:02:10.341 --> 00:02:14.227
+After that first save, Link lists the web links of that survey.
+
+00:02:14.227 --> 00:02:18.394
+Give the page its own link, here Website, and the responses list can
+
+00:02:18.394 --> 00:02:20.591
+tell where each answer came from.
+
+00:02:21.043 --> 00:02:24.453
+Leave Link empty to use the survey's default link.
+
+00:02:28.627 --> 00:02:31.134
+Show as decides what the visitor sees.
+
+00:02:31.134 --> 00:02:35.122
+The survey in the page shows a card with the survey's title, its
+
+00:02:35.122 --> 00:02:37.287
+introduction and a Start button.
+
+00:02:44.802 --> 00:02:47.086
+Publish and view the page.
+
+00:02:47.086 --> 00:02:53.512
+Start opens the survey on its own page, on the first question, with no second click.
+
+00:02:54.788 --> 00:02:58.065
+A button shows one button and nothing else.
+
+00:02:58.065 --> 00:03:03.548
+Button or link text is its wording; leave it empty to show the survey title.
+
+00:03:08.170 --> 00:03:11.651
+A link shows the same wording as a plain text link, for a
+
+00:03:11.651 --> 00:03:13.640
+line at the end of an article.
+
+00:03:17.844 --> 00:03:21.127
+For a survey on every page, use the widget.
+
+00:03:21.127 --> 00:03:26.554
+Open Design, Widgets, and in the Footer zone click Add Widget, then Survey.
+
+00:03:27.005 --> 00:03:31.151
+The widget has a title and a layer, as every widget does, and
+
+00:03:31.151 --> 00:03:32.821
+the same Survey card.
+
+00:03:32.821 --> 00:03:34.925
+Pick the survey and publish.
+
+00:03:38.152 --> 00:03:41.732
+Edit the widget again to pick the link, and choose A button.
+
+00:03:47.001 --> 00:03:51.011
+The button shows in the footer of every page the layer covers.
+
+00:03:55.191 --> 00:03:59.754
+With the Shortcodes feature on, an editor can also place a survey in
+
+00:03:59.754 --> 00:04:01.419
+the middle of a text.
+
+00:04:01.419 --> 00:04:06.167
+On Collect Responses, copy the last part of a web link's address, after
+
+00:04:06.167 --> 00:04:08.201
+the letter s and the slash.
+
+00:04:08.659 --> 00:04:13.814
+In the text, type the word survey in square brackets, followed by that last part.
+
+00:04:13.814 --> 00:04:18.259
+The published page shows a button with the survey title in that spot.
+
+00:04:22.435 --> 00:04:27.763
+Close the Website link on the Collect Responses page, and view the page again.
+
+00:04:27.763 --> 00:04:31.695
+The card is gone, and the rest of the page is unchanged.
+
+00:04:32.147 --> 00:04:36.416
+The same happens when the whole survey is closed or archived.
+
+00:04:36.416 --> 00:04:41.577
+Open the link again and the card is back, with nothing to edit on the page.
+
+00:04:43.577 --> 00:04:48.018
+A part for single pages, a widget for every page and a shortcode
+
+00:04:48.018 --> 00:04:49.732
+for a spot in a text:
+
+00:04:49.732 --> 00:04:54.047
+each one shows an open survey, and steps aside when it closes.
+
+00:04:54.047 --> 00:04:55.697
+Thanks for watching.
+
