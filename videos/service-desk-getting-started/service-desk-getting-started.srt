@@ -1,0 +1,276 @@
+1
+00:00:01,000 --> 00:00:06,776
+The Service Desk turns requests from customers and employees into tickets your team can answer.
+
+2
+00:00:06,776 --> 00:00:10,893
+This video shows what to turn on, where everything is in the menu,
+
+3
+00:00:10,893 --> 00:00:15,640
+how the starter recipe sets up a working desk, and who may see which tickets.
+
+4
+00:00:20,240 --> 00:00:23,916
+Requests arrive by phone, by e-mail and in the hallway.
+
+5
+00:00:23,916 --> 00:00:29,340
+Without one place to keep them, some are answered twice and some are never answered.
+
+6
+00:00:30,090 --> 00:00:33,124
+A ticket is one request with everything about it:
+
+7
+00:00:33,124 --> 00:00:37,150
+who asked, what was said, who is working on it and where it stands.
+
+8
+00:00:37,900 --> 00:00:42,220
+Each ticket belongs to a desk, such as Support, IT or HR, and
+
+9
+00:00:42,220 --> 00:00:45,960
+a desk's permissions decide who may see its tickets.
+
+10
+00:00:46,710 --> 00:00:51,182
+Agents reply to the requester, write internal notes for each other, and move
+
+11
+00:00:51,182 --> 00:00:54,290
+the ticket through its statuses until it is solved.
+
+12
+00:00:58,490 --> 00:01:01,757
+The Service Desk menu holds the daily work:
+
+13
+00:01:01,757 --> 00:01:08,090
+Tickets, the list with its saved views, and Boards, the same tickets as cards in columns.
+
+14
+00:01:08,840 --> 00:01:13,920
+For people who manage ticket settings, the same menu holds the setup:
+
+15
+00:01:13,920 --> 00:01:16,900
+Desks, Statuses, Priorities and Views.
+
+16
+00:01:17,650 --> 00:01:22,651
+Ticket types and their categories are content types and a taxonomy, so each
+
+17
+00:01:22,651 --> 00:01:25,430
+kind of request asks its own questions.
+
+18
+00:01:26,180 --> 00:01:29,323
+Other features join in when you turn them on:
+
+19
+00:01:29,323 --> 00:01:34,745
+the customer portal, a web form, approvals, service levels and the knowledge base.
+
+20
+00:01:34,745 --> 00:01:36,840
+Each has a video of its own.
+
+21
+00:01:41,049 --> 00:01:44,017
+Open Tools, Features and search for tickets.
+
+22
+00:01:44,017 --> 00:01:48,766
+The Service Desk category lists Tickets and the features that build on it,
+
+23
+00:01:48,766 --> 00:01:52,743
+such as Tickets Portal, Ticket Web Form and Ticket Approvals.
+
+24
+00:01:52,743 --> 00:01:53,989
+Enable Tickets.
+
+25
+00:02:09,098 --> 00:02:13,951
+Tickets brings Teams, Service Levels and the Timeline with it, because tickets are
+
+26
+00:02:13,951 --> 00:02:19,078
+assigned to teams, measured against targets, and keep their conversation on a timeline.
+
+27
+00:02:23,272 --> 00:02:26,152
+The admin menu has a Service Desk group.
+
+28
+00:02:26,152 --> 00:02:30,974
+Tickets opens the ticket list, with saved views such as My open tickets
+
+29
+00:02:30,974 --> 00:02:32,852
+and Unassigned above it.
+
+30
+00:02:37,651 --> 00:02:40,273
+Boards lists the boards you may open.
+
+31
+00:02:40,273 --> 00:02:44,725
+A site starts with one board, named Service desk, with a column for
+
+32
+00:02:44,725 --> 00:02:46,311
+each kind of status.
+
+33
+00:02:46,761 --> 00:02:49,637
+Desks starts with one desk, Support.
+
+34
+00:02:49,637 --> 00:02:55,182
+Statuses holds the statuses a ticket moves through, from New to Closed, and
+
+35
+00:02:55,182 --> 00:02:58,741
+Priorities holds Low, Normal, High and Urgent.
+
+36
+00:02:59,193 --> 00:03:02,498
+Views holds the saved views of the ticket list.
+
+37
+00:03:02,498 --> 00:03:09,733
+Under Settings, Service Desk, you write the messages requesters get; the notifications video covers that page.
+
+38
+00:03:13,926 --> 00:03:20,519
+To start from a working example, open Configuration, Recipes and find Help desk starter.
+
+39
+00:03:20,519 --> 00:03:23,534
+Its description says what it sets up.
+
+40
+00:03:23,534 --> 00:03:24,656
+Click Run.
+
+41
+00:03:25,842 --> 00:03:30,895
+The Desks list has a second desk, IT, for people inside the organization.
+
+42
+00:03:30,895 --> 00:03:36,332
+Both desks count time on weekday business hours, with a standard service level.
+
+43
+00:03:43,796 --> 00:03:47,990
+The New Ticket button on the ticket list offers two kinds of ticket:
+
+44
+00:03:47,990 --> 00:03:52,979
+the general Ticket, and IT request, which asks questions that follow its category,
+
+45
+00:03:52,979 --> 00:03:54,736
+such as the laptop model.
+
+46
+00:03:58,193 --> 00:04:02,831
+The recipe also adds two example workflows that start turned off.
+
+47
+00:04:02,831 --> 00:04:06,423
+Everything it adds is yours to rename and change.
+
+48
+00:04:10,624 --> 00:04:13,276
+Permissions decide who works where.
+
+49
+00:04:13,276 --> 00:04:17,932
+Open Access Control, Roles and edit a role, such as Support Agent.
+
+50
+00:04:17,932 --> 00:04:20,584
+Search the permissions for tickets.
+
+51
+00:04:21,094 --> 00:04:24,033
+Three permissions decide what a role sees:
+
+52
+00:04:24,033 --> 00:04:29,544
+View all tickets, View the tickets of my teams, and View the tickets assigned to me.
+
+53
+00:04:29,995 --> 00:04:32,462
+The others decide what it may do:
+
+54
+00:04:32,462 --> 00:04:38,157
+Edit tickets, Reply to tickets, Add internal notes to tickets, Assign tickets, Merge
+
+55
+00:04:38,157 --> 00:04:40,245
+tickets and Delete tickets.
+
+56
+00:04:40,696 --> 00:04:45,634
+Each permission exists once for all desks, and once for every desk, such
+
+57
+00:04:45,634 --> 00:04:48,737
+as View the tickets of my teams in Support.
+
+58
+00:04:48,737 --> 00:04:51,396
+That is how HR tickets stay with HR.
+
+59
+00:04:51,846 --> 00:04:56,816
+Manage ticket settings opens Desks, Statuses, Priorities and Views.
+
+60
+00:04:56,816 --> 00:05:02,944
+Manage shared ticket boards and Manage my own ticket boards decide who makes boards.
+
+61
+00:05:02,944 --> 00:05:04,306
+Save the role.
+
+62
+00:05:08,496 --> 00:05:12,964
+To copy your setup to another site, add steps to a deployment plan.
+
+63
+00:05:12,964 --> 00:05:15,046
+Search the steps for ticket.
+
+64
+00:05:25,548 --> 00:05:31,775
+Desks, Ticket statuses, Ticket priorities, Ticket views and Ticket boards each export every
+
+65
+00:05:31,775 --> 00:05:33,508
+record of their kind.
+
+66
+00:05:33,508 --> 00:05:36,398
+Add the ones you need and run the plan.
+
+67
+00:05:38,398 --> 00:05:42,573
+The Service Desk keeps every request as a ticket on a desk, with
+
+68
+00:05:42,573 --> 00:05:45,437
+one menu for the daily work and the setup.
+
+69
+00:05:45,437 --> 00:05:46,988
+Thanks for watching.
+
