@@ -1,0 +1,225 @@
+{
+  "title": "Invoicing: Credit Notes and Corrections",
+  "output": "invoicing-credit-notes-and-corrections",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Credit notes and corrections",
+      "subtitle": "Correct an invoice without changing it",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An issued invoice never changes, so returns and mistakes are handled beside it. This video shows credit notes, and how to void, write off, reinstate and revise an invoice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why corrections are separate",
+      "subtitle": "One record both sides keep",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An invoice your customer received is a record both of you keep. Editing it afterwards would leave two versions of what is owed."
+            },
+            {
+              "id": "why-2",
+              "text": "So an issued invoice is locked. Whatever changes afterwards is written down as a step of its own, with a reason and a name."
+            },
+            {
+              "id": "why-3",
+              "text": "A credit note gives back part or all of it. Voiding cancels it, writing off stops collecting it, and a revision replaces it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Which correction to use",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Use a credit note for goods returned or a price that was wrong. It gets its own number, such as CN-1001, and the invoice shows what was credited."
+            },
+            {
+              "id": "how-2",
+              "text": "Void an invoice that was issued by mistake, while nothing is paid or credited on it. Its number is kept, and nothing is owed any more."
+            },
+            {
+              "id": "how-3",
+              "text": "Write off what you will not collect, and reinstate it if the customer pays after all. Draft a revision to replace an unpaid invoice with a corrected one."
+            },
+            {
+              "id": "how-4",
+              "text": "All of them are on the invoice's page. Credit notes need the Issue credit notes permission; voiding, writing off and reinstating need Void and write off invoices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Start a credit note",
+      "subtitle": "Reason, and where the credit goes",
+      "short": "Credit an invoice",
+      "clips": [
+        {
+          "id": "03-credit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cn-1",
+              "text": "Open the issued invoice. In the Credit notes card, click New Credit Note. A draft opens with every line of the invoice that can still be credited."
+            },
+            {
+              "id": "cn-2",
+              "text": "Type the Reason, such as goods returned or a price corrected. It is printed on the credit note. Notes are optional."
+            },
+            {
+              "id": "cn-3",
+              "text": "Give the credit by says where the credit goes. Lower what is owed on the invoice works while the invoice is not paid in full."
+            },
+            {
+              "id": "cn-4",
+              "text": "Refund what was paid gives back what the invoice received, through the payments it was paid with. With Store Credit on, Keep it as the customer's credit holds it for their next purchase or invoice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Credit the lines",
+      "subtitle": "All of a line, part of it, or none",
+      "short": "The lines of a credit note",
+      "clips": [
+        {
+          "id": "04-lines",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cnl-1",
+              "text": "To credit part of a line, lower its Quantity or its Price. To leave a line out, remove it with the cross. The hint under the lines says how much can still be credited on this invoice."
+            },
+            {
+              "id": "cnl-2",
+              "text": "Total credited follows as you type. Save Draft keeps the credit note for later. Click Save and Issue."
+            },
+            {
+              "id": "cnl-3",
+              "text": "The credit note has its number and the badge Issued, with the invoice it credits, the reason, and how the credit was given. Print and PDF give the customer's copy."
+            },
+            {
+              "id": "cnl-4",
+              "text": "Back on the invoice, the Credit notes card lists it, the summary shows Credited and a lower Still due, and History records it. A draft credit note can be deleted; an issued one cannot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Void an invoice",
+      "subtitle": "Issued by mistake",
+      "short": "Void an invoice",
+      "clips": [
+        {
+          "id": "05-void",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "void-1",
+              "text": "To cancel an invoice issued by mistake, open it and find the Void card. Type the Reason, click Void, and confirm. This cannot be undone."
+            },
+            {
+              "id": "void-2",
+              "text": "The badge reads Void, and the summary shows when and why. The number is kept, and nothing is owed. An invoice with a payment or a credit note cannot be voided: credit it instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Write off and reinstate",
+      "subtitle": "Stop collecting, or start again",
+      "short": "Write off or reinstate an invoice",
+      "clips": [
+        {
+          "id": "06-write-off",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wo-1",
+              "text": "When a customer will not pay the rest, use the Write off card. Type the Reason and click Write Off. The badge reads Written off, and nothing is still due."
+            },
+            {
+              "id": "wo-2",
+              "text": "If the customer pays after all, the Reinstate card makes what was written off owed again. Type the Reason and click Reinstate. The invoice is Open again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Revise an invoice",
+      "subtitle": "Replace it with a corrected one",
+      "short": "Revise an invoice",
+      "clips": [
+        {
+          "id": "07-revise",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-1",
+              "text": "To change an unpaid invoice, click Draft a Revision in its Revise card. A copy opens in the editor. Change it, here the quantity, and click Save and Issue."
+            },
+            {
+              "id": "rev-2",
+              "text": "The revision gets its own number, and reads Revises with a link to the old invoice. The old one is voided in the same step, and reads Replaced by with a link to the revision."
+            },
+            {
+              "id": "rev-3",
+              "text": "Revising works only while nothing is paid or credited, and not for the invoice of an order or one split into payments. Otherwise, correct the invoice with a credit note."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Credit what you give back, void what was a mistake, write off what you will not collect, and revise what was wrong: the invoice keeps the whole story. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
