@@ -1,0 +1,101 @@
+{
+  "title": "Service Desk Desks: Routing, Hours and the Priority Matrix | CrestApps for Orchard Core",
+  "description": "Customer questions, laptop problems and payroll questions don't belong in one pile: different people answer them, and some are private. In the CrestApps Service Desk a desk keeps one group's tickets apart, with its own permissions, and decides how they are handled: the team that gets them, who is assigned, the business hours and service level that count, when solved tickets close, who is told, and the priority that follows from impact and urgency.\n\nIn this video:\n• Why desks, and the cards of the desk editor\n• Adding a desk: name, who it serves and its ticket types\n• Routing: the default team, who new tickets go to, and who can take work now\n• Business hours and the service-level policy\n• Solved tickets: the reopen window, closing by themselves and deleting protected information\n• Telling the requester and the assignee, and asking for a rating\n• The priority matrix\n• Copying and deleting desks, and the permissions of each desk",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service desk",
+    "help desk",
+    "tickets",
+    "desks",
+    "ticket routing",
+    "priority matrix",
+    "ticket assignment",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Contact Center",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why desks"
+    },
+    {
+      "time": "0:51",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:25",
+      "title": "Add a desk"
+    },
+    {
+      "time": "2:03",
+      "title": "Routing"
+    },
+    {
+      "time": "2:39",
+      "title": "Hours and service level"
+    },
+    {
+      "time": "3:05",
+      "title": "Solved tickets"
+    },
+    {
+      "time": "3:38",
+      "title": "Requesters and assignees"
+    },
+    {
+      "time": "4:09",
+      "title": "The priority matrix"
+    },
+    {
+      "time": "4:44",
+      "title": "Copy, delete and permissions"
+    },
+    {
+      "time": "5:19",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Desks (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/service-desk/desks"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tickets/desks-and-settings"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Tickets"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/service-desk/desks.md",
+    "src/CrestApps.Docs/docs/modules/tickets/desks-and-settings.md",
+    "src/CrestApps.Docs/docs/modules/tickets/assignment-and-life-cycle.md"
+  ],
+  "length": "5:30"
+}

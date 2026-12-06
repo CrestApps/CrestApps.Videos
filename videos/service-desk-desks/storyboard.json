@@ -1,0 +1,269 @@
+{
+  "title": "Service Desk: Desks",
+  "output": "service-desk-desks",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: Desks",
+      "subtitle": "One desk for each group of tickets",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A desk keeps one group's tickets apart from the others, such as Support, IT or HR. This video adds a desk and goes through every card of its editor: who it serves, routing, business hours, solved tickets, messages and the priority matrix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why desks",
+      "subtitle": "Tickets that stay with their team",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Customer questions, laptop problems and payroll questions don't belong in one pile. Different people answer them, and some of them are private."
+            },
+            {
+              "id": "why-2",
+              "text": "A desk is a pile of its own. Each desk has its own permissions, so HR tickets are seen only by the people you allow."
+            },
+            {
+              "id": "why-3",
+              "text": "A desk also decides how its tickets are handled: which team gets them, which hours count, and what happens after a ticket is solved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A list and an editor of cards",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Desks are under Service Desk, Desks, for people who may manage ticket settings. A site starts with one desk, Support."
+            },
+            {
+              "id": "how-2",
+              "text": "The desk editor is a set of cards: Desk, Routing, Business Hours and Service Level, Solved Tickets, Requesters and Assignees, and Priority Matrix."
+            },
+            {
+              "id": "how-3",
+              "text": "Features you turn on add cards of their own, for time tracking, the AI assistant and a Contact Center queue. Their videos cover those cards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a desk",
+      "subtitle": "Name it and say who it serves",
+      "short": "Add a desk",
+      "clips": [
+        {
+          "id": "03-desk",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "desk-1",
+              "text": "Open Service Desk, Desks. The list shows each desk with a badge for who it serves. Click Add Desk."
+            },
+            {
+              "id": "desk-2",
+              "text": "Enter a Name and a Description, which is how people pick the desk. Serves says who sends requests here: Customers, or People inside the organization."
+            },
+            {
+              "id": "desk-3",
+              "text": "Customers can only send requests to desks that serve customers. Ticket types limits the kinds of tickets the desk takes; leave none selected to offer every ticket type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Routing",
+      "subtitle": "Which team, and who is assigned",
+      "short": "Routing",
+      "clips": [
+        {
+          "id": "04-routing",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "route-1",
+              "text": "In the Routing card, Default team is the team that gets the desk's tickets when the ticket type names none."
+            },
+            {
+              "id": "route-2",
+              "text": "New tickets go to decides who is assigned. Nobody leaves tickets for an agent to take. The other choices give each ticket to the team member with the fewest open tickets, or to each team member in turn."
+            },
+            {
+              "id": "route-3",
+              "text": "Only members who can take work now are chosen, as the checks below say, such as not being out of office in the calendar. When no one can, the ticket stays unassigned and says why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Hours and service level",
+      "subtitle": "The clock the desk counts on",
+      "short": "Business hours and service level",
+      "clips": [
+        {
+          "id": "05-hours",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "hours-1",
+              "text": "In the next card, Business hours is the schedule the desk counts time in. Around the clock counts every hour of every day."
+            },
+            {
+              "id": "hours-2",
+              "text": "Service-level policy sets the targets for a first response and a resolution. It is used when the ticket's type names no policy. Business hours and service levels have videos of their own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Solved tickets",
+      "subtitle": "Reopen, close and clean up",
+      "short": "Solved tickets",
+      "clips": [
+        {
+          "id": "06-solved",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "solved-1",
+              "text": "Under Solved Tickets, the Reopen window is a number of days. A reply from the requester inside it reopens the ticket; a later reply opens a follow-up ticket."
+            },
+            {
+              "id": "solved-2",
+              "text": "Close solved tickets after closes them by themselves after that many days. Zero keeps solved tickets until someone closes them."
+            },
+            {
+              "id": "solved-3",
+              "text": "Delete protected information after removes logins and other secrets a number of days after a ticket is closed. Zero keeps them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Requesters and assignees",
+      "subtitle": "Who is told, and when",
+      "short": "Requesters and assignees",
+      "clips": [
+        {
+          "id": "07-people",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "people-1",
+              "text": "Tell the requester sends a message when their ticket is received, answered and solved: a notification when they have an account on the site, otherwise an e-mail."
+            },
+            {
+              "id": "people-2",
+              "text": "Tell the assignee tells an agent when a ticket is assigned to them, and the members of a team when a ticket is given to their team."
+            },
+            {
+              "id": "people-3",
+              "text": "The last field asks requesters to rate a solved ticket after a number of hours. It needs the Tickets Portal, and zero never asks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The priority matrix",
+      "subtitle": "Priority from impact and urgency",
+      "short": "Priority matrix",
+      "clips": [
+        {
+          "id": "08-matrix",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "matrix-1",
+              "text": "The Priority Matrix has a row for each impact and a column for each urgency: High, Medium and Low. Each cell holds a priority."
+            },
+            {
+              "id": "matrix-2",
+              "text": "When an agent sets a ticket's impact and urgency, the ticket gets the priority of that cell, unless they choose a priority themselves. Leave as it is leaves the priority alone."
+            },
+            {
+              "id": "matrix-3",
+              "text": "Set high impact with high urgency to Urgent, and high impact with medium urgency to High. Click Save, and the desk is in the list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Copy, delete and permissions",
+      "subtitle": "Looking after your desks",
+      "short": "Manage desks",
+      "clips": [
+        {
+          "id": "09-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Each desk has Edit and Delete, and its Actions menu has Copy, which makes a second desk with the same settings."
+            },
+            {
+              "id": "list-2",
+              "text": "Delete asks first. A desk that still has tickets, or that a ticket type still sends its tickets to, can't be deleted, and the message says what uses it."
+            },
+            {
+              "id": "list-3",
+              "text": "A desk has its own permissions as soon as it exists. Edit a role and search for the desk's name to say who may view, edit and reply to its tickets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A desk keeps a group's tickets together and decides who gets them, which hours count and what happens once they are solved. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
