@@ -1,0 +1,197 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.749
+A chat interaction can answer from more than the general knowledge of a model.
+
+00:00:05.749 --> 00:00:09.876
+This video shows how to add your own files to an interaction, point
+
+00:00:09.876 --> 00:00:14.060
+it at a data source, and let it use the tools of a connected server.
+
+00:00:18.660 --> 00:00:20.744
+A model knows general things.
+
+00:00:20.744 --> 00:00:24.732
+It has not read the contract on your desk, or the articles of
+
+00:00:24.732 --> 00:00:27.590
+your site, and it cannot look anything up.
+
+00:00:28.340 --> 00:00:32.951
+In a chat interaction, you add that yourself, for one conversation:
+
+00:00:32.951 --> 00:00:36.930
+a file, a knowledge base, or the tools of another system.
+
+00:00:37.680 --> 00:00:39.893
+Nothing has to be built first.
+
+00:00:39.893 --> 00:00:45.550
+There is no profile to create, and whatever you add stays inside this one interaction.
+
+00:00:49.750 --> 00:00:55.290
+The Knowledge tab of an interaction holds your files, and the data source to answer from.
+
+00:00:56.040 --> 00:00:59.389
+The Capabilities tab holds what the AI may do:
+
+00:00:59.389 --> 00:01:04.220
+tools, agents, and the connections to Model Context Protocol servers.
+
+00:01:04.970 --> 00:01:07.879
+An administrator prepares two things once:
+
+00:01:07.879 --> 00:01:13.030
+the index that stores uploaded documents, and the connections to other servers.
+
+00:01:17.149 --> 00:01:21.699
+Open Settings, Artificial Intelligence, and find the Documents card.
+
+00:01:21.699 --> 00:01:26.249
+The Index profile is the index that stores every file people upload.
+
+00:01:28.720 --> 00:01:33.155
+Allow document uploads in chat interactions must be ticked.
+
+00:01:33.155 --> 00:01:38.340
+Without it, or without an index, the Knowledge tab has no upload area.
+
+00:01:42.523 --> 00:01:47.208
+Open Artificial Intelligence, Chat Interactions, and click New Chat.
+
+00:01:47.208 --> 00:01:50.943
+In the panel beside the chat, open the Knowledge tab.
+
+00:01:51.533 --> 00:01:56.130
+Drag a file onto Drag and drop files here, or click Browse Files.
+
+00:01:56.130 --> 00:02:00.015
+Supported formats lists the kinds of file you can use.
+
+00:02:00.015 --> 00:02:03.123
+Here it is the return policy of a company.
+
+00:02:03.622 --> 00:02:07.479
+The file is read, split into passages and indexed.
+
+00:02:07.479 --> 00:02:11.472
+When it is ready, it is listed under Attached files.
+
+00:02:11.944 --> 00:02:15.129
+Then ask something that only the file answers:
+
+00:02:15.129 --> 00:02:17.274
+can I return opened software?
+
+00:02:17.735 --> 00:02:21.058
+The assistant searches the file and answers from it:
+
+00:02:21.058 --> 00:02:23.408
+opened software cannot be returned.
+
+00:02:23.408 --> 00:02:26.445
+The answer cites the file as a numbered source.
+
+00:02:30.653 --> 00:02:32.828
+Each attached file has two buttons.
+
+00:02:32.828 --> 00:02:36.700
+Download File gives you the file back, and Remove File takes it out
+
+00:02:36.700 --> 00:02:39.033
+of the interaction, after you confirm.
+
+00:02:39.542 --> 00:02:42.907
+Document retrieval mode decides what the AI is given.
+
+00:02:42.907 --> 00:02:47.698
+Chunk gives it only the matching passages, and Hierarchical gives it the whole
+
+00:02:47.698 --> 00:02:49.466
+documents they come from.
+
+00:02:49.466 --> 00:02:53.002
+Use site default keeps the choice of your administrator.
+
+00:02:53.453 --> 00:02:56.354
+The files belong to this interaction only.
+
+00:02:56.354 --> 00:03:01.733
+Clear History empties the conversation, and keeps your documents and your settings.
+
+00:03:05.945 --> 00:03:10.106
+The same tab can point the interaction at a knowledge base.
+
+00:03:10.106 --> 00:03:13.948
+In the Data Source card, pick one, here Help articles.
+
+00:03:13.948 --> 00:03:16.125
+No data source turns it off.
+
+00:03:16.579 --> 00:03:21.518
+Tick Restrict answers to retrieved data only, and the model answers only from
+
+00:03:21.518 --> 00:03:24.909
+that data source, never from its general knowledge.
+
+00:03:25.360 --> 00:03:28.048
+Ask how long express shipping takes.
+
+00:03:28.048 --> 00:03:31.312
+The answer comes from an article of the site.
+
+00:03:31.312 --> 00:03:37.840
+Strictness and Retrieved documents fine-tune the search, and their defaults, 3 and 5, work well.
+
+00:03:42.059 --> 00:03:43.964
+Open the Capabilities tab.
+
+00:03:43.964 --> 00:03:49.263
+The MCP Connections card lists the Model Context Protocol connections of your site.
+
+00:03:49.263 --> 00:03:52.239
+Each one brings the tools of another server.
+
+00:03:52.707 --> 00:03:55.765
+Tick a connection, here Contoso site tools.
+
+00:03:55.765 --> 00:03:57.638
+There is no Save button:
+
+00:03:57.638 --> 00:04:00.197
+the choice is saved as you make it.
+
+00:04:00.655 --> 00:04:02.864
+Ask a question that needs a tool:
+
+00:04:02.864 --> 00:04:04.507
+what is the date today?
+
+00:04:04.507 --> 00:04:09.775
+The assistant calls the tool on the connected server, and answers with what it returns.
+
+00:04:10.232 --> 00:04:13.705
+The connection is used in this interaction only.
+
+00:04:13.705 --> 00:04:17.692
+Untick it, and the next message goes to the model alone.
+
+00:04:21.892 --> 00:04:27.102
+Ask about a contract or a report once, without adding it to any assistant.
+
+00:04:27.852 --> 00:04:32.942
+Try a data source on a few questions, before you give it to a public profile.
+
+00:04:33.692 --> 00:04:39.092
+Check that the tools of a connected server work, before an assistant relies on them.
+
+00:04:41.092 --> 00:04:44.947
+Add a file, pick a data source, or tick a connection, and one
+
+00:04:44.947 --> 00:04:47.536
+interaction knows more and can do more.
+
+00:04:47.536 --> 00:04:49.032
+Thanks for watching.
+

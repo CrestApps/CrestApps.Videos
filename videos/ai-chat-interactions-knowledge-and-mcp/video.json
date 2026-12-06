@@ -1,0 +1,99 @@
+{
+  "title": "AI Chat Interactions: Ask About Your Files and Use Connected Tools | CrestApps for Orchard Core",
+  "description": "A model knows general things: it has not read the contract on your desk or the articles of your site, and it cannot look anything up. In a CrestApps AI chat interaction you add that yourself, for one conversation: upload a file on the Knowledge tab, point the interaction at a data source, or tick a Model Context Protocol (MCP) connection so that the assistant can call the tools of another server.\n\nIn this video:\n• Why add knowledge and tools to one conversation\n• The settings an administrator prepares once\n• Uploading a file on the Knowledge tab and asking about it\n• Downloading and removing files, and the document retrieval mode\n• Answering from a data source, and restricting the answers to it\n• Ticking an MCP connection and letting the assistant call its tools\n• Use cases",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "MCP",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI chat",
+    "chat interactions",
+    "chat with documents",
+    "RAG",
+    "data sources",
+    "Model Context Protocol",
+    "MCP tools",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why add knowledge and tools"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:14",
+      "title": "Before you start"
+    },
+    {
+      "time": "1:39",
+      "title": "Ask about a file"
+    },
+    {
+      "time": "2:27",
+      "title": "Manage the files"
+    },
+    {
+      "time": "3:02",
+      "title": "Answer from a data source"
+    },
+    {
+      "time": "3:38",
+      "title": "Use connected tools"
+    },
+    {
+      "time": "4:18",
+      "title": "Use cases"
+    },
+    {
+      "time": "4:40",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Chat interactions (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/chat-interactions"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/ai/chat-interactions"
+    },
+    {
+      "label": "MCP server (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/ai/mcp/server"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Chat.Interactions"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/chat-interactions.md",
+    "src/CrestApps.Docs/docs/ai/mcp/server.md"
+  ],
+  "length": "4:50"
+}
