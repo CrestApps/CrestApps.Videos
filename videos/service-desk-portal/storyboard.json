@@ -1,0 +1,262 @@
+{
+  "title": "Tickets Portal",
+  "output": "service-desk-portal",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Tickets Portal",
+      "subtitle": "Requests from your customers' own account",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Tickets Portal lets the people you serve send requests from their account on your site, follow them, reply and rate the answer. This video sets it up and then uses it as a customer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a portal",
+      "subtitle": "Requests without e-mail back and forth",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "When every request arrives by e-mail, customers cannot see where it stands, and they write again to ask."
+            },
+            {
+              "id": "why-2",
+              "text": "With the portal, a signed-in customer opens a request on a form that asks the right questions for that kind of request."
+            },
+            {
+              "id": "why-3",
+              "text": "They read your public replies and answer on the same page. Internal notes and the history of changes stay with your agents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Types, fields, desks and the Requests page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Tickets Portal feature adds a Requests page to the account area of the site."
+            },
+            {
+              "id": "how-2",
+              "text": "A ticket type says whether customers can submit it, and each of its fields says whether customers fill it in."
+            },
+            {
+              "id": "how-3",
+              "text": "A desk says whom it serves. Customers open requests only on desks that serve customers, and members of staff also reach the desks that serve people inside the organization."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Set it up",
+      "subtitle": "What customers may ask, and where",
+      "short": "Set it up",
+      "clips": [
+        {
+          "id": "03-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "setup-1",
+              "text": "Open Design, Content Definition, Content Types, and edit the Ticket type. Open the settings of its Ticket part."
+            },
+            {
+              "id": "setup-2",
+              "text": "Tick Customers can submit it. The Description for customers is what people read when they choose what to ask for. Save."
+            },
+            {
+              "id": "setup-3",
+              "text": "Now edit a field of the type, here Order number, and tick Customers fill this in. Fields left unticked, such as a root cause, are never shown to customers."
+            },
+            {
+              "id": "setup-4",
+              "text": "Open Service Desk, Desks, and edit the Support desk. Serves is set to Customers, so the portal offers this desk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Send a request",
+      "subtitle": "The customer's side",
+      "short": "Send a request",
+      "clips": [
+        {
+          "id": "04-send",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "send-1",
+              "text": "Jamie Chen is a customer. Signed in, Jamie opens the account page and clicks Requests. The page lists Jamie's requests, each with its number, subject, date and status."
+            },
+            {
+              "id": "send-2",
+              "text": "Click New request. The page asks What do you need help with, and shows one card for each ticket type customers may submit, with its description."
+            },
+            {
+              "id": "send-3",
+              "text": "Choose Ticket. The form asks for the subject and the fields customers fill in, here the order number."
+            },
+            {
+              "id": "send-4",
+              "text": "Describe your request holds the message, and Files takes screenshots or documents. A request that offers several desks, or a type with categories, asks what it is about first."
+            },
+            {
+              "id": "send-5",
+              "text": "Click Send Request. The request opens with the message We received your request, its number in the title, and its status as customers see it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Follow and reply",
+      "subtitle": "The conversation on one page",
+      "short": "Follow and reply",
+      "clips": [
+        {
+          "id": "05-follow",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "follow-1",
+              "text": "Back on Requests, the list shows the newest request first. Open an older one that an agent has answered."
+            },
+            {
+              "id": "follow-2",
+              "text": "The page shows the status, when it was opened, and the conversation: Jamie's messages are marked You, and each reply carries the agent's name and time, with its files."
+            },
+            {
+              "id": "follow-3",
+              "text": "To answer, write in Reply, add files if needed, and click Send. The page confirms Your reply was sent."
+            },
+            {
+              "id": "follow-4",
+              "text": "On the agent's side, the reply is in the ticket's conversation at once. A reply on a solved request reopens it while the desk's reopen window lasts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "An account's requests",
+      "subtitle": "For the account's administrators",
+      "short": "An account's requests",
+      "clips": [
+        {
+          "id": "06-account",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "account-1",
+              "text": "Jamie is an administrator of the Contoso account, so the Requests page has two tabs: My requests, and Contoso's requests."
+            },
+            {
+              "id": "account-2",
+              "text": "The second tab lists the requests of everyone in the account, with the requester's name next to each subject. Any member's requests are filed under the account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Rate a solved request",
+      "subtitle": "How did we do?",
+      "short": "Rate a solved request",
+      "clips": [
+        {
+          "id": "07-rate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rate-1",
+              "text": "On a desk, Ask requesters to rate a solved ticket after, in hours, sends the requester one message with a link to rate the answer. Zero never asks."
+            },
+            {
+              "id": "rate-2",
+              "text": "A signed-in requester can also rate on the request's page. A solved request shows How did we do, with scores from one to five and an optional comment."
+            },
+            {
+              "id": "rate-3",
+              "text": "Choose a score and click Send My Rating. The page thanks the requester, and the button becomes Update My Rating."
+            },
+            {
+              "id": "rate-4",
+              "text": "The agent finds the rating in the ticket's History, and it is a column of the Tickets data set for reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Guests and limits",
+      "subtitle": "Without a login, and against abuse",
+      "clips": [
+        {
+          "id": "08-guest",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "guest-1",
+              "text": "A requester without a login follows View your request in their e-mails. The link opens that one request, to read and to reply, and works for ninety days."
+            },
+            {
+              "id": "guest-2",
+              "text": "A change of requester, a merge or an erasure of personal data makes earlier links stop working."
+            },
+            {
+              "id": "guest-3",
+              "text": "A requester can send only a limited number of requests and replies in a short time. Past the limit, the page asks them to wait."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "With the Tickets Portal, customers open, follow, answer and rate their requests from their own account. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
