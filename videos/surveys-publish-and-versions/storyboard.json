@@ -1,0 +1,259 @@
+{
+  "title": "Surveys: publish and versions",
+  "output": "surveys-publish-and-versions",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: publish and versions",
+      "subtitle": "Change a live survey safely",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "You change a survey in its draft, and publishing makes a numbered version that respondents answer. This video shows the first publish, the checks and the list of changes, discarding a draft, and how to view, compare and restore versions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why versions",
+      "subtitle": "A live survey keeps changing",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A survey is rarely finished on the day it opens. A question needs rewording, a choice is missing, a page turns out to be too long."
+            },
+            {
+              "id": "why-2",
+              "text": "Changing a live survey in place is risky: people in the middle of answering see questions move, and earlier answers stop matching."
+            },
+            {
+              "id": "why-3",
+              "text": "Surveys separates the draft you work on from the version respondents see. Nothing you change reaches them until you publish."
+            },
+            {
+              "id": "why-4",
+              "text": "Every publish is kept as a numbered version, so you can see what changed, compare, and go back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Draft, publish page, versions",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The designer always edits the draft. Save Draft keeps your work, and a badge shows when the draft has unpublished changes."
+            },
+            {
+              "id": "how-2",
+              "text": "The publish page checks the draft, lists what changed since the last version, and takes a note for the versions list."
+            },
+            {
+              "id": "how-3",
+              "text": "People who already started keep the version they started on. Results join the versions question by question."
+            },
+            {
+              "id": "how-4",
+              "text": "The Versions page of a survey lists every version, with View, Compare With Draft and Restore to Draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Publish the first version",
+      "subtitle": "The survey opens",
+      "short": "Publish a survey",
+      "clips": [
+        {
+          "id": "03-first",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "first-1",
+              "text": "A survey that was never published shows a Draft badge. In the designer, click Save and Publish: it saves your changes, then opens the publish page."
+            },
+            {
+              "id": "first-2",
+              "text": "The First Version card says what happens: the survey opens and gets a public link. Enter Notes for the versions list."
+            },
+            {
+              "id": "first-3",
+              "text": "Click Publish Version 1. The header shows Open and Version 1, and the survey collects responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Checks before publishing",
+      "subtitle": "Problems stop it, warnings do not",
+      "clips": [
+        {
+          "id": "04-checks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "Change the draft of a published survey and the header shows Unpublished changes. Respondents still get the published version. Outside the designer, Publish in the header opens the publish page."
+            },
+            {
+              "id": "chk-2",
+              "text": "The publish page checks the draft first. Fix These Problems Before Publishing lists what blocks it, such as a number question whose smallest value is above its largest."
+            },
+            {
+              "id": "chk-3",
+              "text": "While a problem is listed, the publish button is disabled. Click Back, fix the question, and come back."
+            },
+            {
+              "id": "chk-4",
+              "text": "A second card, Check These Before Publishing, holds warnings. Read them: they do not stop you from publishing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Read the changes",
+      "subtitle": "What the next version brings",
+      "short": "Publish changes",
+      "clips": [
+        {
+          "id": "05-changes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chg-1",
+              "text": "Changes Since Version 1 lists every difference: Added, Changed, Removed or Moved, then what it is, such as a question, a choice or an ending, and its name."
+            },
+            {
+              "id": "chg-2",
+              "text": "A warning sign marks a change that affects existing answers or comparisons, such as a removed question, another question type, or a question that became required."
+            },
+            {
+              "id": "chg-3",
+              "text": "For those, tick I understand that some changes affect existing answers and comparisons. Responses keep the version they started on."
+            },
+            {
+              "id": "chg-4",
+              "text": "Enter Notes that say what changed, and click Publish Version 2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Versions page",
+      "subtitle": "View and compare",
+      "short": "Versions",
+      "clips": [
+        {
+          "id": "06-versions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ver-1",
+              "text": "Click Versions in the side menu. Each row shows the version number, when it was published and by whom, the number of responses, and its notes. The current one carries a Published badge."
+            },
+            {
+              "id": "ver-2",
+              "text": "View shows a version as it was: each page, each question with its code and type, and the choices."
+            },
+            {
+              "id": "ver-3",
+              "text": "Compare With Draft lists what differs between that version and the draft, in the same form as the publish page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Restore or discard",
+      "subtitle": "Two ways back",
+      "short": "Restore a version",
+      "clips": [
+        {
+          "id": "07-restore",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "res-1",
+              "text": "Restore to Draft copies a version into the draft and replaces the draft's unpublished changes. Respondents see it only after you publish again."
+            },
+            {
+              "id": "res-2",
+              "text": "In the designer, Discard Draft appears when the draft differs from the published version. It replaces the draft with the published version, and your unpublished changes are lost."
+            },
+            {
+              "id": "res-3",
+              "text": "If someone else changed the draft since you opened the page, nothing is replaced. Reload and try again."
+            },
+            {
+              "id": "res-4",
+              "text": "Publishing, restoring and closing need the permission Publish, restore and close surveys, or the one for your own surveys."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Preview before you publish",
+      "subtitle": "Try the draft as a respondent",
+      "clips": [
+        {
+          "id": "08-preview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prev-1",
+              "text": "Preview in the header opens the draft as a respondent would see it, before anything is published. Preview responses are marked as tests, so they stay out of the results and the limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Work in the draft, read the changes, publish a version, and go back whenever you need to. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
