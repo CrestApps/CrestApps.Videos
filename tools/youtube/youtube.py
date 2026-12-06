@@ -256,6 +256,7 @@ def cmd_publish(args):
     """Uploads a video with everything YouTube takes from video.json: the metadata, the status, the captions, the
     thumbnail and the playlists. Publishing a new version of a video that is already on YouTube uploads a new video
     (YouTube can't replace a video's file) and makes the previous one unlisted, so its links keep working."""
+    from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
 
     video = load(args.slug)
@@ -309,12 +310,19 @@ def cmd_publish(args):
     url = f"https://youtu.be/{video_id}"
 
     if captions:
-        youtube.captions().insert(
-            part="snippet",
-            body={"snippet": {"videoId": video_id, "language": "en", "name": "English", "isDraft": False}},
-            media_body=MediaFileUpload(captions, mimetype="application/octet-stream"),
-        ).execute()
-        print(f"  captions: {Path(captions).name}")
+        try:
+            youtube.captions().insert(
+                part="snippet",
+                body={"snippet": {"videoId": video_id, "language": "en", "name": "English", "isDraft": False}},
+                media_body=MediaFileUpload(captions, mimetype="application/octet-stream"),
+            ).execute()
+            print(f"  captions: {Path(captions).name}")
+        except HttpError as error:
+            # Finishing a video whose first run got as far as the captions: the track is already there.
+            if not args.video_id or error.resp.status != 409:
+                raise
+
+            print("  captions: the video already has them")
 
     if thumbnail:
         try:
@@ -324,6 +332,9 @@ def cmd_publish(args):
             print(f"  thumbnail not set: {error}")
 
     for playlist_id in playlist_ids(youtube, video.get("playlists", [])):
+        if args.video_id and youtube.playlistItems().list(part="id", playlistId=playlist_id, videoId=video_id).execute().get("items"):
+            continue  # Finishing a video whose first run already added it.
+
         youtube.playlistItems().insert(
             part="snippet",
             body={"snippet": {"playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}},
