@@ -1,0 +1,211 @@
+{
+  "title": "Payroll: Liabilities and Deposits",
+  "output": "payroll-liabilities-and-deposits",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Liabilities and Deposits",
+      "subtitle": "What you owe each tax agency, and when",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Payroll works out the taxes each pay run owes, and you deposit the money. This video shows the Liabilities page: what is owed by deposit period, when it is due, and how to record each deposit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why liabilities",
+      "subtitle": "Taxes owed on a schedule",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every pay run withholds taxes from employees and adds the employer's own. That money is owed to tax agencies, each on its own schedule."
+            },
+            {
+              "id": "why-2",
+              "text": "Miss a due date and there are penalties. Adding up pay statements by hand to find the amount is slow, and a wrong total is found late."
+            },
+            {
+              "id": "why-3",
+              "text": "Liabilities adds up the tax lines of every final pay statement by agency and deposit period, shows the due date, and keeps a record of the deposits you make."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Statements, schedules and deposits",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The page is under Payroll, Liabilities and Filings, Liabilities, for people with the Manage payroll filings permission."
+            },
+            {
+              "id": "how-2",
+              "text": "Liabilities are never typed in. They come from the final pay statements, the employees' taxes and the employer's, and voiding a statement takes its taxes back out."
+            },
+            {
+              "id": "how-3",
+              "text": "Periods follow the Deposits schedule of each tax registration on the company. Unemployment taxes are always by quarter."
+            },
+            {
+              "id": "how-4",
+              "text": "Payroll never moves the money. You pay the agency yourself, then record the deposit, so the period shows as paid and the returns can count it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Deposit schedules",
+      "subtitle": "How often each agency is paid",
+      "short": "schedules",
+      "clips": [
+        {
+          "id": "03-schedules",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sch-1",
+              "text": "Open Payroll, Management, Company. In Tax Registrations, each row has a Deposits list: Monthly, the default, Semi-weekly, Quarterly or Once a year, and three schedules for Canadian remitters."
+            },
+            {
+              "id": "sch-2",
+              "text": "Choose the schedule the agency assigned you, and save. Monthly periods are due on the fifteenth of the next month, and quarterly ones on the last day of the month after the quarter."
+            },
+            {
+              "id": "sch-3",
+              "text": "Semi-weekly follows the pay date. Pay dates from Wednesday to Friday are due the next Wednesday, and Saturday to Tuesday the next Friday. Due dates are not moved for weekends or holidays."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Liabilities page",
+      "subtitle": "Owed, deposited and due, by period",
+      "short": "liabilities",
+      "clips": [
+        {
+          "id": "04-liabilities",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lia-1",
+              "text": "Open Payroll, Liabilities and Filings, Liabilities. Enter the Year and click Show. Each row is one agency, one group of taxes and one deposit period."
+            },
+            {
+              "id": "lia-2",
+              "text": "The row names the jurisdiction, then Withholding or Unemployment, and the period's first and last days. A state or a city you withhold for has rows of its own."
+            },
+            {
+              "id": "lia-3",
+              "text": "The first badge is what is owed, employees and employer together. Next is what you deposited, then the balance with its due date, or Paid once deposits cover it."
+            },
+            {
+              "id": "lia-4",
+              "text": "Backup withholding from contractors is a third group, Withholding from other payments, because it is deposited and reported apart from payroll taxes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Record a deposit",
+      "subtitle": "Tell Payroll what you paid",
+      "short": "record",
+      "clips": [
+        {
+          "id": "05-record",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "After you pay the agency, fill in Record a deposit. Enter the Jurisdiction as the row shows it, such as US, and choose the group under Taxes."
+            },
+            {
+              "id": "rec-2",
+              "text": "Period from and Period to are the first and last days shown in the list. They must match the row, because a deposit counts for the period that starts on the same day."
+            },
+            {
+              "id": "rec-3",
+              "text": "Enter the Amount, the day under Paid on, and the Confirmation number the agency gave you, then click Record."
+            },
+            {
+              "id": "rec-3b",
+              "text": "A deposit is refused without a jurisdiction, a period, an amount above zero and the day it was paid. The message says what is missing."
+            },
+            {
+              "id": "rec-4",
+              "text": "The row shows the amount as Deposited. A part payment leaves the rest as due, and a second deposit for the same period adds to the first until the row reads Paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Deposits and corrections",
+      "subtitle": "The record of what was paid",
+      "short": "deposits",
+      "clips": [
+        {
+          "id": "06-deposits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "Deposits lists what was recorded for the year: the amount, the jurisdiction and group, the period, the day paid and the confirmation number."
+            },
+            {
+              "id": "dep-2",
+              "text": "To correct a mistake, open the row's Actions menu, choose Delete, and record the deposit again. A deposit counted in a filed return is kept: amend the return instead."
+            },
+            {
+              "id": "dep-3",
+              "text": "Recorded deposits feed the quarterly and annual returns, which the video on payroll filings covers. With Workflows on, the Tax Deposit Recorded event can start a workflow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Liabilities tells you what to deposit and by when, and your records keep every period accounted for. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
