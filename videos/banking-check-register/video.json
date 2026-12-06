@@ -1,0 +1,101 @@
+{
+  "title": "Check Register: Clear, Void, Stop and Reissue Checks | CrestApps for Orchard Core",
+  "description": "A printed check is not finished: it can be cashed next week, lost in the mail, or never cashed at all. The check register of the CrestApps Banking module gives every check a status, from waiting to print to cleared, and keeps the checks you void, stop or replace, each with its number, so you always know which checks are still out.\n\nIn this video:\n• Why a check register, and how it is organized\n• Read the register: rows, badges, search, and the bank account and status filters\n• Mark a check cleared, and take it back\n• Void a check with a void date and a reason\n• Stop payment, reissue a check, and checks paid after reissue\n• Stale checks\n• Positive pay: the recipe, the data pipeline and the Check register data set\n• The three Checks permissions, and who sees which checks",
+  "hashtags": [
+    "OrchardCore",
+    "Accounting",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "banking",
+    "check register",
+    "void a check",
+    "stop payment",
+    "reissue check",
+    "cleared checks",
+    "stale checks",
+    "positive pay",
+    "bank reconciliation",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why a check register"
+    },
+    {
+      "time": "0:50",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Read the register"
+    },
+    {
+      "time": "2:31",
+      "title": "Cleared checks"
+    },
+    {
+      "time": "3:06",
+      "title": "Void a check"
+    },
+    {
+      "time": "3:40",
+      "title": "Stop payment and reissue"
+    },
+    {
+      "time": "4:36",
+      "title": "Stale checks"
+    },
+    {
+      "time": "5:00",
+      "title": "Positive pay"
+    },
+    {
+      "time": "6:16",
+      "title": "Who may do what"
+    },
+    {
+      "time": "6:51",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Checks (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/checks"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/banking"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Banking.Checks"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/checks.md",
+    "src/CrestApps.Docs/docs/modules/banking.md"
+  ],
+  "length": "7:00"
+}

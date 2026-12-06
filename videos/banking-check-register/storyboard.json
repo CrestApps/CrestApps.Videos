@@ -1,0 +1,269 @@
+{
+  "title": "The Check Register",
+  "output": "banking-check-register",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The Check Register",
+      "subtitle": "What happened to every check",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The check register keeps every check the business wrote, and what happened to it. This video reads and filters the register, marks checks cleared, voids, stops and reissues them, handles stale checks, prepares a positive pay file, and sets who may do what."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a check register",
+      "subtitle": "What happened to every check",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A printed check is not finished. It can be cashed next week, lost in the mail, paid twice, or never cashed at all."
+            },
+            {
+              "id": "why-2",
+              "text": "Without a record of each one, the bank balance never matches your books, and nobody can say which checks are still out."
+            },
+            {
+              "id": "why-3",
+              "text": "The register gives every check a status, from written to cleared, and keeps the checks you void, stop or replace, each with its number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Rows, statuses and an Actions menu",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The register is under Banking, Checks. Every check is a row with its number, bank account, payee, amount, date and status."
+            },
+            {
+              "id": "how-2",
+              "text": "What you can do with a check is in the Actions menu of its row, and it depends on the status of the check."
+            },
+            {
+              "id": "how-3",
+              "text": "Checks written by other features, such as paychecks and disbursements paid by check, are in the same register. Writing and printing checks has its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Read the register",
+      "subtitle": "Rows, badges, search and filters",
+      "short": "register",
+      "clips": [
+        {
+          "id": "03-read",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "read-1",
+              "text": "Open Banking, Checks. Each row shows the check number and its bank account, then the payee, the amount, the date and the memo."
+            },
+            {
+              "id": "read-2",
+              "text": "Badges tell the rest: the status, Written by hand for a check recorded from a checkbook, Spoiled for a sheet that misprinted, and the void date of a voided check."
+            },
+            {
+              "id": "read-3",
+              "text": "Search by payee or check number. The two filters narrow the list to one bank account, or to one status."
+            },
+            {
+              "id": "read-4",
+              "text": "The statuses follow the life of a check: Waiting to print, Issued, Printed and Cleared, then Voided, Stop payment, Reissued and Stale for checks that were not paid as planned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Cleared checks",
+      "subtitle": "Mark Cleared and Mark Not Cleared",
+      "short": "cleared",
+      "clips": [
+        {
+          "id": "04-clear",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "clr-1",
+              "text": "When the bank statement shows that a check was paid, open Actions on its row and click Mark Cleared. The check is recorded as paid by the bank today."
+            },
+            {
+              "id": "clr-2",
+              "text": "If that was a mistake, such as a bank line matched to the wrong check, click Mark Not Cleared. The check goes back to the status it had before it cleared."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Void a check",
+      "subtitle": "A void date and a reason",
+      "short": "void",
+      "clips": [
+        {
+          "id": "05-void",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "void-1",
+              "text": "To cancel a check, click Void in its Actions menu. The page names the check, and warns that it can't be paid or printed again."
+            },
+            {
+              "id": "void-2",
+              "text": "Void date starts as today. What the check paid is reversed on that date, such as a bill that is owed again. It can't be before the date of the check."
+            },
+            {
+              "id": "void-3",
+              "text": "Add a Reason, such as a wrong amount, and click Void. The check keeps its number, and the register shows its void date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Stop payment and reissue",
+      "subtitle": "Lost and replaced checks",
+      "short": "reissue",
+      "clips": [
+        {
+          "id": "06-reissue",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stop-1",
+              "text": "When a check is lost, click Stop Payment. It records that you asked the bank not to pay the check, so ask the bank too."
+            },
+            {
+              "id": "stop-2",
+              "text": "Reissue replaces a check with another one, and keeps the old one as Reissued. A check numbered in a print run is replaced by one that waits to print. Any other gets the account's next number."
+            },
+            {
+              "id": "stop-3",
+              "text": "If the bank pays a replaced check anyway, mark it cleared. The register flags it Paid after reissue, so you can check whether the replacement was paid too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Stale checks",
+      "subtitle": "Too old for the bank to pay",
+      "short": "stale",
+      "clips": [
+        {
+          "id": "07-stale",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stale-1",
+              "text": "A check that nobody cashes becomes Stale: too old for the bank to pay. An administrator sets that up with a workflow that runs every day, shown in the video on banking automation."
+            },
+            {
+              "id": "stale-2",
+              "text": "A stale check can still be reissued or voided, or marked cleared if the bank paid it after all."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Positive pay",
+      "subtitle": "Tell the bank which checks to pay",
+      "short": "positive-pay",
+      "clips": [
+        {
+          "id": "08-positive",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pos-1",
+              "text": "Many banks pay only the checks you told them about. Open Tools, Recipes, find Checks: positive pay file, and click Run."
+            },
+            {
+              "id": "pos-2",
+              "text": "It adds a draft data pipeline named Positive pay file, under Tools, Data Pipelines. It reads the Check register data set: the checks that changed since its last run, with a Void column for checks the bank must refuse."
+            },
+            {
+              "id": "pos-3",
+              "text": "An administrator adds the step that delivers the file to the bank, publishes the pipeline and schedules it. The same data set is available to reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Who may do what",
+      "subtitle": "Three permissions",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "09-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles and edit a role. Under Checks there are three permissions."
+            },
+            {
+              "id": "perm-2",
+              "text": "View the check register opens the list. Issue and print checks adds writing, printing and every action of this video. Manage check layouts is for the layouts."
+            },
+            {
+              "id": "perm-3",
+              "text": "Checks written by another feature can be limited to the people who look after them. Paychecks, for example, are seen only by the people who run that payroll."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Every check keeps its number and its story, from the day it is written to the day the bank pays it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
