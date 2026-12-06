@@ -1,0 +1,262 @@
+{
+  "title": "Surveys: create a survey",
+  "output": "surveys-create-a-survey",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: create a survey",
+      "subtitle": "From a template to your own list",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Surveys builds surveys, polls, forms and quizzes inside your site. This video shows the Surveys menu, how to create a survey from a template, the pages every survey has, the survey list, and the defaults for the whole site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why surveys",
+      "subtitle": "Ask, and keep the answers with your site",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every organization asks questions: how was your visit, would you recommend us, did you understand the training."
+            },
+            {
+              "id": "why-2",
+              "text": "A separate survey tool means another login, another bill, and answers that sit far from your customers, your staff and your content."
+            },
+            {
+              "id": "why-3",
+              "text": "Surveys builds surveys, polls, forms and quizzes in the admin of your own site, with the users and roles you already have."
+            },
+            {
+              "id": "why-4",
+              "text": "You design the questions, share a link, collect the responses and read the results without leaving the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Templates, a draft, versions and responses",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A survey starts from a template: a ready set of pages, questions and settings. Blank survey starts from an empty page."
+            },
+            {
+              "id": "how-2",
+              "text": "You change a survey in its draft. Publishing makes a numbered version, and that version is what respondents answer."
+            },
+            {
+              "id": "how-3",
+              "text": "Each survey has its own pages: the designer, the logic, access and settings, translations, versions, the links that collect responses, and the results."
+            },
+            {
+              "id": "how-4",
+              "text": "The Surveys menu holds the list of surveys, the question banks, the grading queue and the templates. Site defaults are under Settings, Surveys."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Features and menu",
+      "subtitle": "What to turn on, and where it lives",
+      "clips": [
+        {
+          "id": "03-features",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "feat-1",
+              "text": "Under Tools, Features, the Surveys category holds the Surveys feature, which everything else needs, and the extras: Survey Invitations, Survey Embedding, QTI Question Import, Surveys API and Surveys AI."
+            },
+            {
+              "id": "feat-2",
+              "text": "With Surveys on, the admin menu has a Surveys group with four items: Surveys, Question Banks, Grading and Templates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Create a survey",
+      "subtitle": "A title and a template",
+      "short": "Create a survey",
+      "clips": [
+        {
+          "id": "04-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "new-1",
+              "text": "Open Surveys, Surveys and click Add Survey. Enter a Title. This is the title staff see in the list."
+            },
+            {
+              "id": "new-2",
+              "text": "Technical name is optional: lowercase letters, digits and dashes. Leave it empty and the site makes one from the title."
+            },
+            {
+              "id": "new-3",
+              "text": "Under Start from, pick a template. Blank survey is always offered. The others are the site's templates: Customer satisfaction, Net Promoter Score, Employee engagement, Event feedback, Quiz and Poll."
+            },
+            {
+              "id": "new-4",
+              "text": "Pick Customer satisfaction and click Create. The designer opens with the template's questions, ready to change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The pages of a survey",
+      "subtitle": "One header, one side menu",
+      "clips": [
+        {
+          "id": "05-pages",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pg-1",
+              "text": "Every page of a survey has the same header. It shows the status, here Draft, and a Preview button that lets you try the draft as a respondent."
+            },
+            {
+              "id": "pg-2",
+              "text": "A menu at the side moves between the survey's pages. Build holds Design, Logic, Access and Settings, Translations and Versions."
+            },
+            {
+              "id": "pg-3",
+              "text": "Collect holds Collectors, the links that bring in responses. Analyze holds Responses and Accommodations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The survey list",
+      "subtitle": "Find, copy, close, archive, delete",
+      "short": "The survey list",
+      "clips": [
+        {
+          "id": "06-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Back in Surveys, Surveys, each row shows the status, the kind, and the published version. A draft that differs from the published version shows Unpublished changes."
+            },
+            {
+              "id": "list-2",
+              "text": "Search by name, and filter by kind, status and tag. The status filter starts at Not archived, so pick Archived to find a survey you put away."
+            },
+            {
+              "id": "list-3",
+              "text": "The last filter, Show, adds the surveys that belong to another feature, such as the quiz of a course. They carry an Owned badge."
+            },
+            {
+              "id": "list-4",
+              "text": "Design opens the designer and Preview opens the draft as a respondent. The menu next to them reaches every other page of the survey."
+            },
+            {
+              "id": "list-5",
+              "text": "Copy as a Draft makes a second survey with the same questions, logic and translations. Close stops collecting responses, and Open starts again."
+            },
+            {
+              "id": "list-6",
+              "text": "Archive keeps a survey's results and takes it out of the list. Delete works only for a survey with no responses, so archive the ones that have some."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Title, notes and tags",
+      "subtitle": "What staff see",
+      "clips": [
+        {
+          "id": "07-details",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "det-1",
+              "text": "Open Access and Settings from the row menu. The Survey card holds the Title and Technical name, Notes that only staff see, and Tags, separated by commas, which the list filters by."
+            },
+            {
+              "id": "det-2",
+              "text": "The cards below set who may respond and when, and they have their own video. Click Save: these settings apply at once, without publishing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Defaults for the site",
+      "subtitle": "Settings, Surveys",
+      "short": "Site defaults",
+      "clips": [
+        {
+          "id": "08-defaults",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Settings, Surveys holds the defaults. In New Surveys, Keep responses for sets how many days responses stay, and Abandon after sets the idle hours before an unfinished response is given up."
+            },
+            {
+              "id": "set-2",
+              "text": "Minimum group size is what anonymous surveys start with: results hide any group with fewer responses. Smallest group size allowed is the floor no survey owner can go under."
+            },
+            {
+              "id": "set-3",
+              "text": "In Responding, Largest upload caps files in megabytes, Allowed redirect hosts lists the sites an ending may send people to, and Invitation e-mails a day limits how many invitations go out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A survey starts from a template, lives in one list, and keeps its design, links and results on its own pages. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
