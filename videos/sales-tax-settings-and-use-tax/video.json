@@ -1,0 +1,90 @@
+{
+  "title": "Sales Tax Settings: Rounding, Origin, Product Codes and Use Tax | CrestApps for Orchard Core",
+  "description": "Tax is rarely a whole number of cents, some taxes depend on where you sell from, and a product's tax depends on what it is. A business also owes use tax on what it buys for itself without paying sales tax. The sales tax settings of the CrestApps Taxation module decide how tax is rounded for the checkout and invoices alike, where the store sells from, how products are classified for tax, whether TaxJar works tax out, and where use tax goes on your returns.\n\nIn this video:\n• Why these settings, and where they are\n• Round tax: each tax and rate, each line, each kind of tax, each jurisdiction or the whole order\n• The tax origin: where you sell from\n• Classify products: the Taxation part settings and the product's tax fields\n• TaxJar: the API token, the sandbox and the countries\n• Use tax: the tax type, the registration and the boxes of the return",
+  "hashtags": [
+    "OrchardCore",
+    "SalesTax",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "sales tax",
+    "tax rounding",
+    "tax origin",
+    "tax classification",
+    "TaxJar",
+    "use tax",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Commerce and Store"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why these settings"
+    },
+    {
+      "time": "0:50",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:25",
+      "title": "Round tax"
+    },
+    {
+      "time": "2:15",
+      "title": "Where you sell from"
+    },
+    {
+      "time": "2:46",
+      "title": "Classify products"
+    },
+    {
+      "time": "3:54",
+      "title": "TaxJar"
+    },
+    {
+      "time": "4:34",
+      "title": "Use tax"
+    },
+    {
+      "time": "5:25",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Taxes (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/taxes"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/taxation"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Taxation"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/taxes.md",
+    "src/CrestApps.Docs/docs/modules/taxation.md"
+  ],
+  "length": "5:38"
+}

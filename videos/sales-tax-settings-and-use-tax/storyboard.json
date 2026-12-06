@@ -1,0 +1,222 @@
+{
+  "title": "Sales Tax Settings and Use Tax",
+  "output": "sales-tax-settings-and-use-tax",
+  "spoken": {
+    "TaxJar": "Tax Jar"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Sales Tax Settings and Use Tax",
+      "subtitle": "Rounding, origin, product codes, TaxJar and use tax",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A few settings decide how sales tax is worked out across the whole store. This video sets the rounding and the tax origin, classifies products for tax, looks at TaxJar, and shows where use tax fits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these settings",
+      "subtitle": "The same tax on the cart, the order and the invoice",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Tax is rarely a whole number of cents. Rounded line by line or on the total, the same cart can differ by a cent, and invoices must agree with the checkout."
+            },
+            {
+              "id": "why-2",
+              "text": "Some taxes depend on where you sell from, and a product's tax depends on what it is. Both have to be known before any rule can apply."
+            },
+            {
+              "id": "why-3",
+              "text": "And a business owes use tax on what it buys for itself without paying sales tax. It goes on the same return as the sales tax it collects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two settings pages, one part, one tax type",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Settings, Commerce holds Tax Calculation for the rounding and Tax Origin for where you sell from. With the TaxJar feature on, TaxJar is there too."
+            },
+            {
+              "id": "how-2",
+              "text": "The Taxation part on a content type, such as Product, decides which tax category an item starts with and what editors may change."
+            },
+            {
+              "id": "how-3",
+              "text": "Use tax is one of the tax types under Commerce, Taxation, Types, and the tax returns have boxes for it. Every page here needs the Manage taxation permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Round tax",
+      "subtitle": "Five ways to round to the cent",
+      "short": "Rounding",
+      "clips": [
+        {
+          "id": "03-rounding",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rnd-1",
+              "text": "Open Settings, Commerce, Tax Calculation. The card Rounding says how tax is rounded to the cent. The checkout and invoices both use it, so the same lines come to the same tax."
+            },
+            {
+              "id": "rnd-2",
+              "text": "Round tax at starts on Each tax and rate on the total: each tax and rate is rounded once, the rule European invoices follow. Two lines of 10.05 at seven and a half percent come to 1.51."
+            },
+            {
+              "id": "rnd-3",
+              "text": "Each line rounds every line on its own, and the same two lines come to 1.50. You can also round each kind of tax, each jurisdiction, or the whole order once. Changing it never changes orders already placed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Where you sell from",
+      "subtitle": "The tax origin",
+      "short": "Tax origin",
+      "clips": [
+        {
+          "id": "04-origin",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "org-1",
+              "text": "Open Settings, Commerce, Tax Origin. Taxes collected where the seller is, rather than where the buyer is, use this address when an item does not say where it ships from."
+            },
+            {
+              "id": "org-2",
+              "text": "Enter the two-letter Country, the State or province code, and the County, City, Postal code and Street address when a tax depends on them. Leave the country blank if every tax follows the buyer. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Classify products",
+      "subtitle": "The Taxation part and its settings",
+      "short": "Classify products for tax",
+      "clips": [
+        {
+          "id": "05-part",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "part-1",
+              "text": "Open Design, Content Definition, Content Types, edit Product, and click Edit next to the Taxation part. In General, Default tax category is the category every product starts with when it is created."
+            },
+            {
+              "id": "part-2",
+              "text": "Default tax classification is an optional, more specific category, such as insulated drinkware within drinkware. A rule for either one applies to the product."
+            },
+            {
+              "id": "part-3",
+              "text": "In Behavior, clear Allow editors to override the classification to always use these defaults. Show the tax classification and Show the external tax code hide fields a type does not need. Click Save."
+            },
+            {
+              "id": "part-4",
+              "text": "Create a product, such as a travel mug. Under Taxation, Taxable is ticked, and Tax category and Tax classification start from the defaults. External tax code holds a code from an outside tax service. Click Publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "TaxJar",
+      "subtitle": "Tax from TaxJar instead of your rules",
+      "clips": [
+        {
+          "id": "06-taxjar",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "jar-1",
+              "text": "With the TaxJar feature on, open Settings, Commerce, TaxJar. It works out sales tax for orders to the countries you list, from each address's rate, in place of your own rules."
+            },
+            {
+              "id": "jar-2",
+              "text": "In the card Connection, paste the TaxJar API token from your TaxJar account. Without a token, your own tax rules work out tax. Sandbox is for a sandbox token while you try it out."
+            },
+            {
+              "id": "jar-3",
+              "text": "Under Countries, type the two-letter codes, separated by commas. Orders to other countries, and prices that include tax, still use your own rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Use tax",
+      "subtitle": "What you owe on your own purchases",
+      "short": "Use tax",
+      "clips": [
+        {
+          "id": "07-usetax",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Open Commerce, Taxation, Types. UseTax is one of the tax types: the tax a business owes on what it bought or took from stock for its own use without paying sales tax."
+            },
+            {
+              "id": "use-2",
+              "text": "A registration for Every tax type files sales tax and use tax on the same return. Open Commerce, Taxation, Tax Returns and a Washington return."
+            },
+            {
+              "id": "use-3",
+              "text": "Its boxes include the one for purchases subject to use tax and the one for use tax, added to the total tax. The figures come from the module that keeps your books for the period, and a return with none says so. The tax returns video goes through the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set the rounding and the origin once, classify each product, and the store's sales tax, and the use tax you owe, add up the same everywhere. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
