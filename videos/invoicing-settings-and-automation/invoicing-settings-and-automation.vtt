@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.880
+Some invoicing choices are made once, and some work should happen without anyone clicking.
+
+00:00:06.880 --> 00:00:12.577
+This video covers the invoicing settings, approval of large invoices, workflows, the AI
+
+00:00:12.577 --> 00:00:16.620
+assistant, the reports, and moving invoices to another site.
+
+00:00:21.220 --> 00:00:26.785
+Every invoice needs a payment term, a currency and the same printed terms.
+
+00:00:26.785 --> 00:00:30.820
+Typed on each invoice, sooner or later one is wrong.
+
+00:00:31.570 --> 00:00:34.547
+Some steps should never depend on memory:
+
+00:00:34.547 --> 00:00:38.727
+a second pair of eyes on a large invoice, or a reminder when
+
+00:00:38.727 --> 00:00:40.310
+an invoice is late.
+
+00:00:41.060 --> 00:00:44.353
+The settings decide what every invoice starts with.
+
+00:00:44.353 --> 00:00:48.858
+Approvals, workflows and the AI assistant take care of the rest, and the
+
+00:00:48.858 --> 00:00:50.880
+reports show how it is going.
+
+00:00:55.080 --> 00:01:01.377
+The settings are under Settings, Commerce, Invoicing, for people with the Manage invoicing settings permission.
+
+00:01:01.377 --> 00:01:02.830
+They have four cards.
+
+00:01:03.580 --> 00:01:09.820
+Workflows, the AI assistant, reports and deployment plans each need their feature turned on.
+
+00:01:09.820 --> 00:01:13.640
+The invoicing parts then appear in them by themselves.
+
+00:01:14.390 --> 00:01:19.590
+The e-mails use the templates under Settings, Commerce, Emails, and the printed documents
+
+00:01:19.590 --> 00:01:23.750
+use the Business Documents templates, which have a video of their own.
+
+00:01:28.050 --> 00:01:30.506
+Open Settings, Commerce, Invoicing.
+
+00:01:30.506 --> 00:01:35.896
+In General, Default payment term is used when the customer has no term of their own.
+
+00:01:35.896 --> 00:01:39.550
+Due on issue makes an invoice due the day it is issued.
+
+00:01:40.741 --> 00:01:45.043
+Default currency is used when the customer has no currency.
+
+00:01:45.043 --> 00:01:49.874
+Cash rounding rounds each total to a step, such as 0.05, and prints
+
+00:01:49.874 --> 00:01:52.521
+the difference as a rounding line.
+
+00:01:52.973 --> 00:01:58.641
+Under Behavior, Prices include tax makes invoices start with tax-inclusive prices.
+
+00:01:58.641 --> 00:02:03.793
+Let customers pay part of an invoice accepts any amount up to what is due.
+
+00:02:04.243 --> 00:02:08.214
+Sending a draft issues it numbers a draft before it goes out.
+
+00:02:08.214 --> 00:02:12.777
+Allow issue dates after today permits a future date, and the last check
+
+00:02:12.777 --> 00:02:17.103
+keeps dates in the order of the numbers, as some countries require.
+
+00:02:21.314 --> 00:02:26.048
+In Links and Validity, Share links last sets how many days an invoice's
+
+00:02:26.048 --> 00:02:28.262
+link works without signing in.
+
+00:02:28.262 --> 00:02:32.934
+Estimates are valid for sets how long a sent estimate can be accepted.
+
+00:02:33.388 --> 00:02:38.976
+Printed Text holds the Default notes, terms and footer, printed on every invoice
+
+00:02:38.976 --> 00:02:43.394
+that has none of its own, such as how to pay by bank transfer.
+
+00:02:43.394 --> 00:02:44.498
+Click Save.
+
+00:02:48.662 --> 00:02:55.283
+Under Behavior, Approve invoices from is the total from which an invoice needs approval.
+
+00:02:55.283 --> 00:02:57.115
+Enter 5000 and save.
+
+00:02:57.115 --> 00:03:01.482
+Zero sends every invoice for approval; empty sends none.
+
+00:03:01.932 --> 00:03:04.275
+Open a draft over that amount.
+
+00:03:04.275 --> 00:03:08.569
+In the Draft card, Issue is replaced by Submit for Approval.
+
+00:03:08.569 --> 00:03:12.082
+Click it, and the badge reads Awaiting approval.
+
+00:03:12.534 --> 00:03:15.862
+Whoever submits an invoice can't approve it.
+
+00:03:15.862 --> 00:03:21.253
+Signed in as Priya, who may approve invoices, the Waiting for approval card
+
+00:03:21.253 --> 00:03:24.914
+offers Approve and Issue, or a Reason and Reject.
+
+00:03:25.366 --> 00:03:30.817
+Approve and Issue gives the invoice its number, and the summary shows who approved it.
+
+00:03:30.817 --> 00:03:34.846
+Rejecting makes it a draft again, with the reason on its page.
+
+00:03:39.038 --> 00:03:44.029
+With Workflows on, create a workflow and open its Events tab.
+
+00:03:44.029 --> 00:03:50.734
+Under Invoicing, events start when an invoice is created, issued, sent, viewed, paid
+
+00:03:50.734 --> 00:03:54.758
+in part or in full, overdue, voided or credited.
+
+00:03:57.091 --> 00:04:00.808
+Estimates and recurring plans add events of their own.
+
+00:04:00.808 --> 00:04:06.691
+Invoice Overdue starts the first time an open invoice is found unpaid after its due date.
+
+00:04:07.142 --> 00:04:13.291
+On the Tasks tab, Invoicing offers Create, Issue, Send and Void Invoice, Record
+
+00:04:13.291 --> 00:04:16.547
+Invoice Payment and Create Credit Note.
+
+00:04:16.547 --> 00:04:21.322
+Each names the invoice it works on, and ends Done or Failed.
+
+00:04:25.495 --> 00:04:31.898
+With the Orchard Core AI Agent feature on, edit an AI profile and open Capabilities.
+
+00:04:31.898 --> 00:04:39.795
+The Invoicing category has tools to find, draft, issue, approve and credit invoices, and record payments.
+
+00:04:41.072 --> 00:04:45.729
+Tick Find invoices, Get an invoice and Summarize receivables, and save.
+
+00:04:45.729 --> 00:04:50.811
+The tools act with the permissions of the person chatting, and voids, payments
+
+00:04:50.811 --> 00:04:53.412
+and credit notes are previewed first.
+
+00:04:53.862 --> 00:04:57.005
+Open the admin chat and ask who owes the most.
+
+00:04:57.005 --> 00:05:01.537
+The assistant sums the open invoices by currency and by how late they
+
+00:05:01.537 --> 00:05:03.652
+are, and names the customers.
+
+00:05:07.855 --> 00:05:12.236
+With Reports on, open Reports, Commerce, Receivables aging:
+
+00:05:12.236 --> 00:05:17.765
+what customers owe today, by customer, from not due yet to over ninety days.
+
+00:05:18.216 --> 00:05:25.010
+Invoice register lists the invoices issued in a period, and Payments collected the payments by method.
+
+00:05:25.010 --> 00:05:29.666
+Three more show invoiced sales by customer and by item, and the tax.
+
+00:05:30.118 --> 00:05:35.591
+For your own reports, the Report Builder's Invoicing data source has Invoices, Invoice
+
+00:05:35.591 --> 00:05:41.898
+lines, Invoice taxes and Credit notes, and Estimates and Recurring plans when those features are on.
+
+00:05:46.094 --> 00:05:52.081
+To move invoices to another site, open Tools, Deployments, Plans and add the Invoices step.
+
+00:05:52.081 --> 00:05:56.464
+Keep the transactions ticked, so open invoices can be paid there.
+
+00:05:56.914 --> 00:06:03.345
+Credit notes, Estimates, Recurring invoices, Late fees and Usage meters have steps of their own.
+
+00:06:03.345 --> 00:06:07.064
+Issued invoices keep their numbers on the other site.
+
+00:06:08.664 --> 00:06:13.415
+With Commerce Webhooks on, another system can be told about the same moments
+
+00:06:13.415 --> 00:06:15.095
+as the workflow events.
+
+00:06:15.095 --> 00:06:20.424
+The Invoicing API lets back-office systems work with invoices; a developer sets it up.
+
+00:06:21.174 --> 00:06:27.447
+Erasing a customer's data under Commerce, Customers removes their name and contact details
+
+00:06:27.447 --> 00:06:33.654
+from their invoices, but keeps the numbers, amounts and issued PDFs a business must keep.
+
+00:06:35.654 --> 00:06:40.562
+Set what every invoice starts with once, and let approvals, workflows, the assistant
+
+00:06:40.562 --> 00:06:42.417
+and the reports do the rest.
+
+00:06:42.417 --> 00:06:43.834
+Thanks for watching.
+
