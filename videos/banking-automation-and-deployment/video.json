@@ -1,0 +1,98 @@
+{
+  "title": "Banking Automation: Workflows, Audit Trail and Deployment | CrestApps for Orchard Core",
+  "description": "Some banking chores come back every day, and some moments need a trace: who saw a full account number, who edited a check, who downloaded a bank file. The CrestApps Banking module gives administrators workflow events and tasks that mark stale checks and settle bank file batches every day, Audit Trail events for every sensitive change, deployment steps that move bank accounts, check layouts, the check register and disbursements to another site, and data sets for the Report Builder.\n\nIn this video:\n• Why automate banking, and the tools it uses\n• Mark stale checks every day with a timer and the Mark Stale Checks task\n• Settle bank file batches every day with the Settle Disbursement Batches task\n• Start workflows on banking events: bank accounts, checks and disbursements\n• The Audit Trail: numbers shown or changed, checks edited, bank files sent\n• Move banking to another site with deployment plans\n• The Bank accounts, Check register and Disbursements data sets",
+  "hashtags": [
+    "OrchardCore",
+    "Banking",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "banking",
+    "workflows",
+    "audit trail",
+    "stale checks",
+    "ACH settlement",
+    "deployment plans",
+    "bank accounts",
+    "check register",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why automate banking"
+    },
+    {
+      "time": "0:51",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:27",
+      "title": "Mark stale checks every day"
+    },
+    {
+      "time": "2:12",
+      "title": "Settle batches every day"
+    },
+    {
+      "time": "3:04",
+      "title": "React to banking events"
+    },
+    {
+      "time": "3:56",
+      "title": "The Audit Trail"
+    },
+    {
+      "time": "4:49",
+      "title": "Move banking to another site"
+    },
+    {
+      "time": "6:00",
+      "title": "Report on banking"
+    },
+    {
+      "time": "6:18",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Checks (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/checks"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/banking"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Banking"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/banking.md",
+    "src/CrestApps.Docs/docs/user-manual/finance/checks.md",
+    "src/CrestApps.Docs/docs/user-manual/finance/bank-accounts.md"
+  ],
+  "length": "6:28"
+}
