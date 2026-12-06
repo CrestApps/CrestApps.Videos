@@ -1,0 +1,40 @@
+1
+00:00:03,186 --> 00:00:07,032
+A deployment plan carries templates from one site to another.
+
+2
+00:00:07,032 --> 00:00:09,098
+Add the Survey Templates step:
+
+3
+00:00:09,098 --> 00:00:12,256
+it exports the templates that surveys start from.
+
+4
+00:00:19,553 --> 00:00:21,829
+Export all takes every template.
+
+5
+00:00:21,829 --> 00:00:25,123
+Clear it and pick the ones you want under Choose.
+
+6
+00:00:31,466 --> 00:00:37,155
+The Surveys step exports whole surveys with their draft, versions, links and access
+
+7
+00:00:37,155 --> 00:00:39,456
+settings, chosen the same way.
+
+8
+00:00:42,498 --> 00:00:46,934
+Include link tokens and passwords is off at first, so the imported links
+
+9
+00:00:46,934 --> 00:00:48,640
+get their own addresses.
+
+10
+00:00:48,640 --> 00:00:52,338
+Turning it on needs the Export survey responses permission.
+
