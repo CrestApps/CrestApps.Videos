@@ -161,7 +161,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Assets: Track the Equipment You Service, Its Owners and Warranty](videos/field-service-assets) | 5:31 | [https://youtu.be/MYOZcNBB0Ps](https://youtu.be/MYOZcNBB0Ps) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Schedule Visits and Run the Dispatch Board](videos/field-service-dispatch-board) | 6:23 | [https://youtu.be/9HlXZUkrnLY](https://youtu.be/9HlXZUkrnLY) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Customer Notices, Visits at Risk, KPIs and Settings](videos/field-service-dispatch-in-the-field) | 6:09 | [https://youtu.be/xA-T3hNH4p0](https://youtu.be/xA-T3hNH4p0) | CrestApps/CrestApps.OrchardCore |
-| [Fleet: Book Vehicles and Equipment, and Keep Van Stock](videos/field-service-fleet-and-van-stock) | 4:49 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Fleet: Book Vehicles and Equipment, and Keep Van Stock](videos/field-service-fleet-and-van-stock) | 4:49 | [https://youtu.be/xlLtbplfkds](https://youtu.be/xlLtbplfkds) | CrestApps/CrestApps.OrchardCore |
 | [Technician Field Page: Visits, Checklists and Signatures on a Phone](videos/field-service-technician-field-page) | 5:09 | [https://youtu.be/xh6Q8iJUssw](https://youtu.be/xh6Q8iJUssw) | CrestApps/CrestApps.OrchardCore |
 | [Work Orders: Create a Job and Work It to Completion](videos/field-service-work-orders) | 6:02 | [https://youtu.be/BKEYvbQ1oMI](https://youtu.be/BKEYvbQ1oMI) | CrestApps/CrestApps.OrchardCore |
 | [Work Orders from Bookings, Calls and Service Agreements](videos/field-service-work-orders-from-bookings-and-agreements) | 5:33 | [https://youtu.be/DlK_q1ZaARQ](https://youtu.be/DlK_q1ZaARQ) | CrestApps/CrestApps.OrchardCore |
@@ -182,6 +182,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Recurring Invoices: Bill Customers on a Schedule](videos/invoicing-recurring-invoices) | 6:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Invoicing: Send Invoices, Share Pay Links, Record Payments and Deposits](videos/invoicing-sending-and-payments) | 6:01 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Invoicing Settings and Automation: Approvals, Workflows, AI and Reports](videos/invoicing-settings-and-automation) | 6:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Course Grades: Graded Items, Weights, Grade Categories and Pass Mark](videos/learning-course-grades) | 4:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Course Outline: Sections, Lesson Order and Release Rules](videos/learning-course-outline-and-release-rules) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Courses: Create a Course With Enrollment, Completion and Staff](videos/learning-courses) | 5:44 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: Enrollment by Cohort and Self Enrollment](videos/learning-enrollment-by-cohort-and-self-enrollment) | 4:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
