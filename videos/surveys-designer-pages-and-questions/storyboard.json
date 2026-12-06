@@ -1,0 +1,246 @@
+{
+  "title": "Surveys: the designer",
+  "output": "surveys-designer-pages-and-questions",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: the designer",
+      "subtitle": "Pages, questions, choices and rows",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The designer is where a survey gets its pages and questions. This video shows the outline and the editor, how to add pages and questions, write choices and rows, reorder them, and save the draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a designer",
+      "subtitle": "Build a survey without losing your place",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A survey grows fast: pages, questions, choices, help texts. Without a clear view, it is hard to see what a respondent will go through."
+            },
+            {
+              "id": "why-2",
+              "text": "The designer shows the whole survey as an outline: every page, and every question on it, in order."
+            },
+            {
+              "id": "why-3",
+              "text": "Pick a page or a question and one editor opens for it, with cards for its text, its choices and its settings."
+            },
+            {
+              "id": "why-4",
+              "text": "Everything you change goes into a draft. Respondents see nothing until you publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Outline, editor, survey settings",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "On the left, Pages and Questions is the outline. It adds pages and questions, and moves, copies and deletes them."
+            },
+            {
+              "id": "how-2",
+              "text": "On the right, the Editor shows the page or question you picked. A question has a Question card, then cards that depend on its type."
+            },
+            {
+              "id": "how-3",
+              "text": "Under both, Survey Settings holds what applies to the whole survey, such as its title, navigation and endings."
+            },
+            {
+              "id": "how-4",
+              "text": "Save Question and Save Page save one item right away. Save Draft, at the bottom, saves the settings and the item that is open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Pages",
+      "subtitle": "Add, name and describe",
+      "short": "Pages",
+      "clips": [
+        {
+          "id": "03-pages",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "page-1",
+              "text": "Open Surveys, Surveys and click Design on the survey. Click the page in the outline, and its editor opens on the right."
+            },
+            {
+              "id": "page-2",
+              "text": "Give the page a Title, which respondents see, and a Code that names it in the logic. Description shows under the title. Click Save Page."
+            },
+            {
+              "id": "page-3",
+              "text": "Add Page adds a page at the end. The buttons on a page row move it up or down, duplicate it, or delete it with its questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a question",
+      "subtitle": "Type, text, code and help",
+      "short": "Add a question",
+      "clips": [
+        {
+          "id": "04-question",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "q-1",
+              "text": "Click the plus button of a page, Add a question to this page. The Add a Question window lists the types in groups: Choice, Text, Number, Rating, Grid, Date, Content, Files, Quiz and Advanced."
+            },
+            {
+              "id": "q-2",
+              "text": "Pick Multiple choice. The question lands on the page and opens in the editor. In the Question card, Text is the question itself."
+            },
+            {
+              "id": "q-3",
+              "text": "Code names the answer in exports, formulas and other questions. Description shows under the question, and Placeholder shows inside an empty box."
+            },
+            {
+              "id": "q-4",
+              "text": "Tick An answer is required to stop respondents from skipping it. To show an earlier answer inside a text, write that question's code in braces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Choices",
+      "subtitle": "What respondents pick from",
+      "short": "Choices",
+      "clips": [
+        {
+          "id": "05-choices",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ch-1",
+              "text": "The Choices card lists what respondents pick from. Click Add Choice for each one and type its text. Drag a choice to reorder it."
+            },
+            {
+              "id": "ch-2",
+              "text": "Each choice has more boxes. Next to the text, Value is what exports and reports store instead of the text, and Image path shows a picture with the choice."
+            },
+            {
+              "id": "ch-3",
+              "text": "Other with text adds a box where the respondent types their own answer. Clears the others suits a choice like Nothing: picking it unticks the rest."
+            },
+            {
+              "id": "ch-4",
+              "text": "Pinned keeps a choice in place when the choices shuffle. Retired hides a choice from respondents and keeps the answers it already has."
+            },
+            {
+              "id": "ch-5",
+              "text": "Show the choices in a random order shuffles them for each respondent. Pinned, other and clearing choices keep their place. Click Save Question."
+            },
+            {
+              "id": "ch-6",
+              "text": "A question on a later page can reuse these choices. Carry forward from picks the earlier question, then all its choices, the choices picked, or the choices not picked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Rows",
+      "subtitle": "The lines of a grid",
+      "clips": [
+        {
+          "id": "06-rows",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "row-1",
+              "text": "Some types ask the same thing about several items: a matrix, a constant sum, a matching question. They have a Rows card. Click Add Row for each line."
+            },
+            {
+              "id": "row-2",
+              "text": "Each row has a Code for exports and a Retired box. In a matrix, the Choices card holds the columns that every row is rated on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Arrange and save",
+      "subtitle": "Move, copy, delete, save the draft",
+      "short": "Move and save",
+      "clips": [
+        {
+          "id": "07-arrange",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "arr-1",
+              "text": "In the outline, drag a question by its handle to another place or another page, or use Move Up and Move Down. Duplicate copies it, and Delete removes it."
+            },
+            {
+              "id": "arr-2",
+              "text": "Each row shows the question type, a star when an answer is required, and an icon when the question shows only by a rule or sits in a pool."
+            },
+            {
+              "id": "arr-3",
+              "text": "If you open another item or leave the page with changes that are not saved, the designer asks first, so nothing is lost by a stray click."
+            },
+            {
+              "id": "arr-4",
+              "text": "Click Save Draft at the bottom. Then use Preview in the header to answer the draft yourself. Preview responses are marked as tests and stay out of the results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Pages and questions on the left, one editor on the right, and a draft that nobody sees until you publish. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
