@@ -1,0 +1,294 @@
+{
+  "title": "Transactions: The Ledger",
+  "output": "transactions-ledger",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Transactions: The Ledger",
+      "subtitle": "One page for everything a customer owes",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Every amount a customer owes is a transaction, and its page is where you collect it. This video shows the Transactions list and every action on a transaction: payments, customer credit, adjustments, taking an entry back, reminders, and canceling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a ledger",
+      "subtitle": "One balance, and everything done about it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An order paid later, an invoice, a payment of an installment plan: each is money someone owes you, and each can be paid in parts, late, or not at all."
+            },
+            {
+              "id": "why-2",
+              "text": "A transaction keeps one balance for each of them: the total, what was paid, what was taken off, and what is still outstanding."
+            },
+            {
+              "id": "why-3",
+              "text": "Nothing is erased. Every payment, adjustment, reminder and note is an entry on the transaction's timeline, with who did it and when."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A list, a summary, a timeline, and actions",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Commerce, Transactions lists every balance. It needs the Manage transactions permission, which administrators and store managers have."
+            },
+            {
+              "id": "how-2",
+              "text": "A transaction's page has the Summary and the Timeline on the left, and the actions on the right. A button is greyed out when its action cannot work."
+            },
+            {
+              "id": "how-3",
+              "text": "Some cards depend on other features: reminders need Transaction Reminders, customer credit needs Store Credit, and receipts need Receipts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Find a transaction",
+      "subtitle": "Search, status and source",
+      "short": "find-a-transaction",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Commerce, Transactions. Each row shows the title, a status badge, the owner, the source, the total, what is outstanding, and the due date."
+            },
+            {
+              "id": "list-2",
+              "text": "Search by title finds a transaction by its name. The status filter narrows the list, and Outstanding keeps everything that still has a balance, partially paid ones included."
+            },
+            {
+              "id": "list-3",
+              "text": "The source filter keeps the balances of one origin, such as Pay Later or Bank transfer. Click a title, or Manage, to open a transaction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Read a transaction",
+      "subtitle": "The Summary and the Timeline",
+      "short": "summary-and-timeline",
+      "clips": [
+        {
+          "id": "04-summary",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sum-1",
+              "text": "The Summary names the Owner and the Payer, the Source, and the Reference, which links to what the money is for, here an invoice. Then come the Total, what is Paid, and what is Outstanding."
+            },
+            {
+              "id": "sum-2",
+              "text": "Below are the tax, whether Part payments are accepted online, the Created and Due dates, the Invoice number, and Reminders sent. The Timeline starts with one entry, Created."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Record a payment",
+      "subtitle": "Money that arrived outside the site",
+      "short": "record-a-payment",
+      "clips": [
+        {
+          "id": "05-payment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "When money arrives outside the site, use Record an offline payment. Amount starts at the whole balance. This customer sent a check for part of it, so type two hundred fifty."
+            },
+            {
+              "id": "pay-2",
+              "text": "Payment method offers Cash, Check, Bank transfer, Card terminal and Other, or you type your own. Received is when the money arrived, and Reference holds the check number. The customer can read the Note."
+            },
+            {
+              "id": "pay-3",
+              "text": "Click Record Payment and confirm. The status is Partially paid, and the Timeline has a Payment received entry with the method, the date, and your name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Overpayments and customer credit",
+      "subtitle": "Keep the extra, and spend it later",
+      "short": "customer-credit",
+      "clips": [
+        {
+          "id": "06-credit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cred-1",
+              "text": "Sometimes a customer pays more than they owe. With Store Credit on, tick Keep anything above what is owed as customer credit before you record it. Without the tick, only what is owed is recorded."
+            },
+            {
+              "id": "cred-2",
+              "text": "The balance is paid, and the rest is added to the customer's credit. The Summary has a Settled line that says when, and how: Recorded by hand."
+            },
+            {
+              "id": "cred-3",
+              "text": "Open another balance of the same customer. Apply customer credit shows the credit they have. Check the Amount, click Apply Credit and confirm, and the credit pays toward this transaction like any other payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Adjust, waive, and take back",
+      "subtitle": "Lower what is owed, or undo an entry",
+      "short": "adjust-and-take-back",
+      "clips": [
+        {
+          "id": "07-adjust",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "adj-1",
+              "text": "Adjust or waive lowers what is owed without money coming in. Choose the Type: Discount, Waiver, Credit or Write-off. Enter the Amount, at most what is still owed, and a Reason, which is shown on the invoice."
+            },
+            {
+              "id": "adj-2",
+              "text": "Click Adjust and confirm. The Summary gains an Adjusted line, and Outstanding drops by the same amount. An adjustment is not money received."
+            },
+            {
+              "id": "back-1",
+              "text": "A payment recorded by hand, or an adjustment, can be taken back. Under the entry on the Timeline, type why, click Take Back, and confirm."
+            },
+            {
+              "id": "back-2",
+              "text": "Both entries stay. The first carries a Taken back badge, and a Taken back entry says what it reverses. The amount is owed again. A payment made online is refunded instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Reminders and the invoice",
+      "subtitle": "Send one, or pause them",
+      "short": "reminders",
+      "clips": [
+        {
+          "id": "08-remind",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rem-1",
+              "text": "Send Reminder tries to notify the owner at once, if they can be reached. Send Invoice sends the invoice with a link that pays it."
+            },
+            {
+              "id": "rem-2",
+              "text": "Scheduled reminders says the owner is reminded on the schedule in the settings. Pause Reminders stops them for this one balance, for example during a dispute. You can still send one by hand."
+            },
+            {
+              "id": "rem-3",
+              "text": "The card then reads Paused, and the button becomes Resume Reminders. Reminders sent, in the Summary, counts every reminder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "A balance charged to a saved card",
+      "subtitle": "The scheduled charge, and how to cancel it",
+      "clips": [
+        {
+          "id": "09-card",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "card-1",
+              "text": "A balance that is charged to the customer's saved card has one more card, Charged to a saved card. It names the card, the day it is charged, and how many charges were declined so far."
+            },
+            {
+              "id": "card-2",
+              "text": "Cancel the Charge stops it: the card is not charged, and the owner pays the balance themselves. Send Invoice is not offered while a balance is collected this way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Notes, Mark as Paid, and Cancel",
+      "subtitle": "Close a balance, or leave a remark",
+      "short": "close-a-transaction",
+      "clips": [
+        {
+          "id": "10-close",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "close-1",
+              "text": "Add a note keeps a remark for your team on the Timeline. Customers never see it."
+            },
+            {
+              "id": "close-2",
+              "text": "Mark as Paid settles the whole balance at once. What is left is recorded as a payment received by hand, and the status becomes Paid."
+            },
+            {
+              "id": "close-3",
+              "text": "Cancel Transaction, with an optional reason, ends collection: nothing more is collected, and no reminder is sent. It refunds nothing. On a paid or canceled transaction, the buttons are greyed out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One page shows what a customer owes, and everything that was done about it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
