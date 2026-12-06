@@ -1,0 +1,255 @@
+{
+  "title": "Surveys: variables, quotas and question pools",
+  "output": "surveys-variables-quotas-and-pools",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: variables, quotas and question pools",
+      "subtitle": "What a survey needs besides questions",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "This video covers three things a survey can have besides questions: variables that record or work out a value, quotas that limit how many responses of one kind you collect, and question pools that give each respondent a random draw."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why variables, quotas and pools",
+      "subtitle": "What a survey needs besides questions",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "You want to know which newsletter or poster brought each respondent, without asking them. The link can carry that value."
+            },
+            {
+              "id": "why-2",
+              "text": "You want two hundred answers from subscribers, not two thousand. Once a group is full, more answers only cost people their time."
+            },
+            {
+              "id": "why-3",
+              "text": "And for a fair quiz or an unbiased survey, respondents should not all get the same questions in the same order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two tabs of Survey Settings, and the page editor",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "In the designer, Survey Settings has a Variables tab. A variable is a named value kept with each response."
+            },
+            {
+              "id": "how-2",
+              "text": "The Quotas tab holds the quotas. Each one counts the completed responses that match its rule."
+            },
+            {
+              "id": "how-3",
+              "text": "The page editor holds the Question order of the page and its Question Pools."
+            },
+            {
+              "id": "how-4",
+              "text": "The question editor says whether a question keeps its place when the page shuffles, and which pool it is in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Variables",
+      "subtitle": "Hidden or calculated",
+      "short": "Variables",
+      "clips": [
+        {
+          "id": "03-variables",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "var-1",
+              "text": "Open the designer, scroll to Survey Settings and click the Variables tab. Click Add Variable and give it a Code, the name that formulas and rules use."
+            },
+            {
+              "id": "var-2",
+              "text": "Kind is Hidden or Calculated. A hidden variable takes its value from outside the answers. Type says what it holds: Text, Whole number, Number, Yes or no, or Date."
+            },
+            {
+              "id": "var-3",
+              "text": "Type a Default value, used when nothing sets the variable. After a save, a hidden variable shows From the link: tick it to let the survey's link set the value, such as source equals newsletter."
+            },
+            {
+              "id": "var-4",
+              "text": "A calculated variable has a Formula over the answers, with question codes in square brackets. Here it adds the print and digital issues read in a month."
+            },
+            {
+              "id": "var-5",
+              "text": "Rules and formulas can read a variable like a question, and each response shows its variables. Click Save Draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Quotas",
+      "subtitle": "A limit for one kind of response",
+      "short": "Quotas",
+      "clips": [
+        {
+          "id": "04-quotas",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "qu-1",
+              "text": "Click the Quotas tab, then Add Quota. Give the quota a Title, a Code, and a Limit: the number of completed responses it accepts. Click Save Draft, so that the quota shows its rule."
+            },
+            {
+              "id": "qu-2",
+              "text": "Open Count responses when and build the rule, here respondents who say they subscribe. Without a rule, every completed response counts."
+            },
+            {
+              "id": "qu-3",
+              "text": "When full decides what happens at the limit. Screen out new respondents turns away those who match, Close the survey stops it for everyone, and Only count does nothing but count."
+            },
+            {
+              "id": "qu-4",
+              "text": "For screening out, pick the Ending those respondents see, here Enough subscribers. Click Save Draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Random question order",
+      "subtitle": "Shuffle a page, pin what must stay",
+      "clips": [
+        {
+          "id": "05-order",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ord-1",
+              "text": "Click a page in the outline. Question order is As designed, or Shuffled, which gives each respondent the page's questions in a different order."
+            },
+            {
+              "id": "ord-2",
+              "text": "To hold a question still, such as an introduction at the top, open it and tick Keep its place when the page shuffles. Click Save Question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Question pools",
+      "subtitle": "Show a random draw of a page's questions",
+      "short": "Question pools",
+      "clips": [
+        {
+          "id": "06-pools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pool-1",
+              "text": "A pool shows each respondent only some of its questions. In the page editor, under Question Pools, click Add Pool and type a Pool name."
+            },
+            {
+              "id": "pool-2",
+              "text": "Draw is how many of the pool's questions one respondent gets. Shuffle puts the drawn questions in a random order."
+            },
+            {
+              "id": "pool-3",
+              "text": "Present evenly shows the least-shown questions first, so that over many respondents every question gets about the same number of answers. Click Save Page."
+            },
+            {
+              "id": "pool-4",
+              "text": "Then put questions in the pool. Open a question, set Question pool to the pool's name, and click Save Question. Do the same for each question of the pool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Draw from a question bank",
+      "subtitle": "A pool filled by a bank",
+      "short": "Pools from a bank",
+      "clips": [
+        {
+          "id": "07-bank",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bank-1",
+              "text": "A pool can also draw from a question bank. Add a second pool and pick the bank in the Bank list."
+            },
+            {
+              "id": "bank-2",
+              "text": "Tags and Difficulty narrow the bank's questions, and Most questions caps how many are considered. The questions are copied into the survey when you publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Try it",
+      "subtitle": "See the draw in Preview",
+      "clips": [
+        {
+          "id": "08-try",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "try-1",
+              "text": "Click Save Draft, then Preview. The opinion page shows two of its four statements. A second preview shows a different pair."
+            },
+            {
+              "id": "try-2",
+              "text": "A respondent who leaves and comes back keeps the same draw, so the questions do not change under them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Variables carry and work out values, quotas stop at the number you need, and pools give each respondent their own draw. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
