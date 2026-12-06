@@ -1,0 +1,268 @@
+{
+  "title": "Transactions: Reminders, Customer Pages and Automation",
+  "output": "transactions-automation",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Transactions: Reminders, Customer Pages and Automation",
+      "subtitle": "Balances that follow themselves up",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Once Transactions is set up, much of the collecting happens on its own. This video covers the reminder schedule, the pages where customers see and pay their own balances, and the workflows, webhooks and reports that follow every balance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automate collection",
+      "subtitle": "Fewer balances chased by hand",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Chasing every balance by hand takes time, and a customer who cannot see what they owe pays late, or calls you first to ask."
+            },
+            {
+              "id": "why-2",
+              "text": "Scheduled reminders write to customers on the days you choose, and customers check their balances and pay them online at any hour."
+            },
+            {
+              "id": "why-3",
+              "text": "Workflows, webhooks and reports follow every balance, so your other systems and your team hear about payments without anyone copying numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Settings, customer pages and integrations",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The reminder schedule is under Settings, Commerce, Transactions, once the Transaction Reminders feature is on. It needs the Manage transaction settings permission."
+            },
+            {
+              "id": "how-2",
+              "text": "Customers see their own balances in the admin under Commerce, My Transactions, and on the website on the Balances and invoices page of their account."
+            },
+            {
+              "id": "how-3",
+              "text": "Transactions also adds workflow activities, webhook events, report data sets and a deployment step, each listed under the name Transactions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The reminder schedule",
+      "subtitle": "Delay, interval and limit",
+      "short": "reminder-schedule",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Commerce, Transactions. In the Reminders card, Enable scheduled reminders sends reminders on their own. Clear it to send them only by hand, from a transaction's page."
+            },
+            {
+              "id": "set-2",
+              "text": "First reminder delay is how many days after the due date the first reminder goes out, and zero sends it on the due date itself. Reminder interval is the number of days between reminders."
+            },
+            {
+              "id": "set-3",
+              "text": "Maximum reminders caps how many reminders one balance gets, with zero for no limit. Remind before the due date tells the customer a few days ahead that a payment is coming due."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Steps, hours and card retries",
+      "subtitle": "A schedule of your own",
+      "short": "steps-hours-retries",
+      "clips": [
+        {
+          "id": "04-schedule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "step-1",
+              "text": "Reminder steps replaces those fields with a list of days counted from the due date, such as minus three, zero, seven, fourteen and thirty. A step that was missed is passed over, so nobody gets several reminders at once."
+            },
+            {
+              "id": "step-2",
+              "text": "In the Sending Hours card, Send between keeps reminders to the hours you choose, in the site's time zone. Zero and twenty-four send them at any time."
+            },
+            {
+              "id": "step-3",
+              "text": "Card Retries says when a declined saved card is charged again, such as after one, three and five days. After the last try, the customer is asked to pay it themselves. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "My Transactions",
+      "subtitle": "The customer's own balances in the admin",
+      "short": "my-transactions",
+      "clips": [
+        {
+          "id": "05-mine",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mine-1",
+              "text": "Signed in as Jamie, a customer, open Commerce, My Transactions. Each row shows the description, the status, the total, what is still outstanding and the due date."
+            },
+            {
+              "id": "mine-2",
+              "text": "Search by description finds one balance, and the status filter keeps, for example, only what is outstanding. View opens a balance with its Details and its History."
+            },
+            {
+              "id": "mine-3",
+              "text": "The History lists payments, invoices and reminders, with a View receipt link for each payment. The notes your team adds are never shown here. Pay Now appears while something is owed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Balances and invoices",
+      "subtitle": "The same balances on the website",
+      "short": "balances-and-invoices",
+      "clips": [
+        {
+          "id": "06-account",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "On the website, the account menu has Balances and invoices: the same balances, in the site's own design. Tick Only what I owe and click Filter to hide what is settled."
+            },
+            {
+              "id": "acc-2",
+              "text": "Each balance links to its invoice and to the receipt of every payment. Pay Now opens the balance's pay page, which works without signing in."
+            },
+            {
+              "id": "acc-3",
+              "text": "When part payments are allowed, the pay page also has Pay another amount, with the smallest payment accepted written under it. Pay This Amount continues to checkout."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Workflows",
+      "subtitle": "Start on a balance, act on a balance",
+      "short": "workflows",
+      "clips": [
+        {
+          "id": "07-workflows",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "In a workflow, the Transactions group has seven events, such as Transaction Created, Transaction Payment Recorded and Transaction Settled. Transaction Overdue starts the first time a balance is found unpaid after its due date."
+            },
+            {
+              "id": "wf-2",
+              "text": "Each event can be limited by Sources, such as one payment provider, and by Reference types, such as Invoice or Order. Left empty, every transaction starts the workflow."
+            },
+            {
+              "id": "wf-3",
+              "text": "Three tasks act on a balance: Record Transaction Payment, Adjust Transaction and Cancel Transaction, for example to write off a small leftover balance once it is overdue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Webhooks, reports and export",
+      "subtitle": "Tell other systems, report and move",
+      "short": "webhooks-reports-export",
+      "clips": [
+        {
+          "id": "08-connect",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "con-1",
+              "text": "Under Settings, Webhooks, a webhook can send the Transactions events, such as Transaction payment recorded and Transaction overdue, to your accounting system as they happen."
+            },
+            {
+              "id": "con-2",
+              "text": "In the Report Builder, the Transactions data source has three data sets: Transactions, Payments and Refunds, so a report can show what is owed by customer or by month."
+            },
+            {
+              "id": "con-3",
+              "text": "To move the ledger to another site, a deployment plan has the Transactions step. It exports every transaction with its timeline, and the payments, refunds and payment issues."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Who can do what",
+      "subtitle": "Five permissions",
+      "clips": [
+        {
+          "id": "09-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles and edit a role. Manage transactions opens the Transactions list, Manage payments and refunds opens Payments, Refunds and Payment Issues, and Manage transaction settings opens the reminder schedule."
+            },
+            {
+              "id": "perm-2",
+              "text": "View own transactions, which every signed-in user has, gives My Transactions and Balances and invoices. Manage payment terms is for the payment terms, which have their own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set the schedule once, let customers see and pay their own balances, and let workflows and webhooks follow every payment. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
