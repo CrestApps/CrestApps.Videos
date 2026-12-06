@@ -1,0 +1,229 @@
+{
+  "title": "Service Levels on Tickets",
+  "output": "service-levels-on-tickets",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Levels on Tickets",
+      "subtitle": "Every ticket carries its clocks",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Once a policy is in place, every ticket carries its clocks. This video shows which policy a ticket gets, how to read its targets on the ticket and in the list, what pauses them, and how to find the tickets that are due."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why service levels on tickets",
+      "subtitle": "See what is due, and when",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A policy on its own changes nothing. Agents need to see, on each ticket, what is due and when."
+            },
+            {
+              "id": "why-2",
+              "text": "A team lead needs the opposite view: across every ticket, which ones are past a target, and which are due next."
+            },
+            {
+              "id": "why-3",
+              "text": "And not every customer has the same promise. A premium account or a support agreement brings its own targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Which policy, and what moves the timers",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A ticket takes the policy of the agreement that covers it, then the account's own, then its category's, its ticket type's, and last the desk's."
+            },
+            {
+              "id": "how-2",
+              "text": "The first public reply from an agent completes the first response. Each reply from the requester starts a next response, and solving the ticket completes the resolution."
+            },
+            {
+              "id": "how-3",
+              "text": "A status can pause the timers while you wait for the requester. The ticket page, the ticket list and saved views all show what is due."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "A policy for an account or an agreement",
+      "subtitle": "Customers with their own targets",
+      "short": "Accounts and agreements",
+      "clips": [
+        {
+          "id": "03-account",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Start with a customer on a better plan. Edit the account and choose its Ticket service level, here Premium support. It is used before the ticket type's and the desk's."
+            },
+            {
+              "id": "acc-2",
+              "text": "On the account's page, the Service tab has a Service Level card. It names the account's policy, and Change opens the account to pick another."
+            },
+            {
+              "id": "acc-3",
+              "text": "An agreement has a Tickets card. Tick Covers the account's tickets, limit it with Desks and Ticket types if needed, and choose its Service level, which comes before the account's own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Read the targets on a ticket",
+      "subtitle": "Due, Met, Met late, Past its target",
+      "short": "Targets on a ticket",
+      "clips": [
+        {
+          "id": "04-ticket",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tk-1",
+              "text": "Open a ticket. The Service Levels card lists each target that applies, with a badge. Due, with a date and time, means the clock is running."
+            },
+            {
+              "id": "tk-2",
+              "text": "The times count the policy's business hours, so a resolution can be due on a later working day, never in the middle of the night."
+            },
+            {
+              "id": "tk-3",
+              "text": "Send a reply to the requester, and the first response turns to Met. When the reply comes after the target, the badge reads Met late."
+            },
+            {
+              "id": "tk-4",
+              "text": "A target that has passed while the ticket is still open reads Past its target, in red. Before that, the badge changes color once the policy's warning share has passed."
+            },
+            {
+              "id": "tk-5",
+              "text": "Two more badges exist. Stopped marks a target that was cancelled, and No business hours warns that the schedule is never open, so the target counts around the clock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Pause the timers",
+      "subtitle": "While you wait for the requester",
+      "short": "Pause the timers",
+      "clips": [
+        {
+          "id": "05-pause",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ps-1",
+              "text": "Open Service Desk, Statuses, and edit Waiting for the requester. Pauses service-level timers is ticked: while a ticket is in this status, its targets stop counting."
+            },
+            {
+              "id": "ps-2",
+              "text": "Back on the ticket, set the Status to Waiting for the requester and click Save. The resolution now reads Paused."
+            },
+            {
+              "id": "ps-3",
+              "text": "Set the status back to Open, and the timer goes on with the time it had left, so waiting on the customer never counts against you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Find what is due in the list",
+      "subtitle": "The Due column, the filter and the sort",
+      "short": "The Due column and filter",
+      "clips": [
+        {
+          "id": "06-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ls-1",
+              "text": "Open Service Desk, Tickets. The Due column shows each ticket's next target: Due with a time, or Past its target in red."
+            },
+            {
+              "id": "ls-2",
+              "text": "The Service level filter narrows the list. Past a target shows the tickets that already missed one, and Due within 4 hours shows those that are close."
+            },
+            {
+              "id": "ls-3",
+              "text": "In Sort, Due first puts the most pressing tickets at the top, whatever their age."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "A saved view of due tickets",
+      "subtitle": "One click for the whole team",
+      "short": "A saved view of due tickets",
+      "clips": [
+        {
+          "id": "07-view",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "vw-1",
+              "text": "For a list the team opens every day, save it as a view. Open Service Desk, Views, click Add Ticket View, and name it Due today."
+            },
+            {
+              "id": "vw-2",
+              "text": "Under Which Tickets It Lists, Due within, in hours, keeps only tickets with a target due within that many hours, or overdue. Set Tickets in order of to Soonest due first, and click Save."
+            },
+            {
+              "id": "vw-3",
+              "text": "The view shows as a tab above the ticket list, one click away for every agent it is shared with."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give each customer the right policy, read the clocks on every ticket, and work the list in the order things are due. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
