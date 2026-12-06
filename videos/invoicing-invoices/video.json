@@ -1,0 +1,103 @@
+{
+  "title": "Invoicing: Create and Issue Invoices With Lines, Tax and Payment Terms | CrestApps for Orchard Core",
+  "description": "A business that bills after the work needs a document that says what is owed, by whom and by when. The CrestApps Invoicing feature keeps every invoice as a draft you can change, then issues it with a number, a due date from its payment term, and a balance on the Transactions ledger.\n\nIn this video:\n• Why invoicing, and how drafts, issued invoices and the ledger fit together\n• The invoices list: search, and the Status and Payment filters\n• Who an invoice is billed to: a user, a customer, a business account, or a name and e-mail\n• Lines: kind, description, quantity, unit, price, discount, tax category, products, headings and notes\n• Splitting an invoice into payments with a payment schedule\n• Currency, issue date, payment term, purchase order and reference\n• Notes, terms, footer and the internal note\n• Issuing: the number, the due date, the badges, the history and the transaction",
+  "hashtags": [
+    "OrchardCore",
+    "Invoicing",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "invoicing",
+    "invoices",
+    "create an invoice",
+    "invoice lines",
+    "payment terms",
+    "payment schedule",
+    "issue an invoice",
+    "accounts receivable",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Commerce and Store"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "Why invoicing"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:29",
+      "title": "The invoices list"
+    },
+    {
+      "time": "2:09",
+      "title": "Who it is billed to"
+    },
+    {
+      "time": "2:36",
+      "title": "Lines"
+    },
+    {
+      "time": "3:51",
+      "title": "Split into payments"
+    },
+    {
+      "time": "4:22",
+      "title": "Payment"
+    },
+    {
+      "time": "5:15",
+      "title": "Printed text"
+    },
+    {
+      "time": "5:41",
+      "title": "Issue the invoice"
+    },
+    {
+      "time": "6:29",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Invoicing (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/invoicing"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/invoicing"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Invoicing"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/invoicing.md",
+    "src/CrestApps.Docs/docs/user-manual/invoicing-and-billing.md",
+    "src/CrestApps.Docs/docs/invoicing-and-billing.md",
+    "src/CrestApps.Docs/docs/modules/invoicing.md"
+  ],
+  "length": "6:41"
+}
