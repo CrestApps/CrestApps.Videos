@@ -1,0 +1,296 @@
+1
+00:00:01,000 --> 00:00:04,190
+Payroll's routine steps can run on their own.
+
+2
+00:00:04,190 --> 00:00:09,569
+This video shows workflows that open and calculate pay runs, data pipelines that
+
+3
+00:00:09,569 --> 00:00:15,260
+export the journal, webhooks, deployment steps, and the AI assistant's payroll tools.
+
+4
+00:00:19,860 --> 00:00:24,672
+Every period someone opens the pay run, calculates it, sends it for approval,
+
+5
+00:00:24,672 --> 00:00:27,919
+and copies the journal into the accounting system.
+
+6
+00:00:27,919 --> 00:00:30,180
+The same clicks, every two weeks.
+
+7
+00:00:30,930 --> 00:00:32,976
+Other systems want to know too:
+
+8
+00:00:32,976 --> 00:00:37,291
+accounting needs the journal, and a benefits provider or a bank wants to
+
+9
+00:00:37,291 --> 00:00:38,950
+hear when a run is paid.
+
+10
+00:00:39,700 --> 00:00:45,272
+Payroll's workflow activities, data pipelines and webhooks take those steps over, while the
+
+11
+00:00:45,272 --> 00:00:47,570
+approval still waits for a person.
+
+12
+00:00:51,770 --> 00:00:56,579
+Workflows start on payroll events, such as a pay run approved or a
+
+13
+00:00:56,579 --> 00:01:02,190
+filing filed, and run tasks that open, calculate, submit and process pay runs.
+
+14
+00:01:02,940 --> 00:01:07,117
+Data pipelines read the Payroll data source and write files.
+
+15
+00:01:07,117 --> 00:01:12,560
+Two recipes add ready-made pipelines for the payroll journal and for pay inputs.
+
+16
+00:01:13,310 --> 00:01:17,875
+Webhooks tell another system when a run is approved or processed, or a
+
+17
+00:01:17,875 --> 00:01:21,660
+statement is issued or voided, and never carry an amount.
+
+18
+00:01:22,410 --> 00:01:27,426
+Deployment steps copy payroll's setup to another site, and with Payroll AI Tools
+
+19
+00:01:27,426 --> 00:01:30,400
+on, an assistant answers questions about pay.
+
+20
+00:01:34,603 --> 00:01:37,506
+Open Tools, Recipes and run Automation:
+
+21
+00:01:37,506 --> 00:01:40,473
+open and calculate pay runs on schedule.
+
+22
+00:01:40,473 --> 00:01:44,343
+It adds a workflow that stays off until you set it up.
+
+23
+00:01:55,349 --> 00:02:00,490
+Open Design, Workflows and edit Open and calculate pay runs on schedule.
+
+24
+00:02:00,490 --> 00:02:05,630
+A timer starts it every weekday morning, and Open Pay Run, Calculate Pay
+
+25
+00:02:05,630 --> 00:02:08,859
+Run and Submit Pay Run for Approval follow.
+
+26
+00:02:13,106 --> 00:02:16,836
+Edit Open Pay Run and enter the Pay schedule id.
+
+27
+00:02:16,836 --> 00:02:20,082
+Employer id stays empty for your company.
+
+28
+00:02:20,082 --> 00:02:24,986
+A run of the same schedule, type and period is never added twice.
+
+29
+00:02:25,567 --> 00:02:29,882
+Calculate Pay Run ends in Blocked when someone has a blocker, and the
+
+30
+00:02:29,882 --> 00:02:32,644
+workflow tells the payroll administrators.
+
+31
+00:02:32,644 --> 00:02:36,557
+Set their user names on the notice, then turn the workflow on.
+
+32
+00:02:42,288 --> 00:02:46,952
+Approve Pay Run never approves as the person who prepared the run, or
+
+33
+00:02:46,952 --> 00:02:51,118
+for a workflow with no user, so approval stays with a person.
+
+34
+00:02:55,295 --> 00:03:00,361
+In your own workflow, click Add Event and open the Payroll group:
+
+35
+00:03:00,361 --> 00:03:08,565
+Pay Run Opened, Calculated, Submitted for Approval, Approved, Rejected, Processed, Paid, Failed and Canceled.
+
+36
+00:03:09,016 --> 00:03:14,163
+Pay Statement Issued and Voided, Pay Profile Changed, the filing and year end
+
+37
+00:03:14,163 --> 00:03:18,876
+events, Tax Deposit Recorded and the garnishment events are there too.
+
+38
+00:03:27,430 --> 00:03:32,283
+Under Add Task, Add Pay Input adds hours or an amount by employee
+
+39
+00:03:32,283 --> 00:03:37,820
+number and pay code, and Process Pay Run ends by whether everyone was paid.
+
+40
+00:03:41,987 --> 00:03:43,880
+Run the recipe Payroll:
+
+41
+00:03:43,880 --> 00:03:46,946
+export the payroll journal to a CSV file.
+
+42
+00:03:46,946 --> 00:03:52,427
+It adds a draft pipeline, Payroll journal export, under Tools, Data Pipelines.
+
+43
+00:04:20,005 --> 00:04:24,268
+It reads the Journal entries of the Payroll data source, a debit and
+
+44
+00:04:24,268 --> 00:04:30,085
+a credit for every line of the final statements, with the accounts set under Settings, Payroll.
+
+45
+00:04:42,714 --> 00:04:48,373
+Then it groups the rows by pay date, employer, account and department, sorts
+
+46
+00:04:48,373 --> 00:04:50,720
+them and creates a CSV file.
+
+47
+00:04:50,720 --> 00:04:56,034
+Add a delivery step, publish it, and schedule it with a workflow timer.
+
+48
+00:05:04,854 --> 00:05:05,838
+Payroll:
+
+49
+00:05:05,838 --> 00:05:12,232
+export pay inputs to a CSV file sends locked timesheets to an outside payroll system.
+
+50
+00:05:12,232 --> 00:05:17,714
+Its step Mark pay inputs exported marks them only when the run succeeds.
+
+51
+00:05:35,913 --> 00:05:39,558
+The other way round, the step Save pay inputs saves the rows of
+
+52
+00:05:39,558 --> 00:05:42,517
+a file as the inputs of a pay run, and sends a row
+
+53
+00:05:42,517 --> 00:05:45,053
+it can't save to Rejected with the reason.
+
+54
+00:05:49,233 --> 00:05:52,450
+Open Settings, Webhooks and add a webhook.
+
+55
+00:05:52,450 --> 00:05:57,946
+Under Events, the Payroll group has Pay run approved, Pay run processed, Pay
+
+56
+00:05:57,946 --> 00:06:01,163
+statement issued and Pay statement voided.
+
+57
+00:06:02,756 --> 00:06:06,893
+Open Tools, Deployments, Plans, a plan, and Add Step.
+
+58
+00:06:06,893 --> 00:06:13,203
+The Payroll group copies employers, pay schedules and codes, pay profiles and items,
+
+59
+00:06:13,203 --> 00:06:17,971
+garnishment orders, tax deposits and filings, and pay history.
+
+60
+00:06:17,971 --> 00:06:21,546
+Taxation's Income tax rules copies the rules.
+
+61
+00:06:30,083 --> 00:06:34,573
+Pay profiles and pay items leaves the tax ids out unless you tick
+
+62
+00:06:34,573 --> 00:06:38,431
+Include the tax ids, and each one exported is recorded.
+
+63
+00:06:38,431 --> 00:06:43,933
+Garnishment orders and filings ask the same for case numbers and wage statements.
+
+64
+00:06:48,083 --> 00:06:52,573
+Turn on Payroll AI Tools only if pay may go to your AI provider.
+
+65
+00:06:52,573 --> 00:06:57,832
+On an AI profile's Capabilities tab, the Payroll category has Explain my pay
+
+66
+00:06:57,832 --> 00:07:01,423
+statement and What changed since the last pay run.
+
+67
+00:07:16,633 --> 00:07:20,780
+Ask what changed since the last pay run, and the assistant compares it
+
+68
+00:07:20,780 --> 00:07:22,199
+with the run before:
+
+69
+00:07:22,199 --> 00:07:26,183
+the totals, who joined or left, and whose net pay changed, and why.
+
+70
+00:07:45,400 --> 00:07:49,310
+Each tool shows only what the person may see on the pages, and
+
+71
+00:07:49,310 --> 00:07:52,530
+neither returns a tax id or a bank account number.
+
+72
+00:07:54,530 --> 00:07:59,926
+Workflows, pipelines and webhooks take the routine steps of payroll off your hands,
+
+73
+00:07:59,926 --> 00:08:02,533
+and the approval stays with a person.
+
+74
+00:08:02,533 --> 00:08:04,110
+Thanks for watching.
+

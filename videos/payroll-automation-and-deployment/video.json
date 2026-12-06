@@ -1,0 +1,95 @@
+{
+  "title": "Payroll Automation: Workflows, Journal Export, Webhooks and AI | CrestApps for Orchard Core",
+  "description": "Every pay period someone opens the pay run, calculates it, sends it for approval and copies the journal into the accounting system, and other systems want to hear when a run is paid. CrestApps Payroll does those steps for you: a workflow opens, calculates and submits the period's run on a schedule while the approval stays with a person, data pipelines export the payroll journal and pay inputs as CSV files, webhooks tell other systems about runs and statements, deployment steps copy the payroll setup to another site, and an AI assistant explains a pay or what changed since the last run.\n\nIn this video:\n• Why automate payroll, and the pieces that do it\n• The workflow that opens and calculates pay runs on a schedule\n• Payroll's workflow events and tasks\n• Exporting the payroll journal and pay inputs with data pipelines\n• Payroll webhooks and deployment steps\n• The Payroll AI tools on an AI profile",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "payroll automation",
+    "workflows",
+    "data pipelines",
+    "payroll journal",
+    "webhooks",
+    "deployment",
+    "AI assistant",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Calendars, Scheduling and Workforce",
+    "Artificial Intelligence",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why automate payroll"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:31",
+      "title": "Pay runs on a schedule"
+    },
+    {
+      "time": "2:52",
+      "title": "Payroll events and tasks"
+    },
+    {
+      "time": "3:38",
+      "title": "Export the payroll journal"
+    },
+    {
+      "time": "5:46",
+      "title": "Webhooks and deployment"
+    },
+    {
+      "time": "6:44",
+      "title": "The AI assistant"
+    },
+    {
+      "time": "7:53",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Pay runs: reports, automation and history (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-pay-runs"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-pay-runs.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "8:05",
+  "produced": "2026-12-05"
+}

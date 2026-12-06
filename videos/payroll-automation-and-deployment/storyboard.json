@@ -1,0 +1,250 @@
+{
+  "title": "Payroll: Automation and Deployment",
+  "output": "payroll-automation-and-deployment",
+  "spoken": {
+    "CSV": "C.S.V.",
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Automation and Deployment",
+      "subtitle": "Workflows, pipelines, webhooks, deployment and AI",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Payroll's routine steps can run on their own. This video shows workflows that open and calculate pay runs, data pipelines that export the journal, webhooks, deployment steps, and the AI assistant's payroll tools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automate payroll",
+      "subtitle": "The same clicks every period",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every period someone opens the pay run, calculates it, sends it for approval, and copies the journal into the accounting system. The same clicks, every two weeks."
+            },
+            {
+              "id": "why-2",
+              "text": "Other systems want to know too: accounting needs the journal, and a benefits provider or a bank wants to hear when a run is paid."
+            },
+            {
+              "id": "why-3",
+              "text": "Payroll's workflow activities, data pipelines and webhooks take those steps over, while the approval still waits for a person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Events, tasks, pipelines, webhooks and steps",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Workflows start on payroll events, such as a pay run approved or a filing filed, and run tasks that open, calculate, submit and process pay runs."
+            },
+            {
+              "id": "how-2",
+              "text": "Data pipelines read the Payroll data source and write files. Two recipes add ready-made pipelines for the payroll journal and for pay inputs."
+            },
+            {
+              "id": "how-3",
+              "text": "Webhooks tell another system when a run is approved or processed, or a statement is issued or voided, and never carry an amount."
+            },
+            {
+              "id": "how-4",
+              "text": "Deployment steps copy payroll's setup to another site, and with Payroll AI Tools on, an assistant answers questions about pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Pay runs on a schedule",
+      "subtitle": "Open, calculate and submit every period",
+      "short": "scheduled-runs",
+      "clips": [
+        {
+          "id": "03-schedule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sch-1",
+              "text": "Open Tools, Recipes and run Automation: open and calculate pay runs on schedule. It adds a workflow that stays off until you set it up."
+            },
+            {
+              "id": "sch-2",
+              "text": "Open Design, Workflows and edit Open and calculate pay runs on schedule. A timer starts it every weekday morning, and Open Pay Run, Calculate Pay Run and Submit Pay Run for Approval follow."
+            },
+            {
+              "id": "sch-3",
+              "text": "Edit Open Pay Run and enter the Pay schedule id. Employer id stays empty for your company. A run of the same schedule, type and period is never added twice."
+            },
+            {
+              "id": "sch-4",
+              "text": "Calculate Pay Run ends in Blocked when someone has a blocker, and the workflow tells the payroll administrators. Set their user names on the notice, then turn the workflow on."
+            },
+            {
+              "id": "sch-5",
+              "text": "Approve Pay Run never approves as the person who prepared the run, or for a workflow with no user, so approval stays with a person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Payroll events and tasks",
+      "subtitle": "Start a workflow on any step",
+      "short": "events",
+      "clips": [
+        {
+          "id": "04-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "evt-1",
+              "text": "In your own workflow, click Add Event and open the Payroll group: Pay Run Opened, Calculated, Submitted for Approval, Approved, Rejected, Processed, Paid, Failed and Canceled."
+            },
+            {
+              "id": "evt-2",
+              "text": "Pay Statement Issued and Voided, Pay Profile Changed, the filing and year end events, Tax Deposit Recorded and the garnishment events are there too."
+            },
+            {
+              "id": "evt-3",
+              "text": "Under Add Task, Add Pay Input adds hours or an amount by employee number and pay code, and Process Pay Run ends by whether everyone was paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Export the payroll journal",
+      "subtitle": "Data pipelines for accounting and pay inputs",
+      "short": "pipelines",
+      "clips": [
+        {
+          "id": "05-pipelines",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pip-1",
+              "text": "Run the recipe Payroll: export the payroll journal to a CSV file. It adds a draft pipeline, Payroll journal export, under Tools, Data Pipelines."
+            },
+            {
+              "id": "pip-2",
+              "text": "It reads the Journal entries of the Payroll data source, a debit and a credit for every line of the final statements, with the accounts set under Settings, Payroll."
+            },
+            {
+              "id": "pip-3",
+              "text": "Then it groups the rows by pay date, employer, account and department, sorts them and creates a CSV file. Add a delivery step, publish it, and schedule it with a workflow timer."
+            },
+            {
+              "id": "pip-4",
+              "text": "Payroll: export pay inputs to a CSV file sends locked timesheets to an outside payroll system. Its step Mark pay inputs exported marks them only when the run succeeds."
+            },
+            {
+              "id": "pip-5",
+              "text": "The other way round, the step Save pay inputs saves the rows of a file as the inputs of a pay run, and sends a row it can't save to Rejected with the reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Webhooks and deployment",
+      "subtitle": "Tell other systems, copy the setup",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "06-webhooks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "hook-1",
+              "text": "Open Settings, Webhooks and add a webhook. Under Events, the Payroll group has Pay run approved, Pay run processed, Pay statement issued and Pay statement voided."
+            }
+          ]
+        },
+        {
+          "id": "06-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "Open Tools, Deployments, Plans, a plan, and Add Step. The Payroll group copies employers, pay schedules and codes, pay profiles and items, garnishment orders, tax deposits and filings, and pay history. Taxation's Income tax rules copies the rules."
+            },
+            {
+              "id": "dep-2",
+              "text": "Pay profiles and pay items leaves the tax ids out unless you tick Include the tax ids, and each one exported is recorded. Garnishment orders and filings ask the same for case numbers and wage statements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The AI assistant",
+      "subtitle": "Explain a pay, compare two runs",
+      "short": "ai",
+      "clips": [
+        {
+          "id": "07-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "Turn on Payroll AI Tools only if pay may go to your AI provider. On an AI profile's Capabilities tab, the Payroll category has Explain my pay statement and What changed since the last pay run."
+            },
+            {
+              "id": "ai-2",
+              "text": "Ask what changed since the last pay run, and the assistant compares it with the run before: the totals, who joined or left, and whose net pay changed, and why."
+            },
+            {
+              "id": "ai-3",
+              "text": "Each tool shows only what the person may see on the pages, and neither returns a tax id or a bank account number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Workflows, pipelines and webhooks take the routine steps of payroll off your hands, and the approval stays with a person. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
