@@ -1,0 +1,231 @@
+{
+  "title": "Time, Agreements and Work Orders on Tickets",
+  "output": "service-desk-time-agreements-and-work-orders",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Time, Agreements and Work Orders on Tickets",
+      "subtitle": "What the work cost, who pays for it, and who goes on site",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A ticket is also work: time spent, hours a customer paid for, sometimes a visit. This video shows how agents record time on a ticket, how a support agreement counts that time, the account's tickets, and how a ticket becomes a work order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why keep it on the ticket",
+      "subtitle": "The cost of an answer",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Answering a ticket is work: ten minutes on the phone, an hour of research, sometimes a visit to the customer."
+            },
+            {
+              "id": "why-2",
+              "text": "When that work is written down somewhere else, it is rebuilt from memory at the end of the month, and the customer's paid hours are a guess."
+            },
+            {
+              "id": "why-3",
+              "text": "Here it is recorded where it happens. The ticket holds the time spent, the agreement it counts against, and the work order for the visit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three features meet on the ticket page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With Time Tracker on, each desk names the stage its ticket time is recorded in. The ticket then has a Time card, and the time is part of each agent's day."
+            },
+            {
+              "id": "how-2",
+              "text": "With Agreements on, an agreement with an account covers its tickets, and billable time counts against the agreement's hours."
+            },
+            {
+              "id": "how-3",
+              "text": "With Work Orders on, a ticket has a Work Order card. The work order it creates stays linked to the ticket."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn on time for a desk",
+      "subtitle": "Service Desk, Desks, Time Tracking",
+      "short": "desk",
+      "clips": [
+        {
+          "id": "03-desk",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "desk-1",
+              "text": "Open Service Desk, Desks and edit the desk. Under Time Tracking, Time on tickets is the Time Tracker stage the agents' work on this desk's tickets is recorded in. Not recorded turns time off."
+            },
+            {
+              "id": "desk-2",
+              "text": "Time not billed to the customer is a second stage, for time agents log as not billable. Left on All ticket time is billable, every minute counts as billable. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Record your time",
+      "subtitle": "A timer, or the time afterwards",
+      "short": "time",
+      "clips": [
+        {
+          "id": "04-time",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "time-1",
+              "text": "Open a ticket of that desk. The Time card is in the right column. When you pick the ticket up, click Start Working on This Ticket."
+            },
+            {
+              "id": "time-2",
+              "text": "The card shows Working and since when. Click Stop Working on This Ticket when you are done, and your day goes back to what you were doing before."
+            },
+            {
+              "id": "time-3",
+              "text": "Forgot the timer? Click Log Time. Enter the Time spent, such as 30m or 1h 30m, when you Started, or nothing if you just finished, and a Note on what you did."
+            },
+            {
+              "id": "time-4",
+              "text": "Billable is ticked. Clear it for time the customer is not charged for, and the time goes to the desk's second stage. Click Log Time."
+            },
+            {
+              "id": "time-5",
+              "text": "The card adds up each person's time. Entries lists every entry with its start, its note and a Not billed badge. Correct time entries opens Time Tracker, for people who may edit everyone's time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Agreements and their hours",
+      "subtitle": "Covered tickets count against the hours",
+      "short": "agreements",
+      "clips": [
+        {
+          "id": "05-agreement",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "agr-1",
+              "text": "Open Content, Agreements and edit the agreement with the account. Under Tickets, tick Covers the account's tickets. A new ticket of the account then works under this agreement."
+            },
+            {
+              "id": "agr-2",
+              "text": "Desks and Ticket types narrow what it covers; none chosen means every desk and every type. Service level sets the targets of the agreement's tickets, before the account's own. Click Save."
+            },
+            {
+              "id": "agr-3",
+              "text": "A ticket opened before the agreement can be put under it by hand. On the ticket, under Planning, choose the Agreement and click Save Planning."
+            },
+            {
+              "id": "agr-4",
+              "text": "Billing type says how this ticket is charged: Billable, Covered by the agreement, No charge or Not billable. Time on a ticket marked No charge or Not billable never counts against the agreement."
+            },
+            {
+              "id": "agr-5",
+              "text": "Log forty-five minutes of billable time. The Agreement card shows the hours used, out of the hours covered, and the hours left. Past the hours covered it reads Over by, billable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The account's tickets",
+      "subtitle": "One tab for everything the customer asked",
+      "short": "account",
+      "clips": [
+        {
+          "id": "06-account",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Open the account's page and its Tickets tab. It lists the account's latest tickets that you may see, with New Ticket to open one for this account, and View all in the ticket list."
+            },
+            {
+              "id": "acc-2",
+              "text": "The same page lists the account's agreements with the hours used, so you see what the customer asked and what they paid for side by side."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Create a work order",
+      "subtitle": "When someone has to go on site",
+      "short": "work-orders",
+      "clips": [
+        {
+          "id": "07-workorder",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wo-1",
+              "text": "When a request needs a visit, use the Work Order card on the ticket. Choose the Type and, if you like, a Priority; left on The type's, the work order takes its type's priority."
+            },
+            {
+              "id": "wo-2",
+              "text": "Click Create a Work Order. The work order gets the ticket's subject, first message, account and requester, and shows under Links on the ticket."
+            },
+            {
+              "id": "wo-3",
+              "text": "When the work order is completed or canceled, the ticket gets an internal note that says so, and you answer the requester. A workflow can create the work order with the task Create Work Order From Ticket."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Time on the ticket, hours against the agreement, and a work order when someone has to go on site: the ticket keeps them together. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
