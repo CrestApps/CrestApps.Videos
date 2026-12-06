@@ -1,0 +1,268 @@
+{
+  "title": "Messaging: Setting Up the Email Channel",
+  "output": "messaging-email-setup",
+  "spoken": {
+    "IMAP": "eye-map",
+    "SMTP": "S.M.T.P.",
+    "SES": "S.E.S.",
+    "SNS": "S.N.S.",
+    "INBOX": "inbox"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Messaging: Setting Up the Email Channel",
+      "subtitle": "From a mailbox to a shared inbox",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Customers write to your support and sales addresses every day. This video sets up email as a channel of the messaging workspace: the feature, the webhook key, an email address with its sending and receiving settings, and the entry point that says who answers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why an email channel",
+      "subtitle": "One inbox for texts and email",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A shared mailbox is hard to share. Nobody sees who is answering, and a reply sent from one person's mail program is invisible to everyone else."
+            },
+            {
+              "id": "why-2",
+              "text": "The email channel brings those emails into the messaging workspace, beside text messages. Each email lands on the customer's conversation, and the reply leaves as an email in the same thread."
+            },
+            {
+              "id": "why-3",
+              "text": "It works with any email provider. Each address chooses how it sends and how its mail comes in, and an entry point decides who answers: a queue, an agent or an AI agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Feature, settings, addresses, entry points",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "One feature, Email Messaging Channel, adds the channel. It brings the messaging workspace and Orchard Core's Email feature with it."
+            },
+            {
+              "id": "how-2",
+              "text": "The site's webhook key and webhook addresses are under Settings, Communication, Email, on the Inbound Email tab."
+            },
+            {
+              "id": "how-3",
+              "text": "Email addresses are under Interaction Center, Management, Omnichannel Addresses. Each one has an Email card for sending and receiving."
+            },
+            {
+              "id": "how-4",
+              "text": "Entry points are under Interaction Center, Management, Inbound Entry Points. All of this needs the Manage omnichannel addresses permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn on the feature",
+      "subtitle": "Email Messaging Channel",
+      "short": "Enable the feature",
+      "clips": [
+        {
+          "id": "03-feature",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fea-1",
+              "text": "Open Tools, Features, and search for email. Enable Email Messaging Channel. Email Omnichannel Automation, which lets an AI profile work email, has its own video, and you can leave it off for now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The webhook key",
+      "subtitle": "Settings, Communication, Email",
+      "short": "Inbound Email settings",
+      "clips": [
+        {
+          "id": "04-webhooks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "key-1",
+              "text": "Open Settings, Communication, Email, and the Inbound Email tab. Save the page once. The site creates its webhook key, and the webhook addresses appear."
+            },
+            {
+              "id": "key-2",
+              "text": "The first table has one webhook address for each format an email provider can post: SendGrid, Mailgun, Postmark, Amazon SES, and two generic formats for anything else. Every address carries the site's secret key, so keep them private."
+            },
+            {
+              "id": "key-3",
+              "text": "Bounce and complaint webhooks lists the addresses for your sending provider's delivery events. A hard bounce or a spam complaint reported there takes the recipient off every list."
+            },
+            {
+              "id": "key-4",
+              "text": "Create a new webhook key replaces a key that leaked, and every provider must then be given the changed addresses. Mailgun HTTP webhook signing key and Allowed Amazon SNS topics add a second check for those two providers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Add an email address",
+      "subtitle": "Sender, server, subject and signature",
+      "short": "Add an email address",
+      "clips": [
+        {
+          "id": "05-address",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "adr-1",
+              "text": "Open Interaction Center, Management, Omnichannel Addresses, and click Add Address. Under What kind of address, choose Email address."
+            },
+            {
+              "id": "adr-2",
+              "text": "Enter a Name and the Email address, here the Contoso support address. Under Used for, tick Email, and the Email card appears."
+            },
+            {
+              "id": "adr-3",
+              "text": "Under Sending, Sender name is the name customers see. Send through chooses Orchard Core email service, which uses the site's email settings, or The address's own SMTP server, which sends from the mailbox itself."
+            },
+            {
+              "id": "adr-4",
+              "text": "With its own server, enter the SMTP server, the port, the user name and the password, and click Test Connection to check the sign-in. The password is stored and never shown again."
+            },
+            {
+              "id": "adr-5",
+              "text": "Default subject is used for an email that is not a reply and was given no subject. Signature is added below every email this address sends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Receive mail",
+      "subtitle": "A webhook, or the mailbox itself",
+      "short": "Receive mail",
+      "clips": [
+        {
+          "id": "06-receiving",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rcv-1",
+              "text": "Under Receiving, Receive mail by has three choices. Not receiving makes the address send only. My email provider posts it to a webhook shows the webhook addresses for this site."
+            },
+            {
+              "id": "rcv-2",
+              "text": "Reading the mailbox is for providers that cannot post mail, such as Microsoft 365 or Google Workspace. Enter the IMAP server, the user name and the password, and test the connection."
+            },
+            {
+              "id": "rcv-3",
+              "text": "Folder is where mail is read from, usually INBOX. Once received marks each email as read, or also moves it to a folder. On first connect can bring in the unread mail of the last few days."
+            },
+            {
+              "id": "rcv-4",
+              "text": "Trusted authentication server names the mail host whose check is believed for mail from your own domain. Agents who send from this address lists the people whose own email conversations start from it. Then click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Say who answers",
+      "subtitle": "An email entry point",
+      "short": "Add an email entry point",
+      "clips": [
+        {
+          "id": "07-entry-point",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ent-1",
+              "text": "An address is answered once an entry point picks it. Open Interaction Center, Management, Inbound Entry Points, and click the add button. With only the email channel on, it opens the email form at once."
+            },
+            {
+              "id": "ent-2",
+              "text": "Give it a Name, and under Addresses pick the support address. Route to chooses a Queue or a Specific agent. Here, Target queue is the Support queue."
+            },
+            {
+              "id": "ent-3",
+              "text": "Queue distribution keeps the shared pool, where any agent of the queue claims the conversation. Auto-reply sends a short acknowledgement, at most once every 24 hours per conversation. Automatic mail, such as an out-of-office reply, never gets one."
+            },
+            {
+              "id": "ent-4",
+              "text": "Business hours says when the entry point is open, and Closed auto-reply answers outside those hours. Save, and email sent to the address reaches the Support queue's inbox."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Use cases",
+      "subtitle": "Three ways to set it up",
+      "clips": [
+        {
+          "id": "08-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A shop connects its support address through its provider's webhook, and a Support queue answers from a shared inbox."
+            },
+            {
+              "id": "use-2",
+              "text": "An office on Microsoft 365 lets the site read the sales mailbox, and routes it to the Sales queue."
+            },
+            {
+              "id": "use-3",
+              "text": "A consultant gives a personal address a Specific agent, so that mail goes straight to one person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One feature, a webhook key, an address and an entry point: customers' email then arrives in the same inbox as their texts. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

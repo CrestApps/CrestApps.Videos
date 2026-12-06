@@ -1,0 +1,336 @@
+1
+00:00:01,000 --> 00:00:04,959
+Customers write to your support and sales addresses every day.
+
+2
+00:00:04,959 --> 00:00:09,092
+This video sets up email as a channel of the messaging workspace:
+
+3
+00:00:09,092 --> 00:00:13,924
+the feature, the webhook key, an email address with its sending and receiving
+
+4
+00:00:13,924 --> 00:00:17,300
+settings, and the entry point that says who answers.
+
+5
+00:00:21,900 --> 00:00:24,484
+A shared mailbox is hard to share.
+
+6
+00:00:24,484 --> 00:00:29,328
+Nobody sees who is answering, and a reply sent from one person's mail
+
+7
+00:00:29,328 --> 00:00:32,170
+program is invisible to everyone else.
+
+8
+00:00:32,920 --> 00:00:38,758
+The email channel brings those emails into the messaging workspace, beside text messages.
+
+9
+00:00:38,758 --> 00:00:43,735
+Each email lands on the customer's conversation, and the reply leaves as an
+
+10
+00:00:43,735 --> 00:00:45,640
+email in the same thread.
+
+11
+00:00:46,390 --> 00:00:49,029
+It works with any email provider.
+
+12
+00:00:49,029 --> 00:00:53,766
+Each address chooses how it sends and how its mail comes in, and
+
+13
+00:00:53,766 --> 00:00:56,541
+an entry point decides who answers:
+
+14
+00:00:56,541 --> 00:00:59,180
+a queue, an agent or an AI agent.
+
+15
+00:01:03,380 --> 00:01:07,031
+One feature, Email Messaging Channel, adds the channel.
+
+16
+00:01:07,031 --> 00:01:11,880
+It brings the messaging workspace and Orchard Core's Email feature with it.
+
+17
+00:01:12,630 --> 00:01:18,562
+The site's webhook key and webhook addresses are under Settings, Communication, Email, on
+
+18
+00:01:18,562 --> 00:01:20,310
+the Inbound Email tab.
+
+19
+00:01:21,060 --> 00:01:26,955
+Email addresses are under Interaction Center, Management, Omnichannel Addresses.
+
+20
+00:01:26,955 --> 00:01:31,000
+Each one has an Email card for sending and receiving.
+
+21
+00:01:31,750 --> 00:01:36,960
+Entry points are under Interaction Center, Management, Inbound Entry Points.
+
+22
+00:01:36,960 --> 00:01:41,280
+All of this needs the Manage omnichannel addresses permission.
+
+23
+00:01:45,466 --> 00:01:48,601
+Open Tools, Features, and search for email.
+
+24
+00:01:48,601 --> 00:01:50,969
+Enable Email Messaging Channel.
+
+25
+00:01:50,969 --> 00:01:56,343
+Email Omnichannel Automation, which lets an AI profile work email, has its own
+
+26
+00:01:56,343 --> 00:01:59,286
+video, and you can leave it off for now.
+
+27
+00:02:03,462 --> 00:02:08,221
+Open Settings, Communication, Email, and the Inbound Email tab.
+
+28
+00:02:08,221 --> 00:02:09,946
+Save the page once.
+
+29
+00:02:09,946 --> 00:02:14,982
+The site creates its webhook key, and the webhook addresses appear.
+
+30
+00:02:17,921 --> 00:02:24,005
+The first table has one webhook address for each format an email provider can post:
+
+31
+00:02:24,005 --> 00:02:30,089
+SendGrid, Mailgun, Postmark, Amazon SES, and two generic formats for anything else.
+
+32
+00:02:30,089 --> 00:02:35,011
+Every address carries the site's secret key, so keep them private.
+
+33
+00:02:35,461 --> 00:02:41,661
+Bounce and complaint webhooks lists the addresses for your sending provider's delivery events.
+
+34
+00:02:41,661 --> 00:02:47,241
+A hard bounce or a spam complaint reported there takes the recipient off every list.
+
+35
+00:02:47,710 --> 00:02:52,832
+Create a new webhook key replaces a key that leaked, and every provider
+
+36
+00:02:52,832 --> 00:02:55,958
+must then be given the changed addresses.
+
+37
+00:02:55,958 --> 00:03:01,345
+Mailgun HTTP webhook signing key and Allowed Amazon SNS topics add a second
+
+38
+00:03:01,345 --> 00:03:03,740
+check for those two providers.
+
+39
+00:03:07,927 --> 00:03:13,718
+Open Interaction Center, Management, Omnichannel Addresses, and click Add Address.
+
+40
+00:03:13,718 --> 00:03:17,337
+Under What kind of address, choose Email address.
+
+41
+00:03:17,788 --> 00:03:22,923
+Enter a Name and the Email address, here the Contoso support address.
+
+42
+00:03:22,923 --> 00:03:27,098
+Under Used for, tick Email, and the Email card appears.
+
+43
+00:03:29,191 --> 00:03:33,045
+Under Sending, Sender name is the name customers see.
+
+44
+00:03:33,045 --> 00:03:39,056
+Send through chooses Orchard Core email service, which uses the site's email settings,
+
+45
+00:03:39,056 --> 00:03:44,021
+or The address's own SMTP server, which sends from the mailbox itself.
+
+46
+00:03:44,471 --> 00:03:49,053
+With its own server, enter the SMTP server, the port, the user name
+
+47
+00:03:49,053 --> 00:03:53,510
+and the password, and click Test Connection to check the sign-in.
+
+48
+00:03:53,510 --> 00:03:56,711
+The password is stored and never shown again.
+
+49
+00:04:02,705 --> 00:04:07,027
+Default subject is used for an email that is not a reply and
+
+50
+00:04:07,027 --> 00:04:08,795
+was given no subject.
+
+51
+00:04:08,795 --> 00:04:12,855
+Signature is added below every email this address sends.
+
+52
+00:04:17,042 --> 00:04:20,911
+Under Receiving, Receive mail by has three choices.
+
+53
+00:04:20,911 --> 00:04:24,169
+Not receiving makes the address send only.
+
+54
+00:04:24,169 --> 00:04:30,142
+My email provider posts it to a webhook shows the webhook addresses for this site.
+
+55
+00:04:30,592 --> 00:04:36,126
+Reading the mailbox is for providers that cannot post mail, such as Microsoft
+
+56
+00:04:36,126 --> 00:04:38,126
+365 or Google Workspace.
+
+57
+00:04:38,126 --> 00:04:43,792
+Enter the IMAP server, the user name and the password, and test the connection.
+
+58
+00:04:47,482 --> 00:04:51,318
+Folder is where mail is read from, usually INBOX.
+
+59
+00:04:51,318 --> 00:04:56,550
+Once received marks each email as read, or also moves it to a folder.
+
+60
+00:04:56,550 --> 00:05:01,642
+On first connect can bring in the unread mail of the last few days.
+
+61
+00:05:02,092 --> 00:05:06,947
+Trusted authentication server names the mail host whose check is believed for mail
+
+62
+00:05:06,947 --> 00:05:08,436
+from your own domain.
+
+63
+00:05:08,436 --> 00:05:14,008
+Agents who send from this address lists the people whose own email conversations start from it.
+
+64
+00:05:14,008 --> 00:05:15,222
+Then click Save.
+
+65
+00:05:19,393 --> 00:05:22,942
+An address is answered once an entry point picks it.
+
+66
+00:05:22,942 --> 00:05:28,449
+Open Interaction Center, Management, Inbound Entry Points, and click the add button.
+
+67
+00:05:28,449 --> 00:05:32,733
+With only the email channel on, it opens the email form at once.
+
+68
+00:05:33,184 --> 00:05:37,604
+Give it a Name, and under Addresses pick the support address.
+
+69
+00:05:37,604 --> 00:05:40,969
+Route to chooses a Queue or a Specific agent.
+
+70
+00:05:40,969 --> 00:05:44,004
+Here, Target queue is the Support queue.
+
+71
+00:05:47,938 --> 00:05:54,705
+Queue distribution keeps the shared pool, where any agent of the queue claims the conversation.
+
+72
+00:05:54,705 --> 00:06:00,936
+Auto-reply sends a short acknowledgement, at most once every 24 hours per conversation.
+
+73
+00:06:00,936 --> 00:06:05,558
+Automatic mail, such as an out-of-office reply, never gets one.
+
+74
+00:06:06,009 --> 00:06:12,427
+Business hours says when the entry point is open, and Closed auto-reply answers outside those hours.
+
+75
+00:06:12,427 --> 00:06:17,029
+Save, and email sent to the address reaches the Support queue's inbox.
+
+76
+00:06:21,229 --> 00:06:26,031
+A shop connects its support address through its provider's webhook, and a Support
+
+77
+00:06:26,031 --> 00:06:28,239
+queue answers from a shared inbox.
+
+78
+00:06:28,989 --> 00:06:34,271
+An office on Microsoft 365 lets the site read the sales mailbox, and
+
+79
+00:06:34,271 --> 00:06:36,769
+routes it to the Sales queue.
+
+80
+00:06:37,519 --> 00:06:42,135
+A consultant gives a personal address a Specific agent, so that mail goes
+
+81
+00:06:42,135 --> 00:06:43,829
+straight to one person.
+
+82
+00:06:45,829 --> 00:06:50,088
+One feature, a webhook key, an address and an entry point:
+
+83
+00:06:50,088 --> 00:06:54,679
+customers' email then arrives in the same inbox as their texts.
+
+84
+00:06:54,679 --> 00:06:56,409
+Thanks for watching.
+

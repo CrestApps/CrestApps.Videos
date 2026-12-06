@@ -1,0 +1,104 @@
+{
+  "title": "Messaging: Set Up the Email Channel, Addresses and Entry Points | CrestApps for Orchard Core",
+  "description": "A shared mailbox is hard to share: nobody sees who is answering, and replies sent from one person's mail program are invisible to the team. The Email Messaging Channel of CrestApps for Orchard Core brings customers' email into the messaging workspace, beside text messages, with any email provider. This video sets it up: the feature, the site's webhook key and webhook addresses, an email address with its sender name, server, default subject and signature, how its mail comes in (a provider webhook or the mailbox itself), and the entry point that routes it to a queue or an agent.\n\nIn this video:\n• Why an email channel, and how the feature, settings, addresses and entry points fit together\n• Turn on Email Messaging Channel\n• The webhook key, the inbound webhook addresses and the bounce and complaint webhooks\n• Add an email address: sender name, Send through, Test Connection, default subject and signature\n• Receive mail by a webhook or by reading the mailbox\n• An email entry point: addresses, routing, auto-reply and business hours\n• Use cases",
+  "hashtags": [
+    "OrchardCore",
+    "Email",
+    "ContactCenter",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "email channel",
+    "shared inbox",
+    "omnichannel messaging",
+    "inbound email",
+    "IMAP",
+    "SMTP",
+    "email webhook",
+    "entry points",
+    "contact center",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Messaging and SMS",
+    "Contact Center"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why an email channel"
+    },
+    {
+      "time": "1:00",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:42",
+      "title": "Turn on the feature"
+    },
+    {
+      "time": "2:00",
+      "title": "The webhook key"
+    },
+    {
+      "time": "3:04",
+      "title": "Add an email address"
+    },
+    {
+      "time": "4:13",
+      "title": "Receive mail"
+    },
+    {
+      "time": "5:16",
+      "title": "Say who answers"
+    },
+    {
+      "time": "6:18",
+      "title": "Use cases"
+    },
+    {
+      "time": "6:44",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email channel and email automation",
+      "url": "https://orchardcore.crestapps.com/docs/omnichannel/email"
+    },
+    {
+      "label": "Messaging (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/messaging"
+    },
+    {
+      "label": "Omnichannel addresses (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/channel-endpoints"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Omnichannel.Messaging.Email"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/omnichannel/email.md",
+    "src/CrestApps.Docs/docs/user-manual/channel-endpoints.md",
+    "src/CrestApps.Docs/docs/user-manual/messaging.md"
+  ],
+  "length": "6:57",
+  "produced": "2026-12-06"
+}

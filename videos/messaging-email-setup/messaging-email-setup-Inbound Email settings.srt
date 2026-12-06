@@ -1,0 +1,48 @@
+1
+00:00:03,175 --> 00:00:07,935
+Open Settings, Communication, Email, and the Inbound Email tab.
+
+2
+00:00:07,935 --> 00:00:09,660
+Save the page once.
+
+3
+00:00:09,660 --> 00:00:14,695
+The site creates its webhook key, and the webhook addresses appear.
+
+4
+00:00:17,635 --> 00:00:23,719
+The first table has one webhook address for each format an email provider can post:
+
+5
+00:00:23,719 --> 00:00:29,803
+SendGrid, Mailgun, Postmark, Amazon SES, and two generic formats for anything else.
+
+6
+00:00:29,803 --> 00:00:34,725
+Every address carries the site's secret key, so keep them private.
+
+7
+00:00:35,175 --> 00:00:41,375
+Bounce and complaint webhooks lists the addresses for your sending provider's delivery events.
+
+8
+00:00:41,375 --> 00:00:46,955
+A hard bounce or a spam complaint reported there takes the recipient off every list.
+
+9
+00:00:47,424 --> 00:00:52,545
+Create a new webhook key replaces a key that leaked, and every provider
+
+10
+00:00:52,545 --> 00:00:55,672
+must then be given the changed addresses.
+
+11
+00:00:55,672 --> 00:01:01,059
+Mailgun HTTP webhook signing key and Allowed Amazon SNS topics add a second
+
+12
+00:01:01,059 --> 00:01:03,454
+check for those two providers.
+
