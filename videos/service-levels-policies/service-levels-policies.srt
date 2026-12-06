@@ -1,0 +1,268 @@
+1
+00:00:01,000 --> 00:00:05,549
+A service level policy says how long work may take at each priority.
+
+2
+00:00:05,549 --> 00:00:09,914
+This video shows how to write a policy with its targets, count it
+
+3
+00:00:09,914 --> 00:00:15,140
+in business hours, and choose it on a ticket desk, a ticket type or a category.
+
+4
+00:00:19,740 --> 00:00:24,733
+Customers are promised an answer within an hour, or a fix within a day.
+
+5
+00:00:24,733 --> 00:00:30,440
+Without a clock on each request, nobody knows which promise is about to be broken.
+
+6
+00:00:31,190 --> 00:00:37,289
+Counting by hand fails at night, at weekends, and while a request waits on the customer.
+
+7
+00:00:37,289 --> 00:00:42,350
+An urgent problem also deserves a faster answer than a routine question.
+
+8
+00:00:43,100 --> 00:00:47,018
+A service level policy holds the targets for each priority.
+
+9
+00:00:47,018 --> 00:00:51,659
+Every record gets a timer per target, which counts only your open hours
+
+10
+00:00:51,659 --> 00:00:54,190
+and warns before a target is missed.
+
+11
+00:00:58,390 --> 00:01:01,670
+Policies live under Content, Service Levels.
+
+12
+00:01:01,670 --> 00:01:06,130
+Each policy is for one kind of work, such as tickets, and that
+
+13
+00:01:06,130 --> 00:01:08,950
+kind sets its metrics and priorities.
+
+14
+00:01:09,700 --> 00:01:14,734
+For tickets the metrics are First response, Next response and Resolution.
+
+15
+00:01:14,734 --> 00:01:19,130
+A target is the minutes allowed for one metric at one priority.
+
+16
+00:01:19,880 --> 00:01:24,532
+Targets are counted on a business hours schedule, or around the clock.
+
+17
+00:01:24,532 --> 00:01:28,450
+A warning is raised when a share of the target has passed.
+
+18
+00:01:29,200 --> 00:01:34,056
+A desk, a ticket type, a category, an account or an agreement names
+
+19
+00:01:34,056 --> 00:01:36,450
+the policy its tickets run on.
+
+20
+00:01:40,633 --> 00:01:42,772
+Open Content, Service Levels.
+
+21
+00:01:42,772 --> 00:01:46,928
+Each policy shows the kind of work it is for, how many targets
+
+22
+00:01:46,928 --> 00:01:51,023
+it sets, whether it counts business hours, and when it warns.
+
+23
+00:01:53,483 --> 00:01:54,863
+Click Add Policy.
+
+24
+00:01:54,863 --> 00:02:00,263
+Available Policy Types lists the kinds of work that use service levels on this site.
+
+25
+00:02:00,263 --> 00:02:01,883
+Click Add on Tickets.
+
+26
+00:02:06,057 --> 00:02:09,584
+In General, enter a Name, such as Premium support.
+
+27
+00:02:09,584 --> 00:02:13,301
+For shows the kind of work, and it cannot be changed.
+
+28
+00:02:13,301 --> 00:02:15,757
+The Description is for your team.
+
+29
+00:02:19,618 --> 00:02:24,086
+Counted on chooses the business hours the targets are counted in.
+
+30
+00:02:24,086 --> 00:02:27,547
+Closed hours, weekends and holidays do not count.
+
+31
+00:02:27,547 --> 00:02:30,128
+Around the clock counts every hour.
+
+32
+00:02:30,579 --> 00:02:35,274
+Warn at is how much of a target may pass before a warning is raised.
+
+33
+00:02:35,274 --> 00:02:40,159
+With eighty percent, a one-hour target warns after forty-eight minutes.
+
+34
+00:02:44,341 --> 00:02:46,427
+The Targets card is a table:
+
+35
+00:02:46,427 --> 00:02:51,334
+one row for each priority, and one column for each metric, First response,
+
+36
+00:02:51,334 --> 00:02:53,481
+Next response and Resolution.
+
+37
+00:02:53,932 --> 00:02:58,192
+Enter the minutes allowed, counted in the hours you chose:
+
+38
+00:02:58,192 --> 00:03:01,188
+60 is one hour, and 480 is eight hours.
+
+39
+00:03:01,188 --> 00:03:05,982
+An urgent ticket here gets a first response within thirty minutes.
+
+40
+00:03:12,178 --> 00:03:14,432
+Lower priorities get more time.
+
+41
+00:03:14,432 --> 00:03:18,513
+Leave a cell empty for no target, as for the next response of
+
+42
+00:03:18,513 --> 00:03:20,218
+a low priority ticket.
+
+43
+00:03:26,937 --> 00:03:33,095
+The last row, Any other priority, applies to every priority without a row of its own.
+
+44
+00:03:33,095 --> 00:03:37,087
+Click Save, and the policy is listed with its badges.
+
+45
+00:03:41,305 --> 00:03:45,325
+Copy on a row makes a second policy with the same settings, a
+
+46
+00:03:45,325 --> 00:03:47,425
+quick start for another plan.
+
+47
+00:03:57,672 --> 00:03:59,376
+Edit changes a policy.
+
+48
+00:03:59,376 --> 00:04:05,402
+Records that already have timers keep their due times until their priority or status changes.
+
+49
+00:04:05,879 --> 00:04:08,052
+Delete asks for confirmation.
+
+50
+00:04:08,052 --> 00:04:12,397
+A policy that is still in use cannot be deleted, and the message
+
+51
+00:04:12,397 --> 00:04:13,949
+names what uses it.
+
+52
+00:04:13,949 --> 00:04:16,059
+An unused policy is removed.
+
+53
+00:04:20,248 --> 00:04:23,399
+A policy does nothing until something names it.
+
+54
+00:04:23,399 --> 00:04:28,392
+On a desk, the Business Hours and Service Level card has Service-level policy,
+
+55
+00:04:28,392 --> 00:04:31,068
+used when the ticket's type names none.
+
+56
+00:04:35,851 --> 00:04:41,032
+A ticket type has its own Service-level policy in the settings of its Ticket part.
+
+57
+00:04:41,032 --> 00:04:45,211
+It is used before the desk's, and it starts on The desk's policy.
+
+58
+00:04:45,663 --> 00:04:50,328
+A ticket category can name a policy too, so hardware faults run on
+
+59
+00:04:50,328 --> 00:04:52,985
+other targets than access requests.
+
+60
+00:04:52,985 --> 00:04:57,973
+Accounts and agreements come before all three, as the next video shows.
+
+61
+00:05:02,173 --> 00:05:08,330
+To copy policies to another site, add the Service level policies step to a deployment plan.
+
+62
+00:05:08,330 --> 00:05:11,313
+It exports every policy with its targets.
+
+63
+00:05:16,888 --> 00:05:21,089
+Writing policies takes one permission, Manage service level policies.
+
+64
+00:05:21,089 --> 00:05:24,618
+Tick it on the roles that look after your service levels.
+
+65
+00:05:26,618 --> 00:05:30,945
+Write the targets once, count them in your business hours, and let every
+
+66
+00:05:30,945 --> 00:05:33,386
+ticket carry a clock for each promise.
+
+67
+00:05:33,386 --> 00:05:34,828
+Thanks for watching.
+

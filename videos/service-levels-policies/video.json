@@ -1,0 +1,97 @@
+{
+  "title": "Service Level Policies: Response and Resolution Targets by Priority | CrestApps for Orchard Core",
+  "description": "A promise to answer within an hour needs a clock on every request. A service level policy in CrestApps for Orchard Core holds the minutes allowed for a first response, a next response and a resolution at each priority, counted on a business hours schedule or around the clock, with a warning before a target is missed. This video writes a policy from start to finish and chooses it on a ticket desk, a ticket type and a category.\n\nIn this video:\n• Why service levels, and how policies, targets and timers fit together\n• The policies list and the policy types\n• General settings: name, the hours targets are counted on, and the warning\n• Targets for each metric and priority\n• Copy, edit and delete a policy\n• Choose a policy on a desk, a ticket type and a category\n• The deployment step and the permission",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "SLA",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service levels",
+    "SLA",
+    "service level agreement",
+    "response time",
+    "help desk",
+    "service desk",
+    "tickets",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup",
+    "CRM and Omnichannel"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why service levels"
+    },
+    {
+      "time": "0:55",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:37",
+      "title": "The policies list"
+    },
+    {
+      "time": "2:02",
+      "title": "General settings"
+    },
+    {
+      "time": "2:41",
+      "title": "Targets"
+    },
+    {
+      "time": "3:38",
+      "title": "Copy, edit and delete"
+    },
+    {
+      "time": "4:17",
+      "title": "Choose a policy for tickets"
+    },
+    {
+      "time": "4:58",
+      "title": "Deployment and permission"
+    },
+    {
+      "time": "5:25",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Service Levels (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/administration/service-levels"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/service-levels"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.ServiceLevels"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/administration/service-levels.md",
+    "src/CrestApps.Docs/docs/modules/service-levels.md",
+    "src/CrestApps.Docs/docs/user-manual/service-desk/desks.md"
+  ],
+  "length": "5:36"
+}
