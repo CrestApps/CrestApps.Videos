@@ -72,7 +72,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Approvals: Policies, Stages and Approver Rules](videos/approvals-policies) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Approvals: Reminder Workflows, Events and Tasks](videos/approvals-reminders-and-automation) | 6:09 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [B2B Accounts: Buyers, Payment Terms and Pay on Account](videos/b2b-accounts) | 6:36 | [https://youtu.be/AiHDtcOXitA](https://youtu.be/AiHDtcOXitA) | CrestApps/CrestApps.OrchardCore |
-| [B2B Price Lists, Order Approvals, Budgets and Punchout](videos/b2b-price-lists-approvals-quotes) | 6:34 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [B2B Price Lists, Order Approvals, Budgets and Punchout](videos/b2b-price-lists-approvals-quotes) | 6:34 | [https://youtu.be/JjMBa-PPCqM](https://youtu.be/JjMBa-PPCqM) | CrestApps/CrestApps.OrchardCore |
 | [Banking Automation: Workflows, Audit Trail and Deployment](videos/banking-automation-and-deployment) | 6:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Bank Accounts: Protected Numbers, Verified Before Payment](videos/banking-bank-accounts) | 6:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Check Layouts: Design, Sign and Calibrate Your Checks](videos/banking-check-layouts) | 5:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
