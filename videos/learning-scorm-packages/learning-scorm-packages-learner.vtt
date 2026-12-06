@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:03.202 --> 00:00:05.891
+Jamie Chen is enrolled in the course.
+
+00:00:05.891 --> 00:00:10.769
+In the course player, the package item shows the status Not started, the
+
+00:00:10.769 --> 00:00:13.332
+attempts used, and a Launch button.
+
+00:00:13.784 --> 00:00:16.668
+Launch opens the package inside the page.
+
+00:00:16.668 --> 00:00:18.816
+It runs in a sandboxed frame:
+
+00:00:18.816 --> 00:00:24.584
+it cannot read the learner's sign-in, and every value it sends is checked on the server.
+
+00:00:25.034 --> 00:00:29.379
+When Jamie finishes, the panel shows Passed, the score and the time.
+
+00:00:29.379 --> 00:00:33.841
+The note under it says the package reports the progress itself, so its
+
+00:00:33.841 --> 00:00:36.894
+results are marked as reported by the browser.
+
+00:00:37.345 --> 00:00:41.736
+The button reads Launch Again, because this item counts attempts:
+
+00:00:41.736 --> 00:00:44.581
+the next launch starts a second attempt.
+
+00:00:44.581 --> 00:00:48.725
+A package with one attempt that resumes shows Resume instead.
+

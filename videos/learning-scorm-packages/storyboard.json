@@ -1,0 +1,264 @@
+{
+  "title": "Learning Packages: SCORM Lessons in a Course",
+  "output": "learning-scorm-packages",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "SCORM": "skorm",
+    "IMS": "I.M.S.",
+    "SCO": "S.C.O."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning Packages: SCORM Lessons in a Course",
+      "subtitle": "Import a package, set attempts and scoring, and follow the result",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A learning package is a lesson made in an authoring tool and exported as a SCORM package. This video shows how to import one into a course, set attempts and scoring, what learners see, and where the result is kept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why learning packages",
+      "subtitle": "Lessons that already exist as SCORM",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Much training content already exists as SCORM packages: lessons built in an authoring tool, with their own pages, questions and scoring."
+            },
+            {
+              "id": "why-2",
+              "text": "A package expects the site that plays it to answer its calls, keep its place and take its result. Without that, the lesson is only a folder of files."
+            },
+            {
+              "id": "why-3",
+              "text": "The Learning package course item imports the package, runs it for enrolled learners in a frame that cannot reach their session, and counts its result in the course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The item, its settings and the player",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A package is one more kind of course item, beside pages, videos and files. It is added to a course like any lesson and placed in the outline."
+            },
+            {
+              "id": "how-2",
+              "text": "The item's editor imports the zip file and holds how learners run it: in the page or in a window, how many attempts, and which attempt gives the score."
+            },
+            {
+              "id": "how-3",
+              "text": "Learners launch it in the course player. An administrator has one setting, under Settings, Learning Packages, for packages that need a host of their own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Import a package",
+      "subtitle": "From a zip file to a course item",
+      "short": "import",
+      "clips": [
+        {
+          "id": "03-import",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "imp-1",
+              "text": "Open Learning, Courses, and the list of Workplace Safety Basics. Create a Learning package, give it a title and an introduction, and save it. The package itself comes next."
+            },
+            {
+              "id": "imp-2",
+              "text": "The Learning package card says that no package is imported yet, and that learners cannot launch the item until one is. Click Import a Package."
+            },
+            {
+              "id": "imp-3",
+              "text": "Choose the zip file under Package file. It needs its manifest at the root, and it may hold pages, scripts, pictures, fonts, audio, video and documents. Click Import."
+            },
+            {
+              "id": "imp-4",
+              "text": "The files are checked and kept in a private store. The card shows the package's title and version, read from its manifest, the launched SCO, the mastery score and when it was imported."
+            },
+            {
+              "id": "imp-5",
+              "text": "The import goes into a draft, so learners keep what was published until you publish the item again. Import Another Package replaces the package the same way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Attempts, score and completion",
+      "subtitle": "How learners run it, and when it counts",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "04-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "The card How learners run it has three settings. Open in a new window runs the package in a window of its own, and the course page shows the progress when that window closes."
+            },
+            {
+              "id": "set-2",
+              "text": "Attempts allowed limits how often a learner may take the package; leave it empty for no limit. Once the attempts are used, the package opens only to review."
+            },
+            {
+              "id": "set-3",
+              "text": "Score from chooses which attempts give the score: the attempt in progress, which is one attempt that resumes, the best attempt, the average of the attempts, the first or the last."
+            },
+            {
+              "id": "set-4",
+              "text": "On the Course item card, Completed says when the lesson counts as done: when the package reports it complete, when the learner passes, when the score reaches the pass mark, when the learner marks it done, or when they open it."
+            },
+            {
+              "id": "set-5",
+              "text": "Counts toward the course grade puts the package's score in the course grade, with a Weight and a Pass mark."
+            },
+            {
+              "id": "set-6",
+              "text": "A package reports its result in the browser, where a learner could change it. One checkbox, off by default, decides whether such a result may count toward a certification. Publish the item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What learners see",
+      "subtitle": "Launch, resume and the result",
+      "short": "learner",
+      "clips": [
+        {
+          "id": "05-learner",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Jamie Chen is enrolled in the course. In the course player, the package item shows the status Not started, the attempts used, and a Launch button."
+            },
+            {
+              "id": "run-2",
+              "text": "Launch opens the package inside the page. It runs in a sandboxed frame: it cannot read the learner's sign-in, and every value it sends is checked on the server."
+            },
+            {
+              "id": "run-3",
+              "text": "When Jamie finishes, the panel shows Passed, the score and the time. The note under it says the package reports the progress itself, so its results are marked as reported by the browser."
+            },
+            {
+              "id": "run-4",
+              "text": "The button reads Launch Again, because this item counts attempts: the next launch starts a second attempt. A package with one attempt that resumes shows Resume instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The result on the enrollment",
+      "subtitle": "What staff see",
+      "short": "record",
+      "clips": [
+        {
+          "id": "06-record",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Staff see the result on the learner's enrollment. Open Learning, Enrollments, and Jamie's enrollment. In the Progress table, the package has its state, score and time, with the Self-reported badge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Other packages and the content host",
+      "subtitle": "IMS content packages, Rise and Storyline",
+      "short": "host",
+      "clips": [
+        {
+          "id": "07-host",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ims-1",
+              "text": "An IMS content package is a zip file of web pages with a manifest and no tracking. Import it the same way. The message says it plays without tracking and completes when the learner opens it."
+            },
+            {
+              "id": "host-1",
+              "text": "Packages made with Articulate Rise or Storyline 360 run in several frames that must reach each other. Without a package content host they show a blank page, and the import page says so."
+            },
+            {
+              "id": "host-2",
+              "text": "Open Settings, Learning Packages. Package content host takes the address of a separate host that serves only package files. Leave it empty to run every package on the site's own host."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Permissions and moving a site",
+      "subtitle": "Who may import, and what a deployment plan exports",
+      "short": "administration",
+      "clips": [
+        {
+          "id": "08-admin",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Two permissions go with packages: Import learning packages, for the people who build courses, and Manage learning package settings. Give them to a role under Security, Roles."
+            },
+            {
+              "id": "dep-1",
+              "text": "For moving a site, a deployment plan has the step Learning package runtime states. It exports every learner's status, score and time on the packages. The package files stay on this site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A learning package brings a SCORM lesson into a course: imported once, run safely for each learner, with its result in their progress. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
