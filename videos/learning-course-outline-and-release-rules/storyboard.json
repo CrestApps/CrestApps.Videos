@@ -1,0 +1,235 @@
+{
+  "title": "Course Outline: Sections, Order and Release Rules",
+  "output": "learning-course-outline-and-release-rules",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Course Outline: Sections, Order and Release Rules",
+      "subtitle": "Put lessons in order and decide when each one opens",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The outline puts a course's lessons in order, in sections, and release rules decide when each one opens. This video shows how to build the outline, make learners follow it, and open an item on a date, after another item, or only to some people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why an outline and release rules",
+      "subtitle": "Put lessons in order and decide when each one opens",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A course is a path. The welcome comes before the first lesson, and the policy to confirm comes after the material it is about."
+            },
+            {
+              "id": "why-2",
+              "text": "Without an order, learners jump to the end, and material meant for week three is read on day one."
+            },
+            {
+              "id": "why-3",
+              "text": "The outline groups the items into sections, and release rules hold an item back until its time, for each learner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Outline card, the course's order, and each item's rules",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The course editor has the Outline card, with the sections and the place of every item, and the Order of the items card."
+            },
+            {
+              "id": "how-2",
+              "text": "Each item's editor has two cards of its own: When it opens, and Who can open it."
+            },
+            {
+              "id": "how-3",
+              "text": "All of these apply together. An item opens for a learner when every rule that concerns it is met."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Sections",
+      "subtitle": "Group the items of the course",
+      "short": "sections",
+      "clips": [
+        {
+          "id": "03-sections",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sec-1",
+              "text": "Open Learning, Courses and edit the course. On the Outline card, sections group the course items. In New section, enter a Title, here Getting Started, and a Summary of what the section holds."
+            },
+            {
+              "id": "sec-2",
+              "text": "Position orders the sections. Publish the course, and the editor offers another empty section: add On the Floor in position two."
+            },
+            {
+              "id": "sec-3",
+              "text": "Opens days after enrollment holds a whole section back for that many days, counted from each learner's enrollment. Leave it empty for a section that opens with the course."
+            },
+            {
+              "id": "sec-4",
+              "text": "To remove a section, clear its title. Its items leave the outline but stay in the course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Place the items",
+      "subtitle": "Section, position and required",
+      "short": "items",
+      "clips": [
+        {
+          "id": "04-items",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "item-1",
+              "text": "The card Items in the outline lists every item of the course with its kind. A Draft badge marks an item that is not published: learners see only published items."
+            },
+            {
+              "id": "item-2",
+              "text": "For each item, choose its Section and enter its Position in the section. An item left on Not in the outline stays in the course, waiting to be placed."
+            },
+            {
+              "id": "item-3",
+              "text": "Required for completion decides whether the item counts toward completing the course. Untick it for an optional lesson, and learners see it marked Optional."
+            },
+            {
+              "id": "item-4",
+              "text": "Publish the course. On the course page, the outline shows the two sections, each lesson in its place, and the text item introducing the first section."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Take the items in order",
+      "subtitle": "Make learners follow the outline",
+      "short": "order",
+      "clips": [
+        {
+          "id": "05-order",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ord-1",
+              "text": "Learners open the items in any order unless you say otherwise. On the card Order of the items, tick Learners take the items in order, and publish."
+            },
+            {
+              "id": "ord-2",
+              "text": "Each required item then opens once every required item before it in the outline is complete. Optional items never hold learners back."
+            },
+            {
+              "id": "ord-3",
+              "text": "A learner sees a lock beside each item that is still closed, with the name of the item to complete first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "When an item opens",
+      "subtitle": "After another item, on a date, or days after enrollment",
+      "short": "release",
+      "clips": [
+        {
+          "id": "06-release",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rel-1",
+              "text": "An item's own rules are in its editor. From the course's list of items, edit the lesson Report a Hazard and scroll to the card When it opens."
+            },
+            {
+              "id": "rel-2",
+              "text": "After completing names another item of the course that the learner must complete first. With a score of at least adds a score to reach on that item, when it is graded."
+            },
+            {
+              "id": "rel-3",
+              "text": "Opens on is a date and time, in your time zone, the same for everyone. Opens days after enrollment counts from each learner's own enrollment."
+            },
+            {
+              "id": "rel-4",
+              "text": "Leave After completing on Opens with the course, and the other fields empty, for an item with no rule of its own. Publish the lesson to apply the rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who can open it",
+      "subtitle": "Open an item only to some people",
+      "short": "people",
+      "clips": [
+        {
+          "id": "07-people",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "The card Who can open it limits an item to some of the learners. Leave both fields empty to open the item to every learner of the course."
+            },
+            {
+              "id": "who-2",
+              "text": "Under People, choose learners by name. With the User Audiences feature on, Audience picks a group of people instead, such as everyone of a team."
+            },
+            {
+              "id": "who-3",
+              "text": "The item then opens only to the people chosen and to the members of the audience. Course staff always open it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Sections give a course its shape, and release rules open each item at the right moment for each learner. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
