@@ -1,0 +1,292 @@
+{
+  "title": "Payroll Year End",
+  "output": "payroll-year-end",
+  "spoken": {
+    "1099-NEC": "ten ninety-nine N.E.C.",
+    "1096": "ten ninety-six",
+    "941": "nine forty-one",
+    "940": "nine forty",
+    "945": "nine forty-five",
+    "W-2": "W two",
+    "W-3": "W three",
+    "EFW2": "E.F.W. two",
+    "SSA": "S.S.A.",
+    "SFTP": "S.F.T.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll Year End",
+      "subtitle": "Close the year and file the wage statements",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "At the end of the year, the payroll is closed and every person needs a wage statement. This video closes a payroll year, reviews the W-2 and 1099 statements it prepares, files them, and writes the wage file for the Social Security Administration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a year end",
+      "subtitle": "A complete year, then the statements",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A payroll year ends with forms for people as well as for agencies: a wage statement for each employee, and one for each contractor."
+            },
+            {
+              "id": "why-2",
+              "text": "Those statements are only right if the year's pay is complete. A run left half done, or changed after the forms went out, makes them wrong."
+            },
+            {
+              "id": "why-3",
+              "text": "Closing the year checks that every pay run is paid or cancelled, prepares the wage statements, and stops any change to the year's pay."
+            },
+            {
+              "id": "why-4",
+              "text": "Each person is told when their statement is ready, and downloads it from My Pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Year End, Filings and the wage file",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Year End is under Payroll, Liabilities and Filings. It shows one year at a time, and what still blocks closing it."
+            },
+            {
+              "id": "how-2",
+              "text": "Closing prepares the yearly forms that have a statement for each person. With United States Payroll Filings, those are Forms W-2 and W-3, and Forms 1099-NEC and 1096."
+            },
+            {
+              "id": "how-3",
+              "text": "The prepared forms are drafts under Filings. You review them, file them, and mark them as filed, like any other filing."
+            },
+            {
+              "id": "how-4",
+              "text": "The wage file for the Social Security Administration is written by a data pipeline, under Tools, Data Pipelines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Check the year",
+      "subtitle": "What blocks closing",
+      "short": "check",
+      "clips": [
+        {
+          "id": "03-check",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "Open Payroll, Liabilities and Filings, Year End. Enter the Year and click Show. The page starts on last year."
+            },
+            {
+              "id": "chk-2",
+              "text": "The card says whether the year can be closed. Here it can't yet: it lists each pay run that is not paid or cancelled, with its pay date and its status."
+            },
+            {
+              "id": "chk-3",
+              "text": "Open that pay run and process it, or cancel it. This one is approved, so click Process and Pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Close the year",
+      "subtitle": "No more changes to the year's pay",
+      "short": "close",
+      "clips": [
+        {
+          "id": "04-close",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cls-1",
+              "text": "Back on Year End, the card says every pay run of the year is paid or cancelled. Click Close the Year."
+            },
+            {
+              "id": "cls-2",
+              "text": "A message confirms it, and the card says what closed means: no pay run with a pay date in the year is opened, calculated or processed, and no statement of it is voided."
+            },
+            {
+              "id": "cls-3",
+              "text": "To correct the pay of a closed year, pay the difference in a run of the next year, and amend the wage statement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Forms W-2 and W-3",
+      "subtitle": "Totals and each person's statement",
+      "short": "wage-statements",
+      "clips": [
+        {
+          "id": "05-w2",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "w2-1",
+              "text": "Open Filings. Closing added a draft of Forms W-2 and W-3 for the year, with a badge that counts the people in it. Click Open."
+            },
+            {
+              "id": "w2-2",
+              "text": "The Fields card holds the totals of Form W-3: wages, federal income tax, Social Security and Medicare wages and taxes, and the number of W-2 forms."
+            },
+            {
+              "id": "w2-3",
+              "text": "Statements of each person lists everyone paid in the year, with the last digits of their tax id and their first boxes. Hover a column to read the label of the box."
+            },
+            {
+              "id": "w2-4",
+              "text": "Click PDF to open one person's W-2. Box 12 carries the amounts of pay codes that report to it, such as a retirement plan."
+            },
+            {
+              "id": "w2-5",
+              "text": "Boxes 15 to 20 list the state and local wages and income tax of each state and city that withheld it. Contoso is in Texas, which has no state income tax, so they stay empty here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Contractors",
+      "subtitle": "Forms 1099-NEC and 1096",
+      "short": "contractors",
+      "clips": [
+        {
+          "id": "06-1099",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "nec-1",
+              "text": "Closing also prepared Forms 1099-NEC and 1096. Each contractor paid at least the year's reporting threshold, or withheld on, has a statement with a PDF."
+            },
+            {
+              "id": "nec-2",
+              "text": "A yellow note on the filing names anyone with no tax id on file. Enter it on their pay profile, come back, and click Prepare Again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "File and tell people",
+      "subtitle": "Mark as filed, then My Pay",
+      "short": "file",
+      "clips": [
+        {
+          "id": "07-file",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tell-1",
+              "text": "File each form with its agency, then enter Filed on and the Confirmation number, and click Mark as Filed."
+            },
+            {
+              "id": "tell-2",
+              "text": "Everyone with a statement in the filing gets a notification that their tax form is ready, with no amount in it. In the Pay section of their own staff profile, the form is listed under Tax forms with a Download button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The wage file",
+      "subtitle": "The SSA EFW2 file",
+      "short": "wage-file",
+      "clips": [
+        {
+          "id": "08-efw2",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "efw-1",
+              "text": "The Social Security Administration takes W-2 figures as a file in its EFW2 format. Open Tools, Recipes, and run United States Payroll: W-2 wage records as an SSA EFW2 file."
+            },
+            {
+              "id": "efw-2",
+              "text": "It adds a draft pipeline named W-2 EFW2 file under Tools, Data Pipelines. It reads the W-2 wage records of the latest year and writes the EFW2 file."
+            },
+            {
+              "id": "efw-3",
+              "text": "Your user id with the agency comes from a tax registration on the company whose Agency is SSA, with the user id as its Account id."
+            },
+            {
+              "id": "efw-4",
+              "text": "Add a delivery step that keeps the file private, such as an SFTP server or a download link, never the media library. Then publish the pipeline and run it."
+            },
+            {
+              "id": "efw-5",
+              "text": "Only someone who may view full tax ids gets the social security numbers in the file, and each number read is recorded in the audit trail. You upload the file to the agency yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Reopen a year",
+      "subtitle": "Undo the close",
+      "short": "reopen",
+      "clips": [
+        {
+          "id": "09-reopen",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "reo-1",
+              "text": "A closed year shows Reopen the Year in place of Close the Year. Reopening lets the pay runs of that year change again. Filed forms stay as they were, so amend them afterward if the figures change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Close the year once its pay is complete, review and file the wage statements, and everyone finds their form in My Pay. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

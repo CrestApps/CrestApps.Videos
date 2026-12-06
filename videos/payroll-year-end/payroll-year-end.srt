@@ -1,0 +1,328 @@
+1
+00:00:01,000 --> 00:00:05,375
+At the end of the year, the payroll is closed and every person
+
+2
+00:00:05,375 --> 00:00:07,241
+needs a wage statement.
+
+3
+00:00:07,241 --> 00:00:12,260
+This video closes a payroll year, reviews the W-2 and 1099 statements it
+
+4
+00:00:12,260 --> 00:00:18,180
+prepares, files them, and writes the wage file for the Social Security Administration.
+
+5
+00:00:22,780 --> 00:00:27,110
+A payroll year ends with forms for people as well as for agencies:
+
+6
+00:00:27,110 --> 00:00:31,320
+a wage statement for each employee, and one for each contractor.
+
+7
+00:00:32,070 --> 00:00:36,073
+Those statements are only right if the year's pay is complete.
+
+8
+00:00:36,073 --> 00:00:40,900
+A run left half done, or changed after the forms went out, makes them wrong.
+
+9
+00:00:41,650 --> 00:00:46,450
+Closing the year checks that every pay run is paid or cancelled, prepares
+
+10
+00:00:46,450 --> 00:00:50,460
+the wage statements, and stops any change to the year's pay.
+
+11
+00:00:51,210 --> 00:00:55,940
+Each person is told when their statement is ready, and downloads it from My Pay.
+
+12
+00:01:00,140 --> 00:01:04,016
+Year End is under Payroll, Liabilities and Filings.
+
+13
+00:01:04,016 --> 00:01:08,640
+It shows one year at a time, and what still blocks closing it.
+
+14
+00:01:09,390 --> 00:01:15,758
+Closing prepares the yearly forms that have a statement for each person.
+
+15
+00:01:15,758 --> 00:01:23,840
+With United States Payroll Filings, those are Forms W-2 and W-3, and Forms 1099-NEC and 1096.
+
+16
+00:01:24,590 --> 00:01:27,952
+The prepared forms are drafts under Filings.
+
+17
+00:01:27,952 --> 00:01:33,330
+You review them, file them, and mark them as filed, like any other filing.
+
+18
+00:01:34,080 --> 00:01:38,717
+The wage file for the Social Security Administration is written by a data
+
+19
+00:01:38,717 --> 00:01:41,300
+pipeline, under Tools, Data Pipelines.
+
+20
+00:01:45,502 --> 00:01:49,078
+Open Payroll, Liabilities and Filings, Year End.
+
+21
+00:01:49,078 --> 00:01:51,463
+Enter the Year and click Show.
+
+22
+00:01:51,463 --> 00:01:53,782
+The page starts on last year.
+
+23
+00:01:54,232 --> 00:01:57,227
+The card says whether the year can be closed.
+
+24
+00:01:57,227 --> 00:01:58,636
+Here it can't yet:
+
+25
+00:01:58,636 --> 00:02:02,571
+it lists each pay run that is not paid or cancelled, with its
+
+26
+00:02:02,571 --> 00:02:04,332
+pay date and its status.
+
+27
+00:02:04,783 --> 00:02:08,348
+Open that pay run and process it, or cancel it.
+
+28
+00:02:08,348 --> 00:02:11,913
+This one is approved, so click Process and Pay.
+
+29
+00:02:16,105 --> 00:02:20,046
+Back on Year End, the card says every pay run of the year
+
+30
+00:02:20,046 --> 00:02:21,735
+is paid or cancelled.
+
+31
+00:02:21,735 --> 00:02:23,425
+Click Close the Year.
+
+32
+00:02:23,875 --> 00:02:27,708
+A message confirms it, and the card says what closed means:
+
+33
+00:02:27,708 --> 00:02:31,600
+no pay run with a pay date in the year is opened, calculated
+
+34
+00:02:31,600 --> 00:02:34,725
+or processed, and no statement of it is voided.
+
+35
+00:02:35,179 --> 00:02:38,886
+To correct the pay of a closed year, pay the difference in a
+
+36
+00:02:38,886 --> 00:02:42,089
+run of the next year, and amend the wage statement.
+
+37
+00:02:46,275 --> 00:02:47,546
+Open Filings.
+
+38
+00:02:47,546 --> 00:02:52,030
+Closing added a draft of Forms W-2 and W-3 for the year, with
+
+39
+00:02:52,030 --> 00:02:54,907
+a badge that counts the people in it.
+
+40
+00:02:54,907 --> 00:02:56,045
+Click Open.
+
+41
+00:02:56,495 --> 00:03:00,218
+The Fields card holds the totals of Form W-3:
+
+42
+00:03:00,218 --> 00:03:06,497
+wages, federal income tax, Social Security and Medicare wages and taxes, and the
+
+43
+00:03:06,497 --> 00:03:08,395
+number of W-2 forms.
+
+44
+00:03:08,846 --> 00:03:13,613
+Statements of each person lists everyone paid in the year, with the last
+
+45
+00:03:13,613 --> 00:03:16,730
+digits of their tax id and their first boxes.
+
+46
+00:03:16,730 --> 00:03:19,786
+Hover a column to read the label of the box.
+
+47
+00:03:20,236 --> 00:03:22,930
+Click PDF to open one person's W-2.
+
+48
+00:03:22,930 --> 00:03:27,463
+Box 12 carries the amounts of pay codes that report to it, such
+
+49
+00:03:27,463 --> 00:03:29,236
+as a retirement plan.
+
+50
+00:03:29,720 --> 00:03:34,065
+Boxes 15 to 20 list the state and local wages and income tax
+
+51
+00:03:34,065 --> 00:03:37,093
+of each state and city that withheld it.
+
+52
+00:03:37,093 --> 00:03:42,490
+Contoso is in Texas, which has no state income tax, so they stay empty here.
+
+53
+00:03:46,663 --> 00:03:50,802
+Closing also prepared Forms 1099-NEC and 1096.
+
+54
+00:03:50,802 --> 00:03:57,725
+Each contractor paid at least the year's reporting threshold, or withheld on, has
+
+55
+00:03:57,725 --> 00:04:00,033
+a statement with a PDF.
+
+56
+00:04:00,496 --> 00:04:04,982
+A yellow note on the filing names anyone with no tax id on file.
+
+57
+00:04:04,982 --> 00:04:09,596
+Enter it on their pay profile, come back, and click Prepare Again.
+
+58
+00:04:13,767 --> 00:04:18,434
+File each form with its agency, then enter Filed on and the Confirmation
+
+59
+00:04:18,434 --> 00:04:20,707
+number, and click Mark as Filed.
+
+60
+00:04:24,385 --> 00:04:28,805
+Everyone with a statement in the filing gets a notification that their tax
+
+61
+00:04:28,805 --> 00:04:31,126
+form is ready, with no amount in it.
+
+62
+00:04:31,126 --> 00:04:35,049
+In the Pay section of their own staff profile, the form is listed
+
+63
+00:04:35,049 --> 00:04:37,535
+under Tax forms with a Download button.
+
+64
+00:04:41,744 --> 00:04:49,215
+The Social Security Administration takes W-2 figures as a file in its EFW2 format.
+
+65
+00:04:49,215 --> 00:04:54,054
+Open Tools, Recipes, and run United States Payroll:
+
+66
+00:04:54,054 --> 00:04:57,704
+W-2 wage records as an SSA EFW2 file.
+
+67
+00:05:00,274 --> 00:05:06,544
+It adds a draft pipeline named W-2 EFW2 file under Tools, Data Pipelines.
+
+68
+00:05:06,544 --> 00:05:12,894
+It reads the W-2 wage records of the latest year and writes the EFW2 file.
+
+69
+00:05:21,111 --> 00:05:25,955
+Your user id with the agency comes from a tax registration on the
+
+70
+00:05:25,955 --> 00:05:30,731
+company whose Agency is SSA, with the user id as its Account id.
+
+71
+00:05:36,041 --> 00:05:40,381
+Add a delivery step that keeps the file private, such as an SFTP
+
+72
+00:05:40,381 --> 00:05:43,915
+server or a download link, never the media library.
+
+73
+00:05:43,915 --> 00:05:46,581
+Then publish the pipeline and run it.
+
+74
+00:05:52,495 --> 00:05:56,771
+Only someone who may view full tax ids gets the social security numbers
+
+75
+00:05:56,771 --> 00:06:00,714
+in the file, and each number read is recorded in the audit trail.
+
+76
+00:06:00,714 --> 00:06:03,435
+You upload the file to the agency yourself.
+
+77
+00:06:07,685 --> 00:06:11,747
+A closed year shows Reopen the Year in place of Close the Year.
+
+78
+00:06:11,747 --> 00:06:15,279
+Reopening lets the pay runs of that year change again.
+
+79
+00:06:15,279 --> 00:06:20,165
+Filed forms stay as they were, so amend them afterward if the figures change.
+
+80
+00:06:22,165 --> 00:06:26,178
+Close the year once its pay is complete, review and file the wage
+
+81
+00:06:26,178 --> 00:06:29,456
+statements, and everyone finds their form in My Pay.
+
+82
+00:06:29,456 --> 00:06:30,925
+Thanks for watching.
+
