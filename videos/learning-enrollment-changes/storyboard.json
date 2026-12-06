@@ -1,0 +1,235 @@
+{
+  "title": "Enrollments: Approve, Suspend, Extend and Complete",
+  "output": "learning-enrollment-changes",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Enrollments: Approve, Suspend, Extend and Complete",
+      "subtitle": "Every change with a reason, kept in the history",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An enrollment changes while a learner takes a course. This video shows how to approve or reject a request, suspend and withdraw a learner, change the dates, mark an item complete, approve a completion and clear a review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why change an enrollment",
+      "subtitle": "Real life does not follow the outline",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People ask to join a course that needs approval. They go on leave, need more time, or did part of the training in a classroom."
+            },
+            {
+              "id": "why-2",
+              "text": "If each of those is fixed quietly, nobody can say later why a learner finished late or who let them in."
+            },
+            {
+              "id": "why-3",
+              "text": "So every change to an enrollment is made on its page, takes a reason, and is kept in its history with the person and the time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One card on the enrollment page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Open an enrollment under Learning, Enrollments. With the Manage enrollments permission, the page has a card named Change the enrollment."
+            },
+            {
+              "id": "how-2",
+              "text": "A request shows Approve and Reject there. An enrollment under way shows the status, the dates and, when the course asks for it, the completion approval."
+            },
+            {
+              "id": "how-3",
+              "text": "Single items are marked complete in the Progress table. A completed or withdrawn enrollment cannot be changed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Approve or reject a request",
+      "subtitle": "Courses that enroll by approval",
+      "short": "approve",
+      "clips": [
+        {
+          "id": "03-approve",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "app-1",
+              "text": "A course set to approval puts each request in the list as Waiting for approval. Filter by that status to see what waits for you."
+            },
+            {
+              "id": "app-2",
+              "text": "Approve is in the row's menu. It asks you to confirm, because the learner can start at once."
+            },
+            {
+              "id": "app-3",
+              "text": "The enrollment page has both answers. Reject needs a reason, which is kept on the enrollment, and the learner gets a notice that the request was declined."
+            },
+            {
+              "id": "app-4",
+              "text": "Click Approve. The status becomes Active, the history shows who approved it, and the learner gets a notice that they are enrolled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Suspend, reactivate or withdraw",
+      "subtitle": "Change the status, with a reason",
+      "short": "status",
+      "clips": [
+        {
+          "id": "04-status",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sta-1",
+              "text": "For an active enrollment, the status select offers Suspend, Mark completed and Withdraw."
+            },
+            {
+              "id": "sta-2",
+              "text": "Choose Suspend, type the reason and click Change. The learner keeps their progress but cannot open the course, and their page says the enrollment is paused."
+            },
+            {
+              "id": "sta-3",
+              "text": "A suspended enrollment offers Make active again, and so does one whose access ended. Withdraw takes the learner out of the course for good."
+            },
+            {
+              "id": "sta-4",
+              "text": "With the Audit Trail feature on, each change is also recorded there as Enrollment status changed, next to everything else that happens on the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Change the dates",
+      "subtitle": "Access until, and due",
+      "short": "dates",
+      "clips": [
+        {
+          "id": "05-dates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dat-1",
+              "text": "Under Change the dates, Access until is when the learner loses access, and Due is when they should finish. Both are in your time zone."
+            },
+            {
+              "id": "dat-2",
+              "text": "Type a reason and click Save Dates. A field you leave empty keeps its date. When access runs out, the status turns to Access ended by itself, and a later date here makes the enrollment active again."
+            },
+            {
+              "id": "dat-3",
+              "text": "The due date shows as a badge in the list, and the learner gets a notice a few days before it and another when it has passed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Complete an item or the course",
+      "subtitle": "Mark Complete and Approve the Completion",
+      "short": "complete",
+      "clips": [
+        {
+          "id": "06-complete",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cmp-1",
+              "text": "In the Progress table, an item that is not completed has a Reason box and Mark Complete. Use it for training done elsewhere; the row then names you and your reason."
+            },
+            {
+              "id": "cmp-2",
+              "text": "Some courses complete only when a member of the course staff approves. Such an enrollment stays Active at full progress and shows Approve the Completion."
+            },
+            {
+              "id": "cmp-3",
+              "text": "Click it, and the course is completed for the learner if they meet every other rule of the course."
+            },
+            {
+              "id": "cmp-4",
+              "text": "Mark completed, in the status select, completes the whole course by hand, with a reason, whatever the learner has done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Reviews after completion",
+      "subtitle": "When a result changes later",
+      "short": "review",
+      "clips": [
+        {
+          "id": "07-review",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-1",
+              "text": "If a result that a completion rests on is lowered or voided afterwards, the enrollment stays completed and is flagged. Choose Needs review in the status filter to find these."
+            },
+            {
+              "id": "rev-2",
+              "text": "The enrollment then has a Needs review card with the item and the score before and after. Type what you decided, such as a retake, and click Clear the Review."
+            },
+            {
+              "id": "rev-3",
+              "text": "The instructors of the course get a notice when a review is needed, so it does not wait for someone to look at the list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Every change to an enrollment takes a reason and stays in its history. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
