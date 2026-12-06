@@ -1,0 +1,260 @@
+{
+  "title": "Payroll: My Pay",
+  "output": "payroll-my-pay",
+  "spoken": {
+    "W-2": "W 2",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: My Pay",
+      "subtitle": "Your own pay statements, tax forms and pay details",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "My Pay is a person's own pay inside the admin: pay statements and stubs, the coming pay to review, tax forms, tax elections and where pay goes. This video walks through it as an employee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why My Pay",
+      "subtitle": "Answers without asking payroll",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People ask payroll the same questions every pay day: where is my stub, what was withheld, can you change my bank account."
+            },
+            {
+              "id": "why-2",
+              "text": "Answering by email means sending private documents around, and typing someone else's bank details by hand."
+            },
+            {
+              "id": "why-3",
+              "text": "My Pay lets each person read and print their own statements, check pay before it is approved, download tax forms and change their own details. They see only their own pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A private section of your staff profile",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "My Pay is the Pay section of your own staff profile, reached from Staff, My Profile. Your user must be linked to a staff member."
+            },
+            {
+              "id": "how-2",
+              "text": "Two permissions drive it. View own pay shows the section, and Manage own pay details lets you change your elections and where your pay goes."
+            },
+            {
+              "id": "how-3",
+              "text": "Pay is private, so the section asks for your password every time you open it. Pages opened from it do not ask again for ten minutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Open My Pay",
+      "subtitle": "From My Profile, with your password",
+      "short": "open",
+      "clips": [
+        {
+          "id": "03-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Sign in and open Staff, My Profile. The My work card has a link, My pay: your pay statements, tax elections and where your pay goes."
+            },
+            {
+              "id": "open-2",
+              "text": "Your profile opens at the Pay section, which says Pay is private. Click Confirm Your Password, type your password, and click Confirm."
+            },
+            {
+              "id": "open-3",
+              "text": "The My pay card appears, with up to four lists: Your coming pay, Your pay details, Pay statements and Tax forms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Pay statements and stubs",
+      "subtitle": "Read, download and print",
+      "short": "statements",
+      "clips": [
+        {
+          "id": "04-statements",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stm-1",
+              "text": "Pay statements lists each statement with its pay date and net pay. Being paid marks one whose payment is still on its way. Click Open."
+            },
+            {
+              "id": "stm-2",
+              "text": "The statement shows its number and period, then every line: earnings, deductions and taxes, with the taxable wages and the amount, down to Gross and Net pay."
+            },
+            {
+              "id": "stm-3",
+              "text": "Your net pay is paid says how: by deposit to which account, or by check. Download the Stub gives a PDF with the year's totals, and Print prints the page."
+            },
+            {
+              "id": "stm-4",
+              "text": "Back in the list, Stub downloads the same PDF without opening the statement. A statement marked Voided was cancelled by a Reversal, which is listed too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Review your coming pay",
+      "subtitle": "Check pay before it is approved",
+      "short": "review",
+      "clips": [
+        {
+          "id": "05-setting",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-1",
+              "text": "Reviews are a choice of the administrator. Under Settings, Payroll, tick Employees review their coming pay before the run is submitted, and save."
+            }
+          ]
+        },
+        {
+          "id": "05-review",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-2",
+              "text": "Once a run is calculated, each employee is told, and Your coming pay shows the pay date with the badge To review. Click Review."
+            },
+            {
+              "id": "rev-3",
+              "text": "Your Coming Pay shows the statement as it stands. Click This Looks Right, or write under What looks wrong and click Ask About It. Payroll sees the question before the run is submitted."
+            },
+            {
+              "id": "rev-4",
+              "text": "The badge then reads You said it's right, or You asked about it. If the pay changes after you looked, it goes back to To review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Tax forms",
+      "subtitle": "Your wage statement for the year",
+      "short": "tax-forms",
+      "clips": [
+        {
+          "id": "06-tax-forms",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tf-1",
+              "text": "Once payroll marks the year's wage statements as filed, Tax forms lists yours, such as Form W-2 for the year. You are told when it is ready, and Download gives the PDF."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Change your pay details",
+      "subtitle": "Tax elections and where your pay goes",
+      "short": "details",
+      "clips": [
+        {
+          "id": "07-details",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "det-1",
+              "text": "Under Your pay details, click Tax elections and where your pay goes. Tax Elections lists the ones on file, each with its jurisdiction, its first day and who entered it."
+            },
+            {
+              "id": "det-2",
+              "text": "New Tax Election adds one: the jurisdiction, the day it counts from, and the answers from your withholding form. It applies to pay that is not approved yet, and earlier elections stay as history."
+            },
+            {
+              "id": "det-3",
+              "text": "Net Pay says how your pay is paid, in order. Each row is a Deposit to one of your bank accounts or a Check, for An amount, A percent, or What is left."
+            },
+            {
+              "id": "det-4",
+              "text": "Pay is deposited only to a verified account of yours. Add or change accounts under My bank accounts, which the video on direct deposit covers."
+            },
+            {
+              "id": "det-5",
+              "text": "Click Save. Every change to your elections or to where your pay goes sends you a notice, even when payroll made it, so a change you did not ask for stands out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who can use My Pay",
+      "subtitle": "A linked staff member and two permissions",
+      "short": "access",
+      "clips": [
+        {
+          "id": "08-access",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "My Pay needs a staff member linked to your user. Without one, the page says your user is not linked to a staff member, and your payroll contact links it."
+            },
+            {
+              "id": "acc-2",
+              "text": "Under Access Control, Roles, the Payroll permissions include View own pay and Manage own pay details. Without the second, a person still reads statements, and the pay details button is not offered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "With My Pay, each person reads their own statements, checks their coming pay and keeps their own details up to date. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
