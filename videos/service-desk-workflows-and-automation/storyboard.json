@@ -1,0 +1,243 @@
+{
+  "title": "Service Desk Workflows and Automation",
+  "output": "service-desk-workflows-and-automation",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk Workflows and Automation",
+      "subtitle": "Events, tasks, action buttons and moving your setup",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Workflows let the Service Desk act by itself. This video shows the ticket events that start a workflow, the ticket tasks it can run, your own action on the ticket page, follow-ups after silence, and how to move a desk's setup to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automate",
+      "subtitle": "Rules people apply by hand get skipped",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every desk has rules: escalate a ticket that is late, remind a requester who went silent, hand certain requests to a certain team."
+            },
+            {
+              "id": "why-2",
+              "text": "Applied by hand, they are skipped on the busy days, which are the days they matter most."
+            },
+            {
+              "id": "why-3",
+              "text": "A workflow applies them every time, and what it did shows on the ticket, in its conversation and its history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An event starts it, tasks do the work",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With Workflows on, the Tickets feature adds events. An event starts a workflow when something happens to a ticket."
+            },
+            {
+              "id": "how-2",
+              "text": "Each event can be narrowed to some desks, ticket types and categories, so one workflow serves the IT desk and another serves Support."
+            },
+            {
+              "id": "how-3",
+              "text": "Tasks do the work: they change the ticket, assign it, reply, add a note, notify someone or escalate."
+            },
+            {
+              "id": "how-4",
+              "text": "Events and tasks are in the Tickets category of the workflow editor, under Workflows in the admin menu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Ticket events",
+      "subtitle": "What can start a workflow",
+      "short": "events",
+      "clips": [
+        {
+          "id": "03-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "evt-1",
+              "text": "Open Workflows, create a workflow and click Add Event. The Tickets category lists the ticket events, each with a line that says when it starts."
+            },
+            {
+              "id": "evt-2",
+              "text": "Some follow the life of a ticket: Ticket Created, Ticket Updated, Ticket Status Changed, Ticket Assigned, Ticket Solved, Ticket Reopened, Ticket Closed and Ticket Merged."
+            },
+            {
+              "id": "evt-3",
+              "text": "Others follow the conversation and the clock: Ticket Customer Replied, Ticket Agent Replied, Ticket Note Added, Ticket Rated, Ticket Service Level Warning, Ticket Service Level Breached, Ticket Time Elapsed, and Ticket Action Requested."
+            },
+            {
+              "id": "evt-4",
+              "text": "Click Ticket Updated. Desks, Ticket types and Ticket categories narrow the event; leave none selected to start for every one. A category takes the categories below it along."
+            },
+            {
+              "id": "evt-5",
+              "text": "Only when these change limits Ticket Updated to some values, such as Priority, Assignee or Escalation level. Ticket Status Changed has Status categories, for moves into Solved or Pending, say."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ticket tasks",
+      "subtitle": "What a workflow can do",
+      "short": "tasks",
+      "clips": [
+        {
+          "id": "04-tasks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "Click Add Task and open the Tickets category. Every ticket task has a Ticket field; left empty, it works on the ticket of the event that started the workflow."
+            },
+            {
+              "id": "task-2",
+              "text": "Update Ticket changes the status, the priority, the desk, the team, the assignee, the subject or the category. Every field left empty keeps what the ticket has."
+            },
+            {
+              "id": "task-3",
+              "text": "Assign Ticket gives the ticket to an agent, or lets the team choose: Leave it to an agent, or Give it to a team member with the desk's strategy. Escalate Ticket raises its escalation level."
+            },
+            {
+              "id": "task-4",
+              "text": "Add Ticket Reply writes to the requester and can set the status. Add Ticket Note writes for agents only. Notify About Ticket e-mails the requester or sends the assignee a notification."
+            },
+            {
+              "id": "task-5",
+              "text": "Create Ticket opens a ticket from any workflow, Link Tickets relates two records, and Get Ticket, Find Tickets and Check Ticket Service Level read tickets, so the workflow can branch on what it finds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Your own action on a ticket",
+      "subtitle": "A button agents run when they decide",
+      "short": "action",
+      "clips": [
+        {
+          "id": "05-action",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "act-1",
+              "text": "Some rules need a person's judgment. Add the event Ticket Action Requested and give it an Action name, such as Escalate to tier 2."
+            },
+            {
+              "id": "act-2",
+              "text": "Connect it to tasks: here Escalate Ticket, then Add Ticket Note with a line for the next agent. Save the workflow and make sure it is enabled."
+            },
+            {
+              "id": "act-3",
+              "text": "Open a ticket. The Actions menu at the top lists the action for the desks, types and categories the event allows. Click it, and the workflow runs on this ticket: the note is in the conversation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Follow up after silence",
+      "subtitle": "Ticket Time Elapsed, and the example workflows",
+      "short": "time-elapsed",
+      "clips": [
+        {
+          "id": "06-elapsed",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ela-1",
+              "text": "Ticket Time Elapsed starts a workflow once a time has passed in a ticket's life. Enter the Hours, and choose Since: the ticket was created, the requester's last reply, the last agent reply, or the last status change."
+            },
+            {
+              "id": "ela-2",
+              "text": "Count the desk's business hours only skips nights and weekends; off, it counts every hour of the clock. Status categories limits it to tickets in those categories, such as Pending."
+            },
+            {
+              "id": "ela-3",
+              "text": "The Help desk starter recipe brings two examples, turned off: one escalates a ticket whose target is breached, and one adds a note when a requester reopens a ticket. Open them, read them, and turn them on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move, connect and record",
+      "subtitle": "Deployment steps, webhooks and the audit trail",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "07-move",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "move-1",
+              "text": "To copy a desk's setup to another site, open Configuration, Import/Export, Deployment Plans and add steps to a plan: Desks, Ticket statuses, Ticket priorities, Ticket views and Ticket boards. Each exports every record of its kind."
+            },
+            {
+              "id": "move-2",
+              "text": "With Webhooks on, another system can be told when a ticket is created, updated, assigned, replied to, solved or closed. Internal notes never leave the site."
+            },
+            {
+              "id": "move-3",
+              "text": "With Audit Trail on, three events are recorded under Tickets with who did it: a ticket moved to another desk, a ticket merged, and a ticket deleted. Everyday changes are in each ticket's history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Events say when, tasks say what, and the desk follows your rules without anyone watching the list. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
