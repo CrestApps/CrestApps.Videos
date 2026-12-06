@@ -1,0 +1,276 @@
+1
+00:00:01,000 --> 00:00:04,913
+A request that waits too long holds up the work behind it.
+
+2
+00:00:04,913 --> 00:00:10,355
+This video shows the reminder workflow for approvers, the approval events and tasks
+
+3
+00:00:10,355 --> 00:00:17,080
+for your own workflows, and the permissions, audit trail, report data and deployment steps of Approvals.
+
+4
+00:00:21,680 --> 00:00:25,429
+An approver is told once, when the request is made.
+
+5
+00:00:25,429 --> 00:00:28,980
+On a busy day that notice is read and forgotten.
+
+6
+00:00:29,730 --> 00:00:33,955
+Meanwhile a pay run cannot be processed, and the person who asked has
+
+7
+00:00:33,955 --> 00:00:35,420
+to chase the answer.
+
+8
+00:00:36,170 --> 00:00:41,238
+A workflow can remind the approvers while a request waits, and other workflows
+
+9
+00:00:41,238 --> 00:00:45,220
+can react when a request is approved, rejected or withdrawn.
+
+10
+00:00:49,420 --> 00:00:55,452
+With Workflows on, Approvals adds events that start a workflow, and tasks that
+
+11
+00:00:55,452 --> 00:00:58,970
+ask for, read, approve or reject a request.
+
+12
+00:00:59,720 --> 00:01:04,950
+A recipe adds a ready-made reminder workflow, turned off until you enable it.
+
+13
+00:01:05,700 --> 00:01:09,954
+With Notifications on, each person chooses how they are told.
+
+14
+00:01:09,954 --> 00:01:15,350
+Roles, the audit trail, the Report Builder and deployment plans cover the rest.
+
+15
+00:01:19,538 --> 00:01:22,751
+Open Tools, Recipes, and search for remind.
+
+16
+00:01:22,751 --> 00:01:24,587
+The recipe Automation:
+
+17
+00:01:24,587 --> 00:01:30,749
+remind approvers adds a workflow that reminds the approvers of a request while it waits.
+
+18
+00:01:30,749 --> 00:01:31,798
+Click Run.
+
+19
+00:01:40,825 --> 00:01:42,805
+Open Design, Workflows.
+
+20
+00:01:42,805 --> 00:01:48,745
+The workflow Remind approvers of pending requests is there, and it is turned off.
+
+21
+00:01:52,934 --> 00:01:54,035
+Click Edit.
+
+22
+00:01:54,035 --> 00:01:59,475
+The workflow starts with the event Approval requested, then waits for a timer,
+
+23
+00:01:59,475 --> 00:02:01,094
+Every morning at 9.
+
+24
+00:02:04,481 --> 00:02:07,203
+Still waiting reads where the request is.
+
+25
+00:02:07,203 --> 00:02:11,838
+Only when it is Pending does Remind the approvers send a notification, and
+
+26
+00:02:11,838 --> 00:02:14,271
+the workflow goes back to the timer.
+
+27
+00:02:14,724 --> 00:02:18,396
+The timer runs on weekdays at nine, in the site's time.
+
+28
+00:02:18,396 --> 00:02:20,864
+Open it to choose another schedule.
+
+29
+00:02:22,699 --> 00:02:25,889
+The workflow does nothing until you turn it on:
+
+30
+00:02:25,889 --> 00:02:29,199
+open its Workflow tab, tick Enabled, and publish.
+
+31
+00:02:31,570 --> 00:02:36,054
+From then on, the approvers of a waiting request get a notice each
+
+32
+00:02:36,054 --> 00:02:40,350
+morning, Waiting for your approval, with a link to the request.
+
+33
+00:02:44,541 --> 00:02:49,353
+In a workflow of your own, open Approvals in the Activities list.
+
+34
+00:02:49,353 --> 00:02:51,183
+There are six events:
+
+35
+00:02:51,183 --> 00:03:00,401
+Approval Requested, Approval Partly Approved, Approval Stage Approved, Approval Approved, Approval Rejected and Approval Canceled.
+
+36
+00:03:08,191 --> 00:03:12,654
+Partly Approved starts when a stage has an approval and needs more.
+
+37
+00:03:12,654 --> 00:03:17,361
+Stage Approved starts when a stage is complete and the next one begins.
+
+38
+00:03:17,814 --> 00:03:20,975
+Each event has one setting, Approval type.
+
+39
+00:03:20,975 --> 00:03:25,585
+Enter a type's name, such as PayRun, to react to that type only,
+
+40
+00:03:25,585 --> 00:03:28,154
+or leave it empty for every type.
+
+41
+00:03:32,355 --> 00:03:36,130
+On the Tasks tab, Approvals lists four tasks:
+
+42
+00:03:36,130 --> 00:03:42,125
+Request Approval, Approve Request, Reject Request and Get Approval Request.
+
+43
+00:03:43,093 --> 00:03:47,167
+Request Approval asks for an approval from a workflow.
+
+44
+00:03:47,167 --> 00:03:51,851
+It takes the Approval type, a Policy or none, the Subject id, a
+
+45
+00:03:51,851 --> 00:03:56,943
+Title, the Subject page, and an Amount for policies chosen by amount.
+
+46
+00:03:59,333 --> 00:04:04,967
+Approve Request and Reject Request decide as the person the workflow runs for,
+
+47
+00:04:04,967 --> 00:04:07,314
+and a rejection needs a note.
+
+48
+00:04:07,314 --> 00:04:10,668
+Get Approval Request branches on the status:
+
+49
+00:04:10,668 --> 00:04:13,753
+Pending, Approved, Rejected or Canceled.
+
+50
+00:04:17,938 --> 00:04:21,950
+On a user's page, Notifications lists the kinds of notice.
+
+51
+00:04:21,950 --> 00:04:23,517
+Approvals adds two:
+
+52
+00:04:23,517 --> 00:04:29,284
+Approvals to decide, when someone asks for your approval, and Approval decisions, when
+
+53
+00:04:29,284 --> 00:04:32,355
+a request you made is approved or rejected.
+
+54
+00:04:32,355 --> 00:04:35,678
+Each person chooses how each kind reaches them.
+
+55
+00:04:39,879 --> 00:04:44,455
+Under Access Control, Roles, Approvals has three permissions.
+
+56
+00:04:44,455 --> 00:04:48,212
+Manage approval policies is for the policy pages.
+
+57
+00:04:48,212 --> 00:04:54,359
+View approval requests opens the All requests tab, and Manage approval requests also
+
+58
+00:04:54,359 --> 00:04:57,159
+lets a person withdraw any request.
+
+59
+00:04:57,610 --> 00:04:59,674
+Deciding needs none of them:
+
+60
+00:04:59,674 --> 00:05:02,224
+being named by the policy is enough.
+
+61
+00:05:02,224 --> 00:05:06,838
+With Audit Trail on, every policy that is added, changed or removed is
+
+62
+00:05:06,838 --> 00:05:08,720
+recorded with who did it.
+
+63
+00:05:12,925 --> 00:05:18,325
+The Report Builder gets an Approvals source with one data set, Approval requests:
+
+64
+00:05:18,325 --> 00:05:23,105
+a row per request, with its policy, status, who asked, who decided, and
+
+65
+00:05:23,105 --> 00:05:25,215
+the hours it took to decide.
+
+66
+00:05:48,740 --> 00:05:52,086
+A deployment plan has a step for the requests too.
+
+67
+00:05:52,086 --> 00:05:58,720
+Approval requests exports them with their decisions as history, which the other site never decides again.
+
+68
+00:06:00,720 --> 00:06:06,587
+Reminders keep requests moving, and events and tasks tie approvals into your own workflows.
+
+69
+00:06:06,587 --> 00:06:08,160
+Thanks for watching.
+
