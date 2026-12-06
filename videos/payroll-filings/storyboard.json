@@ -1,0 +1,248 @@
+{
+  "title": "Payroll Filings",
+  "output": "payroll-filings",
+  "spoken": {
+    "1099-NEC": "ten ninety-nine N.E.C.",
+    "1096": "ten ninety-six",
+    "941": "nine forty-one",
+    "940": "nine forty",
+    "945": "nine forty-five",
+    "W-2": "W two",
+    "W-3": "W three",
+    "EFW2": "E.F.W. two",
+    "SSA": "S.S.A.",
+    "SFTP": "S.F.T.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll Filings",
+      "subtitle": "Prepare, file and amend payroll tax forms",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Payroll withholds taxes on every pay date, and each quarter and each year the tax agencies want a return. This video shows how to prepare a payroll tax form from your pay statements, review it, mark it as filed, and amend it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why payroll filings",
+      "subtitle": "From pay statements to tax forms",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every pay statement withholds taxes, and the tax agencies want those figures back on forms: a return each quarter, and more at the end of the year."
+            },
+            {
+              "id": "why-2",
+              "text": "Adding them up by hand means going through every statement of the period, and one missed pay date makes the return wrong."
+            },
+            {
+              "id": "why-3",
+              "text": "Payroll adds up the final pay statements of the period and the deposits you recorded, and fills in each line of the form."
+            },
+            {
+              "id": "why-4",
+              "text": "You file the form with the agency yourself. Then you record the day and the confirmation number, and the filing is kept as it was filed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Forms, registrations and statuses",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Filings are under Payroll, Liabilities and Filings, next to Liabilities and Year End. They need the Manage payroll filings permission."
+            },
+            {
+              "id": "how-2",
+              "text": "The United States Payroll Filings feature adds the federal forms: Form 941 each quarter, Forms 940 and 945 each year, and the wage and contractor statements."
+            },
+            {
+              "id": "how-3",
+              "text": "A form is offered when your company has a tax registration in the form's jurisdiction. The forms themselves are tax forms you can edit under Commerce, Taxation, Tax Forms."
+            },
+            {
+              "id": "how-4",
+              "text": "A filing is a Draft until you mark it as Filed. A filed form is corrected by an amendment, and is then marked Amended."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Prepare a filing",
+      "subtitle": "The form, the year and the quarter",
+      "short": "prepare",
+      "clips": [
+        {
+          "id": "03-prepare",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prep-1",
+              "text": "Open Payroll, Liabilities and Filings, Filings. The Prepare a filing card lists the forms your company files. Choose Form 941, the quarterly federal return."
+            },
+            {
+              "id": "prep-2",
+              "text": "Enter the Year, and choose the Quarter. A quarterly form needs a quarter from 1 to 4, and a yearly form takes Whole year."
+            },
+            {
+              "id": "prep-3",
+              "text": "The hint says where the figures come from: the final statements with pay dates in the period, and the deposits recorded. Click Prepare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Review the filing",
+      "subtitle": "Boxes, lines and amounts",
+      "short": "review",
+      "clips": [
+        {
+          "id": "04-review",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-1",
+              "text": "The filing opens with the form and its period in the title. The first card names the company, shows the status, Draft, and says who prepared it and when."
+            },
+            {
+              "id": "rev-2",
+              "text": "The Fields card has a row for each box or line of the form, with its label and the amount: wages, federal income tax withheld, and the Social Security and Medicare wages and taxes."
+            },
+            {
+              "id": "rev-3",
+              "text": "Further down are the total deposits for the quarter, then the balance due or the overpayment. Check them against your own records and the agency's current instructions."
+            },
+            {
+              "id": "rev-4",
+              "text": "If something is wrong, correct the pay or record the missing deposit, come back, and click Prepare Again. A draft is worked out again from the statements as they are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Mark it as filed",
+      "subtitle": "The day and the confirmation number",
+      "short": "file",
+      "clips": [
+        {
+          "id": "05-file",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "file-1",
+              "text": "Payroll doesn't send the form. File it with the agency, on its site or on paper, then come back to the filing."
+            },
+            {
+              "id": "file-2",
+              "text": "In the Mark as filed card, enter the day under Filed on, and the agency's Confirmation number. Click Mark as Filed."
+            },
+            {
+              "id": "file-3",
+              "text": "The status reads Filed, with the day and the confirmation number. From here the filing never changes, and Prepare Again and Delete are gone. Only a draft can be deleted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Amend a filed form",
+      "subtitle": "Correct what was filed",
+      "short": "amend",
+      "clips": [
+        {
+          "id": "06-amend",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "amd-1",
+              "text": "To correct a filed form, open it and click Amend. A fresh draft is prepared from the statements as they are today."
+            },
+            {
+              "id": "amd-2",
+              "text": "The draft says which filing it corrects, with a link to open it. Review it, file it with the agency, then mark it as filed like any other."
+            },
+            {
+              "id": "amd-3",
+              "text": "Back under Filings, the amendment carries an Amendment badge and reads Filed, and the first filing reads Amended. Both are kept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The yearly returns",
+      "subtitle": "Forms 940 and 945, and the list",
+      "short": "yearly",
+      "clips": [
+        {
+          "id": "07-yearly",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "yr-1",
+              "text": "Yearly forms work the same way. Choose Form 940, the federal unemployment return, leave Quarter on Whole year, and click Prepare."
+            },
+            {
+              "id": "yr-2",
+              "text": "Its lines show the payments of the year, the part over the unemployment wage base, the taxable wages, the tax and the deposits."
+            },
+            {
+              "id": "yr-3",
+              "text": "Form 945 reports federal income tax withheld from payments that are not wages, such as backup withholding on a contractor. That tax is never part of Form 941."
+            },
+            {
+              "id": "yr-4",
+              "text": "The list under the card shows every filing: the form and its period, the status, the day it was filed, and an Open button. Wage statements and closing the year have their own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Payroll fills in the forms from the pay you ran, you file them, and every filing stays on record with its status. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
