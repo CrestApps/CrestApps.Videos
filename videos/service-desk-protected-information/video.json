@@ -1,0 +1,91 @@
+{
+  "title": "Service Desk: Protected Information for Logins and Secrets on Tickets | CrestApps for Orchard Core",
+  "description": "Sooner or later a requester has to give a login or another secret, and a password written in a message is read by everyone who opens the ticket, and copied into every e-mail. The CrestApps Service Desk keeps such a secret as protected information: a label and a value, encrypted and apart from the ticket's messages, shown only to the agents allowed to see it, after they type their own password, for a few minutes. Every look is noted in the ticket's history.\n\nIn this video:\n• Why secrets do not belong in a message, and how protected information is organized\n• Add protected information on a new ticket and on the ticket page\n• Show it with your password, hide it, and read the history\n• What requesters share from their account, and what they see afterwards\n• The permission, removing an item, and deleting it after a ticket closes",
+  "hashtags": [
+    "OrchardCore",
+    "HelpDesk",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "service desk",
+    "help desk",
+    "tickets",
+    "protected information",
+    "passwords",
+    "credentials",
+    "secrets",
+    "customer support",
+    "security",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Contact Center",
+    "CRM and Omnichannel",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why protected information"
+    },
+    {
+      "time": "0:50",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:29",
+      "title": "Add it to a ticket"
+    },
+    {
+      "time": "3:05",
+      "title": "Show it with your password"
+    },
+    {
+      "time": "4:01",
+      "title": "What requesters share"
+    },
+    {
+      "time": "4:54",
+      "title": "Who sees it, and for how long"
+    },
+    {
+      "time": "5:54",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Protected information (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/service-desk/protected-information"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tickets/protected-information"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Tickets"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/service-desk/protected-information.md",
+    "src/CrestApps.Docs/docs/modules/tickets/protected-information.md"
+  ],
+  "length": "6:07"
+}
