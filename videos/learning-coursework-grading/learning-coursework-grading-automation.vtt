@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:03.190 --> 00:00:08.462
+In a workflow, the events Coursework Submitted and Coursework Graded start it.
+
+00:00:08.462 --> 00:00:13.170
+Each has a Coursework list; leave it empty for every coursework item.
+
+00:00:21.675 --> 00:00:27.008
+The task Return Coursework For Resubmission takes the Submission id and the Feedback
+
+00:00:27.008 --> 00:00:29.615
+that tells the learner what to change.
+
+00:00:34.830 --> 00:00:40.525
+In a deployment plan, the step Learning coursework submissions exports the submissions of
+
+00:00:40.525 --> 00:00:44.782
+every coursework item, or of one, with their grades and feedback.
+
+00:00:44.782 --> 00:00:47.960
+It needs the Export learner records permission.
+
+00:00:56.892 --> 00:01:02.142
+In the Report Builder, the data source Learning coursework has a row for each hand-in:
+
+00:01:02.142 --> 00:01:06.592
+the learner, the status, whether it was late, the grade, and the grader.
+
