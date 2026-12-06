@@ -1,0 +1,236 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.798
+Some work is billed after it happens:
+
+00:00:03.798 --> 00:00:08.743
+an expense paid for a customer, hours somebody tracked, or how much of
+
+00:00:08.743 --> 00:00:10.435
+a service they used.
+
+00:00:10.435 --> 00:00:15.640
+This video shows unbilled charges, billing tracked time, and usage meters.
+
+00:00:20.240 --> 00:00:23.231
+Costs and hours pile up between invoices:
+
+00:00:23.231 --> 00:00:28.513
+a trip to the customer's site, replacement parts, an afternoon of consulting.
+
+00:00:28.513 --> 00:00:31.950
+Each one has to reach an invoice, and only once.
+
+00:00:32.700 --> 00:00:36.864
+Kept in a spreadsheet, some are forgotten and some are billed twice, and
+
+00:00:36.864 --> 00:00:40.120
+nobody can tell which hours were already on an invoice.
+
+00:00:40.870 --> 00:00:45.086
+Invoicing Billing keeps them in one place until you bill them.
+
+00:00:45.086 --> 00:00:51.410
+A draft invoice offers the customer's unbilled work, and once billed, it is never offered again.
+
+00:00:55.610 --> 00:00:58.922
+Turn on Invoicing Billing under Tools, Features.
+
+00:00:58.922 --> 00:01:04.257
+Commerce gets Unbilled Charges, for expenses and fees, and Usage Meters, for what
+
+00:01:04.257 --> 00:01:06.220
+customers use by quantity.
+
+00:01:06.970 --> 00:01:10.612
+A draft invoice's page gets an Unbilled work card.
+
+00:01:10.612 --> 00:01:15.424
+With Time Tracker on, the same card finds the hours a person tracked
+
+00:01:15.424 --> 00:01:17.960
+and bills them at an hourly rate.
+
+00:01:18.710 --> 00:01:23.272
+Usage is billed by recurring plans, which have a video of their own.
+
+00:01:23.272 --> 00:01:27.710
+These pages need the permission Create invoices and change drafts.
+
+00:01:31.902 --> 00:01:34.438
+Open Commerce, Unbilled Charges.
+
+00:01:34.438 --> 00:01:39.644
+Each row shows a charge with the badge Unbilled or Billed, the customer,
+
+00:01:39.644 --> 00:01:41.513
+the day and the price.
+
+00:01:41.513 --> 00:01:43.182
+Click Add a Charge.
+
+00:01:43.632 --> 00:01:48.398
+In the Charge card, click Find a customer and pick who it is billed to:
+
+00:01:48.398 --> 00:01:51.306
+a user, a customer or a business account.
+
+00:01:51.306 --> 00:01:54.772
+The charge is offered on their next draft invoice.
+
+00:01:55.224 --> 00:02:00.617
+The Description is printed on the invoice line, such as Travel to the site.
+
+00:02:00.617 --> 00:02:06.144
+Kind is Expense, Time, Service, Item or Fee, and Day is when it was incurred.
+
+00:02:06.596 --> 00:02:10.993
+In the Price card, enter the Quantity and its unit, and Cost each,
+
+00:02:10.993 --> 00:02:12.398
+what it cost you.
+
+00:02:12.398 --> 00:02:16.184
+Markup percent is added on top, such as 10 to pass it on
+
+00:02:16.184 --> 00:02:18.016
+at cost plus 10 percent.
+
+00:02:18.467 --> 00:02:23.920
+Currency limits the charge to invoices in that currency, and Tax category says
+
+00:02:23.920 --> 00:02:25.348
+how it is taxed.
+
+00:02:25.348 --> 00:02:29.437
+Click Save, and the charge waits in the list as Unbilled.
+
+00:02:33.640 --> 00:02:36.668
+Open a draft invoice for the same customer.
+
+00:02:36.668 --> 00:02:41.487
+The Unbilled work card lists every charge kept for them in the invoice's
+
+00:02:41.487 --> 00:02:44.700
+currency, each ticked, with its day and price.
+
+00:02:45.151 --> 00:02:49.153
+Untick what should wait, and click Add the Charges Chosen.
+
+00:02:49.153 --> 00:02:54.218
+Each charge becomes a line of the draft, with its description, its quantity
+
+00:02:54.218 --> 00:02:56.531
+and its price after the markup.
+
+00:02:56.981 --> 00:03:02.414
+Back in Unbilled Charges, the charge reads Billed and can't be changed or deleted.
+
+00:03:02.414 --> 00:03:07.229
+Taking the line off the draft, deleting the draft or voiding the invoice
+
+00:03:07.229 --> 00:03:09.081
+makes it unbilled again.
+
+00:03:13.253 --> 00:03:16.801
+With Time Tracker on, the same card bills hours.
+
+00:03:16.801 --> 00:03:21.597
+Under Time of, choose a person, then the days From and Through, and
+
+00:03:21.597 --> 00:03:23.108
+the Rate an hour.
+
+00:03:23.108 --> 00:03:24.553
+Click Find Time.
+
+00:03:25.005 --> 00:03:30.236
+The card lists the ended entries nobody billed yet, each with its stage,
+
+00:03:30.236 --> 00:03:32.919
+the person, the day and the hours.
+
+00:03:32.919 --> 00:03:37.145
+Untick any you don't bill, and click Add the Time Chosen.
+
+00:03:37.596 --> 00:03:41.028
+Each entry becomes a Time line at the rate you gave.
+
+00:03:41.028 --> 00:03:46.886
+Billed time can't be changed or removed in Time Tracker, and voiding the invoice releases it.
+
+00:03:51.059 --> 00:03:57.380
+Some services are paid by how much is used, such as API calls, seats or storage.
+
+00:03:57.380 --> 00:04:01.789
+Open Commerce, Usage Meters and click Add Usage Meter.
+
+00:04:02.239 --> 00:04:05.628
+Name is printed on invoices, such as API calls.
+
+00:04:05.628 --> 00:04:11.189
+Code is the key other systems record usage with, in lowercase, such as api-calls.
+
+00:04:11.189 --> 00:04:14.769
+Unit, such as calls, is printed with the quantity.
+
+00:04:15.220 --> 00:04:18.444
+A period's usage is says how a period is counted:
+
+00:04:18.444 --> 00:04:22.547
+the quantities added up, the most at once, such as seats, or the
+
+00:04:22.547 --> 00:04:25.420
+latest reading, such as storage at the end.
+
+00:04:25.870 --> 00:04:31.080
+Take usage on this meter stays ticked; off, it refuses further usage, but
+
+00:04:31.080 --> 00:04:33.718
+what was recorded is still billed.
+
+00:04:33.718 --> 00:04:34.839
+Click Save.
+
+00:04:34.839 --> 00:04:38.400
+The row shows the code and how usage is counted.
+
+00:04:42.591 --> 00:04:46.805
+Usually your own systems send usage through the commerce API.
+
+00:04:46.805 --> 00:04:50.138
+To record it by hand, click Usage on the meter.
+
+00:04:50.138 --> 00:04:54.351
+The Record usage card asks for the Customer and the Quantity.
+
+00:04:54.802 --> 00:04:57.306
+When is the moment it was used.
+
+00:04:57.306 --> 00:04:59.132
+Event id is optional:
+
+00:04:59.132 --> 00:05:05.087
+recording the same event id again does nothing, so a retry is never counted twice.
+
+00:05:05.087 --> 00:05:06.372
+Click Record.
+
+00:05:06.823 --> 00:05:12.872
+Latest usage lists each record with when, the customer, the quantity and the event id.
+
+00:05:12.872 --> 00:05:17.737
+A recurring plan bills it each period, priced by tiers, as the video
+
+00:05:17.737 --> 00:05:19.973
+on recurring invoices shows.
+
+00:05:21.973 --> 00:05:26.934
+Keep charges, hours and usage until you bill them, and each one reaches
+
+00:05:26.934 --> 00:05:28.868
+an invoice exactly once.
+
+00:05:28.868 --> 00:05:30.543
+Thanks for watching.
+
