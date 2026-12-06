@@ -1,0 +1,259 @@
+{
+  "title": "Surveys: logic",
+  "output": "surveys-logic",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: logic",
+      "subtitle": "Ask each person only what applies",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Logic shows each respondent only what applies to them. This video builds rules that show a question, a choice or a page, branches that jump ahead, and reads them all back in the Logic Overview."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why logic",
+      "subtitle": "Ask each person only what applies",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "One survey reaches many kinds of people: customers and visitors, happy and unhappy. Not every question applies to each of them."
+            },
+            {
+              "id": "why-2",
+              "text": "Every question that does not apply makes the survey longer, and long surveys are the ones people leave halfway."
+            },
+            {
+              "id": "why-3",
+              "text": "With logic, the answers already given decide what shows next: a follow-up question, an extra page, or an early ending."
+            },
+            {
+              "id": "why-4",
+              "text": "Rules are checked again on the server, so a question that is hidden cannot be answered by going around the page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Rules on questions, choices and pages",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A question has a Logic card in its editor. It decides when the question shows, when an answer is required, and when it can be answered."
+            },
+            {
+              "id": "how-2",
+              "text": "A choice can show only when a rule holds, and so can a whole page, in the page editor."
+            },
+            {
+              "id": "how-3",
+              "text": "A page also has Branches. When respondents leave the page, a branch can send them to a later page or to an ending."
+            },
+            {
+              "id": "how-4",
+              "text": "The Logic page of the survey, titled Logic Overview, lists every rule of the draft in plain words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Show a question by rule",
+      "subtitle": "Only when an earlier answer calls for it",
+      "short": "Show a question only when",
+      "clips": [
+        {
+          "id": "03-question",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lg-1",
+              "text": "Open the designer and click the question that asks what went wrong. In its Logic card, Shows is set to Always. Change it to Only when."
+            },
+            {
+              "id": "lg-2",
+              "text": "Click Add condition. Under Question, pick the satisfaction rating. Under Comparison, pick is at most, and type two as the Value."
+            },
+            {
+              "id": "lg-3",
+              "text": "The comparisons depend on the question: is, is one of, contains, is greater than, is between, is answered, and more. Unless is the opposite of Only when: it hides the question when the rule holds."
+            },
+            {
+              "id": "lg-4",
+              "text": "Add condition adds another line, and Add group nests a set of conditions. All of these or Any of these says how the lines combine. Click Save Question."
+            },
+            {
+              "id": "lg-5",
+              "text": "A rule reads questions on the same page or on earlier pages. When an answer changes and the question hides, the answer it had is removed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Formula, required and read-only",
+      "subtitle": "Three more rules on a question",
+      "clips": [
+        {
+          "id": "04-more",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "more-1",
+              "text": "And this formula holds adds a formula to the rule, with question codes in square brackets. It is optional, and it is checked on the server."
+            },
+            {
+              "id": "more-2",
+              "text": "Required when makes an answer required only when its rule holds. Here the e-mail address is required when the respondent agrees to be contacted. For a yes or no question, the Value is true for Yes."
+            },
+            {
+              "id": "more-3",
+              "text": "Can be answered when works the other way around: when its rule does not hold, the question still shows, but read-only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Show a choice or a page",
+      "subtitle": "The same rule builder, two more places",
+      "short": "Choices and pages",
+      "clips": [
+        {
+          "id": "05-choice-page",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cp-1",
+              "text": "A single choice can have its own rule. Under the choice, open Show this choice only when and add a condition. Here Waterproof lining shows only to owners of the rain jacket."
+            },
+            {
+              "id": "cp-2",
+              "text": "A page can show by rule too. Click the Support page in the outline. In When the Page Shows, set Shows to Only when, and add the condition."
+            },
+            {
+              "id": "cp-3",
+              "text": "A page rule reads the questions of earlier pages. When it does not hold, the respondent skips the whole page. Click Save Page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Branches",
+      "subtitle": "Jump to a later page or an ending",
+      "short": "Branches",
+      "clips": [
+        {
+          "id": "06-branches",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "br-1",
+              "text": "A branch sends respondents somewhere else when they leave a page. Click the first page, and under Branches click Add Branch."
+            },
+            {
+              "id": "br-2",
+              "text": "Build the rule: the respondent does not own a product. In Go to, pick a later page or an ending. Here it is the ending for people who are not customers."
+            },
+            {
+              "id": "br-3",
+              "text": "A page can have several branches. The first one whose rule holds is used; when none holds, the respondent goes to the next page. Click Save Page, then Save Draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The Logic Overview",
+      "subtitle": "Every rule in plain words",
+      "short": "Logic overview",
+      "clips": [
+        {
+          "id": "07-overview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ov-1",
+              "text": "In the survey's side menu, click Logic. The Logic Overview has a card for each page, with lines for the question rules, the page rule, and where each branch goes."
+            },
+            {
+              "id": "ov-2",
+              "text": "The Endings card lists the endings and the rule of each. The page only reads the draft: you change the rules in the designer."
+            },
+            {
+              "id": "ov-3",
+              "text": "When something is wrong, such as a rule that reads a question of a later page, the card Problems to Fix Before Publishing lists it at the top."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Try it",
+      "subtitle": "Answer the draft in Preview",
+      "clips": [
+        {
+          "id": "08-try",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "try-1",
+              "text": "Click Preview and answer as an unhappy owner. With a rating of two, the follow-up question appears, and the Support page comes next."
+            },
+            {
+              "id": "try-2",
+              "text": "Start again and answer that you own no product. The branch skips the rest, and the survey finishes on the ending for people who are not customers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Rules on questions, choices and pages, branches between pages, and one overview to read them back: each respondent sees only what applies. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
