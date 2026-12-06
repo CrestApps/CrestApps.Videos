@@ -1,0 +1,260 @@
+{
+  "title": "Invoicing Estimates",
+  "output": "invoicing-estimates",
+  "spoken": {
+    "Deposit (%)": "Deposit percent",
+    "Deposit (amount)": "Deposit amount",
+    "EST-1001-2": "E.S.T. 1001 dash 2",
+    "EST-1001": "E.S.T. 1001"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Invoicing Estimates",
+      "subtitle": "Quote, get a yes, and invoice it",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An estimate is a quote you send before the work starts. This video shows how to write one, send it, revise it, let the customer accept or decline it online, and turn it into an invoice or a deposit invoice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why estimates",
+      "subtitle": "A price in writing, and a clear yes",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Before a job starts, the customer wants a price in writing, and you want a clear yes before you spend time on it."
+            },
+            {
+              "id": "why-2",
+              "text": "A quote kept in a document or an e-mail is typed again as an invoice, and nobody is sure which copy the customer agreed to."
+            },
+            {
+              "id": "why-3",
+              "text": "With Invoicing Estimates, the quote is a numbered record. The customer accepts it online by typing their name, and its lines go onto the invoice without retyping."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The list, the customer's page and the statuses",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on Invoicing Estimates under Tools, Features. Estimates appears under Commerce, beside Invoices. Writing and sending estimates needs the Manage estimates permission."
+            },
+            {
+              "id": "how-2",
+              "text": "An estimate starts as a Draft. Once sent it is Awaiting answer, and it ends as Accepted, Declined, Expired, Canceled or Invoiced."
+            },
+            {
+              "id": "how-3",
+              "text": "The customer answers on a page of their own, opened from a link, without signing in. Issuing and payments are covered in the videos on invoices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Write an estimate",
+      "subtitle": "Who it is for, the lines and the offer",
+      "clips": [
+        {
+          "id": "03-write",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "est-1",
+              "text": "Open Commerce, Estimates and click New Estimate. Under Prepared For, click Find a customer and pick a user, a customer or a business account. Name on the estimate and E-mail say who receives it."
+            },
+            {
+              "id": "est-2",
+              "text": "Under Lines, add what you quote: a kind, a description, a quantity, a unit and a price. The lines work as they do on an invoice, and the total is worked out as you type."
+            },
+            {
+              "id": "est-3",
+              "text": "Under Offer, Currency left empty uses the site's default currency. Valid until is the last day the customer can accept. Left empty, the invoicing settings say how many days an estimate is valid."
+            },
+            {
+              "id": "est-4",
+              "text": "Deposit (%) asks for part of the total when the estimate is accepted, and Deposit (amount) asks for a fixed sum instead. This estimate asks for 25 percent."
+            },
+            {
+              "id": "est-5",
+              "text": "When accepted says what happens when the customer accepts online: Do nothing; I'll invoice it, Make a draft invoice of the whole estimate, or Make a draft prepayment invoice of the deposit."
+            },
+            {
+              "id": "est-6",
+              "text": "Prices include tax means the prices you typed already contain the tax. Purchase order and Reference are printed on the estimate, and Printed Text holds its Notes, Terms and Footer, and an Internal note for staff."
+            }
+          ]
+        }
+      ],
+      "short": "Write an estimate"
+    },
+    {
+      "id": "04",
+      "title": "Send the estimate",
+      "subtitle": "A number, a link and a locked document",
+      "clips": [
+        {
+          "id": "04-send",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "send-1",
+              "text": "Click Save Draft. The estimate's page shows the document as the customer will see it, and an Actions card with Download PDF, Edit and Delete Draft. A draft has no number yet."
+            },
+            {
+              "id": "send-2",
+              "text": "Send to the Customer numbers the estimate, such as EST-1001, and e-mails it with its PDF. On a site without e-mail, the button reads Mark Sent: it numbers the estimate so you can share its link."
+            },
+            {
+              "id": "send-3",
+              "text": "The status is Awaiting answer, and the estimate can't be changed any more. Link for the customer holds the address to copy, and History records every step. In the editor, Save and Send saves and numbers it in one click."
+            }
+          ]
+        }
+      ],
+      "short": "Send an estimate"
+    },
+    {
+      "id": "05",
+      "title": "Revise a sent estimate",
+      "subtitle": "A numbered revision replaces it",
+      "clips": [
+        {
+          "id": "05-revise",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rev-1",
+              "text": "To change a sent estimate, click Revise. A draft copy opens in the editor, and the estimate it replaces is Canceled. Change the price and click Save and Send."
+            },
+            {
+              "id": "rev-2",
+              "text": "The revision keeps the number with a suffix, such as EST-1001-2. The estimate it replaced stays in the list as Canceled, with the link Open the Revision That Replaced It."
+            }
+          ]
+        }
+      ],
+      "short": "Revise an estimate"
+    },
+    {
+      "id": "06",
+      "title": "The customer's page",
+      "subtitle": "Accept or decline without signing in",
+      "clips": [
+        {
+          "id": "06-customer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cust-1",
+              "text": "The customer opens the link without signing in. The page shows the estimate, the day it is valid until and the deposit due on acceptance, with Download PDF and Print."
+            },
+            {
+              "id": "cust-2",
+              "text": "To accept, the customer types their name and clicks Accept. Declining takes an optional reason and the Decline button. After the last valid day, the page says the estimate has expired."
+            },
+            {
+              "id": "cust-3",
+              "text": "Back in the admin, the estimate is Accepted. The Accepted card shows who accepted it, when, and from which address, and History has the same entry."
+            }
+          ]
+        }
+      ],
+      "short": "The customer's page"
+    },
+    {
+      "id": "07",
+      "title": "Record an answer yourself",
+      "subtitle": "Mark accepted or declined, cancel and expire",
+      "clips": [
+        {
+          "id": "07-answer",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ans-1",
+              "text": "When a customer answers by phone or e-mail, record it yourself. On an estimate that is Awaiting answer, type who accepted and click Mark Accepted, or enter a reason and click Mark Declined."
+            },
+            {
+              "id": "ans-2",
+              "text": "Cancel the Estimate withdraws one that was not invoiced. An estimate nobody answers becomes Expired the day after Valid until. A declined or expired estimate can still be revised."
+            },
+            {
+              "id": "ans-3",
+              "text": "In the list, search by number, customer or reference, and filter by status. Draft rows have Edit, and every row has View."
+            }
+          ]
+        }
+      ],
+      "short": "Record an answer"
+    },
+    {
+      "id": "08",
+      "title": "Turn it into an invoice",
+      "subtitle": "The deposit, a part, or the whole estimate",
+      "clips": [
+        {
+          "id": "08-invoice",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inv-1",
+              "text": "On a sent or accepted estimate, Invoice the Deposit makes a draft prepayment invoice with one line, the deposit. Check it and issue it like any invoice. The estimate lists it under Invoices, marked Deposit."
+            },
+            {
+              "id": "inv-2",
+              "text": "Invoice in part bills a job as it progresses. Enter the percent of each line that is done, such as 50, and click Invoice These Percents. A draft invoice bills that share, and the card shows how much of each line is invoiced."
+            },
+            {
+              "id": "inv-3",
+              "text": "Make the Invoice puts the whole estimate on a draft invoice instead, and the estimate becomes Invoiced. Invoicing also needs the permission to create invoices, and no line is billed past 100 percent."
+            }
+          ]
+        }
+      ],
+      "short": "Invoice an estimate"
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Write the quote once, let the customer accept it online, and invoice it without retyping. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
