@@ -1,0 +1,96 @@
+{
+  "title": "Payroll: Calculate a Pay Run, Fix Blockers and Approve It | CrestApps for Orchard Core",
+  "description": "A pay mistake is expensive to undo once the money has left. In CrestApps Payroll a pay run is calculated before anyone is paid: each person gets a draft statement, the run shows its totals and the cash it needs, and anything that stops a person from being paid is listed as a blocker. The run is then submitted for approval, and someone other than the person who prepared it approves or rejects it on the run's page.\n\nIn this video:\n• Why pay runs are reviewed and approved, and how calculating, submitting and deciding fit together\n• Calculate a run: the totals and the cash needed\n• Blockers and warnings: fix a missing tax id and calculate again\n• The register: a draft statement for each person\n• Submit for approval, and the Separation of Duties settings\n• Reject with a note, submit again, and approve\n• Cancel a run you no longer need",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "pay run",
+    "payroll approval",
+    "separation of duties",
+    "payroll register",
+    "calculate payroll",
+    "approvals"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "Why review and approve"
+    },
+    {
+      "time": "0:43",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:23",
+      "title": "Calculate the run"
+    },
+    {
+      "time": "2:10",
+      "title": "Blockers and warnings"
+    },
+    {
+      "time": "2:53",
+      "title": "The register"
+    },
+    {
+      "time": "3:26",
+      "title": "Submit for approval"
+    },
+    {
+      "time": "4:10",
+      "title": "Reject or approve"
+    },
+    {
+      "time": "4:54",
+      "title": "Cancel a run"
+    },
+    {
+      "time": "5:22",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Pay runs (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-pay-runs"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-pay-runs.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "5:34"
+}
