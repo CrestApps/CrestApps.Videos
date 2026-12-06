@@ -1,0 +1,217 @@
+{
+  "title": "Enrollments: Enroll, Find and Follow Learners",
+  "output": "learning-enrollments",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Enrollments: Enroll, Find and Follow Learners",
+      "subtitle": "Who takes which course, and how far they are",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An enrollment is one learner in one course. This video shows how to enroll a learner, find enrollments in the list, and read one learner's progress, access grants and history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why enrollments",
+      "subtitle": "One record per learner and course",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A course is only useful once the right people are in it. Someone has to say who takes it, by when, and for how long they keep access."
+            },
+            {
+              "id": "why-2",
+              "text": "And once people start, the questions follow: who has started, who is stuck, who finished, and who was let in by whom."
+            },
+            {
+              "id": "why-3",
+              "text": "An enrollment answers them. It holds the learner, the course, a status, the dates, the progress on every item, and a history of every change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The list, the form and the enrollment page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Enrollments are under Learning, Enrollments. People with Manage enrollments change them; View enrollments is enough to read them."
+            },
+            {
+              "id": "how-2",
+              "text": "An enrollment has one of six statuses: Waiting for approval, Active, Suspended, Completed, Access ended, or Withdrawn."
+            },
+            {
+              "id": "how-3",
+              "text": "Each enrollment page shows the progress on every course item, the grants that give the learner access, and the history of its status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Enroll a learner",
+      "subtitle": "The learner, the course and the dates",
+      "short": "enroll",
+      "clips": [
+        {
+          "id": "03-enroll",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "enr-1",
+              "text": "Open Learning, Enrollments and click Enroll a Learner. The form has three cards: Learner and Course, Dates, and Prerequisites."
+            },
+            {
+              "id": "enr-2",
+              "text": "Under Learner, click Choose a learner and search for the person. Under Course, choose one of the published courses."
+            },
+            {
+              "id": "enr-3",
+              "text": "Access ends is when the learner stops being able to open the course, and Due is when they should have finished it. Both are in your time zone, and both can stay empty."
+            },
+            {
+              "id": "enr-4",
+              "text": "Skip prerequisites enrolls someone who has not completed the courses this one asks for first. Click Enroll. If the person was already enrolled, the enrollment gets one more grant instead of a second record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Find enrollments",
+      "subtitle": "The list, its filters and the search",
+      "short": "find",
+      "clips": [
+        {
+          "id": "04-find",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "find-1",
+              "text": "Each row shows the learner with the enrollment number, the course, and badges for the status, the progress as a percentage and the due date."
+            },
+            {
+              "id": "find-2",
+              "text": "The status badge tells you where each learner stands: Active, Completed, or Waiting for approval for a request nobody has answered yet."
+            },
+            {
+              "id": "find-3",
+              "text": "Two filters narrow the list. Course shows one course, and Status shows one status, or the completed enrollments that need review."
+            },
+            {
+              "id": "find-4",
+              "text": "The search box finds an enrollment by its number, the one printed under the learner's name and on their transcript."
+            },
+            {
+              "id": "find-5",
+              "text": "Open, or Progress and History in the row's menu, leads to the enrollment page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Follow a learner",
+      "subtitle": "Progress, access grants and history",
+      "short": "follow",
+      "clips": [
+        {
+          "id": "05-follow",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fol-1",
+              "text": "The first card sums the enrollment up: learner, course, status, progress as a share of the required items, and when the learner enrolled, started and loses access."
+            },
+            {
+              "id": "fol-2",
+              "text": "Progress lists every item of the course outline with its section, its state, the score, the time the learner spent on it and when they completed it."
+            },
+            {
+              "id": "fol-3",
+              "text": "The table also says how an item was completed. An item a member of staff marked complete names them and their reason, and an acknowledgement shows the statement the learner confirmed."
+            },
+            {
+              "id": "fol-4",
+              "text": "Access grants says why the person has access: self enrollment, an enrollment key, enrolled by staff, a cohort, a workflow or a data pipeline, each with its date and its end."
+            },
+            {
+              "id": "fol-5",
+              "text": "History keeps every change of status, with the time, the person who made it and the reason they gave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The learner's record",
+      "subtitle": "On the user and on the staff profile",
+      "short": "record",
+      "clips": [
+        {
+          "id": "06-record",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "A person's enrollments are also on their user page. Open Security, Users, edit the user, and the Learning card lists each course with its status, progress, due date and completion date."
+            },
+            {
+              "id": "rec-2",
+              "text": "The card needs the View learner records permission. Each course name opens that enrollment."
+            },
+            {
+              "id": "rec-3",
+              "text": "With the Staff feature on, the same card is the Learning section of a staff member's profile, next to their job, team and skills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Enrollments put each learner's course, status, dates, progress and history in one place. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
