@@ -244,7 +244,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Point of Sale: Sell at the Counter with the Same Store](videos/point-of-sale) | 7:07 | [https://youtu.be/LpA6cG-NbIo](https://youtu.be/LpA6cG-NbIo) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale Departments: Sell by Amount With Department Keys](videos/point-of-sale-departments) | 6:10 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale: A Day at the Till, Step by Step, and What the Manager Sees](videos/point-of-sale-till) | 3:48 | [https://youtu.be/HNvneGREEaE](https://youtu.be/HNvneGREEaE) | CrestApps/CrestApps.OrchardCore |
-| [Point of Sale Web Register: Ring Up Sales in the Browser](videos/point-of-sale-web-register) | 6:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Point of Sale Web Register: Ring Up Sales in the Browser](videos/point-of-sale-web-register) | 6:03 | [https://youtu.be/sDO2f7dTRNs](https://youtu.be/sDO2f7dTRNs) | CrestApps/CrestApps.OrchardCore |
 | [Product Bundles, Grouped Products, Upsells and Compare](videos/product-bundles-and-recommendations) | 5:15 | [https://youtu.be/_1Ai16kiVbs](https://youtu.be/_1Ai16kiVbs) | CrestApps/CrestApps.OrchardCore |
 | [Product Import, Export and Feeds: CSV, Shopify and Google Shopping](videos/product-import-and-feeds) | 4:40 | [https://youtu.be/uiXMfW_OLXQ](https://youtu.be/uiXMfW_OLXQ) | CrestApps/CrestApps.OrchardCore |
 | [Product Listings and Attributes: Filters, Sorts, Search and Layout](videos/product-listings-and-attributes) | 5:11 | [https://youtu.be/vdcHsYrEa1s](https://youtu.be/vdcHsYrEa1s) | CrestApps/CrestApps.OrchardCore |
