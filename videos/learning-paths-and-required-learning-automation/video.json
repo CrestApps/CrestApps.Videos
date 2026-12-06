@@ -1,0 +1,94 @@
+{
+  "title": "Learning Paths and Required Learning: Notifications, Workflows, Reports | CrestApps for Orchard Core",
+  "description": "Learning paths and required learning already enroll and remind people. Often you want more: a welcome message, a task for a supervisor, a chart of who is overdue. Doing that by hand means exporting lists and sending messages yourself. CrestApps connects paths and rules to the rest of the site: notifications for learners and managers, workflow events and tasks, a deployment step for rules, Report Builder data sets, and three permissions.\n\nIn this video:\n• Why automation, and where notifications, workflows and reports are\n• The notifications learners and managers receive\n• Workflow events: Learning Required, Due Soon, Overdue, Exemption Granted and Learning Path Completed\n• Workflow tasks: Require Learning and Grant Required Learning Exemption\n• The Required learning deployment step and the Learning programs data source\n• The permissions and who has them",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "learning management system",
+    "LMS",
+    "required learning",
+    "learning paths",
+    "workflows",
+    "training notifications",
+    "training reports",
+    "deployment plans",
+    "permissions",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why automation"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:13",
+      "title": "Notifications"
+    },
+    {
+      "time": "1:51",
+      "title": "Workflow events"
+    },
+    {
+      "time": "2:40",
+      "title": "Workflow tasks"
+    },
+    {
+      "time": "3:15",
+      "title": "Deployment and reports"
+    },
+    {
+      "time": "4:16",
+      "title": "Permissions"
+    },
+    {
+      "time": "4:48",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Learning paths and required learning (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/required-learning"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-programs"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Programs.RequiredLearning"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/required-learning.md",
+    "src/CrestApps.Docs/docs/modules/learning-programs.md"
+  ],
+  "length": "5:02"
+}
