@@ -1,0 +1,283 @@
+{
+  "title": "Surveys: question banks",
+  "output": "surveys-question-banks",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "QTI": "Q.T.I.",
+    "CSV": "C.S.V.",
+    "XML": "X.M.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: question banks",
+      "subtitle": "Write a question once, draw it anywhere",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A question bank holds questions you reuse in many surveys and quizzes. This video shows how to create a bank, add and organize its questions, import them from a spreadsheet or a QTI file, and draw them into a survey page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why question banks",
+      "subtitle": "Reuse, and a different quiz each time",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Good questions take time to write, and the same ones come back in every quiz on a subject."
+            },
+            {
+              "id": "why-2",
+              "text": "Copied from survey to survey, a question ends up in ten versions, and fixing a mistake means finding all ten."
+            },
+            {
+              "id": "why-3",
+              "text": "A question bank keeps each question once, with tags and a difficulty, and every change makes a revision."
+            },
+            {
+              "id": "why-4",
+              "text": "A survey page then draws questions from the bank at random, so two respondents rarely get the same quiz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Banks, questions, imports and pools",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Surveys, Question Banks lists the banks. Each bank has its own list of questions."
+            },
+            {
+              "id": "how-2",
+              "text": "A bank question is written in the same editor as a survey question, plus Tags, a Difficulty from one to five, and Retired."
+            },
+            {
+              "id": "how-3",
+              "text": "Import brings in questions from a CSV file, an Excel workbook, or a QTI file from another learning or testing tool."
+            },
+            {
+              "id": "how-4",
+              "text": "In the designer, a question pool on a page names a bank, tags and a difficulty, and how many questions to draw."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create a bank",
+      "subtitle": "A title, a name and tags",
+      "short": "Create a bank",
+      "clips": [
+        {
+          "id": "03-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bk-1",
+              "text": "Open Surveys, Question Banks and click Add Question Bank. Enter a Title and a Technical name in lowercase letters, digits and dashes."
+            },
+            {
+              "id": "bk-2",
+              "text": "Description says what the bank is for, and Tags, separated by commas, help you find it. Click Save."
+            },
+            {
+              "id": "bk-3",
+              "text": "The list shows each bank with its technical name and tags. Questions opens the bank. The menu next to it has Edit, Import Questions and Delete."
+            },
+            {
+              "id": "bk-4",
+              "text": "People with Manage question banks can change banks. View question banks is enough to read them and to draw from them in the designer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add questions",
+      "subtitle": "The designer's editor, plus bank fields",
+      "short": "Add questions",
+      "clips": [
+        {
+          "id": "04-questions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "q-1",
+              "text": "In the bank, click Add Question and pick a type. The types are grouped as in the designer."
+            },
+            {
+              "id": "q-2",
+              "text": "Write the question, its choices and, for a quiz, its points and right answer, exactly as you do in a survey."
+            },
+            {
+              "id": "q-3",
+              "text": "The Question Bank card at the bottom is what a bank adds. Tags are how pools find the question, and Difficulty runs from 1 - Easiest to 5 - Hardest."
+            },
+            {
+              "id": "q-4",
+              "text": "Click Save. Every save makes a revision of the question, and the card shows its number and when it was last modified."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Organize a bank",
+      "subtitle": "Search, filter, retire, move",
+      "clips": [
+        {
+          "id": "05-organize",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "org-1",
+              "text": "The question list shows each question with its type, difficulty and tags. Search by text, and filter by type, tag and difficulty."
+            },
+            {
+              "id": "org-2",
+              "text": "The Show filter starts at Active questions. Pick Retired questions or All questions to see the ones you put away."
+            },
+            {
+              "id": "org-3",
+              "text": "Select questions to act on several at once. Retire stops pools from drawing a question, and Restore brings it back. Published surveys keep the questions they already drew."
+            },
+            {
+              "id": "org-4",
+              "text": "Move to another bank sends the selected questions to the bank picked in Move selected questions to. Delete removes them from the bank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Import from a spreadsheet",
+      "subtitle": "Check the file, then import",
+      "short": "Import questions",
+      "clips": [
+        {
+          "id": "06-import",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "imp-1",
+              "text": "Click Import in a bank. Under Format, pick CSV file or Excel workbook, then choose the File."
+            },
+            {
+              "id": "imp-2",
+              "text": "A spreadsheet has one question per row, with the columns Id, Type, Question, Choices, Correct, Points, Tags, Difficulty and Feedback. Choices and right answers are separated by a vertical bar."
+            },
+            {
+              "id": "imp-3",
+              "text": "Click Check the File first. The page says how many questions the file holds, how many it would add and update, and lists the rows it cannot import. Nothing is added yet."
+            },
+            {
+              "id": "imp-4",
+              "text": "Click Import. A question whose Id is already in the bank is updated instead of added twice, so you can keep the spreadsheet and import it again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Import QTI questions",
+      "subtitle": "From other learning and testing tools",
+      "short": "Import QTI questions",
+      "clips": [
+        {
+          "id": "07-qti",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "qti-1",
+              "text": "QTI is the file format learning and testing tools use to exchange questions. Turn on the QTI Question Import feature, and Format offers QTI package or item, zip or XML."
+            },
+            {
+              "id": "qti-2",
+              "text": "Check the File lists every item that cannot be kept as it was written, with the reason, such as an adaptive item that changes as the learner answers."
+            },
+            {
+              "id": "qti-3",
+              "text": "Images of imported questions are copied into the media library, where anyone with the address can open them. Keep images that reveal an answer out of a graded quiz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Draw from a bank",
+      "subtitle": "A question pool on a page",
+      "short": "Draw from a bank",
+      "clips": [
+        {
+          "id": "08-pool",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pl-1",
+              "text": "Open a survey in the designer and pick a page in the outline. In the Question Pools card, click Add Pool, and give it a Pool name."
+            },
+            {
+              "id": "pl-2",
+              "text": "Draw is how many of the pool's questions each respondent gets. Shuffle mixes their order, and Present evenly draws the questions shown least often first."
+            },
+            {
+              "id": "pl-3",
+              "text": "Pick the Bank, then narrow it with Tags and a Difficulty. Most questions caps how many bank questions the pool takes in. Click Save Page."
+            },
+            {
+              "id": "pl-4",
+              "text": "A question written in the survey can join a pool too: in its editor, pick the pool under Question pool."
+            },
+            {
+              "id": "pl-5",
+              "text": "Publishing copies the matching bank questions into the version. When a bank question changes later, publish the survey again to use the change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep each question once in a bank, tag it, import the ones you already have, and let a pool draw a fresh set for every respondent. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
