@@ -355,7 +355,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | [https://youtu.be/yStiZf0Gh6E](https://youtu.be/yStiZf0Gh6E) | CrestApps/CrestApps.OrchardCore |
 | [Open Shifts and Shift Trades: Fill Gaps and Swap Shifts](videos/workforce-open-shifts-and-trades) | 5:30 | [https://youtu.be/dr_u8mtM4II](https://youtu.be/dr_u8mtM4II) | CrestApps/CrestApps.OrchardCore |
 | [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
-| [Workforce Reports, Workflows and AI Tools: Put Workforce Data to Work](videos/workforce-reports-and-automation) | 6:46 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Workforce Reports, Workflows and AI Tools: Put Workforce Data to Work](videos/workforce-reports-and-automation) | 6:46 | [https://youtu.be/2f_vEIXQmsg](https://youtu.be/2f_vEIXQmsg) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Roles and Permissions: Managers, Payroll and Planners](videos/workforce-roles-and-permissions) | 5:08 | [https://youtu.be/qk1YtbCj0OQ](https://youtu.be/qk1YtbCj0OQ) | CrestApps/CrestApps.OrchardCore |
 | [Shift Planning: Plan, Auto-Schedule and Publish a Team's Shifts](videos/workforce-shift-planning) | 6:35 | [https://youtu.be/l8DCIftz-00](https://youtu.be/l8DCIftz-00) | CrestApps/CrestApps.OrchardCore |
 | [Shift Templates, Rotations and Coverage: Building Blocks of a Schedule](videos/workforce-shift-templates-and-coverage) | 5:13 | [https://youtu.be/_fb2kSbonx0](https://youtu.be/_fb2kSbonx0) | CrestApps/CrestApps.OrchardCore |
