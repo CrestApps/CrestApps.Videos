@@ -1,0 +1,221 @@
+{
+  "title": "Protected Information on Tickets",
+  "output": "service-desk-protected-information",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Protected Information on Tickets",
+      "subtitle": "Logins and secrets, kept apart from the conversation",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Requesters sometimes have to give a login or another secret. This video shows how the Service Desk keeps it as protected information: how agents and requesters add it, how it is shown after a password, and who decides how long it stays."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why protected information",
+      "subtitle": "A password in a message is read by everyone",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Sooner or later a requester has to give you a secret: a VPN login, a license key, the code of a door."
+            },
+            {
+              "id": "why-2",
+              "text": "Written in a message, it is read by everyone who opens the ticket, and it travels in e-mails, searches, reports and exports."
+            },
+            {
+              "id": "why-3",
+              "text": "Protected information is kept encrypted, apart from the ticket and its messages. Only the agents allowed to see it can show it, after they type their own password."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A label, a value, a permission and a history",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each item has a label, such as VPN login, and a value. The label is always visible on the ticket, and the value stays hidden."
+            },
+            {
+              "id": "how-2",
+              "text": "Agents add items on the ticket or on the form of a ticket they open. Requesters add them from their account or from a request form on a page."
+            },
+            {
+              "id": "how-3",
+              "text": "The permission View protected ticket information decides who may show and remove the values on a desk."
+            },
+            {
+              "id": "how-4",
+              "text": "Every look is noted in the ticket's History, and a desk can delete protected information some days after a ticket closes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add it to a ticket",
+      "subtitle": "On the form, or on the ticket page",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Service Desk, Tickets and click New Ticket. When a requester gives you a login on the phone, type it under Protected information, not in the message."
+            },
+            {
+              "id": "add-2",
+              "text": "Give it a label, such as VPN login, and the value. The value is a password box, so nobody behind you reads it. Click Create."
+            },
+            {
+              "id": "add-3",
+              "text": "The ticket shows Contains protected information at the top, and a Protected information card lists the label. The value stays hidden behind dots."
+            },
+            {
+              "id": "add-4",
+              "text": "To add another secret later, open Add protected information on that card, enter a Label and a Value, and click Add."
+            },
+            {
+              "id": "add-5",
+              "text": "In the ticket list, a Protected badge marks every ticket that holds a secret. The secret itself never shows in the list, in searches, reports, exports, e-mails or notifications."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Show it with your password",
+      "subtitle": "A few minutes, then hidden again",
+      "short": "show",
+      "clips": [
+        {
+          "id": "04-show",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "show-1",
+              "text": "Open the ticket. To read the secrets, type your own password under Your password, to show it, and click Show."
+            },
+            {
+              "id": "show-2",
+              "text": "The values show for five minutes, on this ticket and for you only. Click Hide when you are done, and they are dots again."
+            },
+            {
+              "id": "show-3",
+              "text": "A wrong password shows nothing. Too many wrong passwords lock the account for a while, as they do at sign-in."
+            },
+            {
+              "id": "show-4",
+              "text": "Scroll to History. Adding an item, showing the secrets and a wrong password are each noted with who and when, and never with the secret."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What requesters share",
+      "subtitle": "From their account, under their own control",
+      "short": "requesters",
+      "clips": [
+        {
+          "id": "05-requester",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "req-1",
+              "text": "Requesters have the same protection. On a request in their account, under the reply box, they open Share a login or other secret."
+            },
+            {
+              "id": "req-2",
+              "text": "They say what it is, type the secret and send the reply. The same block is on the form of a fresh request, and on a request form placed on a page."
+            },
+            {
+              "id": "req-3",
+              "text": "The request then lists What you shared under protection. Signed-in requesters can show their own secrets with their password, and remove them."
+            },
+            {
+              "id": "req-4",
+              "text": "Requesters only ever see what they shared themselves. On the agent's side, the item reads From the requester, and showing it works the same way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Who sees it, and for how long",
+      "subtitle": "A permission, a bin and a number of days",
+      "short": "control",
+      "clips": [
+        {
+          "id": "06-control",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ctl-1",
+              "text": "Open Security, Roles and edit a role. View protected ticket information gives Show and the remove buttons. Agents without it see the labels only, and can still add items."
+            },
+            {
+              "id": "ctl-2",
+              "text": "The bin next to an item removes it. It cannot be brought back, so the page asks first."
+            },
+            {
+              "id": "ctl-3",
+              "text": "A desk can clean up by itself. Open Service Desk, Desks and edit the desk. Under Solved Tickets, Delete protected information after, in days, counts from the day a ticket closes."
+            },
+            {
+              "id": "ctl-4",
+              "text": "Zero keeps it. Merging a ticket moves its protected information to the ticket it is merged into, and deleting a ticket deletes it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Protected information keeps secrets out of the conversation, shows them only after a password, and notes every look in the ticket's history. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

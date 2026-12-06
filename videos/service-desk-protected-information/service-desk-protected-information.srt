@@ -1,0 +1,264 @@
+1
+00:00:01,000 --> 00:00:04,883
+Requesters sometimes have to give a login or another secret.
+
+2
+00:00:04,883 --> 00:00:09,472
+This video shows how the Service Desk keeps it as protected information:
+
+3
+00:00:09,472 --> 00:00:13,767
+how agents and requesters add it, how it is shown after a password,
+
+4
+00:00:13,767 --> 00:00:16,120
+and who decides how long it stays.
+
+5
+00:00:20,720 --> 00:00:24,829
+Sooner or later a requester has to give you a secret:
+
+6
+00:00:24,829 --> 00:00:28,520
+a VPN login, a license key, the code of a door.
+
+7
+00:00:29,270 --> 00:00:34,081
+Written in a message, it is read by everyone who opens the ticket,
+
+8
+00:00:34,081 --> 00:00:38,290
+and it travels in e-mails, searches, reports and exports.
+
+9
+00:00:39,040 --> 00:00:44,116
+Protected information is kept encrypted, apart from the ticket and its messages.
+
+10
+00:00:44,116 --> 00:00:49,310
+Only the agents allowed to see it can show it, after they type their own password.
+
+11
+00:00:53,510 --> 00:00:57,511
+Each item has a label, such as VPN login, and a value.
+
+12
+00:00:57,511 --> 00:01:02,580
+The label is always visible on the ticket, and the value stays hidden.
+
+13
+00:01:03,330 --> 00:01:07,887
+Agents add items on the ticket or on the form of a ticket they open.
+
+14
+00:01:07,887 --> 00:01:12,690
+Requesters add them from their account or from a request form on a page.
+
+15
+00:01:13,440 --> 00:01:18,641
+The permission View protected ticket information decides who may show and remove the
+
+16
+00:01:18,641 --> 00:01:19,970
+values on a desk.
+
+17
+00:01:20,720 --> 00:01:24,740
+Every look is noted in the ticket's History, and a desk can delete
+
+18
+00:01:24,740 --> 00:01:28,090
+protected information some days after a ticket closes.
+
+19
+00:01:32,314 --> 00:01:35,554
+Open Service Desk, Tickets and click New Ticket.
+
+20
+00:01:35,554 --> 00:01:39,634
+When a requester gives you a login on the phone, type it under
+
+21
+00:01:39,634 --> 00:01:42,514
+Protected information, not in the message.
+
+22
+00:02:03,932 --> 00:02:07,444
+Give it a label, such as VPN login, and the value.
+
+23
+00:02:07,444 --> 00:02:11,520
+The value is a password box, so nobody behind you reads it.
+
+24
+00:02:11,520 --> 00:02:12,712
+Click Create.
+
+25
+00:02:22,307 --> 00:02:27,824
+The ticket shows Contains protected information at the top, and a Protected information
+
+26
+00:02:27,824 --> 00:02:29,425
+card lists the label.
+
+27
+00:02:29,425 --> 00:02:31,857
+The value stays hidden behind dots.
+
+28
+00:02:32,340 --> 00:02:37,764
+To add another secret later, open Add protected information on that card, enter
+
+29
+00:02:37,764 --> 00:02:40,380
+a Label and a Value, and click Add.
+
+30
+00:02:50,835 --> 00:02:56,641
+In the ticket list, a Protected badge marks every ticket that holds a secret.
+
+31
+00:02:56,641 --> 00:03:03,985
+The secret itself never shows in the list, in searches, reports, exports, e-mails or notifications.
+
+32
+00:03:08,168 --> 00:03:09,418
+Open the ticket.
+
+33
+00:03:09,418 --> 00:03:13,848
+To read the secrets, type your own password under Your password, to show
+
+34
+00:03:13,848 --> 00:03:15,268
+it, and click Show.
+
+35
+00:03:27,215 --> 00:03:31,562
+The values show for five minutes, on this ticket and for you only.
+
+36
+00:03:31,562 --> 00:03:35,185
+Click Hide when you are done, and they are dots again.
+
+37
+00:03:38,825 --> 00:03:41,076
+A wrong password shows nothing.
+
+38
+00:03:41,076 --> 00:03:46,125
+Too many wrong passwords lock the account for a while, as they do at sign-in.
+
+39
+00:03:50,866 --> 00:03:52,347
+Scroll to History.
+
+40
+00:03:52,347 --> 00:03:57,099
+Adding an item, showing the secrets and a wrong password are each noted
+
+41
+00:03:57,099 --> 00:04:00,246
+with who and when, and never with the secret.
+
+42
+00:04:04,461 --> 00:04:06,900
+Requesters have the same protection.
+
+43
+00:04:06,900 --> 00:04:11,139
+On a request in their account, under the reply box, they open Share
+
+44
+00:04:11,139 --> 00:04:12,881
+a login or other secret.
+
+45
+00:04:15,364 --> 00:04:19,203
+They say what it is, type the secret and send the reply.
+
+46
+00:04:19,203 --> 00:04:23,042
+The same block is on the form of a fresh request, and on
+
+47
+00:04:23,042 --> 00:04:25,394
+a request form placed on a page.
+
+48
+00:04:35,592 --> 00:04:38,947
+The request then lists What you shared under protection.
+
+49
+00:04:38,947 --> 00:04:43,872
+Signed-in requesters can show their own secrets with their password, and remove them.
+
+50
+00:04:44,323 --> 00:04:47,855
+Requesters only ever see what they shared themselves.
+
+51
+00:04:47,855 --> 00:04:52,406
+On the agent's side, the item reads From the requester, and showing it
+
+52
+00:04:52,406 --> 00:04:53,903
+works the same way.
+
+53
+00:04:58,139 --> 00:05:01,084
+Open Security, Roles and edit a role.
+
+54
+00:05:01,084 --> 00:05:06,153
+View protected ticket information gives Show and the remove buttons.
+
+55
+00:05:06,153 --> 00:05:10,879
+Agents without it see the labels only, and can still add items.
+
+56
+00:05:16,826 --> 00:05:19,303
+The bin next to an item removes it.
+
+57
+00:05:19,303 --> 00:05:22,686
+It cannot be brought back, so the page asks first.
+
+58
+00:05:31,092 --> 00:05:33,640
+A desk can clean up by itself.
+
+59
+00:05:33,640 --> 00:05:37,108
+Open Service Desk, Desks and edit the desk.
+
+60
+00:05:37,108 --> 00:05:44,822
+Under Solved Tickets, Delete protected information after, in days, counts from the day a ticket closes.
+
+61
+00:05:45,273 --> 00:05:46,381
+Zero keeps it.
+
+62
+00:05:46,381 --> 00:05:50,869
+Merging a ticket moves its protected information to the ticket it is merged
+
+63
+00:05:50,869 --> 00:05:53,363
+into, and deleting a ticket deletes it.
+
+64
+00:05:55,363 --> 00:06:00,681
+Protected information keeps secrets out of the conversation, shows them only after a
+
+65
+00:06:00,681 --> 00:06:04,286
+password, and notes every look in the ticket's history.
+
+66
+00:06:04,286 --> 00:06:05,823
+Thanks for watching.
+
