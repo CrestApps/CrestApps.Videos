@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:03.203 --> 00:00:05.974
+In a workflow, two events start it:
+
+00:00:05.974 --> 00:00:10.300
+Education Credits Awarded and External Learning Submitted.
+
+00:00:10.300 --> 00:00:16.383
+The Award Education Credits task posts credits to a person, once for each Source id.
+
+00:00:24.814 --> 00:00:29.000
+To load learning records from a file, a data pipeline ends in the
+
+00:00:29.000 --> 00:00:31.122
+Record external learning step.
+
+00:00:31.122 --> 00:00:35.721
+Map the fields for the user, the learning, the provider, the credits and
+
+00:00:35.721 --> 00:00:38.904
+the completion date, and choose the Credit type.
+
+00:00:45.049 --> 00:00:49.623
+Each row is recorded as accepted and its credits are posted; rows that
+
+00:00:49.623 --> 00:00:52.692
+cannot be recorded go to the Rejected output.
+
+00:00:52.692 --> 00:00:58.349
+In a deployment plan, the Education credit types step carries the types to another site.
+
+00:01:04.252 --> 00:01:06.699
+Two permissions control this area:
+
+00:01:06.699 --> 00:01:12.449
+Manage education credit types and award credits, and Accept or reject external learning.
+
+00:01:12.449 --> 00:01:17.832
+Only administrators hold them until you give them to a role under Security, Roles.
+
