@@ -1,0 +1,179 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.001
+The course grade is worked out from the graded items of a course.
+
+00:00:05.001 --> 00:00:09.058
+This video shows how to make an item count toward the grade, weigh
+
+00:00:09.058 --> 00:00:13.960
+it, group items into grade categories, and set what a learner must reach to pass.
+
+00:00:18.560 --> 00:00:20.941
+Many courses end with one question:
+
+00:00:20.941 --> 00:00:22.509
+did the learner pass?
+
+00:00:22.509 --> 00:00:27.270
+The answer comes from several pieces of work that do not all count the same.
+
+00:00:28.020 --> 00:00:32.647
+Worked out by hand, weights are forgotten, a lowest score is dropped for
+
+00:00:32.647 --> 00:00:36.800
+one learner and not for another, and nobody can explain a grade.
+
+00:00:37.550 --> 00:00:42.059
+Learning computes the course grade from rules kept on the course and on
+
+00:00:42.059 --> 00:00:44.870
+its items, the same way for every learner.
+
+00:00:49.070 --> 00:00:51.551
+Every course item has a Grade card:
+
+00:00:51.551 --> 00:00:56.270
+whether it counts toward the course grade, its weight and its pass mark.
+
+00:00:57.020 --> 00:01:01.236
+The course has a Grade categories card to group graded items, and a
+
+00:01:01.236 --> 00:01:03.720
+Pass mark under Completion and grade.
+
+00:01:04.470 --> 00:01:08.482
+The course grade is the weighted mean of the gradable items, or of
+
+00:01:08.482 --> 00:01:11.380
+the grade categories when the course has them.
+
+00:01:15.582 --> 00:01:19.647
+Open Learning, Courses and click the course to see its items.
+
+00:01:19.647 --> 00:01:24.379
+Edit an item that gives a score, here the coursework Hazard Walk Report,
+
+00:01:24.379 --> 00:01:26.502
+and scroll to the Grade card.
+
+00:01:30.331 --> 00:01:32.905
+Tick Counts toward the course grade.
+
+00:01:32.905 --> 00:01:36.642
+Weight says how much the item counts beside the others:
+
+00:01:36.642 --> 00:01:41.421
+an item with weight two counts twice as much as an item with weight one.
+
+00:01:41.874 --> 00:01:46.613
+Pass mark is the percentage a learner must reach to pass this item.
+
+00:01:46.613 --> 00:01:49.534
+Below it, the item shows as not passed.
+
+00:01:49.985 --> 00:01:54.157
+On the Course item card, Completed reads When the work is graded.
+
+00:01:54.157 --> 00:01:58.270
+A gradable item of this kind completes when it is graded, so its
+
+00:01:58.270 --> 00:02:00.445
+grade reaches the course grade.
+
+00:02:00.896 --> 00:02:06.224
+The last checkbox lets a result reported by the browser count toward a certification.
+
+00:02:06.224 --> 00:02:11.669
+It is off by default, and matters for learning packages, which report their own result.
+
+00:02:11.669 --> 00:02:13.016
+Publish the item.
+
+00:02:17.249 --> 00:02:21.283
+Edit the course and scroll to the Grade categories card.
+
+00:02:21.283 --> 00:02:23.234
+Categories are optional.
+
+00:02:23.234 --> 00:02:28.049
+Click Add a Category and enter a name in Category, such as Homework.
+
+00:02:34.889 --> 00:02:38.474
+Weight is the category's share of the course grade.
+
+00:02:38.474 --> 00:02:41.869
+Here Homework weighs 40 and Practical weighs 60.
+
+00:02:44.330 --> 00:02:48.715
+Drop lowest leaves out that many of the category's lowest scores.
+
+00:02:48.715 --> 00:02:53.346
+A row without a name is left out, and the trash button removes a row.
+
+00:02:53.346 --> 00:02:54.890
+Publish the course.
+
+00:02:55.348 --> 00:02:59.071
+Each item's Grade card then has a Grade category select.
+
+00:02:59.071 --> 00:03:05.618
+Choose Homework for the report and for the lifting check, and Practical for the extinguisher practical.
+
+00:03:15.270 --> 00:03:20.663
+A category's score is the weighted mean of its items after the lowest are dropped.
+
+00:03:20.663 --> 00:03:25.137
+A gradable item without a category counts as a category of its own,
+
+00:03:25.137 --> 00:03:27.220
+weighted by its item weight.
+
+00:03:31.405 --> 00:03:36.227
+On the course, under Completion and grade, Pass mark is the percentage of
+
+00:03:36.227 --> 00:03:38.363
+the course grade that passes.
+
+00:03:38.363 --> 00:03:41.415
+Leave it empty for a course without a grade.
+
+00:03:41.902 --> 00:03:46.477
+Minimum course grade holds completion back until the learner reaches it.
+
+00:03:46.477 --> 00:03:50.054
+Final assessment to pass lists the items of the course:
+
+00:03:50.054 --> 00:03:54.452
+choose the one a learner must pass, whatever the rest of their grade.
+
+00:03:54.904 --> 00:03:58.864
+When nothing in a course gives a grade, the editor shows a warning
+
+00:03:58.864 --> 00:04:00.679
+under Minimum course grade:
+
+00:04:00.679 --> 00:04:04.804
+learners get no course grade, the minimum is met without a check, and
+
+00:04:04.804 --> 00:04:06.784
+the pass mark decides nothing.
+
+00:04:07.235 --> 00:04:11.561
+To clear the warning, mark an item Counts toward the course grade and
+
+00:04:11.561 --> 00:04:13.927
+give it, or its category, a weight.
+
+00:04:13.927 --> 00:04:17.965
+Each learner's grades are then listed in the course's gradebook.
+
+00:04:19.965 --> 00:04:24.411
+Weights on the items, categories on the course and one pass mark turn
+
+00:04:24.411 --> 00:04:28.264
+many pieces of work into a course grade anyone can explain.
+
+00:04:28.264 --> 00:04:29.805
+Thanks for watching.
+
