@@ -1,0 +1,244 @@
+{
+  "title": "Digital Credentials: Define and Award Open Badges",
+  "output": "learning-digital-credentials",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "URL": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Digital Credentials: Define and Award Open Badges",
+      "subtitle": "Signed badges and certificates that anyone can check",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A digital credential is a badge or certificate that the site signs, so anyone can check it is real. This video shows how to get a site ready, define a credential, choose what awards it, and see the first award arrive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why digital credentials",
+      "subtitle": "Proof a learner can carry away",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A course ends, and the learner wants to show what they earned: on a profile, to an employer, or to an auditor."
+            },
+            {
+              "id": "why-2",
+              "text": "A picture of a certificate proves little. Anyone can copy it, and nobody can tell whether it was taken back."
+            },
+            {
+              "id": "why-3",
+              "text": "Digital Credentials issues Open Badges. Each award is a signed credential with a public page where anyone checks that it is real, current and not revoked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Definitions, awards, and a key of the site's own",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A credential definition says what the holder achieved and what awards it. Definitions are under Learning, Credential Definitions."
+            },
+            {
+              "id": "how-2",
+              "text": "Each time a person earns one, the site makes an award. Awards are listed under Learning, Credential Awards."
+            },
+            {
+              "id": "how-3",
+              "text": "Learners find theirs on My Credentials, and every award has a verification page that needs no sign-in."
+            },
+            {
+              "id": "how-4",
+              "text": "The site signs each award with a key of its own, kept in Secrets, and names itself by its base address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Get the site ready",
+      "subtitle": "The feature, the base URL, the key and the permissions",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "03-ready",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ready-1",
+              "text": "Open Tools, Features and turn on Digital Credentials. It needs Learning, and it turns on Secrets, where the signing key is kept."
+            },
+            {
+              "id": "ready-2",
+              "text": "Open Settings, General and enter the Base URL, the public address of the site. Every credential carries that address, and until it is set, no credential is awarded."
+            },
+            {
+              "id": "ready-3",
+              "text": "The site makes the signing key itself and replaces it every year. It shows in the list of secrets with a note that says so. Leave it as it is."
+            },
+            {
+              "id": "ready-4",
+              "text": "Three permissions go to roles: Manage credential definitions, Award and revoke digital credentials, and View digital credential awards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Define a credential",
+      "subtitle": "What the holder achieved",
+      "short": "define",
+      "clips": [
+        {
+          "id": "04-define",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "def-1",
+              "text": "Open Learning, Credential Definitions and create a Credential definition. The Title is the name of the credential, here Safety Basics Badge."
+            },
+            {
+              "id": "def-2",
+              "text": "Image is the badge picture that wallets and the verification page show. A square picture works best."
+            },
+            {
+              "id": "def-3",
+              "text": "On the Achievement card, Description says what the holder achieved, and Criteria says what a person did to earn it. Both are required, and both show on the verification page."
+            },
+            {
+              "id": "def-4",
+              "text": "Achievement type says what kind of credential it is, such as Badge, Certificate, Course or License. Tags are words to find it by, separated with commas."
+            },
+            {
+              "id": "def-5",
+              "text": "Valid for, in months, makes each award expire that long after it is issued. Leave it empty for a credential that does not expire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Award rules",
+      "subtitle": "What awards the credential by itself",
+      "short": "rules",
+      "clips": [
+        {
+          "id": "05-rules",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rule-1",
+              "text": "The Award rules card says when the site awards the credential by itself. Open Awarded when: the list is grouped by what happens."
+            },
+            {
+              "id": "rule-2",
+              "text": "Course completed lists the published courses. Quiz passed, Learning path completed and Certification issued are there when those features are on."
+            },
+            {
+              "id": "rule-3",
+              "text": "Choose Workplace Safety Basics under Course completed. Any one rule awards the credential, once per person while their award is valid. Save to get more rows."
+            },
+            {
+              "id": "rule-4",
+              "text": "A completion that rests on a result the browser reported, as a learning package does, does not count unless that item allows it. Staff can also award by hand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Alignments and publishing",
+      "subtitle": "What the achievement stands for",
+      "short": "alignments",
+      "clips": [
+        {
+          "id": "06-align",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "align-1",
+              "text": "Alignments say what the achievement stands for. With Skills on, Skill and Certification link it to a skill or a certification of the site."
+            },
+            {
+              "id": "align-2",
+              "text": "Framework alignments point to an outside framework, such as a competency: a Name and an Address, and if you have them, a Framework, a Code and a Type."
+            },
+            {
+              "id": "align-3",
+              "text": "Click Publish. Only a published definition awards credentials; a draft awards nothing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The first award",
+      "subtitle": "A learner completes the course",
+      "short": "first-award",
+      "clips": [
+        {
+          "id": "07-first",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "first-1",
+              "text": "Jamie Chen confirms the last lesson of Workplace Safety Basics. The course is complete, and the completion page links to the credential: Your credential, Safety Basics Badge."
+            },
+            {
+              "id": "first-2",
+              "text": "Jamie also gets a notification that says: You earned the Safety Basics Badge credential."
+            },
+            {
+              "id": "first-3",
+              "text": "In the admin, Learning, Credential Awards lists the award with the tags Active and Course completed. Awards, My Credentials and the verification page have a video of their own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Define the credential once, choose what awards it, and the site signs an award for every learner who earns it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
