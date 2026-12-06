@@ -1,0 +1,308 @@
+1
+00:00:01,000 --> 00:00:06,604
+The check register keeps every check the business wrote, and what happened to it.
+
+2
+00:00:06,604 --> 00:00:12,208
+This video reads and filters the register, marks checks cleared, voids, stops and
+
+3
+00:00:12,208 --> 00:00:18,520
+reissues them, handles stale checks, prepares a positive pay file, and sets who may do what.
+
+4
+00:00:23,120 --> 00:00:25,631
+A printed check is not finished.
+
+5
+00:00:25,631 --> 00:00:29,992
+It can be cashed next week, lost in the mail, paid twice, or
+
+6
+00:00:29,992 --> 00:00:31,710
+never cashed at all.
+
+7
+00:00:32,460 --> 00:00:36,792
+Without a record of each one, the bank balance never matches your books,
+
+8
+00:00:36,792 --> 00:00:39,680
+and nobody can say which checks are still out.
+
+9
+00:00:40,430 --> 00:00:45,517
+The register gives every check a status, from written to cleared, and keeps
+
+10
+00:00:45,517 --> 00:00:49,600
+the checks you void, stop or replace, each with its number.
+
+11
+00:00:53,800 --> 00:00:57,221
+The register is under Banking, Checks.
+
+12
+00:00:57,221 --> 00:01:04,140
+Every check is a row with its number, bank account, payee, amount, date and status.
+
+13
+00:01:04,890 --> 00:01:08,100
+What you can do with a check is in the Actions menu of
+
+14
+00:01:08,100 --> 00:01:11,150
+its row, and it depends on the status of the check.
+
+15
+00:01:11,900 --> 00:01:17,118
+Checks written by other features, such as paychecks and disbursements paid by check,
+
+16
+00:01:17,118 --> 00:01:18,915
+are in the same register.
+
+17
+00:01:18,915 --> 00:01:21,930
+Writing and printing checks has its own video.
+
+18
+00:01:26,204 --> 00:01:27,834
+Open Banking, Checks.
+
+19
+00:01:27,834 --> 00:01:32,360
+Each row shows the check number and its bank account, then the payee,
+
+20
+00:01:32,360 --> 00:01:34,774
+the amount, the date and the memo.
+
+21
+00:01:46,806 --> 00:01:48,460
+Badges tell the rest:
+
+22
+00:01:48,460 --> 00:01:53,359
+the status, Written by hand for a check recorded from a checkbook, Spoiled
+
+23
+00:01:53,359 --> 00:01:57,706
+for a sheet that misprinted, and the void date of a voided check.
+
+24
+00:01:58,186 --> 00:02:00,913
+Search by payee or check number.
+
+25
+00:02:00,913 --> 00:02:06,366
+The two filters narrow the list to one bank account, or to one status.
+
+26
+00:02:17,752 --> 00:02:20,700
+The statuses follow the life of a check:
+
+27
+00:02:20,700 --> 00:02:26,596
+Waiting to print, Issued, Printed and Cleared, then Voided, Stop payment, Reissued and
+
+28
+00:02:26,596 --> 00:02:29,992
+Stale for checks that were not paid as planned.
+
+29
+00:02:34,292 --> 00:02:38,674
+When the bank statement shows that a check was paid, open Actions on
+
+30
+00:02:38,674 --> 00:02:40,865
+its row and click Mark Cleared.
+
+31
+00:02:40,865 --> 00:02:44,062
+The check is recorded as paid by the bank today.
+
+32
+00:02:56,690 --> 00:02:59,944
+If that was a mistake, such as a bank line matched to the
+
+33
+00:02:59,944 --> 00:03:02,113
+wrong check, click Mark Not Cleared.
+
+34
+00:03:02,113 --> 00:03:05,470
+The check goes back to the status it had before it cleared.
+
+35
+00:03:09,673 --> 00:03:13,262
+To cancel a check, click Void in its Actions menu.
+
+36
+00:03:13,262 --> 00:03:18,453
+The page names the check, and warns that it can't be paid or printed again.
+
+37
+00:03:22,035 --> 00:03:23,793
+Void date starts as today.
+
+38
+00:03:23,793 --> 00:03:27,420
+What the check paid is reversed on that date, such as a bill
+
+39
+00:03:27,420 --> 00:03:28,793
+that is owed again.
+
+40
+00:03:28,793 --> 00:03:31,375
+It can't be before the date of the check.
+
+41
+00:03:31,842 --> 00:03:35,155
+Add a Reason, such as a wrong amount, and click Void.
+
+42
+00:03:35,155 --> 00:03:39,142
+The check keeps its number, and the register shows its void date.
+
+43
+00:03:43,442 --> 00:03:46,092
+When a check is lost, click Stop Payment.
+
+44
+00:03:46,092 --> 00:03:49,756
+It records that you asked the bank not to pay the check, so
+
+45
+00:03:49,756 --> 00:03:51,052
+ask the bank too.
+
+46
+00:04:04,336 --> 00:04:09,176
+Reissue replaces a check with another one, and keeps the old one as Reissued.
+
+47
+00:04:09,176 --> 00:04:13,666
+A check numbered in a print run is replaced by one that waits to print.
+
+48
+00:04:13,666 --> 00:04:16,406
+Any other gets the account's next number.
+
+49
+00:04:25,557 --> 00:04:29,150
+If the bank pays a replaced check anyway, mark it cleared.
+
+50
+00:04:29,150 --> 00:04:33,416
+The register flags it Paid after reissue, so you can check whether the
+
+51
+00:04:33,416 --> 00:04:35,157
+replacement was paid too.
+
+52
+00:04:39,422 --> 00:04:42,218
+A check that nobody cashes becomes Stale:
+
+53
+00:04:42,218 --> 00:04:44,241
+too old for the bank to pay.
+
+54
+00:04:44,241 --> 00:04:48,882
+An administrator sets that up with a workflow that runs every day, shown
+
+55
+00:04:48,882 --> 00:04:51,322
+in the video on banking automation.
+
+56
+00:04:53,470 --> 00:04:57,698
+A stale check can still be reissued or voided, or marked cleared if
+
+57
+00:04:57,698 --> 00:04:59,610
+the bank paid it after all.
+
+58
+00:05:03,766 --> 00:05:07,456
+Many banks pay only the checks you told them about.
+
+59
+00:05:07,456 --> 00:05:09,981
+Open Tools, Recipes, find Checks:
+
+60
+00:05:09,981 --> 00:05:12,506
+positive pay file, and click Run.
+
+61
+00:05:33,698 --> 00:05:39,199
+It adds a draft data pipeline named Positive pay file, under Tools, Data Pipelines.
+
+62
+00:05:39,199 --> 00:05:41,857
+It reads the Check register data set:
+
+63
+00:05:41,857 --> 00:05:46,307
+the checks that changed since its last run, with a Void column for
+
+64
+00:05:46,307 --> 00:05:48,408
+checks the bank must refuse.
+
+65
+00:06:05,931 --> 00:06:10,851
+An administrator adds the step that delivers the file to the bank, publishes
+
+66
+00:06:10,851 --> 00:06:13,011
+the pipeline and schedules it.
+
+67
+00:06:13,011 --> 00:06:15,891
+The same data set is available to reports.
+
+68
+00:06:20,093 --> 00:06:23,304
+Open Access Control, Roles and edit a role.
+
+69
+00:06:23,304 --> 00:06:26,383
+Under Checks there are three permissions.
+
+70
+00:06:28,944 --> 00:06:31,781
+View the check register opens the list.
+
+71
+00:06:31,781 --> 00:06:37,014
+Issue and print checks adds writing, printing and every action of this video.
+
+72
+00:06:37,014 --> 00:06:39,914
+Manage check layouts is for the layouts.
+
+73
+00:06:40,365 --> 00:06:45,504
+Checks written by another feature can be limited to the people who look after them.
+
+74
+00:06:45,504 --> 00:06:50,065
+Paychecks, for example, are seen only by the people who run that payroll.
+
+75
+00:06:52,065 --> 00:06:55,495
+Every check keeps its number and its story, from the day it is
+
+76
+00:06:55,495 --> 00:06:57,614
+written to the day the bank pays it.
+
+77
+00:06:57,614 --> 00:06:58,925
+Thanks for watching.
+
