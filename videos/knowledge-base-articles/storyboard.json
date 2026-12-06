@@ -1,0 +1,255 @@
+{
+  "title": "Knowledge Base Articles and Categories",
+  "output": "knowledge-base-articles",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Knowledge Base Articles and Categories",
+      "subtitle": "Write the answers once",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A knowledge base holds the answers people ask for again and again. This video shows how to turn it on, add categories, write and publish an article, choose who can read it, and work with drafts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a knowledge base",
+      "subtitle": "Write the answers once",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Support teams answer the same questions every day: how to reset a password, where the invoice is, how to return an item."
+            },
+            {
+              "id": "why-2",
+              "text": "Each answer written in a reply is lost in one conversation. The next customer asks again, and the next agent writes it again."
+            },
+            {
+              "id": "why-3",
+              "text": "A knowledge base keeps each answer as an article. Readers find it on their own, and agents link to it in place of retyping it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Articles, categories and readers",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "An article is a content item of the type Knowledge Article, with a title, a summary, a category and a body. You find articles under Content, Content Items."
+            },
+            {
+              "id": "how-2",
+              "text": "Categories are the terms of a taxonomy named Knowledge Base Categories. A category can hold sub-categories."
+            },
+            {
+              "id": "how-3",
+              "text": "Each article says which roles can see it: everyone, anyone signed in, or only your staff."
+            },
+            {
+              "id": "how-4",
+              "text": "Published articles show in the help center, at the address help on your site. Other videos cover the help center, feedback and AI answers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn it on",
+      "subtitle": "The Knowledge Base recipe",
+      "short": "Turn it on",
+      "clips": [
+        {
+          "id": "03-start",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "st-1",
+              "text": "Open Tools, Recipes, and run the Knowledge Base recipe. It turns the feature on and places the help center's widgets: search, categories and related articles."
+            },
+            {
+              "id": "st-2",
+              "text": "Under Tools, Features, the Knowledge Base feature can also be turned on alone. The help center then shows its own search box and categories."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add categories",
+      "subtitle": "Group articles about the same thing",
+      "short": "Categories",
+      "clips": [
+        {
+          "id": "04-categories",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cat-1",
+              "text": "Open Content, Content Items, and open Knowledge Base Categories. It is a taxonomy, and each term is a category."
+            },
+            {
+              "id": "cat-2",
+              "text": "Add a term for each category, such as Accounts, and another named Passwords."
+            },
+            {
+              "id": "cat-3",
+              "text": "Drag Passwords under Accounts to make it a sub-category, then click Publish. The help center counts a sub-category's articles in its parent too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Write an article",
+      "subtitle": "Title, summary, category and body",
+      "short": "Write an article",
+      "clips": [
+        {
+          "id": "05-write",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wr-1",
+              "text": "In Content, Content Items, click New and choose Knowledge Article. Give it a Title that reads like the question, such as Reset your password."
+            },
+            {
+              "id": "wr-2",
+              "text": "The Summary is one or two sentences shown in lists, searches and suggestions. Search looks at the title and the summary, so use the words readers use."
+            },
+            {
+              "id": "wr-3",
+              "text": "Choose its Category. The help center lists the articles of a category together, and on the category's own page."
+            },
+            {
+              "id": "wr-4",
+              "text": "Write the Body in the editor. Its toolbar adds headings, lists, links, tables and pictures, and shows a preview."
+            },
+            {
+              "id": "wr-5",
+              "text": "The Permalink is filled in from the title, under help. Click Publish, and the article is live."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Who can read it",
+      "subtitle": "Everyone, signed-in people, or staff",
+      "short": "Who can read an article",
+      "clips": [
+        {
+          "id": "06-readers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rd-1",
+              "text": "Which roles can see this content decides who may open the article. While it reads Any role, everyone can read it, signed in or not."
+            },
+            {
+              "id": "rd-2",
+              "text": "Pick Authenticated for an article that only signed-in people may read, such as member discounts."
+            },
+            {
+              "id": "rd-3",
+              "text": "Pick your staff roles, such as Editor, for an article only your team should see. Administrators read every article."
+            },
+            {
+              "id": "rd-4",
+              "text": "The choice holds everywhere: the help center, its search, related articles and suggestions. Someone outside the roles who opens the link is refused."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Drafts and the article list",
+      "subtitle": "Change an article without publishing",
+      "short": "Drafts",
+      "clips": [
+        {
+          "id": "07-drafts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dr-1",
+              "text": "To change a published article, edit it and click Save Draft. Readers keep seeing the published version until you publish the draft."
+            },
+            {
+              "id": "dr-2",
+              "text": "In the content items list, filter by the type Knowledge Article to see only your articles, with a badge for what is published and what has a draft."
+            },
+            {
+              "id": "dr-3",
+              "text": "Publish the draft when it is ready. Every published version is kept, so an earlier one can be restored."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may write",
+      "subtitle": "Permissions on a role",
+      "short": "Permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pm-1",
+              "text": "Writers need the content permissions of the Knowledge Article type. Open Access Control, Roles, edit a role, and tick the ones to edit and to publish Knowledge Article."
+            },
+            {
+              "id": "pm-2",
+              "text": "View knowledge base feedback opens the feedback report. Administrators and editors have it from the start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Add your categories, write each answer once as an article, and choose who can read it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
