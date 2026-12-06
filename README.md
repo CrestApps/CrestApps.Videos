@@ -158,7 +158,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Do Not Call Lists: Never Call a Number You Must Not Call](videos/do-not-call-lists) | 7:56 | [https://youtu.be/_TpY5tEpzBc](https://youtu.be/_TpY5tEpzBc) | CrestApps/CrestApps.OrchardCore |
 | [Digital Downloads: Sell Files and Deliver Them Safely](videos/downloads) | 5:11 | [https://youtu.be/Nq_HJ8uxs8k](https://youtu.be/Nq_HJ8uxs8k) | CrestApps/CrestApps.OrchardCore |
 | [Field Service: Features, Sample Data, Permissions and Deployment](videos/field-service-administration) | 6:41 | [https://youtu.be/yP68MeDORz0](https://youtu.be/yP68MeDORz0) | CrestApps/CrestApps.OrchardCore |
-| [Assets: Track the Equipment You Service, Its Owners and Warranty](videos/field-service-assets) | 5:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Assets: Track the Equipment You Service, Its Owners and Warranty](videos/field-service-assets) | 5:31 | [https://youtu.be/MYOZcNBB0Ps](https://youtu.be/MYOZcNBB0Ps) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Schedule Visits and Run the Dispatch Board](videos/field-service-dispatch-board) | 6:23 | [https://youtu.be/9HlXZUkrnLY](https://youtu.be/9HlXZUkrnLY) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Customer Notices, Visits at Risk, KPIs and Settings](videos/field-service-dispatch-in-the-field) | 6:09 | [https://youtu.be/xA-T3hNH4p0](https://youtu.be/xA-T3hNH4p0) | CrestApps/CrestApps.OrchardCore |
 | [Fleet: Book Vehicles and Equipment, and Keep Van Stock](videos/field-service-fleet-and-van-stock) | 4:49 | not uploaded | CrestApps/CrestApps.OrchardCore |
