@@ -1,0 +1,91 @@
+{
+  "title": "Digital Credentials: Define and Award Open Badges | CrestApps for Orchard Core",
+  "description": "A learner finishes a course and wants to show what they earned, but a picture of a certificate proves little: anyone can copy it, and nobody can tell whether it was taken back. CrestApps Learning Digital Credentials issues Open Badges 3.0 credentials: you define what a credential says and what awards it, and the site signs an award for every learner who earns it, with a public page where anyone checks it.\n\nIn this video:\n• Why digital credentials, and how definitions, awards, My Credentials and the signing key fit together\n• Get the site ready: the feature, the Base URL, the signing key in Secrets and the three permissions\n• Define a credential: title, image, description, criteria, achievement type, tags and validity\n• Award rules: a course completed, a quiz passed, a learning path completed or a certification issued\n• Alignments to skills, certifications and outside frameworks, and publishing\n• The first award: the learner's completion page, the notification and the awards list",
+  "hashtags": [
+    "OrchardCore",
+    "OpenBadges",
+    "LMS",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "digital credentials",
+    "Open Badges 3.0",
+    "verifiable credentials",
+    "digital badges",
+    "learning management system",
+    "LMS",
+    "course completion certificate",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why digital credentials"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Get the site ready"
+    },
+    {
+      "time": "2:08",
+      "title": "Define a credential"
+    },
+    {
+      "time": "3:03",
+      "title": "Award rules"
+    },
+    {
+      "time": "3:47",
+      "title": "Alignments and publishing"
+    },
+    {
+      "time": "4:19",
+      "title": "The first award"
+    },
+    {
+      "time": "4:53",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Digital credentials (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/digital-credentials"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-credentials"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Credentials"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/digital-credentials.md",
+    "src/CrestApps.Docs/docs/modules/learning-credentials.md"
+  ],
+  "length": "5:04"
+}
