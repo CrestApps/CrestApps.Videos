@@ -1,0 +1,99 @@
+{
+  "title": "Direct Deposit: ACH Bank Files, Prenotes and Returns | CrestApps for Orchard Core",
+  "description": "Paying by bank transfer means giving your bank a file in the strict Nacha format, with every payee's routing and account number, and reading the file the bank sends back. The Direct Deposit feature of the CrestApps Banking module writes the ACH bank file from a batch of disbursements, checks payee accounts with zero-amount test entries (prenotes), and imports the bank's return and change files.\n\nIn this video:\n• Why direct deposit, and how settings, test entries, files and returns fit together\n• Set up bank files on the business's account: the Bank File (ACH) card\n• Check a payee's account with a test entry (prenote)\n• Record and batch payments sent by Bank file (ACH)\n• Release a batch and download its bank file\n• Deliver bank files with a data pipeline\n• Import a return file: returned payments and notices of change\n• Mark a batch paid, which also verifies the accounts of its test entries",
+  "hashtags": [
+    "OrchardCore",
+    "DirectDeposit",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "banking",
+    "direct deposit",
+    "ACH",
+    "Nacha file",
+    "prenote",
+    "ACH returns",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:18",
+      "title": "Why direct deposit"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "Set up bank files"
+    },
+    {
+      "time": "2:23",
+      "title": "Check an account with a test entry"
+    },
+    {
+      "time": "2:50",
+      "title": "Batch payments for the bank"
+    },
+    {
+      "time": "3:42",
+      "title": "Release and download the file"
+    },
+    {
+      "time": "4:20",
+      "title": "Deliver files with a data pipeline"
+    },
+    {
+      "time": "5:06",
+      "title": "Import the bank's returns"
+    },
+    {
+      "time": "5:57",
+      "title": "Mark the batch paid"
+    },
+    {
+      "time": "6:43",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Disbursements (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/disbursements"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/banking"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Banking.DirectDeposit"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/disbursements.md",
+    "src/CrestApps.Docs/docs/modules/banking.md"
+  ],
+  "length": "6:54"
+}

@@ -1,0 +1,273 @@
+{
+  "title": "Direct Deposit",
+  "output": "banking-direct-deposit",
+  "spoken": {
+    "ACH": "A.C.H.",
+    "Nacha": "Natcha",
+    "SFTP": "S.F.T.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Direct Deposit",
+      "subtitle": "ACH bank files, test entries and returns",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Direct Deposit sends disbursements to United States bank accounts by ACH. This video sets up the bank file, checks a payee's account with a test entry, releases a batch, downloads its file, and handles what the bank sends back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why direct deposit",
+      "subtitle": "A bank file nobody types",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ddwhy-1",
+              "text": "Paying by bank transfer means giving your bank a file in a strict format, called Nacha, that holds every payee's routing and account number."
+            },
+            {
+              "id": "ddwhy-2",
+              "text": "Direct Deposit writes that file from a batch of disbursements, so nobody types an account number into a bank portal."
+            },
+            {
+              "id": "ddwhy-3",
+              "text": "It also reads what the bank sends back: payments it returned, and corrections to a payee's account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Settings, test entries, files and returns",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ddhow-1",
+              "text": "The settings are on the business's own bank account, in a card named Bank File (ACH). Your bank gives you the values."
+            },
+            {
+              "id": "ddhow-2",
+              "text": "A payee's account must be verified before money goes to it. A test entry, also called a prenote, checks it through the bank with a zero amount."
+            },
+            {
+              "id": "ddhow-3",
+              "text": "On the Disbursements list, Bank file (ACH) is one more way to send. Releasing the batch writes the file, which you download or a data pipeline delivers."
+            },
+            {
+              "id": "ddhow-4",
+              "text": "A bank file pays United States dollars only, and only between checking and savings accounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Set up bank files",
+      "subtitle": "The Bank File (ACH) card",
+      "short": "Set up bank files",
+      "clips": [
+        {
+          "id": "03-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Banking, Bank Accounts and the account payments leave from. In the card Bank File (ACH), tick Send bank files from this account."
+            },
+            {
+              "id": "set-2",
+              "text": "Company name is shown on the payee's bank statement, sixteen characters at most. Company identification is the number your bank assigned, and Entry description is a word such as PAYROLL, ten characters at most."
+            },
+            {
+              "id": "set-3",
+              "text": "Immediate origin and Immediate origin name identify the sender of the file. Immediate destination is the routing number of the bank that receives it. Leave it empty for this account's bank."
+            },
+            {
+              "id": "set-4",
+              "text": "Add an offset entry ends each batch with a debit of this account for its total. Turn it on only when your bank asks for it. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Check an account with a test entry",
+      "subtitle": "A prenote through the bank",
+      "short": "Check a payee's bank account with a test entry",
+      "clips": [
+        {
+          "id": "04-prenote",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pre-1",
+              "text": "Open the account of a payee that is still Unverified. At the bottom of the page, click Check With Test entry (prenote)."
+            },
+            {
+              "id": "pre-2",
+              "text": "A message says checking has started, and the Status reads Verification sent. In Banking, Disbursements, a pending payment with no amount, marked Test entry, waits for a bank file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Batch payments for the bank",
+      "subtitle": "Sent by Bank file (ACH)",
+      "clips": [
+        {
+          "id": "05-batch",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dbat-1",
+              "text": "Record a payment with Sent by on Bank file (ACH), the account it leaves From, and the payee's Bank account. Only verified accounts are listed."
+            },
+            {
+              "id": "dbat-2",
+              "text": "Tick the pending payments, set Arrives to the day the money should land, and choose Batch to send by Bank file (ACH) in the Actions menu."
+            },
+            {
+              "id": "dbat-3",
+              "text": "A test entry is batched the same way, on its own: payments of different sources go in separate batches, and the page says so when you mix them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Release and download the file",
+      "subtitle": "From batch to bank",
+      "clips": [
+        {
+          "id": "06-release",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "drel-1",
+              "text": "In Banking, Disbursement Batches, choose Release in the batch's Actions menu and confirm. The bank file is written, and the batch reads Released."
+            },
+            {
+              "id": "drel-2",
+              "text": "Choose Download the Bank File and send the file to your bank. It holds every payee's account number, so keep it safe. Each download is recorded."
+            },
+            {
+              "id": "drel-3",
+              "text": "The payments read Submitted, each with a trace number, which is how the bank names the entry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Deliver files with a data pipeline",
+      "subtitle": "No download, no upload",
+      "clips": [
+        {
+          "id": "07-pipeline",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pipe-1",
+              "text": "Instead of downloading, a data pipeline can deliver the files. In Tools, Data Pipelines, the step Read a disbursement batch file reads the files of batches released since the last successful run."
+            },
+            {
+              "id": "pipe-2",
+              "text": "Connect it to a step that uploads files, such as Upload to an SFTP server. The batch then shows when its file was delivered, and by which pipeline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Import the bank's returns",
+      "subtitle": "Returned payments and corrected accounts",
+      "short": "When the bank pays or returns a payment",
+      "clips": [
+        {
+          "id": "08-returns",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ret-1",
+              "text": "When the bank sends a return file, open Disbursement Batches and click Import a Return File. Choose the File and click Import."
+            },
+            {
+              "id": "ret-2",
+              "text": "The page counts the disbursements marked returned and the bank accounts corrected. A returned payment reads Returned in the list, with the bank's code and its reason."
+            },
+            {
+              "id": "ret-3",
+              "text": "A notice of change in the file corrects the payee's routing or account number. The corrected account is Unverified again, so check it before money goes to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Mark the batch paid",
+      "subtitle": "Settled, and test entries verified",
+      "clips": [
+        {
+          "id": "09-settle",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stl-1",
+              "text": "After the bank's return window, choose Mark Paid in the batch's Actions menu. Every disbursement that was not returned reads Settled, and so does the batch."
+            },
+            {
+              "id": "stl-2",
+              "text": "Marking the test entry's batch paid settles it. That is what finishes the check: Verified for the payee's account, or Failed if the bank returned the entry."
+            },
+            {
+              "id": "stl-3",
+              "text": "A workflow task can mark batches paid every day. The video on banking automation shows it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set up the bank file once, verify each payee, and every batch becomes a file your bank accepts. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
