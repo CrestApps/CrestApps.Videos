@@ -33,9 +33,14 @@ A video goes to YouTube when its **release is published**:
    - makes the previous version unlisted when this is `v2` or later, since YouTube can't replace a video's file;
    - commits the YouTube id to `video.json` and the README index, and adds the link to the release notes;
    - opens a pull request in CrestApps.OrchardCore that writes the id into `src/CrestApps.Docs/src/data/videos.json`,
-     which every `<YouTube video="<slug>" />` on the docs pages reads.
+     which every `<YouTube video="<slug>" />` on the docs pages reads. The same pull request rewrites the searchable
+     video pages (`docs/user-manual/videos/`, one per published video with its chapters and transcript, and the
+     `video-library.mdx` index) and `src/data/video-chapters.json`, the chapters each embed lists, with
+     `youtube.py docs-pages --docs <CrestApps.OrchardCore>/src/CrestApps.Docs`. Those files are generated: change them here.
 
-To run it again for a release (after adding a missing secret, say), use **Run workflow** with the tag.
+To run it again for a release (after adding a missing secret, say), use **Run workflow** with the tag. When a run
+failed after the upload (the YouTube quota ran out on the captions, say), give the workflow the uploaded video's id
+(`video_id`, printed in the log) so it finishes that video instead of uploading it again.
 
 Changing a published video's title, description or chapters needs no release: edit `video.json` and merge, and the
 **YouTube metadata** workflow updates YouTube.

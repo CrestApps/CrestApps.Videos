@@ -15,6 +15,7 @@ Commands:
   python tools/youtube/youtube.py chapters <slug> --build <dir> compute chapter times from an assembled build
   python tools/youtube/youtube.py description <slug>           print the description exactly as YouTube gets it
   python tools/youtube/youtube.py docs-map <slug> --map <json> write the YouTube id into a docs site's video map
+  python tools/youtube/youtube.py docs-pages --docs <dir>      write a searchable page (chapters, transcript) per video
   python tools/youtube/youtube.py playlists [<slug>...]        put published public videos into the playlists of video.json
   python tools/youtube/youtube.py index                        rewrite the video table in README.md
 
@@ -470,6 +471,14 @@ def cmd_docs_map(args):
     github_output(changed=str(changed).lower())
 
 
+def cmd_docs_pages(args):
+    """Writes the docs site's video pages and chapters data (see docs_pages.py) for every published, public video."""
+    sys.path.insert(0, str(Path(__file__).parent))
+    import docs_pages
+
+    docs_pages.generate(VIDEOS, args.docs, load, output_name)
+
+
 def cmd_playlists(args):
     """Puts every published, public video into the playlists its video.json names, creating the playlists that don't
     exist and skipping the videos already in them. Never removes a video from a playlist. Stops at the first quota
@@ -578,6 +587,10 @@ def main():
     docs_map.add_argument("slug")
     docs_map.add_argument("--map", required=True, help="the docs site's videos.json")
     docs_map.set_defaults(run=cmd_docs_map)
+
+    docs_pages = commands.add_parser("docs-pages")
+    docs_pages.add_argument("--docs", required=True, help="the docs site folder, such as <CrestApps.OrchardCore>/src/CrestApps.Docs")
+    docs_pages.set_defaults(run=cmd_docs_pages)
 
     playlists = commands.add_parser("playlists")
     playlists.add_argument("slugs", nargs="*", help="default: every video")

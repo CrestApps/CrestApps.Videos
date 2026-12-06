@@ -35,6 +35,8 @@ jobs:
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       DOCS_REPOSITORY: CrestApps/CrestApps.OrchardCore
       DOCS_VIDEO_MAP: src/CrestApps.Docs/src/data/videos.json
+      DOCS_VIDEO_PAGES: src/CrestApps.Docs/docs/user-manual/videos
+      DOCS_VIDEO_CHAPTERS: src/CrestApps.Docs/src/data/video-chapters.json
     steps:
       - name: Read the release tag
         id: tag
@@ -147,9 +149,12 @@ jobs:
           git fetch origin "$branch" 2>/dev/null && git checkout -q -B "$branch" FETCH_HEAD && git merge -q --no-edit origin/main || true
           cd ..
           python tools/youtube/youtube.py docs-map "$slug" --map "docs-repository/$DOCS_VIDEO_MAP"
+          # The searchable video pages (chapters and transcript) and the chapters the embeds list, for every video.
+          python tools/youtube/youtube.py docs-pages --docs docs-repository/src/CrestApps.Docs
 
           cd docs-repository
-          if git diff --quiet; then
+          git add -A "$DOCS_VIDEO_PAGES" "$DOCS_VIDEO_CHAPTERS"
+          if git diff --quiet HEAD; then
             echo "The documentation already points at $url."
             exit 0
           fi
@@ -160,7 +165,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git checkout -q -B "$branch"
-          git add "$DOCS_VIDEO_MAP"
+          git add "$DOCS_VIDEO_MAP" "$DOCS_VIDEO_PAGES" "$DOCS_VIDEO_CHAPTERS"
           git commit -m "Link the $title video ($version) in the documentation"
           # The docs branch also receives commits from other people while videos publish: rebase and retry.
           for attempt in 1 2 3 4 5 6; do
