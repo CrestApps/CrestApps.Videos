@@ -1,0 +1,272 @@
+1
+00:00:01,000 --> 00:00:05,980
+A few settings decide how sales tax is worked out across the whole store.
+
+2
+00:00:05,980 --> 00:00:11,212
+This video sets the rounding and the tax origin, classifies products for tax,
+
+3
+00:00:11,212 --> 00:00:14,490
+looks at TaxJar, and shows where use tax fits.
+
+4
+00:00:19,090 --> 00:00:22,059
+Tax is rarely a whole number of cents.
+
+5
+00:00:22,059 --> 00:00:26,648
+Rounded line by line or on the total, the same cart can differ
+
+6
+00:00:26,648 --> 00:00:30,630
+by a cent, and invoices must agree with the checkout.
+
+7
+00:00:31,380 --> 00:00:35,558
+Some taxes depend on where you sell from, and a product's tax depends
+
+8
+00:00:35,558 --> 00:00:36,672
+on what it is.
+
+9
+00:00:36,672 --> 00:00:39,680
+Both have to be known before any rule can apply.
+
+10
+00:00:40,430 --> 00:00:45,939
+And a business owes use tax on what it buys for itself without paying sales tax.
+
+11
+00:00:45,939 --> 00:00:49,910
+It goes on the same return as the sales tax it collects.
+
+12
+00:00:54,110 --> 00:01:00,789
+Settings, Commerce holds Tax Calculation for the rounding and Tax Origin for where you sell from.
+
+13
+00:01:00,789 --> 00:01:04,290
+With the TaxJar feature on, TaxJar is there too.
+
+14
+00:01:05,040 --> 00:01:09,671
+The Taxation part on a content type, such as Product, decides which tax
+
+15
+00:01:09,671 --> 00:01:13,460
+category an item starts with and what editors may change.
+
+16
+00:01:14,210 --> 00:01:18,800
+Use tax is one of the tax types under Commerce, Taxation, Types, and
+
+17
+00:01:18,800 --> 00:01:21,281
+the tax returns have boxes for it.
+
+18
+00:01:21,281 --> 00:01:24,940
+Every page here needs the Manage taxation permission.
+
+19
+00:01:29,158 --> 00:01:32,234
+Open Settings, Commerce, Tax Calculation.
+
+20
+00:01:32,234 --> 00:01:36,161
+The card Rounding says how tax is rounded to the cent.
+
+21
+00:01:36,161 --> 00:01:41,658
+The checkout and invoices both use it, so the same lines come to the same tax.
+
+22
+00:01:43,116 --> 00:01:47,599
+Round tax at starts on Each tax and rate on the total:
+
+23
+00:01:47,599 --> 00:01:53,204
+each tax and rate is rounded once, the rule European invoices follow.
+
+24
+00:01:53,204 --> 00:01:58,136
+Two lines of 10.05 at seven and a half percent come to 1.51.
+
+25
+00:01:58,587 --> 00:02:04,305
+Each line rounds every line on its own, and the same two lines come to 1.50.
+
+26
+00:02:04,305 --> 00:02:10,302
+You can also round each kind of tax, each jurisdiction, or the whole order once.
+
+27
+00:02:10,302 --> 00:02:14,067
+Changing it never changes orders already placed.
+
+28
+00:02:18,263 --> 00:02:20,917
+Open Settings, Commerce, Tax Origin.
+
+29
+00:02:20,917 --> 00:02:25,846
+Taxes collected where the seller is, rather than where the buyer is, use
+
+30
+00:02:25,846 --> 00:02:29,953
+this address when an item does not say where it ships from.
+
+31
+00:02:31,831 --> 00:02:36,998
+Enter the two-letter Country, the State or province code, and the County, City,
+
+32
+00:02:36,998 --> 00:02:40,889
+Postal code and Street address when a tax depends on them.
+
+33
+00:02:40,889 --> 00:02:44,597
+Leave the country blank if every tax follows the buyer.
+
+34
+00:02:44,597 --> 00:02:45,631
+Click Save.
+
+35
+00:02:49,832 --> 00:02:57,018
+Open Design, Content Definition, Content Types, edit Product, and click Edit next to the Taxation part.
+
+36
+00:02:57,018 --> 00:03:03,612
+In General, Default tax category is the category every product starts with when it is created.
+
+37
+00:03:11,839 --> 00:03:19,093
+Default tax classification is an optional, more specific category, such as insulated drinkware within drinkware.
+
+38
+00:03:19,093 --> 00:03:22,229
+A rule for either one applies to the product.
+
+39
+00:03:22,680 --> 00:03:28,896
+In Behavior, clear Allow editors to override the classification to always use these defaults.
+
+40
+00:03:28,896 --> 00:03:33,793
+Show the tax classification and Show the external tax code hide fields a
+
+41
+00:03:33,793 --> 00:03:35,363
+type does not need.
+
+42
+00:03:35,363 --> 00:03:36,430
+Click Save.
+
+43
+00:03:37,174 --> 00:03:40,230
+Create a product, such as a travel mug.
+
+44
+00:03:40,230 --> 00:03:47,362
+Under Taxation, Taxable is ticked, and Tax category and Tax classification start from the defaults.
+
+45
+00:03:47,362 --> 00:03:51,776
+External tax code holds a code from an outside tax service.
+
+46
+00:03:51,776 --> 00:03:53,134
+Click Publish.
+
+47
+00:03:57,329 --> 00:04:01,542
+With the TaxJar feature on, open Settings, Commerce, TaxJar.
+
+48
+00:04:01,542 --> 00:04:06,073
+It works out sales tax for orders to the countries you list, from
+
+49
+00:04:06,073 --> 00:04:09,519
+each address's rate, in place of your own rules.
+
+50
+00:04:10,281 --> 00:04:15,739
+In the card Connection, paste the TaxJar API token from your TaxJar account.
+
+51
+00:04:15,739 --> 00:04:19,401
+Without a token, your own tax rules work out tax.
+
+52
+00:04:19,401 --> 00:04:23,261
+Sandbox is for a sandbox token while you try it out.
+
+53
+00:04:23,714 --> 00:04:28,230
+Under Countries, type the two-letter codes, separated by commas.
+
+54
+00:04:28,230 --> 00:04:33,844
+Orders to other countries, and prices that include tax, still use your own rules.
+
+55
+00:04:38,053 --> 00:04:40,347
+Open Commerce, Taxation, Types.
+
+56
+00:04:40,347 --> 00:04:42,640
+UseTax is one of the tax types:
+
+57
+00:04:42,640 --> 00:04:46,730
+the tax a business owes on what it bought or took from stock
+
+58
+00:04:46,730 --> 00:04:49,643
+for its own use without paying sales tax.
+
+59
+00:04:51,799 --> 00:04:58,228
+A registration for Every tax type files sales tax and use tax on the same return.
+
+60
+00:04:58,228 --> 00:05:03,179
+Open Commerce, Taxation, Tax Returns and a Washington return.
+
+61
+00:05:07,750 --> 00:05:11,936
+Its boxes include the one for purchases subject to use tax and the
+
+62
+00:05:11,936 --> 00:05:14,611
+one for use tax, added to the total tax.
+
+63
+00:05:14,611 --> 00:05:19,031
+The figures come from the module that keeps your books for the period,
+
+64
+00:05:19,031 --> 00:05:21,182
+and a return with none says so.
+
+65
+00:05:21,182 --> 00:05:24,090
+The tax returns video goes through the rest.
+
+66
+00:05:26,090 --> 00:05:31,126
+Set the rounding and the origin once, classify each product, and the store's
+
+67
+00:05:31,126 --> 00:05:35,363
+sales tax, and the use tax you owe, add up the same everywhere.
+
+68
+00:05:35,363 --> 00:05:36,960
+Thanks for watching.
+
