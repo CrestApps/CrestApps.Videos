@@ -1,0 +1,352 @@
+1
+00:00:01,000 --> 00:00:05,500
+Payroll withholds income tax and pays contributions on every pay.
+
+2
+00:00:05,500 --> 00:00:10,064
+This video shows the income tax rules that work them out, from the
+
+3
+00:00:10,064 --> 00:00:13,360
+federal rules to dated versions and verifying.
+
+4
+00:00:17,960 --> 00:00:19,877
+Every pay carries taxes:
+
+5
+00:00:19,877 --> 00:00:25,885
+income tax withheld from the person, and contributions such as Social Security, Medicare
+
+6
+00:00:25,885 --> 00:00:29,720
+and unemployment insurance, some paid by the employer.
+
+7
+00:00:30,470 --> 00:00:37,153
+Rates, wage bases and brackets change every year, and states and cities add their own taxes.
+
+8
+00:00:37,153 --> 00:00:40,290
+A rate kept in a spreadsheet goes stale.
+
+9
+00:00:41,040 --> 00:00:44,858
+An income tax rule keeps each tax as a dated record:
+
+10
+00:00:44,858 --> 00:00:48,939
+who pays, on which income, at what rate, from which day.
+
+11
+00:00:48,939 --> 00:00:52,560
+Payroll uses the rules in effect on the pay date.
+
+12
+00:00:56,760 --> 00:00:59,467
+The Income Tax feature adds the rules.
+
+13
+00:00:59,467 --> 00:01:04,390
+It comes on with Payroll and turns on Tax Tables, which hold the brackets.
+
+14
+00:01:05,140 --> 00:01:09,148
+A country pack adds a country's forms and formulas.
+
+15
+00:01:09,148 --> 00:01:14,210
+United States Income Tax adds Form W-4 and the state certificates.
+
+16
+00:01:14,960 --> 00:01:20,218
+The rules are under Commerce, Taxation, Income Tax Rules, next to Tables.
+
+17
+00:01:20,218 --> 00:01:23,480
+A pack's rules for a year come as a recipe.
+
+18
+00:01:24,230 --> 00:01:29,107
+A tax applies to a company registered in its jurisdiction, and each person's
+
+19
+00:01:29,107 --> 00:01:31,546
+tax election feeds the withholding.
+
+20
+00:01:31,546 --> 00:01:33,330
+Other videos cover both.
+
+21
+00:01:37,539 --> 00:01:41,881
+Open Tools, Recipes and find United States Income Tax:
+
+22
+00:01:41,881 --> 00:01:43,980
+federal rules for 2026.
+
+23
+00:01:43,980 --> 00:01:45,138
+Click Run.
+
+24
+00:01:45,138 --> 00:01:51,289
+It adds the federal taxes for pay dates in 2026, with their withholding tables.
+
+25
+00:02:01,213 --> 00:02:04,578
+Open Commerce, Taxation, Income Tax Rules.
+
+26
+00:02:04,578 --> 00:02:07,593
+Each row shows a tax code and a name:
+
+27
+00:02:07,593 --> 00:02:14,393
+federal income tax, Social Security, Medicare, federal unemployment and backup withholding.
+
+28
+00:02:30,070 --> 00:02:35,570
+The tags show the kind of rule, the jurisdiction, who pays, the rate and the dates.
+
+29
+00:02:35,570 --> 00:02:38,660
+The Search box filters the list as you type.
+
+30
+00:02:49,332 --> 00:02:51,757
+Every rule starts as Not verified.
+
+31
+00:02:51,757 --> 00:02:54,667
+The recipe's amounts are a starting point:
+
+32
+00:02:54,667 --> 00:02:59,032
+check them against the agency's publications before paying people.
+
+33
+00:03:03,220 --> 00:03:05,335
+Click Add Income Tax Rule.
+
+34
+00:03:05,335 --> 00:03:10,822
+The dialog asks which kind of rule to add; the kind cannot change afterwards.
+
+35
+00:03:10,822 --> 00:03:13,730
+Click Add on Flat rate, a rate on pay.
+
+36
+00:03:17,060 --> 00:03:20,765
+On the card The Tax, Name is what a pay statement shows.
+
+37
+00:03:20,765 --> 00:03:25,545
+Tax code stays the same for every dated version, because the year's totals
+
+38
+00:03:25,545 --> 00:03:26,680
+add up by it.
+
+39
+00:03:29,027 --> 00:03:31,848
+Jurisdiction is where the tax applies:
+
+40
+00:03:31,848 --> 00:03:35,888
+US for the country, or a code with a dash, such as US-WA,
+
+41
+00:03:35,888 --> 00:03:39,607
+which applies only to people who live or work there.
+
+42
+00:03:40,063 --> 00:03:45,668
+Income taxed is the tax category, such as unemployment insurance; each pay code
+
+43
+00:03:45,668 --> 00:03:47,580
+says whether it counts.
+
+44
+00:03:47,580 --> 00:03:51,603
+Paid by is the earner, withheld from pay, or the payer.
+
+45
+00:03:52,710 --> 00:03:55,853
+On the Rate card, enter the Rate as a percent.
+
+46
+00:03:55,853 --> 00:03:59,902
+Each payer has its own rate is for an agency that gives every
+
+47
+00:03:59,902 --> 00:04:03,770
+employer its own, kept under the company's Assigned Rates.
+
+48
+00:04:04,591 --> 00:04:09,502
+Wage base is the most income taxed in a year, Wage threshold taxes
+
+49
+00:04:09,502 --> 00:04:14,071
+only income above an amount, and Yearly maximum caps the tax.
+
+50
+00:04:16,102 --> 00:04:20,145
+On the When card, From is the first pay date the rule applies
+
+51
+00:04:20,145 --> 00:04:22,136
+to, and In use turns it on.
+
+52
+00:04:22,136 --> 00:04:23,162
+Click Save.
+
+53
+00:04:27,373 --> 00:04:31,002
+Some fields of The Tax are for state and local taxes.
+
+54
+00:04:31,002 --> 00:04:36,846
+Collected by names another jurisdiction whose registration covers the tax; Not for people
+
+55
+00:04:36,846 --> 00:04:39,183
+in lists jurisdictions it skips.
+
+56
+00:04:43,559 --> 00:04:49,156
+By where the person works matches the jurisdiction by the work site, never the home.
+
+57
+00:04:49,156 --> 00:04:54,069
+Applies to limits a rule to residents, or to nonresidents who work there.
+
+58
+00:04:55,089 --> 00:04:59,008
+In Only one of the group, rules share a group and the lowest
+
+59
+00:04:59,008 --> 00:05:01,502
+priority that applies is worked out.
+
+60
+00:05:01,502 --> 00:05:06,609
+Election of reads another jurisdiction's election, such as a state's for a city.
+
+61
+00:05:10,838 --> 00:05:15,454
+Share of another tax is a multiple of another tax of the same pay:
+
+62
+00:05:15,454 --> 00:05:20,198
+the Times, the tax code of that tax, and an optional Yearly maximum.
+
+63
+00:05:27,660 --> 00:05:34,654
+Tax table or brackets reads a table, Worked out as Progressive, Threshold or Tax table lookup.
+
+64
+00:05:34,654 --> 00:05:39,830
+Work it out on a year's income turns the period's pay into a year's.
+
+65
+00:05:46,012 --> 00:05:50,794
+The person's election applies lets an election exempt the person, take an amount
+
+66
+00:05:50,794 --> 00:05:53,908
+off for Each allowance, and add extra withholding.
+
+67
+00:05:53,908 --> 00:05:56,522
+Bonuses and Commissions sets a flat rate.
+
+68
+00:05:59,615 --> 00:06:04,775
+Fixed amount takes the same amount Each pay, up to a Yearly maximum.
+
+69
+00:06:12,164 --> 00:06:18,216
+The Federal income tax rule's card, United States Form W-4, percentage method, names
+
+70
+00:06:18,216 --> 00:06:25,074
+a withholding table for each filing status, with and without Step 2, and the adjustment amounts.
+
+71
+00:06:32,071 --> 00:06:35,864
+Those tables are under Commerce, Taxation, Tables.
+
+72
+00:06:35,864 --> 00:06:40,266
+Each row has a Minimum, a Maximum and a Rate as a fraction,
+
+73
+00:06:40,266 --> 00:06:44,261
+and Effective from and to can limit a table to dates.
+
+74
+00:06:48,448 --> 00:06:51,203
+When a rate changes, do not overwrite it.
+
+75
+00:06:51,203 --> 00:06:55,073
+Give the current version a last day under To, and add a rule
+
+76
+00:06:55,073 --> 00:06:57,828
+with the same tax code from the next day.
+
+77
+00:07:25,909 --> 00:07:29,905
+Two versions of one tax cannot be in effect on the same day:
+
+78
+00:07:29,905 --> 00:07:33,539
+the form refuses the rule and names the other version.
+
+79
+00:07:44,486 --> 00:07:49,813
+After you check a rule against the agency's publications, open the row's Actions
+
+80
+00:07:49,813 --> 00:07:51,547
+menu and click Verify.
+
+81
+00:07:51,547 --> 00:07:54,706
+The tag reads Verified, with who verified it.
+
+82
+00:07:58,780 --> 00:08:03,687
+Any later change sets a rule back to Not verified; it is still worked out.
+
+83
+00:08:03,687 --> 00:08:07,920
+Clear In use to stop using a version, and it shows the tag Off.
+
+84
+00:08:20,307 --> 00:08:26,344
+Delete, in the same menu, removes a rule, and pay already worked out keeps its taxes.
+
+85
+00:08:26,344 --> 00:08:30,457
+To stop a tax from a day on, give it a last day instead.
+
+86
+00:08:32,457 --> 00:08:36,533
+Keep every tax as a dated rule, verify it, and each pay is
+
+87
+00:08:36,533 --> 00:08:39,782
+taxed by the rules in effect on its pay date.
+
+88
+00:08:39,782 --> 00:08:41,437
+Thanks for watching.
+

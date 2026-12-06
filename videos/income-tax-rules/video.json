@@ -1,0 +1,93 @@
+{
+  "title": "Income Tax Rules: Withholding and Payroll Taxes as Dated Rules | CrestApps for Orchard Core",
+  "description": "Every pay carries taxes: income tax withheld from the person, and contributions such as Social Security, Medicare and unemployment insurance. Their rates, wage bases and brackets change every year, and states and cities add their own. CrestApps Taxation keeps each tax as a dated income tax rule: who pays it, on which income, at what rate and from which day. A country pack adds a country's forms and formulas and ships its rules for a year as a recipe, and Payroll works out each pay with the rules in effect on its pay date.\n\nIn this video:\n• Why income tax rules, and how rules, tax tables and country packs fit together\n• The United States federal rules for 2026, added by a recipe, and the list with its tags and search\n• Adding a flat rate rule: name, tax code, jurisdiction, income taxed, who pays, rate, wage base and limits\n• The fields for state and local taxes: collected by, residents and nonresidents, groups and elections\n• The other kinds of rule: share of another tax, tax table or brackets, fixed amount and Form W-4, and the tax tables\n• Dated versions of a tax, verifying a rule, and deleting one",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "income tax",
+    "tax withholding",
+    "payroll taxes",
+    "Form W-4",
+    "Social Security",
+    "Medicare",
+    "tax rules"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why income tax rules"
+    },
+    {
+      "time": "0:53",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:34",
+      "title": "The federal rules"
+    },
+    {
+      "time": "3:00",
+      "title": "Add a flat rate rule"
+    },
+    {
+      "time": "4:24",
+      "title": "State and local taxes"
+    },
+    {
+      "time": "5:07",
+      "title": "The other kinds of rule"
+    },
+    {
+      "time": "6:45",
+      "title": "Versions and verifying"
+    },
+    {
+      "time": "8:31",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Income tax rules (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/income-tax"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/taxation"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Taxation.IncomeTax"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/income-tax.md",
+    "src/CrestApps.Docs/docs/modules/taxation.md"
+  ],
+  "length": "8:42"
+}

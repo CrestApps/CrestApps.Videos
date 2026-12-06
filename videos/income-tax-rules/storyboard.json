@@ -1,0 +1,267 @@
+{
+  "title": "Income Tax Rules",
+  "output": "income-tax-rules",
+  "spoken": {
+    "US-WA": "U.S. W.A.",
+    "US": "U.S.",
+    "W-4": "W four"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Income Tax Rules",
+      "subtitle": "The taxes on every pay, as dated rules",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Payroll withholds income tax and pays contributions on every pay. This video shows the income tax rules that work them out, from the federal rules to dated versions and verifying."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why income tax rules",
+      "subtitle": "Taxes that change every year",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every pay carries taxes: income tax withheld from the person, and contributions such as Social Security, Medicare and unemployment insurance, some paid by the employer."
+            },
+            {
+              "id": "why-2",
+              "text": "Rates, wage bases and brackets change every year, and states and cities add their own taxes. A rate kept in a spreadsheet goes stale."
+            },
+            {
+              "id": "why-3",
+              "text": "An income tax rule keeps each tax as a dated record: who pays, on which income, at what rate, from which day. Payroll uses the rules in effect on the pay date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Rules, tables and country packs",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Income Tax feature adds the rules. It comes on with Payroll and turns on Tax Tables, which hold the brackets."
+            },
+            {
+              "id": "how-2",
+              "text": "A country pack adds a country's forms and formulas. United States Income Tax adds Form W-4 and the state certificates."
+            },
+            {
+              "id": "how-3",
+              "text": "The rules are under Commerce, Taxation, Income Tax Rules, next to Tables. A pack's rules for a year come as a recipe."
+            },
+            {
+              "id": "how-4",
+              "text": "A tax applies to a company registered in its jurisdiction, and each person's tax election feeds the withholding. Other videos cover both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The federal rules",
+      "subtitle": "A recipe for the year",
+      "short": "federal-rules",
+      "clips": [
+        {
+          "id": "03-recipe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Open Tools, Recipes and find United States Income Tax: federal rules for 2026. Click Run. It adds the federal taxes for pay dates in 2026, with their withholding tables."
+            },
+            {
+              "id": "rec-2",
+              "text": "Open Commerce, Taxation, Income Tax Rules. Each row shows a tax code and a name: federal income tax, Social Security, Medicare, federal unemployment and backup withholding."
+            },
+            {
+              "id": "rec-3",
+              "text": "The tags show the kind of rule, the jurisdiction, who pays, the rate and the dates. The Search box filters the list as you type."
+            },
+            {
+              "id": "rec-4",
+              "text": "Every rule starts as Not verified. The recipe's amounts are a starting point: check them against the agency's publications before paying people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a flat rate rule",
+      "subtitle": "A rate on pay",
+      "short": "flat-rate",
+      "clips": [
+        {
+          "id": "04-flat-rate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "flat-1",
+              "text": "Click Add Income Tax Rule. The dialog asks which kind of rule to add; the kind cannot change afterwards. Click Add on Flat rate, a rate on pay."
+            },
+            {
+              "id": "flat-2",
+              "text": "On the card The Tax, Name is what a pay statement shows. Tax code stays the same for every dated version, because the year's totals add up by it."
+            },
+            {
+              "id": "flat-3",
+              "text": "Jurisdiction is where the tax applies: US for the country, or a code with a dash, such as US-WA, which applies only to people who live or work there."
+            },
+            {
+              "id": "flat-4",
+              "text": "Income taxed is the tax category, such as unemployment insurance; each pay code says whether it counts. Paid by is the earner, withheld from pay, or the payer."
+            },
+            {
+              "id": "flat-5",
+              "text": "On the Rate card, enter the Rate as a percent. Each payer has its own rate is for an agency that gives every employer its own, kept under the company's Assigned Rates."
+            },
+            {
+              "id": "flat-6",
+              "text": "Wage base is the most income taxed in a year, Wage threshold taxes only income above an amount, and Yearly maximum caps the tax."
+            },
+            {
+              "id": "flat-7",
+              "text": "On the When card, From is the first pay date the rule applies to, and In use turns it on. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "State and local taxes",
+      "subtitle": "Who a rule applies to",
+      "clips": [
+        {
+          "id": "05-local",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "loc-1",
+              "text": "Some fields of The Tax are for state and local taxes. Collected by names another jurisdiction whose registration covers the tax; Not for people in lists jurisdictions it skips."
+            },
+            {
+              "id": "loc-2",
+              "text": "By where the person works matches the jurisdiction by the work site, never the home. Applies to limits a rule to residents, or to nonresidents who work there."
+            },
+            {
+              "id": "loc-3",
+              "text": "In Only one of the group, rules share a group and the lowest priority that applies is worked out. Election of reads another jurisdiction's election, such as a state's for a city."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The other kinds of rule",
+      "subtitle": "Shares, tables, amounts and Form W-4",
+      "clips": [
+        {
+          "id": "06-kinds",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "kind-1",
+              "text": "Share of another tax is a multiple of another tax of the same pay: the Times, the tax code of that tax, and an optional Yearly maximum."
+            },
+            {
+              "id": "kind-2",
+              "text": "Tax table or brackets reads a table, Worked out as Progressive, Threshold or Tax table lookup. Work it out on a year's income turns the period's pay into a year's."
+            },
+            {
+              "id": "kind-3",
+              "text": "The person's election applies lets an election exempt the person, take an amount off for Each allowance, and add extra withholding. Bonuses and Commissions sets a flat rate."
+            },
+            {
+              "id": "kind-4",
+              "text": "Fixed amount takes the same amount Each pay, up to a Yearly maximum."
+            },
+            {
+              "id": "kind-5",
+              "text": "The Federal income tax rule's card, United States Form W-4, percentage method, names a withholding table for each filing status, with and without Step 2, and the adjustment amounts."
+            },
+            {
+              "id": "kind-6",
+              "text": "Those tables are under Commerce, Taxation, Tables. Each row has a Minimum, a Maximum and a Rate as a fraction, and Effective from and to can limit a table to dates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Versions and verifying",
+      "subtitle": "When a rate changes",
+      "short": "verify",
+      "clips": [
+        {
+          "id": "07-verify",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ver-1",
+              "text": "When a rate changes, do not overwrite it. Give the current version a last day under To, and add a rule with the same tax code from the next day."
+            },
+            {
+              "id": "ver-2",
+              "text": "Two versions of one tax cannot be in effect on the same day: the form refuses the rule and names the other version."
+            },
+            {
+              "id": "ver-3",
+              "text": "After you check a rule against the agency's publications, open the row's Actions menu and click Verify. The tag reads Verified, with who verified it."
+            },
+            {
+              "id": "ver-4",
+              "text": "Any later change sets a rule back to Not verified; it is still worked out. Clear In use to stop using a version, and it shows the tag Off."
+            },
+            {
+              "id": "ver-5",
+              "text": "Delete, in the same menu, removes a rule, and pay already worked out keeps its taxes. To stop a tax from a day on, give it a last day instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep every tax as a dated rule, verify it, and each pay is taxed by the rules in effect on its pay date. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
