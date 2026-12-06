@@ -124,7 +124,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Dialer Reports: See What the Dialer Did and Why](videos/contact-center-dialer-reports) | 5:54 | [https://youtu.be/tH_YHeMKIDU](https://youtu.be/tH_YHeMKIDU) | CrestApps/CrestApps.OrchardCore |
 | [Dispositions: The Outcome of Every Activity](videos/contact-center-dispositions) | 5:02 | [https://youtu.be/TwLaVmopCYg](https://youtu.be/TwLaVmopCYg) | CrestApps/CrestApps.OrchardCore |
 | [Inbound Entry Points: Route Calls and Texts to the Right Queue](videos/contact-center-entry-points-ivr) | 7:02 | [https://youtu.be/OwaVP2rRMsQ](https://youtu.be/OwaVP2rRMsQ) | CrestApps/CrestApps.OrchardCore |
-| [Finding Your Way: The Admin Menu of the Contact Center and CRM](videos/contact-center-finding-your-way) | 5:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Finding Your Way: The Admin Menu of the Contact Center and CRM](videos/contact-center-finding-your-way) | 5:27 | [https://youtu.be/Cbki5cr0oC0](https://youtu.be/Cbki5cr0oC0) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Interval Statistics: 15-Minute Queue and Agent Numbers](videos/contact-center-interval-statistics) | 4:26 | [https://youtu.be/2FhcAnwNPzQ](https://youtu.be/2FhcAnwNPzQ) | CrestApps/CrestApps.OrchardCore |
 | [IVR Menus: Let Callers Press a Key to Reach the Right Team](videos/contact-center-ivr-menus) | 6:29 | [https://youtu.be/jnAvSGOVroQ](https://youtu.be/jnAvSGOVroQ) | CrestApps/CrestApps.OrchardCore |
 | [Supervise Live AI Calls: Follow, Listen, Guide and Take Over](videos/contact-center-live-ai-calls) | 4:56 | [https://youtu.be/j4GYH7is5Is](https://youtu.be/j4GYH7is5Is) | CrestApps/CrestApps.OrchardCore |
@@ -189,6 +189,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning: Enrollment by Cohort and Self Enrollment](videos/learning-enrollment-by-cohort-and-self-enrollment) | 4:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning: Find a Course and Take It on the Learner Pages](videos/learning-learner-pages) | 4:25 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning (LMS): Setup, Roles, Permissions and Course Categories](videos/learning-setup) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Marketing: Email Your Customers by What They Bought](videos/marketing) | 5:59 | [https://youtu.be/Z1LdW9YGNB4](https://youtu.be/Z1LdW9YGNB4) | CrestApps/CrestApps.OrchardCore |
