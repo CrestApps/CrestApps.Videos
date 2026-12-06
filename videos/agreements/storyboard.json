@@ -1,0 +1,269 @@
+{
+  "title": "Agreements",
+  "output": "agreements",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Agreements",
+      "subtitle": "What you agreed with an account",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An agreement is what you agreed with an account, such as a support contract with ten hours a month. This video shows how to add one, how its hours are counted, and where the agreement shows up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why agreements",
+      "subtitle": "The contract next to the work",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A support or maintenance contract usually lives in a document that the people doing the work never open."
+            },
+            {
+              "id": "why-2",
+              "text": "So nobody knows whether an account still has hours left, or that its contract ends next month."
+            },
+            {
+              "id": "why-3",
+              "text": "An agreement keeps the period, the status and the covered hours next to the account, and counts the time worked under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Period, status, hours",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Agreements are under Content, Agreements, and each one belongs to one account."
+            },
+            {
+              "id": "how-2",
+              "text": "An agreement has a period, a status, and optionally the hours it covers: a block, or an allowance each month."
+            },
+            {
+              "id": "how-3",
+              "text": "Other features add their own terms to it. Tickets adds the desks and service level it covers, and Work Orders adds recurring visits. Each has a video of its own."
+            },
+            {
+              "id": "how-4",
+              "text": "The time those features log under the agreement is counted against its hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The agreements list",
+      "subtitle": "Content, Agreements",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Content, Agreements. Each row shows the agreement's number and name, and the number is given when the agreement is saved."
+            },
+            {
+              "id": "list-2",
+              "text": "The badges show the status, such as Active or Draft, and the hours covered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add an agreement",
+      "subtitle": "Name, status, account and period",
+      "short": "Add an agreement",
+      "clips": [
+        {
+          "id": "04-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Click Add Agreement and enter a Name. Status starts as Draft. Choose Active when it is in force: only an active agreement applies to work that comes in."
+            },
+            {
+              "id": "add-2",
+              "text": "Under Account, click Select an account and pick the account the agreement is with."
+            },
+            {
+              "id": "add-3",
+              "text": "Starts and Ends set the period. Leave Ends empty when the agreement runs until it is canceled. Notice before the end is how many days ahead the account's manager is told."
+            },
+            {
+              "id": "add-4",
+              "text": "The days and months of the agreement are counted in its Time zone, and Notes are for your team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Covered hours",
+      "subtitle": "A block, or an allowance each month",
+      "short": "Covered hours",
+      "clips": [
+        {
+          "id": "05-hours",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "hours-1",
+              "text": "Under Covered Hours, choose what the agreement covers. A block of hours is used until it runs out. An allowance each month starts again every month, and what is left does not carry over."
+            },
+            {
+              "id": "hours-2",
+              "text": "Round each entry up to rounds every entry of time to 6, 15 or 30 minutes. Time past the covered hours is still worked, and is billable. Click Save."
+            },
+            {
+              "id": "hours-3",
+              "text": "Open the agreement again to see where it stands in the current period: the hours used out of the hours covered, a bar, and the hours left."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "On the account",
+      "subtitle": "The Agreements card",
+      "clips": [
+        {
+          "id": "06-account",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acct-1",
+              "text": "The account's page lists its agreements in the Service section, each with its hours used, status and dates."
+            },
+            {
+              "id": "acct-2",
+              "text": "New Agreement on that card opens the form with the account already chosen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Copy, delete, cancel",
+      "subtitle": "The life of an agreement",
+      "clips": [
+        {
+          "id": "07-life",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "life-1",
+              "text": "To renew an agreement, open its Actions menu and click Copy as a Draft. The copy is a draft with a number of its own."
+            },
+            {
+              "id": "life-2",
+              "text": "A draft can be deleted from the list: click Delete, and confirm."
+            },
+            {
+              "id": "life-3",
+              "text": "An agreement that was in force cannot. Set its Status to Canceled instead, or to Paused to hold it for a while. An agreement past its end date becomes Expired by itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Agreement reports",
+      "subtitle": "Usage and burn-down",
+      "short": "Reports",
+      "clips": [
+        {
+          "id": "08-reports",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "With Reports on, open Reports and look under Billing & Usage. Agreement Usage sums up the hours covered and used, the overage, and how many agreements are past 80 percent or used up."
+            },
+            {
+              "id": "rep-2",
+              "text": "Its table has a row for each agreement with covered hours: the period, covered, used and left, and when the hours ran out or are expected to. Where the hours went splits the time by source."
+            },
+            {
+              "id": "rep-3",
+              "text": "Agreement Burn-down charts the hours left on each day of the period against an even pace. Choose one agreement in the Agreement filter to see its days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Warnings, permissions, deployment",
+      "subtitle": "What an administrator sets",
+      "clips": [
+        {
+          "id": "09-more",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "more-1",
+              "text": "With Notifications on, the account's manager is told when an agreement has used 80 percent and then all of its hours, and when it is about to end. The preferences list them as Agreement hours and Agreements ending."
+            },
+            {
+              "id": "more-2",
+              "text": "Two permissions control access: Manage agreements with accounts, and View agreements with accounts and their hours."
+            },
+            {
+              "id": "more-3",
+              "text": "A deployment plan has an Agreements step, which exports every agreement to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Agreements keep what you agreed with each account, and the hours used under it, next to the work. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
