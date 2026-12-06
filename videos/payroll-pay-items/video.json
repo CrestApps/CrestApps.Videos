@@ -1,0 +1,93 @@
+{
+  "title": "Payroll Pay Items and the Pay Preview: Recurring Pay and Deductions | CrestApps for Orchard Core",
+  "description": "Some amounts repeat on every pay: a retirement contribution, a loan repayment, an allowance. Typed into each pay run by hand, one of them gets forgotten, and some should stop on their own. In CrestApps Payroll a pay item holds the amount or percent, the dates and the limits once, and every pay run takes it. The pay preview works out a person's next pay, line by line, before any run.\n\nIn this video:\n• Why pay items, and where they and the pay preview are\n• Adding a pay item: pay code, amount or percent, dates and an employer match\n• A loan with a goal, the most taken a period and a year, and the list of pay items\n• Preview the Next Pay: earnings, deductions, taxes, gross, net pay and how it is paid\n• Least net pay: when pay is too small for a deduction",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "pay items",
+    "payroll deductions",
+    "401k",
+    "loan repayment",
+    "pay preview",
+    "net pay"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why pay items"
+    },
+    {
+      "time": "0:50",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:29",
+      "title": "Add a pay item"
+    },
+    {
+      "time": "2:21",
+      "title": "A loan with a goal"
+    },
+    {
+      "time": "3:12",
+      "title": "Preview the next pay"
+    },
+    {
+      "time": "4:19",
+      "title": "Least net pay"
+    },
+    {
+      "time": "5:18",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Pay profiles and pay items (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-employees"
+    },
+    {
+      "label": "Income tax and the pay preview (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/income-tax"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-employees.md",
+    "src/CrestApps.Docs/docs/user-manual/finance/income-tax.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "5:30"
+}
