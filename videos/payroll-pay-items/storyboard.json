@@ -1,0 +1,226 @@
+{
+  "title": "Payroll: Pay Items and the Pay Preview",
+  "output": "payroll-pay-items",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Pay Items and the Pay Preview",
+      "subtitle": "Recurring amounts, and a look at the next pay",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A pay item is an amount paid or taken every pay period, such as a retirement contribution or a loan repayment. This video shows how to add pay items, their limits, and the preview of a person's next pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why pay items",
+      "subtitle": "Amounts that repeat on every pay",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some amounts repeat on every pay: a retirement contribution, a loan repayment, an allowance. Typed into each pay run by hand, one of them gets forgotten."
+            },
+            {
+              "id": "why-2",
+              "text": "Some of them stop on their own. A loan ends when it is repaid, and a contribution stops at a limit for the year."
+            },
+            {
+              "id": "why-3",
+              "text": "A pay item holds the amount or the percent, the dates and the limits once, and every pay run takes it. The pay preview shows the result before any run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Pay items, the preview and one setting",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Pay items belong to a pay profile. Open the profile from the staff member's Pay section and click Pay Items."
+            },
+            {
+              "id": "how-2",
+              "text": "Each item names a pay code. The pay code decides whether the item is an earning or a deduction, and how it is taxed. Pay codes have their own video."
+            },
+            {
+              "id": "how-3",
+              "text": "Preview the Next Pay, next to Pay Items, works out the current pay period from what is there today, and keeps nothing."
+            },
+            {
+              "id": "how-4",
+              "text": "Least net pay, under Settings, Payroll, keeps deductions from taking net pay below an amount."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a pay item",
+      "subtitle": "A percent of pay, with an employer match",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "On the pay profile, click Pay Items. The list is empty: no recurring earning or deduction yet. Click Add Pay Item."
+            },
+            {
+              "id": "add-2",
+              "text": "Choose the Pay code. The list shows each code with its name and its class, such as Earning or Deduction. Choose the retirement plan."
+            },
+            {
+              "id": "add-3",
+              "text": "Under Each period, enter an amount, or a percent of gross pay, never both. Type 5 as the percent."
+            },
+            {
+              "id": "add-4",
+              "text": "From and to holds the first day, which is required, and the last day. Leave the last day empty for no end."
+            },
+            {
+              "id": "add-5",
+              "text": "On the card Limits and Match, Employer match adds the employer's share: a percent of the item, up to a percent of gross pay. Note is for your team. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "A loan with a goal",
+      "subtitle": "An item that stops when it is repaid",
+      "clips": [
+        {
+          "id": "04-loan",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "loan-1",
+              "text": "Add a second item with the Loan repayment pay code, an amount each period, and a first day."
+            },
+            {
+              "id": "loan-2",
+              "text": "Goal is the total to reach, such as the amount of the loan. The item stops once it is reached, and the form then shows what was paid so far."
+            },
+            {
+              "id": "loan-3",
+              "text": "Most taken caps the item for a period and for a year. Click Save."
+            },
+            {
+              "id": "loan-4",
+              "text": "The list shows each item with its pay code, the amount or the percent, its dates, and for a goal how much of it is paid."
+            },
+            {
+              "id": "loan-5",
+              "text": "To stop an item from a day on, edit it and give it a last day. Delete, in the Actions menu, removes it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Preview the next pay",
+      "subtitle": "Every line, before any pay run",
+      "short": "preview",
+      "clips": [
+        {
+          "id": "05-preview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pre-1",
+              "text": "Go back to the pay profile and click Preview the Next Pay. The page names the pay period and the pay date, and says that nothing is kept."
+            },
+            {
+              "id": "pre-2",
+              "text": "Lines lists every line of the pay: the salary or the hours as an Earning, each pay item as a Deduction, and the employer's match as an Employer contribution."
+            },
+            {
+              "id": "pre-3",
+              "text": "Each tax is a line as well, with its tax code and the Taxable wages it was worked out on. A tax the employer pays is marked employer."
+            },
+            {
+              "id": "pre-4",
+              "text": "Gross and Net pay close the table. Net pay is paid shows how the net pay is split, By deposit or By check, from the Net Pay rows of the profile."
+            },
+            {
+              "id": "pre-5",
+              "text": "Warnings appear above the lines, for example when hours have no pay rate, or when no tax was withheld. With no pay schedule on the profile, the page asks you to choose one first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Least net pay",
+      "subtitle": "When pay is too small for a deduction",
+      "short": "least-net-pay",
+      "clips": [
+        {
+          "id": "06-least",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "min-1",
+              "text": "Open Settings, Payroll. On the Calculation card, Least net pay is the amount net pay never falls below. Enter it and click Save."
+            },
+            {
+              "id": "min-2",
+              "text": "Deductions taken after tax are cut to keep it, the largest priority number first. Preview the pay again."
+            },
+            {
+              "id": "min-3",
+              "text": "The loan line shows how much was cut, and how much is owed. A warning says that the deduction was cut because net pay was too small, and that it is owed for the next pay."
+            },
+            {
+              "id": "min-4",
+              "text": "The preview keeps nothing. When a pay run cuts a deduction, its pay item shows the amount In arrears, and the list of pay items marks it, until a later pay takes it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Set a pay item once, with its dates and limits, and check the result in the pay preview before the pay run. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
