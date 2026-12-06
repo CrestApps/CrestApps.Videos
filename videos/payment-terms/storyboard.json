@@ -1,0 +1,258 @@
+{
+  "title": "Payment Terms",
+  "output": "payment-terms",
+  "spoken": {
+    "2/10 Net 30": "two ten net thirty",
+    "Net 30": "net thirty"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payment Terms",
+      "subtitle": "One rule behind every due date",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A payment term says when a bill is due, such as thirty days after it is issued. This video shows how to keep the store's payment terms, and where invoices and pay-later orders pick them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why payment terms",
+      "subtitle": "One rule behind every due date",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every bill needs a due date. Typed by hand, one invoice says thirty days, the next says the end of the month, and nobody knows which one is right."
+            },
+            {
+              "id": "why-2",
+              "text": "A payment term is the rule behind the date: due on receipt, a number of days, the end of the month, or a day of the next month."
+            },
+            {
+              "id": "why-3",
+              "text": "You keep the list of terms once. The features that set due dates pick from it, and a bill shows the name of its term next to its due date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A list of terms, chosen in four places",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Payment Terms feature adds Commerce, Payment Terms to the menu. It needs the Manage payment terms permission, which administrators and store managers have."
+            },
+            {
+              "id": "how-2",
+              "text": "A term is one page with three cards: Term, with its name, When It Is Due, and Early-Payment Discount."
+            },
+            {
+              "id": "how-3",
+              "text": "A term is chosen in four places: the Invoicing settings, an invoice, a recurring invoice, and the Pay Later settings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a term",
+      "subtitle": "Net 30, step by step",
+      "short": "add-a-term",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Commerce, Payment Terms and click Add Payment Term. In the Term card, the Name is printed on documents, so write it the way customers know it, such as Net 30. Notes are for your team."
+            },
+            {
+              "id": "add-2",
+              "text": "Can be chosen for new documents is ticked. You clear it later to stop using a term, and documents that already use it keep it."
+            },
+            {
+              "id": "add-3",
+              "text": "In the When It Is Due card, open Due and choose A number of days after the issue date. Days is thirty. Click Save."
+            },
+            {
+              "id": "add-4",
+              "text": "The list shows the term, with a badge that says when it is due: 30 days after issue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Four ways to set a due date",
+      "subtitle": "On receipt, days, end of month, a day of the next month",
+      "short": "when-it-is-due",
+      "clips": [
+        {
+          "id": "04-kinds",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "kind-1",
+              "text": "Add a second term, named Due on receipt. With Due on receipt chosen in Due, no number is asked for: the bill is due on the day it is issued."
+            },
+            {
+              "id": "kind-2",
+              "text": "End of the month, plus a number of days counts from the last day of the month the bill is issued in. Zero days means that last day itself, and ten means the tenth of the month after."
+            },
+            {
+              "id": "kind-3",
+              "text": "A day of the next month asks for a day from 1 to 31. With 15, every bill issued in March is due on April 15. A day the month does not have becomes its last day."
+            },
+            {
+              "id": "kind-4",
+              "text": "Dates are counted in the site's time zone, so a term never moves a bill to another day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "An early-payment discount",
+      "subtitle": "Two percent within ten days",
+      "short": "early-payment-discount",
+      "clips": [
+        {
+          "id": "05-discount",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "disc-1",
+              "text": "A term can also carry a discount for paying early. Add a term named 2/10 Net 30, due thirty days after the issue date."
+            },
+            {
+              "id": "disc-2",
+              "text": "In the Early-Payment Discount card, Discount is two percent, and Offered for is ten days, counted from the issue date with the last day included. Leave Discount empty for a term without one."
+            },
+            {
+              "id": "disc-3",
+              "text": "After you save, the term has a second badge in the list: 2% within 10 days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Change, turn off or delete a term",
+      "subtitle": "Issued documents keep their dates",
+      "short": "change-or-stop",
+      "clips": [
+        {
+          "id": "06-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "man-1",
+              "text": "Click a term's name, or Edit, to change it. The change counts for bills issued from then on: documents already issued keep the due date they were given."
+            },
+            {
+              "id": "man-2",
+              "text": "Clear Can be chosen for new documents and save. The term shows Turned off in the list, and it is left out of the lists you choose a term from."
+            },
+            {
+              "id": "man-3",
+              "text": "Delete asks you to confirm, and documents already issued keep the term's name and due date. Search finds a term by its name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where a term is chosen",
+      "subtitle": "Invoicing, invoices and Pay Later",
+      "short": "where-a-term-is-chosen",
+      "clips": [
+        {
+          "id": "07-use",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Open Settings, Commerce, Invoicing. Default payment term is the term an invoice gets when nothing else is chosen. Left on Due on issue, an invoice is due the day it is issued."
+            },
+            {
+              "id": "use-2",
+              "text": "On an invoice, the Payment card has Payment term. Choose a term for this invoice, or leave it on The customer's term, else the default. It sets the due date when the invoice is issued."
+            },
+            {
+              "id": "use-3",
+              "text": "The issued invoice shows its Due date with the name of the term beside it. A recurring invoice has the same Payment term field, for every invoice it makes."
+            },
+            {
+              "id": "use-4",
+              "text": "Open Settings, Commerce, Offline Payments. In the Pay Later card, Payment term sets when a Pay Later balance is due. Left on A number of days, the Net term field below it applies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Copy terms to another site",
+      "subtitle": "The Payment terms deployment step",
+      "short": "deployment",
+      "clips": [
+        {
+          "id": "08-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To use the same terms on another site, open Tools, Deployments, Plans, open a plan, and click Add Step. Under Commerce, choose Payment terms."
+            },
+            {
+              "id": "dep-2",
+              "text": "The step has nothing to set: it exports all payment terms. Run the plan, and import its file on the other site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Keep your terms in one list, and every bill gets its due date the same way. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

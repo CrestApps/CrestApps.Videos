@@ -1,0 +1,96 @@
+{
+  "title": "Payment Terms: Net Days, End of Month and Early-Payment Discounts | CrestApps for Orchard Core",
+  "description": "Every bill needs a due date, and typing it by hand means no two invoices agree. The Payment Terms feature of CrestApps for Orchard Core keeps the store's terms in one list: due on receipt, a number of days after the issue date, the end of the month plus days, or a day of the next month, each with an optional early-payment discount. Invoices, recurring invoices and Pay Later balances pick their due date from that list.\n\nIn this video:\n• Why payment terms, and how the list and the places that use it fit together\n• Add a term: the name, and a number of days after the issue date\n• The four ways to set a due date\n• An early-payment discount on a term\n• Change a term, turn it off or delete it\n• Where a term is chosen: the Invoicing settings, an invoice, a recurring invoice and the Pay Later settings\n• Copy terms to another site with a deployment plan",
+  "hashtags": [
+    "OrchardCore",
+    "Invoicing",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payment terms",
+    "net 30",
+    "due date",
+    "early payment discount",
+    "invoicing",
+    "accounts receivable",
+    "pay later",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Commerce and Store"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:13",
+      "title": "Why payment terms"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:17",
+      "title": "Add a term"
+    },
+    {
+      "time": "2:05",
+      "title": "Four ways to set a due date"
+    },
+    {
+      "time": "3:00",
+      "title": "An early-payment discount"
+    },
+    {
+      "time": "3:36",
+      "title": "Change, turn off or delete a term"
+    },
+    {
+      "time": "4:11",
+      "title": "Where a term is chosen"
+    },
+    {
+      "time": "5:22",
+      "title": "Copy terms to another site"
+    },
+    {
+      "time": "5:52",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Payment Terms (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/payment-terms"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/transactions"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Transactions.PaymentTerms"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/payment-terms.md",
+    "src/CrestApps.Docs/docs/modules/transactions.md"
+  ],
+  "length": "6:01"
+}
