@@ -1,0 +1,224 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.370
+Territories group the places you serve, so work goes to the people who cover them.
+
+00:00:06.370 --> 00:00:11.129
+This video draws a territory, says who serves it, finds the territory of
+
+00:00:11.129 --> 00:00:15.950
+a place, and sets up maps, geocoding, travel times and the map providers.
+
+00:00:20.550 --> 00:00:24.500
+A service company covers an area, and usually splits it:
+
+00:00:24.500 --> 00:00:28.450
+one team north of the river, another in the city centre.
+
+00:00:29.200 --> 00:00:34.086
+Without territories, every job is offered to everyone, and a technician is sent
+
+00:00:34.086 --> 00:00:37.650
+across the region past three colleagues who were closer.
+
+00:00:38.400 --> 00:00:43.731
+A territory is an area drawn on the map, a list of postal codes, or both.
+
+00:00:43.731 --> 00:00:49.130
+Each place belongs to one, and each territory has the people who serve it.
+
+00:00:53.330 --> 00:00:56.821
+Territories are under Field Service, Territories.
+
+00:00:56.821 --> 00:01:01.900
+A territory can be part of a larger one, such as a district inside a city.
+
+00:01:02.650 --> 00:01:07.293
+A place with coordinates belongs to the smallest shape drawn around it.
+
+00:01:07.293 --> 00:01:10.790
+A place without coordinates goes by its postal code.
+
+00:01:11.540 --> 00:01:17.375
+Settings, Maps and Geocoding chooses how addresses get coordinates, how travel times are
+
+00:01:17.375 --> 00:01:19.920
+worked out, and which map is shown.
+
+00:01:24.101 --> 00:01:28.306
+Open Field Service, Territories, and click Add Territory.
+
+00:01:28.306 --> 00:01:32.978
+In the Details card, enter a Name, and under Part of, choose the
+
+00:01:32.978 --> 00:01:35.981
+larger territory it belongs to, if any.
+
+00:01:36.432 --> 00:01:40.663
+In the Area card, draw with the tools on the left of the map:
+
+00:01:40.663 --> 00:01:45.905
+a rectangle, or a polygon, clicking each corner and then the first one again.
+
+00:01:45.905 --> 00:01:48.242
+Other territories show in grey.
+
+00:01:48.694 --> 00:01:52.837
+Draw more than one shape if the territory has separate parts.
+
+00:01:52.837 --> 00:01:56.794
+The other tools drag a corner, move a shape, cut a hole in
+
+00:01:56.794 --> 00:01:58.154
+it, or erase it.
+
+00:01:58.605 --> 00:02:03.962
+Under Postal codes, in the same card, list the codes, separated by commas.
+
+00:02:03.962 --> 00:02:08.515
+End a code with a star to take every code that starts with it.
+
+00:02:08.966 --> 00:02:13.068
+In the Time and Travel card, choose the Time zone, and an Average
+
+00:02:13.068 --> 00:02:18.326
+travel speed if it differs from the site's, because travel in a dense city is slower.
+
+00:02:18.776 --> 00:02:22.976
+To bring a shape in from another mapping tool, open The shape as
+
+00:02:22.976 --> 00:02:25.556
+GeoJSON, under the map, and paste it.
+
+00:02:25.556 --> 00:02:27.656
+The map then shows the shape.
+
+00:02:31.857 --> 00:02:35.710
+With Dispatch on, the form ends with the Who Serves It card.
+
+00:02:35.710 --> 00:02:39.797
+Choose the Technicians and the Teams that work in the territory.
+
+00:02:40.519 --> 00:02:46.682
+Dispatch offers them first for work there, and only them when the dispatch settings say so.
+
+00:02:46.682 --> 00:02:49.859
+Leave both empty, and anyone can be offered.
+
+00:02:49.859 --> 00:02:50.939
+Click Save.
+
+00:02:55.156 --> 00:02:59.491
+The Territories page shows every drawn territory on one map.
+
+00:02:59.491 --> 00:03:04.483
+In the list below, badges show the larger territory, Drawn on the map,
+
+00:03:04.483 --> 00:03:07.176
+the postal codes and the time zone.
+
+00:03:07.631 --> 00:03:12.768
+Under Find the Territory of a Place, enter a Latitude and a Longitude,
+
+00:03:12.768 --> 00:03:15.811
+a Postal code, or both, and click Find.
+
+00:03:17.834 --> 00:03:22.240
+The page names the territory, says whether it matched by its shape on
+
+00:03:22.240 --> 00:03:26.234
+the map or by its postal code, and marks the place on the map.
+
+00:03:31.086 --> 00:03:33.064
+Edit reopens a territory.
+
+00:03:33.064 --> 00:03:37.976
+Delete removes it, and the territories inside it move up to its parent.
+
+00:03:42.147 --> 00:03:44.700
+Open Settings, Maps and Geocoding.
+
+00:03:44.700 --> 00:03:50.379
+In the Providers card, Geocoding chooses the provider that finds the coordinates of
+
+00:03:50.379 --> 00:03:52.612
+addresses, in the background.
+
+00:03:52.612 --> 00:03:57.462
+Until you choose one, addresses wait, and the page counts how many are
+
+00:03:57.462 --> 00:03:59.887
+waiting, geocoded and not found.
+
+00:04:00.338 --> 00:04:04.831
+Travel times come from a provider, or from the Built-in estimate.
+
+00:04:04.831 --> 00:04:09.198
+Routes on maps draws routes from a provider, or Straight lines.
+
+00:04:09.683 --> 00:04:13.205
+The Built-in Travel Estimate card sets that estimate:
+
+00:04:13.205 --> 00:04:17.859
+the straight-line distance, times the Road factor, at the Average speed.
+
+00:04:17.859 --> 00:04:22.693
+Keep travel times is the number of minutes a provider's answers are reused.
+
+00:04:23.186 --> 00:04:29.204
+In the Maps card, Tile address and Attribution say where the map pictures come from.
+
+00:04:29.204 --> 00:04:33.617
+The OpenStreetMap tile server is only for trying things out.
+
+00:04:33.617 --> 00:04:38.566
+Maps start at sets the latitude, longitude and zoom of an empty map.
+
+00:04:42.772 --> 00:04:47.210
+Turn on the Azure Maps, Google Maps or OSRM feature, and its card
+
+00:04:47.210 --> 00:04:50.022
+appears at the bottom of the same page.
+
+00:05:09.911 --> 00:05:15.342
+For Azure Maps, paste the primary key of your account under Subscription key.
+
+00:05:15.342 --> 00:05:22.147
+For Google Maps, paste an API key made for the Geocoding, Distance Matrix and Directions services.
+
+00:05:22.147 --> 00:05:24.241
+Google bills each request.
+
+00:05:24.700 --> 00:05:27.910
+OSRM is a routing server you run yourself.
+
+00:05:27.910 --> 00:05:32.189
+Enter its Server address and its Profile, usually driving.
+
+00:05:32.189 --> 00:05:36.200
+It gives travel times and routes, but doesn't geocode.
+
+00:05:36.653 --> 00:05:41.926
+Then choose the provider at the top, under Geocoding, Travel times or Routes
+
+00:05:41.926 --> 00:05:43.855
+on maps, and click Save.
+
+00:05:43.855 --> 00:05:46.363
+A saved key is never shown again:
+
+00:05:46.363 --> 00:05:50.093
+enter another to replace it, or tick Remove the key.
+
+00:05:51.943 --> 00:05:57.438
+When a travel provider is missing or fails, the built-in estimate is used.
+
+00:05:57.438 --> 00:06:03.413
+A geocoding problem, such as a refused key, shows on this page as Latest problem.
+
+00:06:05.413 --> 00:06:10.070
+Draw where you work, and every job knows its territory and who serves it.
+
+00:06:10.070 --> 00:06:11.603
+Thanks for watching.
+

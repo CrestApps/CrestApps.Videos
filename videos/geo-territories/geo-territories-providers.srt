@@ -1,0 +1,56 @@
+1
+00:00:03,207 --> 00:00:07,644
+Turn on the Azure Maps, Google Maps or OSRM feature, and its card
+
+2
+00:00:07,644 --> 00:00:10,457
+appears at the bottom of the same page.
+
+3
+00:00:30,345 --> 00:00:35,776
+For Azure Maps, paste the primary key of your account under Subscription key.
+
+4
+00:00:35,776 --> 00:00:42,581
+For Google Maps, paste an API key made for the Geocoding, Distance Matrix and Directions services.
+
+5
+00:00:42,581 --> 00:00:44,675
+Google bills each request.
+
+6
+00:00:45,135 --> 00:00:48,344
+OSRM is a routing server you run yourself.
+
+7
+00:00:48,344 --> 00:00:52,623
+Enter its Server address and its Profile, usually driving.
+
+8
+00:00:52,623 --> 00:00:56,635
+It gives travel times and routes, but doesn't geocode.
+
+9
+00:00:57,087 --> 00:01:02,360
+Then choose the provider at the top, under Geocoding, Travel times or Routes
+
+10
+00:01:02,360 --> 00:01:04,289
+on maps, and click Save.
+
+11
+00:01:04,289 --> 00:01:06,797
+A saved key is never shown again:
+
+12
+00:01:06,797 --> 00:01:10,527
+enter another to replace it, or tick Remove the key.
+
+13
+00:01:12,378 --> 00:01:17,872
+When a travel provider is missing or fails, the built-in estimate is used.
+
+14
+00:01:17,872 --> 00:01:23,848
+A geocoding problem, such as a refused key, shows on this page as Latest problem.
+
