@@ -1,0 +1,246 @@
+{
+  "title": "Surveys: templates",
+  "output": "surveys-templates",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: templates",
+      "subtitle": "What every survey starts from",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A survey template is what a survey starts from: pages, questions, logic and settings, ready to change. This video shows the templates list, saving a survey as a template, changing and removing templates, and moving them to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why templates",
+      "subtitle": "Ask the same way every time",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Teams ask the same kinds of questions again and again: after a visit, after an event, after a training."
+            },
+            {
+              "id": "why-2",
+              "text": "Started from an empty page each time, every survey words the questions a little differently, and the results cannot be compared."
+            },
+            {
+              "id": "why-3",
+              "text": "A template holds the pages, questions, logic and settings you agreed on, so each survey starts from the same place."
+            },
+            {
+              "id": "why-4",
+              "text": "Each survey gets its own copy. Changing or removing a template later never touches the surveys made from it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A list, a form and a menu item",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Surveys, Templates lists the templates of the site. Each one appears as a tile under Start from when someone creates a survey."
+            },
+            {
+              "id": "how-2",
+              "text": "The site comes with templates such as Customer satisfaction and Quiz. Blank survey is always offered and is not in the list."
+            },
+            {
+              "id": "how-3",
+              "text": "You make a template from a survey you designed: Save as a Template copies its draft."
+            },
+            {
+              "id": "how-4",
+              "text": "The permission Manage survey templates opens the list. Deployment plans carry templates and surveys to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The templates list",
+      "subtitle": "What the site starts with",
+      "short": "The templates list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Surveys, Templates. Each row shows the template's icon and title, with its description below."
+            },
+            {
+              "id": "list-2",
+              "text": "The badges show the technical name, the kind, which is Survey, Quiz or Poll, and how many questions the template holds. Last Modified shows when it changed."
+            },
+            {
+              "id": "list-3",
+              "text": "Search finds a template by name. Customer satisfaction, Net Promoter Score, Employee engagement, Event feedback, Quiz and Poll come with the site, and you can change or remove any of them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Save a survey as a template",
+      "subtitle": "Design once, start from it often",
+      "short": "Save a survey as a template",
+      "clips": [
+        {
+          "id": "04-save",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "save-1",
+              "text": "Design a survey the way you want others to start. In Surveys, Surveys, open the row menu of that survey and click Save as a Template."
+            },
+            {
+              "id": "save-2",
+              "text": "The Add Template page opens with the survey's title and kind filled in. The Title is what people read under Start from, so make it say what the template is for."
+            },
+            {
+              "id": "save-3",
+              "text": "Technical name is optional, and the site makes one from the title. Add a Description: it shows under the title on the tile and in the list."
+            },
+            {
+              "id": "save-4",
+              "text": "Icon takes a Font Awesome class, and Position orders the tiles: a lower position comes first."
+            },
+            {
+              "id": "save-5",
+              "text": "In the Questions card, Copy questions from names the survey. The template copies its draft: pages, questions, logic and settings. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Start a survey from it",
+      "subtitle": "Your tile under Start from",
+      "clips": [
+        {
+          "id": "05-use",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Click Add Survey. Your template is a tile under Start from, in the place its position gives it, with its icon and description."
+            },
+            {
+              "id": "use-2",
+              "text": "Pick it, enter a title and click Create. The survey opens in the designer with its own copy of the template's questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Add, change or remove",
+      "subtitle": "Keep the list tidy",
+      "short": "Change or remove a template",
+      "clips": [
+        {
+          "id": "06-edit",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "edit-1",
+              "text": "Add Template on the list opens the same form. Pick a survey under Copy questions from, or choose No survey: start empty."
+            },
+            {
+              "id": "edit-2",
+              "text": "Edit on a row changes the title, description, kind, icon and position. The Questions card says how many questions the template has."
+            },
+            {
+              "id": "edit-3",
+              "text": "The form does not edit questions. To change them, create a survey from the template, design it, and add it as a template with Copy questions from."
+            },
+            {
+              "id": "edit-4",
+              "text": "The definition box at the bottom holds the questions as text, for people who copy a template between sites. You can leave it alone."
+            },
+            {
+              "id": "edit-5",
+              "text": "To remove a template, open its row menu and click Delete. Surveys made from it keep their questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move templates to another site",
+      "subtitle": "Deployment plan steps",
+      "short": "Move templates and surveys",
+      "clips": [
+        {
+          "id": "07-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "A deployment plan carries templates from one site to another. Add the Survey Templates step: it exports the templates that surveys start from."
+            },
+            {
+              "id": "dep-2",
+              "text": "Export all takes every template. Clear it and pick the ones you want under Choose."
+            },
+            {
+              "id": "dep-3",
+              "text": "The Surveys step exports whole surveys with their draft, versions, links and access settings, chosen the same way."
+            },
+            {
+              "id": "dep-4",
+              "text": "Include link tokens and passwords is off at first, so the imported links get their own addresses. Turning it on needs the Export survey responses permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Save a good survey as a template, and every survey after it starts from the same questions. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
