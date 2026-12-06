@@ -1,0 +1,260 @@
+1
+00:00:01,000 --> 00:00:03,951
+A request does not have to start in your admin.
+
+2
+00:00:03,951 --> 00:00:07,569
+This video puts a request form on a page of the site, opens
+
+3
+00:00:07,569 --> 00:00:12,190
+a ticket from a messaging conversation, and offers a desk's tickets to agents
+
+4
+00:00:12,190 --> 00:00:14,250
+through a Contact Center queue.
+
+5
+00:00:18,850 --> 00:00:23,569
+A visitor with a question is on your contact page, not in an account.
+
+6
+00:00:23,569 --> 00:00:27,470
+If the only way in is to register first, many never ask.
+
+7
+00:00:28,220 --> 00:00:31,881
+A Ticket Form widget on any page opens a ticket of the type
+
+8
+00:00:31,881 --> 00:00:36,330
+you choose, on the desk you choose, for visitors with or without a login.
+
+9
+00:00:37,080 --> 00:00:41,654
+Once tickets come in from several places, someone has to hand them out.
+
+10
+00:00:41,654 --> 00:00:46,940
+A Contact Center queue offers each one to an available agent with the right skills.
+
+11
+00:00:51,140 --> 00:00:55,272
+The Ticket Web Form feature adds the Ticket Form widget, for a layer
+
+12
+00:00:55,272 --> 00:00:56,780
+or for a page's flow.
+
+13
+00:00:57,530 --> 00:01:02,980
+With the messaging workspace on, each conversation has an Open a Ticket button.
+
+14
+00:01:03,730 --> 00:01:07,973
+The Tickets for Contact Center feature adds one setting to a desk:
+
+15
+00:01:07,973 --> 00:01:09,800
+its Contact Center queue.
+
+16
+00:01:13,992 --> 00:01:18,130
+Edit the page that should carry the form, here Contact us, and add
+
+17
+00:01:18,130 --> 00:01:20,372
+a Ticket Form widget to its flow.
+
+18
+00:01:25,876 --> 00:01:30,360
+Choose the Ticket type the form opens, and the Desk its tickets go to.
+
+19
+00:01:30,360 --> 00:01:31,776
+Both are required.
+
+20
+00:01:32,227 --> 00:01:36,542
+After sending is what the visitor reads once the request is sent.
+
+21
+00:01:36,542 --> 00:01:40,797
+Left empty, the form thanks them and gives the request's number.
+
+22
+00:01:41,249 --> 00:01:45,299
+Until a challenge is set up, the editor warns that robots can send
+
+23
+00:01:45,299 --> 00:01:47,155
+requests through this form.
+
+24
+00:01:47,155 --> 00:01:48,449
+Publish the page.
+
+25
+00:01:52,650 --> 00:01:55,747
+A visitor who is not signed in opens the page.
+
+26
+00:01:55,747 --> 00:02:00,035
+The form asks for Your name and Your e-mail, then the Title, which
+
+27
+00:02:00,035 --> 00:02:02,180
+is the subject of the request.
+
+28
+00:02:04,137 --> 00:02:08,494
+Below come the fields customers fill in for this ticket type, a category
+
+29
+00:02:08,494 --> 00:02:12,517
+when the type has categories, and How can we help for the message.
+
+30
+00:02:12,967 --> 00:02:17,193
+Share a login or other secret keeps a password out of the message.
+
+31
+00:02:17,193 --> 00:02:21,947
+Click Send, and the page thanks the visitor with the number of the request.
+
+32
+00:02:23,349 --> 00:02:28,679
+A signed-in visitor is the requester, so the form skips the name and the e-mail.
+
+33
+00:02:32,880 --> 00:02:34,940
+Open Service Desk, Tickets.
+
+34
+00:02:34,940 --> 00:02:39,187
+The request is in the list, on the desk the widget names, with
+
+35
+00:02:39,187 --> 00:02:41,810
+the visitor's name as the requester.
+
+36
+00:02:42,264 --> 00:02:43,096
+Open it.
+
+37
+00:02:43,096 --> 00:02:47,491
+The message is the first entry of the conversation, and a reply goes
+
+38
+00:02:47,491 --> 00:02:50,164
+to the e-mail address the visitor gave.
+
+39
+00:02:54,364 --> 00:02:58,862
+Every form carries a hidden trap field that people never see, and each
+
+40
+00:02:58,862 --> 00:03:02,354
+visitor can send only a few requests in a short time.
+
+41
+00:03:03,104 --> 00:03:07,774
+Turn on ReCaptcha and set its keys under Settings, Security, and guests have
+
+42
+00:03:07,774 --> 00:03:09,255
+to pass a challenge.
+
+43
+00:03:09,255 --> 00:03:12,444
+The warning in the widget's editor then goes away.
+
+44
+00:03:13,194 --> 00:03:17,697
+A guest's e-mail address is not confirmed, so the messages a guest gets
+
+45
+00:03:17,697 --> 00:03:22,374
+give only the request's number, never what was written, and the request is
+
+46
+00:03:22,374 --> 00:03:24,304
+not filed under an account.
+
+47
+00:03:28,504 --> 00:03:33,156
+In the messaging inbox, a conversation that needs follow-up has an Open a
+
+48
+00:03:33,156 --> 00:03:35,394
+Ticket button among its actions.
+
+49
+00:03:36,144 --> 00:03:40,548
+It opens the ticket form with the customer as the requester, a subject,
+
+50
+00:03:40,548 --> 00:03:43,464
+and the latest messages as the first message.
+
+51
+00:03:43,464 --> 00:03:46,324
+The ticket stays linked to the conversation.
+
+52
+00:03:50,526 --> 00:03:53,790
+Open Service Desk, Desks, and edit a desk.
+
+53
+00:03:53,790 --> 00:03:59,026
+With Tickets for Contact Center on, the form has a Contact Center card.
+
+54
+00:03:59,478 --> 00:04:02,678
+Choose the desk's Contact Center queue and save.
+
+55
+00:04:02,678 --> 00:04:07,180
+Tickets on this desk that nobody has yet are offered to agents through
+
+56
+00:04:07,180 --> 00:04:10,498
+the queue, with its presence, capacity and skills.
+
+57
+00:04:10,949 --> 00:04:14,423
+An available agent sees the offer in the agent desktop.
+
+58
+00:04:14,423 --> 00:04:18,581
+The agent who accepts it gets the ticket, and the ticket page shows
+
+59
+00:04:18,581 --> 00:04:20,119
+them as the assignee.
+
+60
+00:04:20,569 --> 00:04:25,440
+When someone takes the ticket by hand first, or it is solved, closed,
+
+61
+00:04:25,440 --> 00:04:28,557
+merged or deleted, the offer is withdrawn.
+
+62
+00:04:28,557 --> 00:04:31,869
+A ticket waiting for approval is not offered.
+
+63
+00:04:33,869 --> 00:04:37,945
+A form on a page and a button on a conversation bring requests
+
+64
+00:04:37,945 --> 00:04:42,320
+in, and a Contact Center queue hands them to the agent who is free.
+
+65
+00:04:42,320 --> 00:04:43,879
+Thanks for watching.
+
