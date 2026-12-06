@@ -1,0 +1,237 @@
+{
+  "title": "Service Desk: Plan, Link and Merge Tickets",
+  "output": "service-desk-plan-link-and-merge-tickets",
+  "spoken": {
+    "T-3": "T 3",
+    "T-5": "T 5",
+    "T-6": "T 6",
+    "T-7": "T 7",
+    "T-8": "T 8",
+    "T-10": "T 10",
+    "T-2": "T 2"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: Plan, Link and Merge Tickets",
+      "subtitle": "Tickets that belong together",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Some tickets need planning, and some belong together. This video shows the Planning card of a ticket, links between tickets and other records, problems that solve their incidents, and merging a ticket into the one you keep."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why plan and link",
+      "subtitle": "One request rarely stands alone",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A ticket is not always a single question. Some are jobs that need a start time and an estimate, and some are covered by a contract and must not be billed."
+            },
+            {
+              "id": "why-2",
+              "text": "Requests also come in groups. One Wi-Fi outage brings in ten tickets, and the same person writes twice about the same printer."
+            },
+            {
+              "id": "why-3",
+              "text": "Planning, links and merge keep those facts on the tickets, so agents see the whole picture and requesters get one answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two cards at the side and a button on top",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Planning card at the side of a ticket holds its impact and urgency, the estimated start and time, and the billing type."
+            },
+            {
+              "id": "how-2",
+              "text": "The Links card connects the ticket to other tickets and records, and says how they relate. A link to a problem ticket solves the ticket with it."
+            },
+            {
+              "id": "how-3",
+              "text": "Merge, in the bar on top, moves a duplicate into the ticket you keep. Planning and links need Edit tickets; merging needs Merge tickets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Impact and urgency",
+      "subtitle": "The priority follows",
+      "short": "Impact and urgency",
+      "clips": [
+        {
+          "id": "03-impact",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "imp-1",
+              "text": "Open the ticket Laptop will not start. In the Planning card, Impact says how many people or how much work it affects, and Urgency says how soon it must be fixed."
+            },
+            {
+              "id": "imp-2",
+              "text": "Set Impact to High and Urgency to Medium. On a desk with a priority matrix, the hint says the desk sets the priority from the impact and urgency."
+            },
+            {
+              "id": "imp-3",
+              "text": "Click Save Planning. The priority changes to the one in the desk's matrix, here High, and History records the impact, the urgency and the priority it got."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Estimate and billing type",
+      "subtitle": "When it starts and who pays",
+      "short": "Estimate and billing type",
+      "clips": [
+        {
+          "id": "04-estimate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "est-1",
+              "text": "Estimated start is when the work should begin. Estimated time is how long it should take: type 2h, 45m, or one hour thirty as 1:30."
+            },
+            {
+              "id": "est-2",
+              "text": "Billing type says whether the work is charged: Billable, Covered by the agreement, No charge or Not billable. Time on a No charge or Not billable ticket never counts against an agreement's hours."
+            },
+            {
+              "id": "est-3",
+              "text": "Choose Not billable and click Save Planning. People who may only view the ticket see the same values as text, and a solved ticket adds Solved by with the agent's name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Link records",
+      "subtitle": "Related, parent or part",
+      "short": "Link tickets",
+      "clips": [
+        {
+          "id": "05-link",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lnk-1",
+              "text": "Open the ticket Invoice shows the wrong billing address. In the Links card, Link to chooses the kind of record: a ticket, or another kind of record the site keeps."
+            },
+            {
+              "id": "lnk-2",
+              "text": "Click Choose: Ticket, search for the refund ticket and pick it. How they relate offers Related, Parent of this ticket, Part of this ticket, Duplicate, and Its problem."
+            },
+            {
+              "id": "lnk-3",
+              "text": "Keep Related and click Add Link. The card lists the link with its kind and a link to the record, and the cross removes it. History records both."
+            },
+            {
+              "id": "lnk-4",
+              "text": "Parent and Part of this ticket split a big job into smaller tickets. A reply after a ticket is closed opens a follow-up ticket, which is linked to the closed one by itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Problems and incidents",
+      "subtitle": "Solve the cause once",
+      "short": "Problems and incidents",
+      "clips": [
+        {
+          "id": "06-problem",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prb-1",
+              "text": "When many tickets have one cause, link each of them to the ticket about the cause. Open No internet at my desk, choose the Wi-Fi ticket, and choose Its problem, solving it solves this one."
+            },
+            {
+              "id": "prb-2",
+              "text": "Open the Wi-Fi ticket. Its Links card lists the Incidents of This Problem, and the hint says solving this ticket solves its open incidents."
+            },
+            {
+              "id": "prb-3",
+              "text": "Set its status to Solved and click Save. Open the incident: it is Solved too, and History gives the reason, solved with its problem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Merge a duplicate",
+      "subtitle": "One ticket, one answer",
+      "short": "Merge tickets",
+      "clips": [
+        {
+          "id": "07-merge",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mrg-1",
+              "text": "The same printer is reported twice. Open the ticket Printer on floor 2 does not print and click Merge in the bar on top."
+            },
+            {
+              "id": "mrg-2",
+              "text": "Enter the Number of the ticket to keep, here T-5. The requester and the participants of this ticket join that one, both get a note that links them, and this ticket closes."
+            },
+            {
+              "id": "mrg-3",
+              "text": "Click Merge. The ticket you keep opens with the message that the ticket was merged, and History says which ticket was merged into it."
+            },
+            {
+              "id": "mrg-4",
+              "text": "The merged ticket is closed, with a note linking to the ticket it went into. Its files and protected information are carried over, and the list's Merge into the oldest does the same for several tickets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Plan the work on the ticket, link what belongs together, solve a problem once for all its incidents, and merge duplicates into one ticket. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
