@@ -1,0 +1,193 @@
+{
+  "title": "Service Desk: Statuses, Priorities and Views",
+  "output": "service-desk-statuses-priorities-and-views",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Service Desk: Statuses, Priorities and Views",
+      "subtitle": "Your words for where work stands",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Statuses say where a ticket stands, priorities say how urgent it is, and saved views are ready-made filters of the ticket list. This video shows how to change all three to fit the way your desk works."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why your own statuses",
+      "subtitle": "Every team has its own words",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every team has its own words for where work stands: waiting for a part, waiting for approval, with the vendor. A fixed list of statuses never fits."
+            },
+            {
+              "id": "why-2",
+              "text": "So statuses are yours to name. Each one belongs to one of six categories, and the category is what the life cycle, service levels and reports go by."
+            },
+            {
+              "id": "why-3",
+              "text": "Priorities are yours too, each with a rank. And saved views put the lists your agents open every day one click away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three lists in the Service Desk menu",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Statuses, Priorities and Views are three lists in the Service Desk menu, for people who may manage ticket settings."
+            },
+            {
+              "id": "how-2",
+              "text": "A site starts with six statuses, from New to Closed, four priorities, from Low to Urgent, and four views."
+            },
+            {
+              "id": "how-3",
+              "text": "Each list works the same way: you add, edit and delete, and Copy in the Actions menu starts from a record you already have."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Statuses",
+      "subtitle": "A name, and a category that decides",
+      "short": "Statuses",
+      "clips": [
+        {
+          "id": "03-statuses",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "st-1",
+              "text": "Open Service Desk, Statuses. Each status shows its category, and a Pauses timers badge when service-level timers stop in it. Click Add Ticket Status."
+            },
+            {
+              "id": "st-2",
+              "text": "Enter the Name agents see, such as Waiting for a part. Then choose the Category: New, Open, Pending, On hold, Solved or Closed. Waiting for a part is On hold: waiting for someone else."
+            },
+            {
+              "id": "st-3",
+              "text": "Solved tickets reopen when the requester replies, and Closed tickets are finished and read-only. Whatever you call a status, its category decides how the ticket behaves."
+            },
+            {
+              "id": "st-4",
+              "text": "What customers see is the label requesters read in their account. Leave it empty to show the name, or write something plainer, such as In progress."
+            },
+            {
+              "id": "st-5",
+              "text": "Pauses service-level timers stops the first response and resolution targets while a ticket is in this status. Choose a Color for the badge."
+            },
+            {
+              "id": "st-6",
+              "text": "Order sorts the list, lower first. The first status of the New category is the one a ticket starts in. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Priorities",
+      "subtitle": "A name, a rank and a color",
+      "short": "Priorities",
+      "clips": [
+        {
+          "id": "04-priorities",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pr-1",
+              "text": "Open Service Desk, Priorities. Click Add Ticket Priority and enter a Name, such as Critical. Service-level targets are set per priority name."
+            },
+            {
+              "id": "pr-2",
+              "text": "Rank says how urgent it is: higher is more urgent, and lists sorted by priority put the highest first. Choose a Color and click Save."
+            },
+            {
+              "id": "pr-3",
+              "text": "Delete asks first. A status or a priority that tickets still have can't be deleted, and the message says how many tickets use it. Move those tickets to another one first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Saved views",
+      "subtitle": "The lists agents open every day",
+      "short": "Saved views",
+      "clips": [
+        {
+          "id": "05-views",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "vw-1",
+              "text": "Open Service Desk, Views. These are the views above the ticket list. Click Add Ticket View."
+            },
+            {
+              "id": "vw-2",
+              "text": "Give it a Name, such as Urgent IT. Shared with limits the view to a team; leave it empty to share it with everybody. Position says where it is listed, lower first."
+            },
+            {
+              "id": "vw-3",
+              "text": "Under Which Tickets It Lists, tick the Status categories to include, such as New and Open. Leave all unchecked to list every category."
+            },
+            {
+              "id": "vw-4",
+              "text": "Desks limits the view to some desks. Assigned to chooses between Anybody, The user looking, and Nobody. With The user looking, each agent sees their own tickets."
+            },
+            {
+              "id": "vw-5",
+              "text": "Due within keeps only tickets with a service-level target due within that many hours, or overdue. Tickets in order of sorts them: recently updated, newest, soonest due or most urgent first. Click Save."
+            },
+            {
+              "id": "vw-6",
+              "text": "Open Service Desk, Tickets. The view is above the list, and one click fills in its filters. A view never shows more than the person looking may see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Statuses, priorities and saved views are yours to name, and the category of a status decides how its tickets behave. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
