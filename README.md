@@ -182,6 +182,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Recurring Invoices: Bill Customers on a Schedule](videos/invoicing-recurring-invoices) | 6:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Invoicing: Send Invoices, Share Pay Links, Record Payments and Deposits](videos/invoicing-sending-and-payments) | 6:01 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Invoicing Settings and Automation: Approvals, Workflows, AI and Reports](videos/invoicing-settings-and-automation) | 6:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Course Outline: Sections, Lesson Order and Release Rules](videos/learning-course-outline-and-release-rules) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Courses: Create a Course With Enrollment, Completion and Staff](videos/learning-courses) | 5:44 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | not uploaded | CrestApps/CrestApps.OrchardCore |
@@ -350,7 +351,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Contact Center Forecasting: Staff Every 15 Minutes to Your Service Goal](videos/workforce-contact-center-forecasting) | 6:34 | [https://youtu.be/1HLP2nHaPWo](https://youtu.be/1HLP2nHaPWo) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Intraday: Watch the Day, Offer Hours, Plan Headcount](videos/workforce-contact-center-intraday) | 5:42 | [https://youtu.be/KR7k9rV_4Do](https://youtu.be/KR7k9rV_4Do) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | [https://youtu.be/YgqF2cEDcXQ](https://youtu.be/YgqF2cEDcXQ) | CrestApps/CrestApps.OrchardCore |
-| [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | [https://youtu.be/BhabsQM1ptA](https://youtu.be/BhabsQM1ptA) | CrestApps/CrestApps.OrchardCore |
 | [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Open Shifts and Shift Trades: Fill Gaps and Swap Shifts](videos/workforce-open-shifts-and-trades) | 5:30 | [https://youtu.be/dr_u8mtM4II](https://youtu.be/dr_u8mtM4II) | CrestApps/CrestApps.OrchardCore |
 | [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
