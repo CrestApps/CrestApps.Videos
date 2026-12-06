@@ -1,0 +1,96 @@
+{
+  "title": "Payroll Garnishments: Withhold Support, Levies and Creditor Orders | CrestApps for Orchard Core",
+  "description": "A court or an agency can order an employer to withhold part of a person's pay: child support, a tax levy, a student loan or a creditor's judgment. The law limits what each kind of order may take and says which comes first. The Garnishments feature of CrestApps Payroll keeps each order with its amounts and limits, withholds it in every pay run in the right sequence, and pays what was withheld to the payee by check or deposit.\n\nIn this video:\n• Why garnishments, and how orders, limits, deductions and payees fit together\n• Add an order: the person, the kind, the case number, the pay code and the dates\n• Amounts and limits: an amount or a percent of disposable earnings, the total owed and the legal limit\n• The payee: a check, a deposit to the payee's bank account, or a payment outside payroll\n• In a pay run: the deduction line, the warning when a limit applies, and what was sent to the payee\n• Suspend, release or delete an order\n• Workflow events and the deployment step",
+  "hashtags": [
+    "OrchardCore",
+    "Payroll",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "payroll",
+    "ASP.NET Core",
+    ".NET",
+    "CMS",
+    "garnishments",
+    "wage garnishment",
+    "child support",
+    "tax levy",
+    "deductions",
+    "pay run"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Payments, Orders and Fulfillment",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why garnishments"
+    },
+    {
+      "time": "0:53",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:37",
+      "title": "Add an order"
+    },
+    {
+      "time": "2:18",
+      "title": "Amounts and limits"
+    },
+    {
+      "time": "3:22",
+      "title": "The payee"
+    },
+    {
+      "time": "4:11",
+      "title": "In a pay run"
+    },
+    {
+      "time": "5:14",
+      "title": "Suspend, release or delete"
+    },
+    {
+      "time": "5:46",
+      "title": "Workflows and deployment"
+    },
+    {
+      "time": "6:18",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Garnishments (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/finance/payroll-garnishments"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/payroll"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Payroll.Garnishments"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/finance/payroll-garnishments.md",
+    "src/CrestApps.Docs/docs/modules/payroll.md"
+  ],
+  "length": "6:28"
+}

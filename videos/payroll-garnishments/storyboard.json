@@ -1,0 +1,264 @@
+{
+  "title": "Payroll: Garnishments",
+  "output": "payroll-garnishments",
+  "spoken": {
+    "GARN": "garn",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Payroll: Garnishments",
+      "subtitle": "Withhold court-ordered amounts and pay the payee",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A garnishment order tells an employer to withhold part of a person's pay and send it to someone else. This video adds an order, follows it through a pay run, and shows how to pause or release it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why garnishments",
+      "subtitle": "Orders the employer must follow",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A court or an agency can order an employer to withhold from pay: child support, a tax levy, a student loan, a creditor's judgment. The employer must follow it on every pay."
+            },
+            {
+              "id": "why-2",
+              "text": "The law limits how much each kind of order may take from disposable earnings, and says which order comes first. A mistake costs the employee or the employer."
+            },
+            {
+              "id": "why-3",
+              "text": "Garnishments keeps each order with its limits, withholds it in every pay run in the right sequence, and pays what was withheld to the payee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Orders, limits, deductions and payees",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Orders are under Payroll, Garnishments, for people with the Manage garnishments permission. The page shows pay, so it asks you to confirm your password first."
+            },
+            {
+              "id": "how-2",
+              "text": "An order belongs to one person's pay profile and has a kind. The kind sets the legal limit and the order of withholding when you leave them empty."
+            },
+            {
+              "id": "how-3",
+              "text": "The withholding is a deduction line on the pay statement, under a pay code. The code GARN, Garnishment, is added when the feature is turned on."
+            },
+            {
+              "id": "how-4",
+              "text": "When the pay run is processed, each payee gets a check or a deposit from the company's funding account, or you record a payment made outside payroll."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add an order",
+      "subtitle": "The person, the kind and the dates",
+      "short": "order",
+      "clips": [
+        {
+          "id": "03-order",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ord-1",
+              "text": "Open Payroll, Garnishments and click Add Garnishment. In the Order card, choose the Person, then the Kind, such as Child or spousal support, Federal tax levy, Student loan or Creditor."
+            },
+            {
+              "id": "ord-2",
+              "text": "Enter the Case number, which is sent with each payment so the payee can credit it, and the Court or agency. Pay code is the deduction the withholding shows as on statements."
+            },
+            {
+              "id": "ord-3",
+              "text": "Received is the day the order arrived, and From is the first pay date it applies to. To can stay empty until the total is withheld or the order is released. Status starts as Active."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Amounts and limits",
+      "subtitle": "How much each pay, and the most the law allows",
+      "short": "amount",
+      "clips": [
+        {
+          "id": "04-amount",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "amt-1",
+              "text": "In the Amount card, enter the Amount each pay, a Percent of disposable earnings, or both: they add up. Disposable earnings are gross pay less the employee's taxes."
+            },
+            {
+              "id": "amt-2",
+              "text": "Total owed completes the order once that much was withheld. Leave it empty for an order with no end amount, such as ongoing support."
+            },
+            {
+              "id": "amt-3",
+              "text": "Limit, as a percent of disposable earnings, is the most the law lets the order take. Left empty, it takes the kind's: sixty percent for support, twenty-five for a creditor, fifteen for a student loan."
+            },
+            {
+              "id": "amt-4",
+              "text": "For support, Supports another spouse or child lowers the limit to fifty percent, and Arrears over 12 weeks old raises it by five points."
+            },
+            {
+              "id": "amt-5",
+              "text": "Pay left each week protects pay from a creditor order, and Exempt each pay is what a tax levy notice leaves the person. Order of withholding overrides the sequence the kind gives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The payee",
+      "subtitle": "Who is paid, and how",
+      "short": "payee",
+      "clips": [
+        {
+          "id": "05-payee",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pye-1",
+              "text": "In the Payee card, enter the Payee, such as a state disbursement unit, and choose Paid by: Check, Deposit to the payee's bank account, or Outside payroll, which only records it."
+            },
+            {
+              "id": "pye-2",
+              "text": "A check needs the Payee's Mailing Address, which is printed on it. A deposit needs the Payee's bank account, added under Banking with the payee as its owner. Notes are for your team."
+            },
+            {
+              "id": "pye-3",
+              "text": "Click Save. The list shows the person, the kind, the case number, what was withheld so far against the total owed, and the status, Active."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "In a pay run",
+      "subtitle": "What is withheld, and what is sent",
+      "short": "pay-run",
+      "clips": [
+        {
+          "id": "06-withheld",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Calculate a pay run as usual. The person's statement has a deduction line with the pay code's name and the case number, worked out on what is left after taxes."
+            },
+            {
+              "id": "run-2",
+              "text": "When a limit holds an order back, the statement carries a warning with what the order asked for and what it was limited to. Support is withheld first, then tax levies, bankruptcy, student loans and creditors."
+            }
+          ]
+        },
+        {
+          "id": "06-sent",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-3",
+              "text": "After the run is processed, open the order. Withheld so far has grown, and Sent to the Payee lists each payment with its pay date, statement, amount and check number."
+            },
+            {
+              "id": "run-4",
+              "text": "If a payment could not be made, the row says why, and Send Again retries it once the cause is fixed. Voiding the statement stops a check that has not gone out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Suspend, release or delete",
+      "subtitle": "Pause an order or end it",
+      "short": "release",
+      "clips": [
+        {
+          "id": "07-release",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rel-1",
+              "text": "To pause an order, edit it and set Status to Suspended: nothing is withheld until it is Active again. An order becomes Completed by itself once the total owed is withheld."
+            },
+            {
+              "id": "rel-2",
+              "text": "To end one, open the row's Actions menu and choose Release. Nothing more is withheld, and what was withheld stays on the statements. Delete is offered only while an order has withheld nothing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Workflows and deployment",
+      "subtitle": "Events and moving orders between sites",
+      "short": "automation",
+      "clips": [
+        {
+          "id": "08-automation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "auto-1",
+              "text": "With Workflows on, four events can start a workflow: Garnishment Order Created, Garnishment Withheld, Garnishment Remittance Voided and Garnishment Order Completed."
+            },
+            {
+              "id": "auto-2",
+              "text": "A deployment plan carries the orders to another site with the Garnishment orders step. Case numbers and payee bank accounts are left out unless you tick the box that includes them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Enter each order once, and every pay run withholds it within the legal limit and pays the payee. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
