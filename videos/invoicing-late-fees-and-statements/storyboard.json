@@ -1,0 +1,240 @@
+{
+  "title": "Invoicing: Late Fees and Statements",
+  "output": "invoicing-late-fees-and-statements",
+  "spoken": {
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Late fees and statements",
+      "subtitle": "Collect what is overdue",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A customer who pays late can be charged a fee, and any customer can be sent a statement of what they owe. This video shows late-fee policies, the fees they charge, and customer statements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why collections",
+      "subtitle": "Overdue invoices cost you money",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Overdue invoices cost you money while you wait, and chasing them by hand is the first job to be put off on a busy day."
+            },
+            {
+              "id": "why-2",
+              "text": "Adding a fee to the invoice itself would change a document the customer already has, and working each fee out by hand gets it wrong."
+            },
+            {
+              "id": "why-3",
+              "text": "A late-fee policy charges each fee as a debit note of its own, linked to the overdue invoice. A statement shows a customer everything they owe on one page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Policies, debit notes and statements",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on Invoicing Collections. Commerce gets Late Fees, for people who may manage invoicing settings, and Statements, for anyone who may view invoices."
+            },
+            {
+              "id": "how-2",
+              "text": "Fees are charged every hour, under every policy that is on. One invoice, or one customer, can be kept out of them."
+            },
+            {
+              "id": "how-3",
+              "text": "A debit note is numbered like an invoice, and it is paid, voided or credited like one. The invoice it charges a fee on never changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a late-fee policy",
+      "subtitle": "The Policy card",
+      "short": "Add a late-fee policy",
+      "clips": [
+        {
+          "id": "03-policy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pol-1",
+              "text": "Open Commerce, Late Fees and click Add Late-Fee Policy. In the Policy card, Name is seen by staff, such as 1.5 percent a month. Notes holds anything staff should know."
+            },
+            {
+              "id": "pol-2",
+              "text": "Charge late fees under this policy stays ticked. Turning it off stops further fees, and the fees already charged stay as they are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The fee",
+      "subtitle": "A fixed amount or a percent",
+      "clips": [
+        {
+          "id": "04-fee",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fee-1",
+              "text": "In the Fee card, Each fee is either a fixed amount, or a percent of what is still due when the fee is charged. Enter the Amount, or the Percent: here, 1.5."
+            },
+            {
+              "id": "fee-2",
+              "text": "Tax the fee stays off, which is usual for late fees. Turned on, the fee is taxed as the site's tax settings say."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "When fees are charged",
+      "subtitle": "The Schedule card",
+      "short": "When late fees are charged",
+      "clips": [
+        {
+          "id": "05-schedule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sched-1",
+              "text": "In the Schedule card, Grace days is how many days after the due date pass before the first fee. Zero charges it the day after the due date."
+            },
+            {
+              "id": "sched-2",
+              "text": "Repeat every charges another fee that many days after each one while the invoice is unpaid, such as 30 for a monthly fee. Most fees and Cap limit what one invoice is charged."
+            },
+            {
+              "id": "sched-3",
+              "text": "Minimum balance skips invoices that owe less. E-mail each fee to the customer sends each debit note with its PDF and pay link. Click Save: the row shows the fee and when it is charged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Charge a late fee",
+      "subtitle": "Debit notes on an overdue invoice",
+      "short": "Charge a late fee",
+      "clips": [
+        {
+          "id": "06-charge",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chg-1",
+              "text": "Open an overdue invoice. Its Late fees card says the fees are charged at the next run of the task, or now. Click Charge the Late Fee Due Now."
+            },
+            {
+              "id": "chg-2",
+              "text": "The card lists the debit note with its number, its status and its amount. Open it: its line names the invoice, and the percent of what was still due."
+            },
+            {
+              "id": "chg-3",
+              "text": "The debit note's Late fee card links back to the invoice it charges a fee on. It is sent, paid, voided or credited like any invoice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Keep someone out of late fees",
+      "subtitle": "One invoice, or one customer",
+      "short": "Keep an invoice or a customer out of late fees",
+      "clips": [
+        {
+          "id": "07-spare",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "spare-1",
+              "text": "To spare one invoice, open it in the editor while it is a draft, and tick No late fees in its Payment card."
+            },
+            {
+              "id": "spare-2",
+              "text": "To spare a customer altogether, open their account's page. Under Reminders and late fees, tick Charge no late fees, and Send no payment reminders if you want, then click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Customer statements",
+      "subtitle": "Everything a customer owes",
+      "short": "Send a customer their statement",
+      "clips": [
+        {
+          "id": "08-statement",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "st-1",
+              "text": "Open Commerce, Statements. Find a customer, then choose what the statement is of: the invoices still owed, with how late each is, or what was charged and paid in a period."
+            },
+            {
+              "id": "st-2",
+              "text": "From and To set the period, or the day of a statement of open invoices. Currency left empty uses the currency of their latest invoice. Click Show the Statement."
+            },
+            {
+              "id": "st-3",
+              "text": "The statement of open invoices lists each one with what is still due and how many days late it is, then totals by age, from not due yet to over 90 days late."
+            },
+            {
+              "id": "st-4",
+              "text": "A statement of a period starts with the balance brought forward and ends with the balance due. Download PDF gives the customer's copy, and E-mail sends it when the site's e-mail is set up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Let the policy charge late fees for you, and send customers a statement that shows everything they owe. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

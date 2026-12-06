@@ -1,0 +1,280 @@
+1
+00:00:01,000 --> 00:00:05,133
+A customer who pays late can be charged a fee, and any customer
+
+2
+00:00:05,133 --> 00:00:07,949
+can be sent a statement of what they owe.
+
+3
+00:00:07,949 --> 00:00:13,220
+This video shows late-fee policies, the fees they charge, and customer statements.
+
+4
+00:00:17,820 --> 00:00:22,361
+Overdue invoices cost you money while you wait, and chasing them by hand
+
+5
+00:00:22,361 --> 00:00:25,330
+is the first job to be put off on a busy day.
+
+6
+00:00:26,080 --> 00:00:30,501
+Adding a fee to the invoice itself would change a document the customer
+
+7
+00:00:30,501 --> 00:00:34,290
+already has, and working each fee out by hand gets it wrong.
+
+8
+00:00:35,040 --> 00:00:39,478
+A late-fee policy charges each fee as a debit note of its own,
+
+9
+00:00:39,478 --> 00:00:41,827
+linked to the overdue invoice.
+
+10
+00:00:41,827 --> 00:00:46,200
+A statement shows a customer everything they owe on one page.
+
+11
+00:00:50,400 --> 00:00:52,517
+Turn on Invoicing Collections.
+
+12
+00:00:52,517 --> 00:00:57,927
+Commerce gets Late Fees, for people who may manage invoicing settings, and Statements,
+
+13
+00:00:57,927 --> 00:01:00,220
+for anyone who may view invoices.
+
+14
+00:01:00,970 --> 00:01:05,203
+Fees are charged every hour, under every policy that is on.
+
+15
+00:01:05,203 --> 00:01:09,110
+One invoice, or one customer, can be kept out of them.
+
+16
+00:01:09,860 --> 00:01:14,506
+A debit note is numbered like an invoice, and it is paid, voided
+
+17
+00:01:14,506 --> 00:01:16,298
+or credited like one.
+
+18
+00:01:16,298 --> 00:01:19,750
+The invoice it charges a fee on never changes.
+
+19
+00:01:23,936 --> 00:01:28,102
+Open Commerce, Late Fees and click Add Late-Fee Policy.
+
+20
+00:01:28,102 --> 00:01:33,362
+In the Policy card, Name is seen by staff, such as 1.5 percent a month.
+
+21
+00:01:33,362 --> 00:01:36,436
+Notes holds anything staff should know.
+
+22
+00:01:36,886 --> 00:01:40,214
+Charge late fees under this policy stays ticked.
+
+23
+00:01:40,214 --> 00:01:45,576
+Turning it off stops further fees, and the fees already charged stay as they are.
+
+24
+00:01:49,745 --> 00:01:53,881
+In the Fee card, Each fee is either a fixed amount, or a
+
+25
+00:01:53,881 --> 00:01:57,817
+percent of what is still due when the fee is charged.
+
+26
+00:01:57,817 --> 00:02:00,418
+Enter the Amount, or the Percent:
+
+27
+00:02:00,418 --> 00:02:01,485
+here, 1.5.
+
+28
+00:02:01,937 --> 00:02:05,898
+Tax the fee stays off, which is usual for late fees.
+
+29
+00:02:05,898 --> 00:02:10,337
+Turned on, the fee is taxed as the site's tax settings say.
+
+30
+00:02:14,516 --> 00:02:18,553
+In the Schedule card, Grace days is how many days after the due
+
+31
+00:02:18,553 --> 00:02:20,718
+date pass before the first fee.
+
+32
+00:02:20,718 --> 00:02:23,586
+Zero charges it the day after the due date.
+
+33
+00:02:24,040 --> 00:02:29,016
+Repeat every charges another fee that many days after each one while the
+
+34
+00:02:29,016 --> 00:02:32,460
+invoice is unpaid, such as 30 for a monthly fee.
+
+35
+00:02:32,460 --> 00:02:36,160
+Most fees and Cap limit what one invoice is charged.
+
+36
+00:02:36,612 --> 00:02:39,980
+Minimum balance skips invoices that owe less.
+
+37
+00:02:39,980 --> 00:02:45,660
+E-mail each fee to the customer sends each debit note with its PDF and pay link.
+
+38
+00:02:45,660 --> 00:02:46,783
+Click Save:
+
+39
+00:02:46,783 --> 00:02:50,152
+the row shows the fee and when it is charged.
+
+40
+00:02:54,322 --> 00:02:56,163
+Open an overdue invoice.
+
+41
+00:02:56,163 --> 00:03:00,213
+Its Late fees card says the fees are charged at the next run
+
+42
+00:03:00,213 --> 00:03:01,808
+of the task, or now.
+
+43
+00:03:01,808 --> 00:03:04,262
+Click Charge the Late Fee Due Now.
+
+44
+00:03:04,712 --> 00:03:09,261
+The card lists the debit note with its number, its status and its amount.
+
+45
+00:03:09,261 --> 00:03:10,067
+Open it:
+
+46
+00:03:10,067 --> 00:03:14,212
+its line names the invoice, and the percent of what was still due.
+
+47
+00:03:17,233 --> 00:03:22,915
+The debit note's Late fee card links back to the invoice it charges a fee on.
+
+48
+00:03:22,915 --> 00:03:27,023
+It is sent, paid, voided or credited like any invoice.
+
+49
+00:03:31,214 --> 00:03:35,213
+To spare one invoice, open it in the editor while it is a
+
+50
+00:03:35,213 --> 00:03:38,704
+draft, and tick No late fees in its Payment card.
+
+51
+00:03:39,910 --> 00:03:44,132
+To spare a customer altogether, open their account's page.
+
+52
+00:03:44,132 --> 00:03:49,014
+Under Reminders and late fees, tick Charge no late fees, and Send no
+
+53
+00:03:49,014 --> 00:03:52,510
+payment reminders if you want, then click Save.
+
+54
+00:03:56,701 --> 00:03:58,604
+Open Commerce, Statements.
+
+55
+00:03:58,604 --> 00:04:02,173
+Find a customer, then choose what the statement is of:
+
+56
+00:04:02,173 --> 00:04:06,515
+the invoices still owed, with how late each is, or what was charged
+
+57
+00:04:06,515 --> 00:04:08,121
+and paid in a period.
+
+58
+00:04:09,925 --> 00:04:14,965
+From and To set the period, or the day of a statement of open invoices.
+
+59
+00:04:14,965 --> 00:04:19,416
+Currency left empty uses the currency of their latest invoice.
+
+60
+00:04:19,416 --> 00:04:21,445
+Click Show the Statement.
+
+61
+00:04:21,902 --> 00:04:26,265
+The statement of open invoices lists each one with what is still due
+
+62
+00:04:26,265 --> 00:04:30,038
+and how many days late it is, then totals by age, from not
+
+63
+00:04:30,038 --> 00:04:32,102
+due yet to over 90 days late.
+
+64
+00:04:32,576 --> 00:04:37,036
+A statement of a period starts with the balance brought forward and ends
+
+65
+00:04:37,036 --> 00:04:38,580
+with the balance due.
+
+66
+00:04:38,580 --> 00:04:43,211
+Download PDF gives the customer's copy, and E-mail sends it when the site's
+
+67
+00:04:43,211 --> 00:04:44,526
+e-mail is set up.
+
+68
+00:04:46,526 --> 00:04:50,882
+Let the policy charge late fees for you, and send customers a statement
+
+69
+00:04:50,882 --> 00:04:52,975
+that shows everything they owe.
+
+70
+00:04:52,975 --> 00:04:54,446
+Thanks for watching.
+
