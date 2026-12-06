@@ -1,0 +1,239 @@
+{
+  "title": "Business Hours Schedules",
+  "output": "business-hours-schedules",
+  "spoken": {
+    "UTC": "U.T.C."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Business Hours Schedules",
+      "subtitle": "Your opening hours, entered once",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A business hours schedule says when you are open. This video shows how to enter weekly hours, lunch breaks, holidays and special days once, and where service levels, ticket desks and workflows use them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why business hours schedules",
+      "subtitle": "One answer to: are we open?",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Work that is measured in time needs to know when you are open. A request that arrives on Friday evening should not be late on Saturday morning."
+            },
+            {
+              "id": "why-2",
+              "text": "When every feature keeps its own idea of opening hours, they drift apart the first time the hours change or a holiday is added."
+            },
+            {
+              "id": "why-3",
+              "text": "A business hours schedule is one shared answer: the hours of each day, in a time zone, with holidays and days with special hours. Change it once, and everything that uses it follows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Schedules, and what uses them",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Schedules live under Content, Business Hours. Each one has a General card, a Weekly Hours card, and a Holidays and Special Days card."
+            },
+            {
+              "id": "how-2",
+              "text": "Service level policies count their targets on a schedule, a ticket desk names its hours, and Contact Center queues, entry points and dialer profiles pick one too."
+            },
+            {
+              "id": "how-3",
+              "text": "A workflow task, Check Business Hours, lets an automation act differently when you are closed. Managing schedules takes the permission Manage business hours schedules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create a schedule",
+      "subtitle": "Name, time zone, enabled",
+      "short": "Create a schedule",
+      "clips": [
+        {
+          "id": "03-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "c-1",
+              "text": "Open Content, Business Hours. The list shows each schedule with the days it is open, its time zone and its special days. Click Add Schedule."
+            },
+            {
+              "id": "c-2",
+              "text": "In General, enter a Name, such as Support hours, and a Description for your team."
+            },
+            {
+              "id": "c-3",
+              "text": "Choose the Time zone the hours are written in. Enabled stays ticked: a disabled schedule is not used, and whatever uses it counts around the clock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Weekly hours and lunch breaks",
+      "subtitle": "Up to two stretches a day",
+      "short": "Weekly hours",
+      "clips": [
+        {
+          "id": "04-weekly",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "w-1",
+              "text": "Weekly Hours has a row for each day. Tick Open on the days you work, and set From and To. Here Monday to Friday end at five thirty."
+            },
+            {
+              "id": "w-2",
+              "text": "For a lunch break, the first From and To hold the morning, and Then from and the second To hold the afternoon: nine to twelve, then one to five thirty."
+            },
+            {
+              "id": "w-3",
+              "text": "Saturday gets a short morning: tick Open and enter nine to twelve. Sunday stays unticked, so it is closed."
+            },
+            {
+              "id": "w-4",
+              "text": "Two rules help with unusual hours. A closing time earlier than the opening time runs past midnight, and the same time for both means open all day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Holidays and special days",
+      "subtitle": "Dates that break the weekly pattern",
+      "short": "Holidays and special days",
+      "clips": [
+        {
+          "id": "05-special",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "s-1",
+              "text": "Holidays and Special Days takes one date per line, written year, month, day. A date alone, or a date followed by a name, is closed all day."
+            },
+            {
+              "id": "s-2",
+              "text": "Add hours after the date for a day with special hours, such as nine to one on the twenty-fourth of December."
+            },
+            {
+              "id": "s-3",
+              "text": "A line that is not a date stops the save and names the line. Remove it and click Save. The schedule is listed with its badges: open six days a week, its time zone, and two special days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Copy, edit, disable, delete",
+      "subtitle": "Looking after schedules",
+      "short": "Copy, edit or delete",
+      "clips": [
+        {
+          "id": "06-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "m-1",
+              "text": "To start from an existing schedule, choose Copy on its row. The copy opens in the editor, ready for another name and other hours."
+            },
+            {
+              "id": "m-2",
+              "text": "Edit changes a schedule. Timers already counting on it keep the time they used so far, and count the rest in the changed hours."
+            },
+            {
+              "id": "m-3",
+              "text": "Unticking Enabled gives the row a Disabled badge, and Delete removes the schedule after a confirmation. Either way, records that used it count around the clock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where a schedule is used",
+      "subtitle": "Policies, desks, workflows, deployment",
+      "short": "Use a schedule",
+      "clips": [
+        {
+          "id": "07-uses",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "u-1",
+              "text": "Put the schedule to work. On a service level policy, Counted on chooses the schedule its targets are counted in, or Around the clock."
+            },
+            {
+              "id": "u-2",
+              "text": "On a ticket desk, the Business Hours and Service Level card has the same picker, named Business hours."
+            },
+            {
+              "id": "u-3",
+              "text": "In a workflow, add the task Check Business Hours and choose a Schedule. An optional Time zone reads the schedule in another zone, such as the contact's."
+            },
+            {
+              "id": "u-4",
+              "text": "The task leaves by one of three outcomes: Open, Closed, or Unknown when the schedule is disabled or deleted. The workflow can then answer differently after hours."
+            },
+            {
+              "id": "u-5",
+              "text": "To move schedules to another site, a deployment plan has a Business hours schedules step, which exports every schedule with its weekly hours and special days."
+            },
+            {
+              "id": "u-6",
+              "text": "Writing schedules takes one permission, Manage business hours schedules. Tick it on the roles that look after your opening hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Enter your hours, breaks and holidays once, and let service levels, desks, queues and workflows count only the time you are open. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
