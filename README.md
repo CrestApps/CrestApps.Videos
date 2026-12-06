@@ -28,6 +28,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Chat Analytics: Resolution, Ratings, Extracted Data and Conversion Goals](videos/ai-chat-analytics) | 4:34 | [https://youtu.be/9E3qt3gbGuQ](https://youtu.be/9E3qt3gbGuQ) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat: Tool Cards, Approvals and Page Context in the Admin Widget](videos/ai-chat-approvals-and-page-context) | 5:03 | [https://youtu.be/_pv9AIl5BxE](https://youtu.be/_pv9AIl5BxE) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat Interactions: Try Any Model and Set It Up as You Chat](videos/ai-chat-interactions) | 6:30 | [https://youtu.be/jkkWgJwaFEE](https://youtu.be/jkkWgJwaFEE) | CrestApps/CrestApps.OrchardCore |
+| [AI Chat Interactions: Ask About Your Files and Use Connected Tools](videos/ai-chat-interactions-knowledge-and-mcp) | 4:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [AI Chat Widgets: An Assistant in the Admin and on Your Website](videos/ai-chat-widgets) | 5:40 | [https://youtu.be/21zqk72pLI8](https://youtu.be/21zqk72pLI8) | CrestApps/CrestApps.OrchardCore |
 | [AI Connections and Deployments: Connect Your Site to an AI Service](videos/ai-connections-deployments) | 5:56 | [https://youtu.be/X0tP_6Bdzs4](https://youtu.be/X0tP_6Bdzs4) | CrestApps/CrestApps.OrchardCore |
 | [AI Contact Memory, Signed Webhooks and Integrations](videos/ai-contact-memory-and-integrations) | 6:51 | [https://youtu.be/p5zziSBSpaY](https://youtu.be/p5zziSBSpaY) | CrestApps/CrestApps.OrchardCore |
@@ -78,7 +79,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Check Layouts: Design, Sign and Calibrate Your Checks](videos/banking-check-layouts) | 5:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Check Register: Clear, Void, Stop and Reissue Checks](videos/banking-check-register) | 7:00 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Direct Deposit: ACH Bank Files, Prenotes and Returns](videos/banking-direct-deposit) | 6:54 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Disbursements: Record, Batch and Release Outgoing Payments](videos/banking-disbursements) | 5:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Disbursements: Record, Batch and Release Outgoing Payments](videos/banking-disbursements) | 5:38 | [https://youtu.be/huMQ-M5oypk](https://youtu.be/huMQ-M5oypk) | CrestApps/CrestApps.OrchardCore |
 | [Plaid: Link Bank Accounts and Send ACH With Plaid Transfer](videos/banking-plaid) | 7:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Writing and Printing Checks: Numbers, Print Runs and Reprints](videos/banking-writing-and-printing-checks) | 6:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Bookings: Sell Tours, Rooms and Appointments by Date](videos/bookings) | 6:59 | [https://youtu.be/XjLNpgWezec](https://youtu.be/XjLNpgWezec) | CrestApps/CrestApps.OrchardCore |
