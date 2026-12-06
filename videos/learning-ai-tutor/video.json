@@ -1,0 +1,93 @@
+{
+  "title": "Learning: An AI Tutor That Answers From Each Learner's Own Courses | CrestApps for Orchard Core",
+  "description": "A learner stuck on a lesson late at night has nobody to ask, and a general AI assistant would hand out quiz answers as readily as an explanation. The CrestApps learning tutor is an AI profile that answers only from the lessons of the courses a learner is enrolled in, tells them their progress and next lesson, explains a quiz result as far as the quiz allows, and never answers from questions, quizzes or answer keys.\n\nIn this video:\n• Why a learning tutor, and how the profile, the course switch, the data source and the chat widget fit together\n• Create the tutor profile from the Learning tutor template\n• Turn the tutor on for a course\n• Show the tutor to learners with the chat widget\n• What a learner can ask: a lesson, their progress, the next lesson, a quiz result\n• What the tutor never sees: other people's courses, ended access, quiz answers",
+  "hashtags": [
+    "OrchardCore",
+    "LMS",
+    "AI",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "learning management system",
+    "LMS",
+    "AI tutor",
+    "AI chat",
+    "course assistant",
+    "retrieval augmented generation",
+    "e-learning",
+    "Azure OpenAI",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why a learning tutor"
+    },
+    {
+      "time": "0:47",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:23",
+      "title": "Create the tutor profile"
+    },
+    {
+      "time": "2:10",
+      "title": "Turn the tutor on for a course"
+    },
+    {
+      "time": "2:44",
+      "title": "Show the tutor to learners"
+    },
+    {
+      "time": "3:07",
+      "title": "What a learner can ask"
+    },
+    {
+      "time": "4:17",
+      "title": "What the tutor never sees"
+    },
+    {
+      "time": "4:43",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Learning assistant (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/learning-assistant"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-ai"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.AI"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/learning-assistant.md",
+    "src/CrestApps.Docs/docs/modules/learning-ai.md"
+  ],
+  "length": "4:54",
+  "produced": "2026-12-06"
+}

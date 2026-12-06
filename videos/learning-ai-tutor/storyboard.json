@@ -1,0 +1,249 @@
+{
+  "title": "Learning: The AI Tutor",
+  "output": "learning-ai-tutor",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "SAFE-101": "safe one oh one",
+    "PRIV-101": "priv one oh one"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Learning: The AI Tutor",
+      "subtitle": "Answers from the learner's own lessons",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The learning tutor is an AI chat that answers a learner from the lessons of their own courses. This video shows how to create the tutor, switch it on for a course, show it to learners, and what a learner can ask."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a learning tutor",
+      "subtitle": "Help at the moment a learner is stuck",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A learner stuck on a lesson at ten at night has nobody to ask, and an instructor with two hundred learners cannot answer each one."
+            },
+            {
+              "id": "why-2",
+              "text": "A general chat assistant answers from anywhere, and would hand out the answers to the quiz as readily as an explanation."
+            },
+            {
+              "id": "why-3",
+              "text": "The learning tutor answers only from the lessons of the courses the learner is enrolled in, knows their progress, and never answers from questions, quizzes or answer keys."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A profile, a switch on the course, a data source, a widget",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The tutor is an AI profile made from the Learning tutor template. AI profiles, connections and data sources have their own videos."
+            },
+            {
+              "id": "how-2",
+              "text": "Each course has a switch, Let the learning tutor answer this course's learners. It is off until an author turns it on."
+            },
+            {
+              "id": "how-3",
+              "text": "The tutor's knowledge is an AI data source over an index that holds your lessons. Every search is trimmed to what the signed-in learner may open."
+            },
+            {
+              "id": "how-4",
+              "text": "Learners reach the tutor through the AI chat widget on the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create the tutor profile",
+      "subtitle": "The Learning tutor template",
+      "short": "profile",
+      "clips": [
+        {
+          "id": "03-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prof-1",
+              "text": "With the Learning Assistant feature on, open Artificial Intelligence, AI Profiles, and click Add Profile. Pick the template Learning tutor."
+            },
+            {
+              "id": "prof-2",
+              "text": "Give the profile a title, here Course Tutor. The template brings the instructions, a welcome message, and three tools: My learning progress, My next lesson and Explain my quiz result."
+            },
+            {
+              "id": "prof-3",
+              "text": "The Knowledge tab is where you choose the data source that holds your lessons. In the Learning Tutor card, the box Learning tutor: answer only from the learner's own courses is already ticked."
+            },
+            {
+              "id": "prof-4",
+              "text": "That box is on every AI profile, so a profile made another way can be marked as a tutor too. Save the profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Turn the tutor on for a course",
+      "subtitle": "The Learning tutor card of the course",
+      "short": "course",
+      "clips": [
+        {
+          "id": "04-course",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "course-1",
+              "text": "Open Learning, Courses, and edit Workplace Safety Basics. Near the bottom of the editor is the Learning tutor card."
+            },
+            {
+              "id": "course-2",
+              "text": "Tick Let the learning tutor answer this course's learners, and publish. The tutor may then use this course's page, video and file lessons, for learners who are actively enrolled, and only once a lesson is released to them."
+            },
+            {
+              "id": "course-3",
+              "text": "A course whose box is not ticked gives the tutor nothing, and no other AI profile of the site answers from its lessons either."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Show the tutor to learners",
+      "subtitle": "The chat widget and the permission",
+      "short": "widget",
+      "clips": [
+        {
+          "id": "05-widget",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "widget-1",
+              "text": "To put the tutor in front of learners, open Design, Widgets, and add an Artificial Intelligence Chat widget to a layer, with Course Tutor as its Profile."
+            },
+            {
+              "id": "widget-2",
+              "text": "Learners also need the permission to chat with this profile. Give it to the Learner role under Access Control, Roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "What a learner can ask",
+      "subtitle": "Lessons, progress, the next lesson, a quiz result",
+      "short": "ask",
+      "clips": [
+        {
+          "id": "06a-ask",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ask-1",
+              "text": "Jamie Chen is enrolled in Workplace Safety Basics. Jamie opens the chat, reads the welcome message, and asks how to lift a heavy box safely."
+            },
+            {
+              "id": "ask-2",
+              "text": "The tutor answers from the lessons of Jamie's course and says which lesson the answer comes from. When the lessons do not cover a question, it says so and suggests asking the instructor."
+            }
+          ]
+        },
+        {
+          "id": "06-ask",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ask-3",
+              "text": "Jamie asks how far along the course is. The tutor reads Jamie's own enrollments: the progress, the due date, when access ends, and the grade."
+            },
+            {
+              "id": "ask-4",
+              "text": "Asked what to study next, it finds the first lesson Jamie has not completed and may open, and gives a link straight to it."
+            },
+            {
+              "id": "ask-5",
+              "text": "Jamie asks why the quiz score was not higher. The tutor explains the result only as far as the quiz's review settings let Jamie see it. Where a quiz shows the score only, it gives the score and nothing more."
+            },
+            {
+              "id": "ask-6",
+              "text": "And when Jamie asks for the answers to the quiz, the tutor refuses, and explains the idea behind the lesson instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "What the tutor never sees",
+      "subtitle": "Only the courses of the person who asks",
+      "short": "limits",
+      "clips": [
+        {
+          "id": "07a-limits",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "limit-1",
+              "text": "Marcus Hill is not enrolled in Workplace Safety Basics. He asks the same question, and the tutor has no lesson to answer from."
+            }
+          ]
+        },
+        {
+          "id": "07-limits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "limit-2",
+              "text": "The tutor only ever sees the courses of the person who is signed in. A learner whose access ended, or whose enrollment is suspended, gets nothing from that course either."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The learning tutor gives each learner help from their own lessons and their own records, and keeps the quiz answers out of reach. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
