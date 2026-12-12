@@ -341,7 +341,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Service Desk: Ticket Types, Categories and Conditional Questions](videos/service-desk-ticket-types-and-categories) | 6:03 | [https://youtu.be/UIV_O1PHDFI](https://youtu.be/UIV_O1PHDFI) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Time on Tickets, Support Agreements and Work Orders](videos/service-desk-time-agreements-and-work-orders) | 6:27 | [https://youtu.be/Pobxu9ScdOM](https://youtu.be/Pobxu9ScdOM) | CrestApps/CrestApps.OrchardCore |
 | [Ticket Web Form and Contact Center Routing for the Service Desk](videos/service-desk-web-form-and-contact-center-routing) | 4:45 | [https://youtu.be/tdNpRnOQtoI](https://youtu.be/tdNpRnOQtoI) | CrestApps/CrestApps.OrchardCore |
-| [Service Desk: Automate Tickets with Workflow Events, Tasks and Actions](videos/service-desk-workflows-and-automation) | 8:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Automate Tickets with Workflow Events, Tasks and Actions](videos/service-desk-workflows-and-automation) | 8:23 | [https://youtu.be/PPqfl5OKFUU](https://youtu.be/PPqfl5OKFUU) | CrestApps/CrestApps.OrchardCore |
 | [Service Levels on Tickets: Due Times, Pauses and What Is Late](videos/service-levels-on-tickets) | 5:37 | [https://youtu.be/sQ1S_9IXFx0](https://youtu.be/sQ1S_9IXFx0) | CrestApps/CrestApps.OrchardCore |
 | [Service Level Policies: Response and Resolution Targets by Priority](videos/service-levels-policies) | 5:36 | [https://youtu.be/HJWg6vfFe0w](https://youtu.be/HJWg6vfFe0w) | CrestApps/CrestApps.OrchardCore |
 | [Service Levels: Warnings, Escalation Workflows and Compliance Report](videos/service-levels-warnings-and-escalation) | 5:29 | not uploaded | CrestApps/CrestApps.OrchardCore |
