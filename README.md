@@ -360,7 +360,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Subscriptions: Pause, Resume, Cancel and the Whole Lifecycle](videos/subscriptions-lifecycle) | 4:33 | [https://youtu.be/Lr63-rmJiII](https://youtu.be/Lr63-rmJiII) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Who May Respond, Anonymity, Schedules and Limits](videos/surveys-access-and-anonymity) | 5:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Create a Survey, Poll or Quiz From a Template](videos/surveys-create-a-survey) | 6:35 | [https://youtu.be/89GfjbX3jHU](https://youtu.be/89GfjbX3jHU) | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Design Pages, Questions and Choices in the Survey Designer](videos/surveys-designer-pages-and-questions) | 5:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Design Pages, Questions and Choices in the Survey Designer](videos/surveys-designer-pages-and-questions) | 5:57 | [https://youtu.be/sSDIGHncv08](https://youtu.be/sSDIGHncv08) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Personal Invitations, Statuses and Reminders](videos/surveys-invitations) | 6:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Show Questions, Skip Pages and Branch by Answer with Logic](videos/surveys-logic) | 6:15 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Show a Survey in Pages, Widgets and Text](videos/surveys-pages-widgets-and-shortcodes) | 4:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
