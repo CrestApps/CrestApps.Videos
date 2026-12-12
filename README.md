@@ -203,7 +203,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning: Sell Course Seats to Business Accounts](videos/learning-course-seats) | 6:16 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Course Surveys: Feedback Surveys and Choices in a Course](videos/learning-course-surveys) | 5:52 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Courses: Create a Course With Enrollment, Completion and Staff](videos/learning-courses) | 5:44 | [https://youtu.be/bLfxeKFD7Uw](https://youtu.be/bLfxeKFD7Uw) | CrestApps/CrestApps.OrchardCore |
-| [Learning Coursework: Rubrics, Due Dates, Late Work and Hand-Ins](videos/learning-coursework) | 5:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning Coursework: Rubrics, Due Dates, Late Work and Hand-Ins](videos/learning-coursework) | 5:31 | [https://youtu.be/AdAbdwSY7iI](https://youtu.be/AdAbdwSY7iI) | CrestApps/CrestApps.OrchardCore |
 | [Learning Coursework: Grade With Rubrics, Feedback and Sign-Off](videos/learning-coursework-grading) | 5:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Credential Awards: Award, Revoke, Share and Verify Open Badges](videos/learning-credential-awards-and-verification) | 6:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Digital Credentials: Define and Award Open Badges](videos/learning-digital-credentials) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
