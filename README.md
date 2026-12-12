@@ -86,7 +86,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Bookings: Sell Tours, Rooms and Appointments by Date](videos/bookings) | 6:59 | [https://youtu.be/XjLNpgWezec](https://youtu.be/XjLNpgWezec) | CrestApps/CrestApps.OrchardCore |
 | [Bookings on the Calendar: See Every Booking and Block Dates](videos/bookings-on-the-calendar) | 3:12 | [https://youtu.be/6JXKZB01bN0](https://youtu.be/6JXKZB01bN0) | CrestApps/CrestApps.OrchardCore |
 | [Bookings in Workflows: React to Bookings, Payments and Refunds](videos/bookings-workflows) | 5:13 | [https://youtu.be/IvCNy8eqg-k](https://youtu.be/IvCNy8eqg-k) | CrestApps/CrestApps.OrchardCore |
-| [Business Documents: Templates and Number Series for Invoices](videos/business-documents) | 6:25 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Business Documents: Templates and Number Series for Invoices](videos/business-documents) | 6:25 | [https://youtu.be/1sQKHrYz8tU](https://youtu.be/1sQKHrYz8tU) | CrestApps/CrestApps.OrchardCore |
 | [Business Hours Schedules: Weekly Hours, Lunch Breaks and Holidays](videos/business-hours-schedules) | 5:32 | [https://youtu.be/89dJiJa4VwE](https://youtu.be/89dJiJa4VwE) | CrestApps/CrestApps.OrchardCore |
 | [Buyer Account and Guest Orders: Find an Order With or Without an Account](videos/buyer-account-guest-orders) | 5:25 | [https://youtu.be/m2D3rtOm1e4](https://youtu.be/m2D3rtOm1e4) | CrestApps/CrestApps.OrchardCore |
 | [Calendars: Color-Code Events with Categories](videos/calendars-categories-and-colors) | 3:05 | [https://youtu.be/VBxA0Nt7iQ0](https://youtu.be/VBxA0Nt7iQ0) | CrestApps/CrestApps.OrchardCore |
