@@ -397,7 +397,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Time Tracker: Clock In, Switch Stage and Report Hours by Category](videos/time-tracker) | 6:32 | [https://youtu.be/vYjfate-nt0](https://youtu.be/vYjfate-nt0) | CrestApps/CrestApps.OrchardCore |
 | [Time Tracker: Time From the Time Clock, Time Off and the Contact Center](videos/time-tracker-other-clocks) | 4:15 | [https://youtu.be/pSykAGTpybA](https://youtu.be/pSykAGTpybA) | CrestApps/CrestApps.OrchardCore |
 | [Time Zones: Friendly Names Instead of Hundreds of Technical Ones](videos/time-zones) | 4:13 | [https://youtu.be/c6G6YLfq-Po](https://youtu.be/c6G6YLfq-Po) | CrestApps/CrestApps.OrchardCore |
-| [Timeline: Notes, Attachments and Mentions on Any Record](videos/timeline-notes-and-attachments) | 5:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Timeline: Notes, Attachments and Mentions on Any Record](videos/timeline-notes-and-attachments) | 5:24 | [https://youtu.be/TAv-HEZ1bJE](https://youtu.be/TAv-HEZ1bJE) | CrestApps/CrestApps.OrchardCore |
 | [Transactions: Reminders, Customer Pages and Automation](videos/transactions-automation) | 6:20 | [https://youtu.be/O-wH7QKdS0I](https://youtu.be/O-wH7QKdS0I) | CrestApps/CrestApps.OrchardCore |
 | [Transactions: Payments, Customer Credit, Adjustments and Reminders](videos/transactions-ledger) | 6:39 | [https://youtu.be/B76lzXhroL4](https://youtu.be/B76lzXhroL4) | CrestApps/CrestApps.OrchardCore |
 | [Use case: Let the AI Answer Your Customers](videos/use-case-ai-answers-customers) | 4:50 | [https://youtu.be/VGCOV9dY_o8](https://youtu.be/VGCOV9dY_o8) | CrestApps/CrestApps.OrchardCore |
