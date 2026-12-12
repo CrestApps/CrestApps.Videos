@@ -217,7 +217,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning: Find a Course and Take It on the Learner Pages](videos/learning-learner-pages) | 4:25 | [https://youtu.be/Y_q7dp0YHb4](https://youtu.be/Y_q7dp0YHb4) | CrestApps/CrestApps.OrchardCore |
 | [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | [https://youtu.be/w9hxcl-tk8s](https://youtu.be/w9hxcl-tk8s) | CrestApps/CrestApps.OrchardCore |
 | [Moving Courses from Moodle: Import Course Backups (.mbz)](videos/learning-moodle-import) | 6:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Learning: My Learning and the Transcript of Completed Courses](videos/learning-my-learning-and-transcript) | 3:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning: My Learning and the Transcript of Completed Courses](videos/learning-my-learning-and-transcript) | 3:48 | [https://youtu.be/Ue1UrH1R0vg](https://youtu.be/Ue1UrH1R0vg) | CrestApps/CrestApps.OrchardCore |
 | [Learning Paths: Put Courses in Order, Stage by Stage](videos/learning-paths) | 4:21 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Paths and Required Learning: Notifications, Workflows, Reports](videos/learning-paths-and-required-learning-automation) | 5:02 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Quizzes: Take a Quiz, Review Attempts, Grant Accommodations](videos/learning-quiz-attempts-and-accommodations) | 5:18 | not uploaded | CrestApps/CrestApps.OrchardCore |
