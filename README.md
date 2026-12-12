@@ -70,7 +70,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Webhooks: Tell Other Systems About Every AI Conversation](videos/ai-webhooks) | 6:19 | [https://youtu.be/pL8blDaqit4](https://youtu.be/pL8blDaqit4) | CrestApps/CrestApps.OrchardCore |
 | [WebMCP: Let Browser AI Assistants Use Your Site's Tools](videos/ai-webmcp) | 6:56 | [https://youtu.be/2CJQVb-BKK8](https://youtu.be/2CJQVb-BKK8) | CrestApps/CrestApps.OrchardCore |
 | [AI in Workflows: Automate with AI Tasks and Chat Events](videos/ai-workflows) | 4:44 | [https://youtu.be/ERmm2L9vZyA](https://youtu.be/ERmm2L9vZyA) | CrestApps/CrestApps.OrchardCore |
-| [Approvals: Approve, Reject and Follow Requests](videos/approvals-deciding-requests) | 4:47 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Approvals: Approve, Reject and Follow Requests](videos/approvals-deciding-requests) | 4:47 | [https://youtu.be/KSvZkq_9Dy0](https://youtu.be/KSvZkq_9Dy0) | CrestApps/CrestApps.OrchardCore |
 | [Approvals: Policies, Stages and Approver Rules](videos/approvals-policies) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Approvals: Reminder Workflows, Events and Tasks](videos/approvals-reminders-and-automation) | 6:09 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [B2B Accounts: Buyers, Payment Terms and Pay on Account](videos/b2b-accounts) | 6:36 | [https://youtu.be/AiHDtcOXitA](https://youtu.be/AiHDtcOXitA) | CrestApps/CrestApps.OrchardCore |
