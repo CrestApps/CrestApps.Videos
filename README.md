@@ -180,7 +180,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Invoicing Billing: Bill Expenses, Tracked Time and Usage](videos/invoicing-billing-time-expenses-and-usage) | 5:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Invoicing: Credit Notes, Voids, Write-Offs and Revisions](videos/invoicing-credit-notes-and-corrections) | 4:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Invoicing Estimates: Quotes Customers Accept Online, Then Invoice](videos/invoicing-estimates) | 6:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Invoicing: Create and Issue Invoices With Lines, Tax and Payment Terms](videos/invoicing-invoices) | 6:41 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing: Create and Issue Invoices With Lines, Tax and Payment Terms](videos/invoicing-invoices) | 6:41 | [https://youtu.be/3YqTBx7Gclc](https://youtu.be/3YqTBx7Gclc) | CrestApps/CrestApps.OrchardCore |
 | [Invoicing Collections: Late Fees and Customer Statements](videos/invoicing-late-fees-and-statements) | 4:55 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Recurring Invoices: Bill Customers on a Schedule](videos/invoicing-recurring-invoices) | 6:03 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Invoicing: Send Invoices, Share Pay Links, Record Payments and Deposits](videos/invoicing-sending-and-payments) | 6:01 | not uploaded | CrestApps/CrestApps.OrchardCore |
