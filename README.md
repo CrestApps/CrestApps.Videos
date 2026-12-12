@@ -262,7 +262,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Payment Terms: Net Days, End of Month and Early-Payment Discounts](videos/payment-terms) | 6:01 | [https://youtu.be/yaTTS99E5Cc](https://youtu.be/yaTTS99E5Cc) | CrestApps/CrestApps.OrchardCore |
 | [Payments: Stripe, Offline Payments, Refunds and Webhooks](videos/payments) | 6:53 | [https://youtu.be/s2T5Wkvik8c](https://youtu.be/s2T5Wkvik8c) | CrestApps/CrestApps.OrchardCore |
 | [Payment Issues: Finish Failed Refunds and Subscription Changes by Hand](videos/payments-issues) | 4:14 | [https://youtu.be/zQcuRO1SeTM](https://youtu.be/zQcuRO1SeTM) | CrestApps/CrestApps.OrchardCore |
-| [Payroll Automation: Workflows, Journal Export, Webhooks and AI](videos/payroll-automation-and-deployment) | 8:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Automation: Workflows, Journal Export, Webhooks and AI](videos/payroll-automation-and-deployment) | 8:05 | [https://youtu.be/m5bTLFUopu4](https://youtu.be/m5bTLFUopu4) | CrestApps/CrestApps.OrchardCore |
 | [Payroll: Calculate a Pay Run, Fix Blockers and Approve It](videos/payroll-calculate-review-and-approve) | 5:34 | [https://youtu.be/wEtswOJBVvw](https://youtu.be/wEtswOJBVvw) | CrestApps/CrestApps.OrchardCore |
 | [Payroll for Canada: Source Deductions, Remittances and T4 Slips](videos/payroll-canada) | 8:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll Company Setup: Tax Registrations, Rates and Funding Account](videos/payroll-company-setup) | 5:51 | [https://youtu.be/QmR6krAIt0c](https://youtu.be/QmR6krAIt0c) | CrestApps/CrestApps.OrchardCore |
