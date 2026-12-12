@@ -215,7 +215,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning Gradebook: Course Grades, Grade Scales and Quiz Reports](videos/learning-gradebook-and-grade-scales) | 4:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Grading: Grade Quiz Answers, Change Scores, Void Attempts](videos/learning-grading) | 5:11 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: Find a Course and Take It on the Learner Pages](videos/learning-learner-pages) | 4:25 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | [https://youtu.be/w9hxcl-tk8s](https://youtu.be/w9hxcl-tk8s) | CrestApps/CrestApps.OrchardCore |
 | [Moving Courses from Moodle: Import Course Backups (.mbz)](videos/learning-moodle-import) | 6:38 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: My Learning and the Transcript of Completed Courses](videos/learning-my-learning-and-transcript) | 3:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Paths: Put Courses in Order, Stage by Stage](videos/learning-paths) | 4:21 | not uploaded | CrestApps/CrestApps.OrchardCore |
