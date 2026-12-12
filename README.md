@@ -259,7 +259,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Omnichannel Workflows: Contact Center and CRM Automation](videos/omnichannel-workflows) | 7:02 | [https://youtu.be/VaRSjW6yL1A](https://youtu.be/VaRSjW6yL1A) | CrestApps/CrestApps.OrchardCore |
 | [Orders: Find, Refund, Cancel and Create Orders](videos/orders) | 7:03 | [https://youtu.be/HzERrW-lhiA](https://youtu.be/HzERrW-lhiA) | CrestApps/CrestApps.OrchardCore |
 | [Quotes, Order Bump, Add Items and Disputes in Your Store](videos/orders-quotes-disputes) | 5:24 | [https://youtu.be/KPJZuiGCjkY](https://youtu.be/KPJZuiGCjkY) | CrestApps/CrestApps.OrchardCore |
-| [Payment Terms: Net Days, End of Month and Early-Payment Discounts](videos/payment-terms) | 6:01 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payment Terms: Net Days, End of Month and Early-Payment Discounts](videos/payment-terms) | 6:01 | [https://youtu.be/yaTTS99E5Cc](https://youtu.be/yaTTS99E5Cc) | CrestApps/CrestApps.OrchardCore |
 | [Payments: Stripe, Offline Payments, Refunds and Webhooks](videos/payments) | 6:53 | [https://youtu.be/s2T5Wkvik8c](https://youtu.be/s2T5Wkvik8c) | CrestApps/CrestApps.OrchardCore |
 | [Payment Issues: Finish Failed Refunds and Subscription Changes by Hand](videos/payments-issues) | 4:14 | [https://youtu.be/zQcuRO1SeTM](https://youtu.be/zQcuRO1SeTM) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Automation: Workflows, Journal Export, Webhooks and AI](videos/payroll-automation-and-deployment) | 8:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
