@@ -228,7 +228,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Required Learning: States, Exemptions and Team Learning](videos/learning-required-learning-exemptions-and-team-learning) | 4:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Packages: Run SCORM Lessons in Your Courses](videos/learning-scorm-packages) | 6:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: Sell Courses and Learning Paths in Your Store](videos/learning-selling-courses) | 5:58 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Learning (LMS): Setup, Roles, Permissions and Course Categories](videos/learning-setup) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning (LMS): Setup, Roles, Permissions and Course Categories](videos/learning-setup) | 5:30 | [https://youtu.be/86Gd9-F837g](https://youtu.be/86Gd9-F837g) | CrestApps/CrestApps.OrchardCore |
 | [Marketing: Email Your Customers by What They Bought](videos/marketing) | 5:59 | [https://youtu.be/Z1LdW9YGNB4](https://youtu.be/Z1LdW9YGNB4) | CrestApps/CrestApps.OrchardCore |
 | [Marketplace and Classifieds: Let Other People Sell on Your Site](videos/marketplace-classifieds) | 8:16 | [https://youtu.be/jopsy233MWw](https://youtu.be/jopsy233MWw) | CrestApps/CrestApps.OrchardCore |
 | [Markets: Sell Abroad in the Shopper's Currency](videos/markets) | 5:20 | [https://youtu.be/PlR1IpEAn8E](https://youtu.be/PlR1IpEAn8E) | CrestApps/CrestApps.OrchardCore |
