@@ -267,7 +267,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Payroll for Canada: Source Deductions, Remittances and T4 Slips](videos/payroll-canada) | 8:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll Company Setup: Tax Registrations, Rates and Funding Account](videos/payroll-company-setup) | 5:51 | [https://youtu.be/QmR6krAIt0c](https://youtu.be/QmR6krAIt0c) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Filings: Prepare, File and Amend Payroll Tax Forms](videos/payroll-filings) | 5:08 | [https://youtu.be/OnSLELnUUvc](https://youtu.be/OnSLELnUUvc) | CrestApps/CrestApps.OrchardCore |
-| [Payroll Garnishments: Withhold Support, Levies and Creditor Orders](videos/payroll-garnishments) | 6:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Garnishments: Withhold Support, Levies and Creditor Orders](videos/payroll-garnishments) | 6:28 | [https://youtu.be/sJ5xy6YRYPo](https://youtu.be/sJ5xy6YRYPo) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Tax Liabilities: What You Owe, When It Is Due, and Deposits](videos/payroll-liabilities-and-deposits) | 5:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Payroll for Multiple Employers: Several Companies on One Site](videos/payroll-multiple-employers) | 5:48 | [https://youtu.be/796abao5lxQ](https://youtu.be/796abao5lxQ) | CrestApps/CrestApps.OrchardCore |
 | [My Pay: Pay Statements, Tax Forms and Pay Details for Every Employee](videos/payroll-my-pay) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
