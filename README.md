@@ -198,7 +198,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning Classes: Dated Sessions, Capacity and Registration Windows](videos/learning-classes) | 5:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [cmi5 Courses: Packaged Lessons That Report xAPI Statements](videos/learning-cmi5-packages) | 4:21 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Competencies: Courses and Learning Paths That Grant Skills](videos/learning-competencies) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Course Grades: Graded Items, Weights, Grade Categories and Pass Mark](videos/learning-course-grades) | 4:31 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Course Grades: Graded Items, Weights, Grade Categories and Pass Mark](videos/learning-course-grades) | 4:31 | [https://youtu.be/pt0KZPofFZ8](https://youtu.be/pt0KZPofFZ8) | CrestApps/CrestApps.OrchardCore |
 | [Course Outline: Sections, Lesson Order and Release Rules](videos/learning-course-outline-and-release-rules) | 5:04 | [https://youtu.be/U_e5t9vQaJw](https://youtu.be/U_e5t9vQaJw) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Sell Course Seats to Business Accounts](videos/learning-course-seats) | 6:16 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Course Surveys: Feedback Surveys and Choices in a Course](videos/learning-course-surveys) | 5:52 | not uploaded | CrestApps/CrestApps.OrchardCore |
