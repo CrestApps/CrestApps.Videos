@@ -343,7 +343,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Ticket Web Form and Contact Center Routing for the Service Desk](videos/service-desk-web-form-and-contact-center-routing) | 4:45 | [https://youtu.be/tdNpRnOQtoI](https://youtu.be/tdNpRnOQtoI) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Automate Tickets with Workflow Events, Tasks and Actions](videos/service-desk-workflows-and-automation) | 8:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Levels on Tickets: Due Times, Pauses and What Is Late](videos/service-levels-on-tickets) | 5:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Service Level Policies: Response and Resolution Targets by Priority](videos/service-levels-policies) | 5:36 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Level Policies: Response and Resolution Targets by Priority](videos/service-levels-policies) | 5:36 | [https://youtu.be/HJWg6vfFe0w](https://youtu.be/HJWg6vfFe0w) | CrestApps/CrestApps.OrchardCore |
 | [Service Levels: Warnings, Escalation Workflows and Compliance Report](videos/service-levels-warnings-and-escalation) | 5:29 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Set Up Your Store: From a New Site to a First Sale](videos/set-up-your-store) | 5:00 | [https://youtu.be/HBnPwzZLVEg](https://youtu.be/HBnPwzZLVEg) | CrestApps/CrestApps.OrchardCore |
 | [Shipments and Labels: Ship, Track and Deliver Orders](videos/shipments-and-labels) | 4:52 | [https://youtu.be/iDdgzTXOKhw](https://youtu.be/iDdgzTXOKhw) | CrestApps/CrestApps.OrchardCore |
