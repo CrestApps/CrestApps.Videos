@@ -381,7 +381,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Tax Form Statements, Yearly Values and Checks: W-2s, 1099s and Returns](videos/tax-form-statements-and-checks) | 7:02 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Tax Forms: Payroll Forms and Sales Tax Returns as Records You Can Edit](videos/tax-forms) | 7:10 | [https://youtu.be/Db_Ot3IROcI](https://youtu.be/Db_Ot3IROcI) | CrestApps/CrestApps.OrchardCore |
 | [Tax Registrations: Collect Where You Must, File on Time](videos/tax-registrations-and-filing-schedules) | 5:23 | [https://youtu.be/X8LA633_jew](https://youtu.be/X8LA633_jew) | CrestApps/CrestApps.OrchardCore |
-| [Tax Returns: Prepare, File, Pay and Amend Sales Tax Returns](videos/tax-returns) | 5:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tax Returns: Prepare, File, Pay and Amend Sales Tax Returns](videos/tax-returns) | 5:57 | [https://youtu.be/oX7jayIqqug](https://youtu.be/oX7jayIqqug) | CrestApps/CrestApps.OrchardCore |
 | [Taxation: Categories, Jurisdictions and Rules for Your Store](videos/taxation) | 6:35 | [https://youtu.be/5v3INq6Fo20](https://youtu.be/5v3INq6Fo20) | CrestApps/CrestApps.OrchardCore |
 | [Teams: Build One Team Tree for Regions, Sites and Crews](videos/teams) | 5:07 | [https://youtu.be/QyoZp-G-89A](https://youtu.be/QyoZp-G-89A) | CrestApps/CrestApps.OrchardCore |
 | [Telephony: Make and Take Calls from the Browser](videos/telephony) | 9:10 | [https://youtu.be/ZcXiZ1Vuu54](https://youtu.be/ZcXiZ1Vuu54) | CrestApps/CrestApps.OrchardCore |
