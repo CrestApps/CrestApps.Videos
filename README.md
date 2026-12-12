@@ -334,7 +334,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Service Desk Notifications and Notification Templates](videos/service-desk-notifications) | 4:39 | [https://youtu.be/M_pwUj9EEys](https://youtu.be/M_pwUj9EEys) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Plan, Link and Merge Tickets, Problems and Incidents](videos/service-desk-plan-link-and-merge-tickets) | 5:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Tickets Portal: Let Customers Open and Follow Requests](videos/service-desk-portal) | 5:27 | [https://youtu.be/k3ujNUymAZI](https://youtu.be/k3ujNUymAZI) | CrestApps/CrestApps.OrchardCore |
-| [Service Desk: Protected Information for Logins and Secrets on Tickets](videos/service-desk-protected-information) | 6:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: Protected Information for Logins and Secrets on Tickets](videos/service-desk-protected-information) | 6:07 | [https://youtu.be/c5JTfuZnr0A](https://youtu.be/c5JTfuZnr0A) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk Reports: Volume, Response Times, Performance and Time](videos/service-desk-reports) | 4:42 | [https://youtu.be/ao15bmUfAKg](https://youtu.be/ao15bmUfAKg) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Statuses, Priorities and Saved Views](videos/service-desk-statuses-priorities-and-views) | 4:40 | [https://youtu.be/iFV3XFXwd9g](https://youtu.be/iFV3XFXwd9g) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: The Ticket List, Filters, Bulk Actions and New Tickets](videos/service-desk-ticket-list-and-new-tickets) | 6:13 | [https://youtu.be/dtwwxq0p55M](https://youtu.be/dtwwxq0p55M) | CrestApps/CrestApps.OrchardCore |
