@@ -78,7 +78,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Banking Automation: Workflows, Audit Trail and Deployment](videos/banking-automation-and-deployment) | 6:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Bank Accounts: Protected Numbers, Verified Before Payment](videos/banking-bank-accounts) | 6:38 | [https://youtu.be/E4YKEvln29E](https://youtu.be/E4YKEvln29E) | CrestApps/CrestApps.OrchardCore |
 | [Check Layouts: Design, Sign and Calibrate Your Checks](videos/banking-check-layouts) | 5:56 | [https://youtu.be/MMz-kgp4Kqk](https://youtu.be/MMz-kgp4Kqk) | CrestApps/CrestApps.OrchardCore |
-| [Check Register: Clear, Void, Stop and Reissue Checks](videos/banking-check-register) | 7:00 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Check Register: Clear, Void, Stop and Reissue Checks](videos/banking-check-register) | 7:00 | [https://youtu.be/YVnkGt-EANM](https://youtu.be/YVnkGt-EANM) | CrestApps/CrestApps.OrchardCore |
 | [Direct Deposit: ACH Bank Files, Prenotes and Returns](videos/banking-direct-deposit) | 6:54 | [https://youtu.be/eRoCO91gGZw](https://youtu.be/eRoCO91gGZw) | CrestApps/CrestApps.OrchardCore |
 | [Disbursements: Record, Batch and Release Outgoing Payments](videos/banking-disbursements) | 5:38 | [https://youtu.be/huMQ-M5oypk](https://youtu.be/huMQ-M5oypk) | CrestApps/CrestApps.OrchardCore |
 | [Plaid: Link Bank Accounts and Send ACH With Plaid Transfer](videos/banking-plaid) | 7:27 | [https://youtu.be/1TDoI2VLNqY](https://youtu.be/1TDoI2VLNqY) | CrestApps/CrestApps.OrchardCore |
