@@ -188,7 +188,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Knowledge Base: AI Answers from Your Help Articles](videos/knowledge-base-ai-answers) | 5:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Knowledge Base: Write Help Articles and Organize Categories](videos/knowledge-base-articles) | 6:28 | [https://youtu.be/imrEUZ0dy9U](https://youtu.be/imrEUZ0dy9U) | CrestApps/CrestApps.OrchardCore |
 | [Knowledge Base: Reader Feedback Report and Article Suggestions](videos/knowledge-base-feedback-and-suggestions) | 4:41 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Knowledge Base: The Help Center, Search, Categories and Widgets](videos/knowledge-base-help-center) | 4:32 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Knowledge Base: The Help Center, Search, Categories and Widgets](videos/knowledge-base-help-center) | 4:32 | [https://youtu.be/t0oHmJNpElk](https://youtu.be/t0oHmJNpElk) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Ask AI Who Is Overdue and Whose Course Access Is Ending](videos/learning-ai-tools-for-staff) | 3:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: An AI Tutor That Answers From Each Learner's Own Courses](videos/learning-ai-tutor) | 4:54 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: AI Drafts for Course Authors and Scoring Help for Graders](videos/learning-authoring-assistant-and-scoring-help) | 5:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
