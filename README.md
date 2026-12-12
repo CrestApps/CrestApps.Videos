@@ -399,7 +399,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Time Zones: Friendly Names Instead of Hundreds of Technical Ones](videos/time-zones) | 4:13 | [https://youtu.be/c6G6YLfq-Po](https://youtu.be/c6G6YLfq-Po) | CrestApps/CrestApps.OrchardCore |
 | [Timeline: Notes, Attachments and Mentions on Any Record](videos/timeline-notes-and-attachments) | 5:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Transactions: Reminders, Customer Pages and Automation](videos/transactions-automation) | 6:20 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Transactions: Payments, Customer Credit, Adjustments and Reminders](videos/transactions-ledger) | 6:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Transactions: Payments, Customer Credit, Adjustments and Reminders](videos/transactions-ledger) | 6:39 | [https://youtu.be/B76lzXhroL4](https://youtu.be/B76lzXhroL4) | CrestApps/CrestApps.OrchardCore |
 | [Use case: Let the AI Answer Your Customers](videos/use-case-ai-answers-customers) | 4:50 | [https://youtu.be/VGCOV9dY_o8](https://youtu.be/VGCOV9dY_o8) | CrestApps/CrestApps.OrchardCore |
 | [Use case: Follow Up Automatically](videos/use-case-automatic-follow-ups) | 4:45 | [https://youtu.be/V-SnzurggXc](https://youtu.be/V-SnzurggXc) | CrestApps/CrestApps.OrchardCore |
 | [Run an Inbound Call Center: Numbers, Queues, Routing and Agents](videos/use-case-inbound-call-center) | 6:38 | [https://youtu.be/XBzWoylBsyw](https://youtu.be/XBzWoylBsyw) | CrestApps/CrestApps.OrchardCore |
