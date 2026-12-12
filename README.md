@@ -329,7 +329,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Service Desk: Answer a Ticket with Replies, Notes and Templates](videos/service-desk-answer-a-ticket) | 7:40 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Approvals by a Manager or Named Approvers](videos/service-desk-approvals) | 5:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk Ticket Boards: Columns, Drag and Drop and Team Boards](videos/service-desk-boards) | 6:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Service Desk Desks: Routing, Hours and the Priority Matrix](videos/service-desk-desks) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk Desks: Routing, Hours and the Priority Matrix](videos/service-desk-desks) | 5:30 | [https://youtu.be/-S36oQq_R2I](https://youtu.be/-S36oQq_R2I) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Getting Started with Tickets, Desks and Permissions](videos/service-desk-getting-started) | 5:48 | [https://youtu.be/PjEx46l7zBg](https://youtu.be/PjEx46l7zBg) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk Notifications and Notification Templates](videos/service-desk-notifications) | 4:39 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Plan, Link and Merge Tickets, Problems and Incidents](videos/service-desk-plan-link-and-merge-tickets) | 5:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
