@@ -377,7 +377,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Translate a Survey Into Every Language of Your Site](videos/surveys-translations) | 5:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Variables, Quotas, Random Order and Question Pools](videos/surveys-variables-quotas-and-pools) | 5:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Tax E-Filing: File Returns and Record the Agency's Answer](videos/tax-e-filing) | 6:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Tax Form Fields and Formulas: Build a Return Line by Line](videos/tax-form-fields-and-formulas) | 7:06 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Tax Form Fields and Formulas: Build a Return Line by Line](videos/tax-form-fields-and-formulas) | 7:06 | [https://youtu.be/HIpcuj6Dbug](https://youtu.be/HIpcuj6Dbug) | CrestApps/CrestApps.OrchardCore |
 | [Tax Form Statements, Yearly Values and Checks: W-2s, 1099s and Returns](videos/tax-form-statements-and-checks) | 7:02 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Tax Forms: Payroll Forms and Sales Tax Returns as Records You Can Edit](videos/tax-forms) | 7:10 | [https://youtu.be/Db_Ot3IROcI](https://youtu.be/Db_Ot3IROcI) | CrestApps/CrestApps.OrchardCore |
 | [Tax Registrations: Collect Where You Must, File on Time](videos/tax-registrations-and-filing-schedules) | 5:23 | [https://youtu.be/X8LA633_jew](https://youtu.be/X8LA633_jew) | CrestApps/CrestApps.OrchardCore |
