@@ -208,7 +208,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Credential Awards: Award, Revoke, Share and Verify Open Badges](videos/learning-credential-awards-and-verification) | 6:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Digital Credentials: Define and Award Open Badges](videos/learning-digital-credentials) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Education Credits: CPD Hours, Course Credits and External Learning](videos/learning-education-credits-and-external-learning) | 6:19 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Learning: Enrollment by Cohort and Self Enrollment](videos/learning-enrollment-by-cohort-and-self-enrollment) | 4:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning: Enrollment by Cohort and Self Enrollment](videos/learning-enrollment-by-cohort-and-self-enrollment) | 4:23 | [https://youtu.be/c4FF6z_eaJY](https://youtu.be/c4FF6z_eaJY) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | [https://youtu.be/kpKtkOtVvJs](https://youtu.be/kpKtkOtVvJs) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Notifications, Reminders and Enrollment Workflows](videos/learning-enrollment-workflows-and-notifications) | 4:58 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | [https://youtu.be/UnXPzWaKe1Y](https://youtu.be/UnXPzWaKe1Y) | CrestApps/CrestApps.OrchardCore |
