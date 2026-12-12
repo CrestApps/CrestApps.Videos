@@ -195,7 +195,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Certificates: Print, Verify, Renew and Revoke Earned Certifications](videos/learning-certificates-renewal-and-verification) | 6:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Certification Paths: Earn and Renew a Certification by Learning](videos/learning-certification-paths) | 6:49 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Classes: Registration, Waitlist, Roster and Attendance](videos/learning-class-registration-and-attendance) | 4:47 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Learning Classes: Dated Sessions, Capacity and Registration Windows](videos/learning-classes) | 5:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning Classes: Dated Sessions, Capacity and Registration Windows](videos/learning-classes) | 5:24 | [https://youtu.be/HzshCdGXGhk](https://youtu.be/HzshCdGXGhk) | CrestApps/CrestApps.OrchardCore |
 | [cmi5 Courses: Packaged Lessons That Report xAPI Statements](videos/learning-cmi5-packages) | 4:21 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Competencies: Courses and Learning Paths That Grant Skills](videos/learning-competencies) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Course Grades: Graded Items, Weights, Grade Categories and Pass Mark](videos/learning-course-grades) | 4:31 | [https://youtu.be/pt0KZPofFZ8](https://youtu.be/pt0KZPofFZ8) | CrestApps/CrestApps.OrchardCore |
