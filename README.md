@@ -21,7 +21,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Product Feeds for AI Agents and ChatGPT, and Your Own AI Assistant](videos/agentic-commerce-product-feeds) | 5:39 | [https://youtu.be/SO2IDdt6e9w](https://youtu.be/SO2IDdt6e9w) | CrestApps/CrestApps.OrchardCore |
 | [Agentic Commerce Protocols Explained: UCP, ACP and AP2 Mandates](videos/agentic-commerce-protocols) | 6:40 | [https://youtu.be/8a_2vPmuNlY](https://youtu.be/8a_2vPmuNlY) | CrestApps/CrestApps.OrchardCore |
 | [Sell Through AI Agents: Set Up Your Store for Gemini and ChatGPT](videos/agentic-commerce-setup) | 5:39 | [https://youtu.be/45pYHzwI7H0](https://youtu.be/45pYHzwI7H0) | CrestApps/CrestApps.OrchardCore |
-| [Agreements: Support Contracts, Covered Hours and Usage](videos/agreements) | 5:44 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Agreements: Support Contracts, Covered Hours and Usage](videos/agreements) | 5:44 | [https://youtu.be/OEkbA3TEJ4s](https://youtu.be/OEkbA3TEJ4s) | CrestApps/CrestApps.OrchardCore |
 | [Agent-to-Agent (A2A): Specialist AI Agents Across Systems](videos/ai-a2a) | 5:16 | [https://youtu.be/Yf0FfborI2o](https://youtu.be/Yf0FfborI2o) | CrestApps/CrestApps.OrchardCore |
 | [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
 | [AI API Keys: Let Programs and Web Pages Use Your AI](videos/ai-api-keys) | 5:17 | [https://youtu.be/l4hJI6NkMLw](https://youtu.be/l4hJI6NkMLw) | CrestApps/CrestApps.OrchardCore |
