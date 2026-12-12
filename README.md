@@ -206,7 +206,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning Coursework: Rubrics, Due Dates, Late Work and Hand-Ins](videos/learning-coursework) | 5:31 | [https://youtu.be/AdAbdwSY7iI](https://youtu.be/AdAbdwSY7iI) | CrestApps/CrestApps.OrchardCore |
 | [Learning Coursework: Grade With Rubrics, Feedback and Sign-Off](videos/learning-coursework-grading) | 5:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Credential Awards: Award, Revoke, Share and Verify Open Badges](videos/learning-credential-awards-and-verification) | 6:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Digital Credentials: Define and Award Open Badges](videos/learning-digital-credentials) | 5:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Digital Credentials: Define and Award Open Badges](videos/learning-digital-credentials) | 5:04 | [https://youtu.be/-z5FnrGh-ME](https://youtu.be/-z5FnrGh-ME) | CrestApps/CrestApps.OrchardCore |
 | [Education Credits: CPD Hours, Course Credits and External Learning](videos/learning-education-credits-and-external-learning) | 6:19 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: Enrollment by Cohort and Self Enrollment](videos/learning-enrollment-by-cohort-and-self-enrollment) | 4:23 | [https://youtu.be/c4FF6z_eaJY](https://youtu.be/c4FF6z_eaJY) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | [https://youtu.be/kpKtkOtVvJs](https://youtu.be/kpKtkOtVvJs) | CrestApps/CrestApps.OrchardCore |
