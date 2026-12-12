@@ -227,7 +227,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Required Learning: Rules, Audiences, Due Dates and Reminders](videos/learning-required-learning) | 4:22 | [https://youtu.be/zZeuPEVyLS0](https://youtu.be/zZeuPEVyLS0) | CrestApps/CrestApps.OrchardCore |
 | [Required Learning: States, Exemptions and Team Learning](videos/learning-required-learning-exemptions-and-team-learning) | 4:13 | [https://youtu.be/OhXcZUo0gOI](https://youtu.be/OhXcZUo0gOI) | CrestApps/CrestApps.OrchardCore |
 | [Learning Packages: Run SCORM Lessons in Your Courses](videos/learning-scorm-packages) | 6:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Learning: Sell Courses and Learning Paths in Your Store](videos/learning-selling-courses) | 5:58 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning: Sell Courses and Learning Paths in Your Store](videos/learning-selling-courses) | 5:58 | [https://youtu.be/zHlq8GNViqQ](https://youtu.be/zHlq8GNViqQ) | CrestApps/CrestApps.OrchardCore |
 | [Learning (LMS): Setup, Roles, Permissions and Course Categories](videos/learning-setup) | 5:30 | [https://youtu.be/86Gd9-F837g](https://youtu.be/86Gd9-F837g) | CrestApps/CrestApps.OrchardCore |
 | [Marketing: Email Your Customers by What They Bought](videos/marketing) | 5:59 | [https://youtu.be/Z1LdW9YGNB4](https://youtu.be/Z1LdW9YGNB4) | CrestApps/CrestApps.OrchardCore |
 | [Marketplace and Classifieds: Let Other People Sell on Your Site](videos/marketplace-classifieds) | 8:16 | [https://youtu.be/jopsy233MWw](https://youtu.be/jopsy233MWw) | CrestApps/CrestApps.OrchardCore |
