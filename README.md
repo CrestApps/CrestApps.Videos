@@ -337,7 +337,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Service Desk: Protected Information for Logins and Secrets on Tickets](videos/service-desk-protected-information) | 6:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk Reports: Volume, Response Times, Performance and Time](videos/service-desk-reports) | 4:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Statuses, Priorities and Saved Views](videos/service-desk-statuses-priorities-and-views) | 4:40 | [https://youtu.be/iFV3XFXwd9g](https://youtu.be/iFV3XFXwd9g) | CrestApps/CrestApps.OrchardCore |
-| [Service Desk: The Ticket List, Filters, Bulk Actions and New Tickets](videos/service-desk-ticket-list-and-new-tickets) | 6:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Service Desk: The Ticket List, Filters, Bulk Actions and New Tickets](videos/service-desk-ticket-list-and-new-tickets) | 6:13 | [https://youtu.be/dtwwxq0p55M](https://youtu.be/dtwwxq0p55M) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Types, Categories and Conditional Questions](videos/service-desk-ticket-types-and-categories) | 6:03 | [https://youtu.be/UIV_O1PHDFI](https://youtu.be/UIV_O1PHDFI) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Time on Tickets, Support Agreements and Work Orders](videos/service-desk-time-agreements-and-work-orders) | 6:27 | [https://youtu.be/Pobxu9ScdOM](https://youtu.be/Pobxu9ScdOM) | CrestApps/CrestApps.OrchardCore |
 | [Ticket Web Form and Contact Center Routing for the Service Desk](videos/service-desk-web-form-and-contact-center-routing) | 4:45 | [https://youtu.be/tdNpRnOQtoI](https://youtu.be/tdNpRnOQtoI) | CrestApps/CrestApps.OrchardCore |
