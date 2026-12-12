@@ -184,7 +184,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Invoicing Collections: Late Fees and Customer Statements](videos/invoicing-late-fees-and-statements) | 4:55 | [https://youtu.be/AAT1A--g_YE](https://youtu.be/AAT1A--g_YE) | CrestApps/CrestApps.OrchardCore |
 | [Recurring Invoices: Bill Customers on a Schedule](videos/invoicing-recurring-invoices) | 6:03 | [https://youtu.be/YRJWlXy8EJo](https://youtu.be/YRJWlXy8EJo) | CrestApps/CrestApps.OrchardCore |
 | [Invoicing: Send Invoices, Share Pay Links, Record Payments and Deposits](videos/invoicing-sending-and-payments) | 6:01 | [https://youtu.be/qadHaGpiIgg](https://youtu.be/qadHaGpiIgg) | CrestApps/CrestApps.OrchardCore |
-| [Invoicing Settings and Automation: Approvals, Workflows, AI and Reports](videos/invoicing-settings-and-automation) | 6:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Invoicing Settings and Automation: Approvals, Workflows, AI and Reports](videos/invoicing-settings-and-automation) | 6:45 | [https://youtu.be/xiIfz6SmRPE](https://youtu.be/xiIfz6SmRPE) | CrestApps/CrestApps.OrchardCore |
 | [Knowledge Base: AI Answers from Your Help Articles](videos/knowledge-base-ai-answers) | 5:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Knowledge Base: Write Help Articles and Organize Categories](videos/knowledge-base-articles) | 6:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Knowledge Base: Reader Feedback Report and Article Suggestions](videos/knowledge-base-feedback-and-suggestions) | 4:41 | not uploaded | CrestApps/CrestApps.OrchardCore |
