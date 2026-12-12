@@ -81,7 +81,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Check Register: Clear, Void, Stop and Reissue Checks](videos/banking-check-register) | 7:00 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Direct Deposit: ACH Bank Files, Prenotes and Returns](videos/banking-direct-deposit) | 6:54 | [https://youtu.be/eRoCO91gGZw](https://youtu.be/eRoCO91gGZw) | CrestApps/CrestApps.OrchardCore |
 | [Disbursements: Record, Batch and Release Outgoing Payments](videos/banking-disbursements) | 5:38 | [https://youtu.be/huMQ-M5oypk](https://youtu.be/huMQ-M5oypk) | CrestApps/CrestApps.OrchardCore |
-| [Plaid: Link Bank Accounts and Send ACH With Plaid Transfer](videos/banking-plaid) | 7:27 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Plaid: Link Bank Accounts and Send ACH With Plaid Transfer](videos/banking-plaid) | 7:27 | [https://youtu.be/1TDoI2VLNqY](https://youtu.be/1TDoI2VLNqY) | CrestApps/CrestApps.OrchardCore |
 | [Writing and Printing Checks: Numbers, Print Runs and Reprints](videos/banking-writing-and-printing-checks) | 6:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Bookings: Sell Tours, Rooms and Appointments by Date](videos/bookings) | 6:59 | [https://youtu.be/XjLNpgWezec](https://youtu.be/XjLNpgWezec) | CrestApps/CrestApps.OrchardCore |
 | [Bookings on the Calendar: See Every Booking and Block Dates](videos/bookings-on-the-calendar) | 3:12 | [https://youtu.be/6JXKZB01bN0](https://youtu.be/6JXKZB01bN0) | CrestApps/CrestApps.OrchardCore |
