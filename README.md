@@ -277,7 +277,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Payroll Pay Schedules and Pay Codes: Periods, Pay Dates and Pay Rules](videos/payroll-pay-schedules-and-pay-codes) | 6:34 | [https://youtu.be/dTH9eKt3G9I](https://youtu.be/dTH9eKt3G9I) | CrestApps/CrestApps.OrchardCore |
 | [Payroll: Read a Pay Statement and Stub, Take-Home Bonus and Retro Pay](videos/payroll-pay-statements) | 5:03 | [https://youtu.be/SMUJABkYIQI](https://youtu.be/SMUJABkYIQI) | CrestApps/CrestApps.OrchardCore |
 | [Payroll: Process a Pay Run, Pay by Deposit and Check, Reissue or Void](videos/payroll-process-and-pay) | 4:47 | [https://youtu.be/5NZZeLT2uaE](https://youtu.be/5NZZeLT2uaE) | CrestApps/CrestApps.OrchardCore |
-| [Payroll Reports, Audit Trail and Pay History](videos/payroll-reports-and-history) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll Reports, Audit Trail and Pay History](videos/payroll-reports-and-history) | 5:48 | [https://youtu.be/ouGJd7i1EdE](https://youtu.be/ouGJd7i1EdE) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Settings, Teams and Access: Duties, Journal and Roles](videos/payroll-settings-teams-and-access) | 6:50 | [https://youtu.be/nTop0sIrTvo](https://youtu.be/nTop0sIrTvo) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Tax Elections and Net Pay: Form W-4 and Where Pay Goes](videos/payroll-tax-elections-and-pay-distribution) | 5:26 | [https://youtu.be/Bqh5eVt51S4](https://youtu.be/Bqh5eVt51S4) | CrestApps/CrestApps.OrchardCore |
 | [Payroll: US State and Local Income Taxes, from the Rule to Form W-2](videos/payroll-us-state-and-local-taxes) | 7:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
