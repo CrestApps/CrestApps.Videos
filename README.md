@@ -223,7 +223,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning Quizzes: Take a Quiz, Review Attempts, Grant Accommodations](videos/learning-quiz-attempts-and-accommodations) | 5:18 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Quizzes: Add a Scored Quiz to a Course](videos/learning-quizzes) | 6:09 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Record Store: Find and Read xAPI Learning Statements](videos/learning-record-store) | 5:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Learning: Reports, Bulk Enrollment and Exporting Learner Records](videos/learning-reports-and-bulk-enrollment) | 4:53 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning: Reports, Bulk Enrollment and Exporting Learner Records](videos/learning-reports-and-bulk-enrollment) | 4:53 | [https://youtu.be/SlSFgcOCCjg](https://youtu.be/SlSFgcOCCjg) | CrestApps/CrestApps.OrchardCore |
 | [Required Learning: Rules, Audiences, Due Dates and Reminders](videos/learning-required-learning) | 4:22 | [https://youtu.be/zZeuPEVyLS0](https://youtu.be/zZeuPEVyLS0) | CrestApps/CrestApps.OrchardCore |
 | [Required Learning: States, Exemptions and Team Learning](videos/learning-required-learning-exemptions-and-team-learning) | 4:13 | [https://youtu.be/OhXcZUo0gOI](https://youtu.be/OhXcZUo0gOI) | CrestApps/CrestApps.OrchardCore |
 | [Learning Packages: Run SCORM Lessons in Your Courses](videos/learning-scorm-packages) | 6:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
