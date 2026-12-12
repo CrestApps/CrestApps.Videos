@@ -173,7 +173,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Territories and Maps: Service Areas, Geocoding and Travel Times](videos/geo-territories) | 6:13 | [https://youtu.be/J2d9y5toAzc](https://youtu.be/J2d9y5toAzc) | CrestApps/CrestApps.OrchardCore |
 | [Gift Cards: Sell, Issue and Pay with a Code](videos/gift-cards) | 6:21 | [https://youtu.be/eXgOhLnrcYg](https://youtu.be/eXgOhLnrcYg) | CrestApps/CrestApps.OrchardCore |
 | [Headless Commerce API: Admin Setup for Your Own Storefront, App or Integration](videos/headless-api) | 6:42 | [https://youtu.be/_bFQhJF-o7Q](https://youtu.be/_bFQhJF-o7Q) | CrestApps/CrestApps.OrchardCore |
-| [Income Tax Rules: Withholding and Payroll Taxes as Dated Rules](videos/income-tax-rules) | 8:42 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Income Tax Rules: Withholding and Payroll Taxes as Dated Rules](videos/income-tax-rules) | 8:42 | [https://youtu.be/wwzcKzuRjLM](https://youtu.be/wwzcKzuRjLM) | CrestApps/CrestApps.OrchardCore |
 | [Installment Plans: Sell on a Payment Plan with a Down Payment and Scheduled Payments](videos/installment-plans) | 6:54 | [https://youtu.be/g620lrumKBQ](https://youtu.be/g620lrumKBQ) | CrestApps/CrestApps.OrchardCore |
 | [Inventory: Count Stock, Locations and Purchase Orders](videos/inventory) | 6:22 | [https://youtu.be/qEK6G7kwt1U](https://youtu.be/qEK6G7kwt1U) | CrestApps/CrestApps.OrchardCore |
 | [Invoices and Receipts: Pay Links, Branding, Numbers and Refund Notices](videos/invoices-receipts) | 5:00 | [https://youtu.be/Xp0unBwsDBc](https://youtu.be/Xp0unBwsDBc) | CrestApps/CrestApps.OrchardCore |
