@@ -280,7 +280,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Payroll Reports, Audit Trail and Pay History](videos/payroll-reports-and-history) | 5:48 | [https://youtu.be/ouGJd7i1EdE](https://youtu.be/ouGJd7i1EdE) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Settings, Teams and Access: Duties, Journal and Roles](videos/payroll-settings-teams-and-access) | 6:50 | [https://youtu.be/nTop0sIrTvo](https://youtu.be/nTop0sIrTvo) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Tax Elections and Net Pay: Form W-4 and Where Pay Goes](videos/payroll-tax-elections-and-pay-distribution) | 5:26 | [https://youtu.be/Bqh5eVt51S4](https://youtu.be/Bqh5eVt51S4) | CrestApps/CrestApps.OrchardCore |
-| [Payroll: US State and Local Income Taxes, from the Rule to Form W-2](videos/payroll-us-state-and-local-taxes) | 7:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Payroll: US State and Local Income Taxes, from the Rule to Form W-2](videos/payroll-us-state-and-local-taxes) | 7:13 | [https://youtu.be/f92_2AJvL3k](https://youtu.be/f92_2AJvL3k) | CrestApps/CrestApps.OrchardCore |
 | [Payroll Year End: Close the Year, W-2 and 1099 Statements](videos/payroll-year-end) | 6:32 | [https://youtu.be/w5GELu4P8pw](https://youtu.be/w5GELu4P8pw) | CrestApps/CrestApps.OrchardCore |
 | [Phone Number Verification: Know Which Numbers Are Real](videos/phone-number-verification) | 7:01 | [https://youtu.be/QOQuK-uZCqE](https://youtu.be/QOQuK-uZCqE) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale: Sell at the Counter with the Same Store](videos/point-of-sale) | 7:07 | [https://youtu.be/LpA6cG-NbIo](https://youtu.be/LpA6cG-NbIo) | CrestApps/CrestApps.OrchardCore |
