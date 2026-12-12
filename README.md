@@ -210,7 +210,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Education Credits: CPD Hours, Course Credits and External Learning](videos/learning-education-credits-and-external-learning) | 6:19 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: Enrollment by Cohort and Self Enrollment](videos/learning-enrollment-by-cohort-and-self-enrollment) | 4:23 | [https://youtu.be/c4FF6z_eaJY](https://youtu.be/c4FF6z_eaJY) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | [https://youtu.be/kpKtkOtVvJs](https://youtu.be/kpKtkOtVvJs) | CrestApps/CrestApps.OrchardCore |
-| [Learning: Notifications, Reminders and Enrollment Workflows](videos/learning-enrollment-workflows-and-notifications) | 4:58 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning: Notifications, Reminders and Enrollment Workflows](videos/learning-enrollment-workflows-and-notifications) | 4:58 | [https://youtu.be/mAQ2WcSjA70](https://youtu.be/mAQ2WcSjA70) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | [https://youtu.be/UnXPzWaKe1Y](https://youtu.be/UnXPzWaKe1Y) | CrestApps/CrestApps.OrchardCore |
 | [Learning Gradebook: Course Grades, Grade Scales and Quiz Reports](videos/learning-gradebook-and-grade-scales) | 4:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning Grading: Grade Quiz Answers, Change Scores, Void Attempts](videos/learning-grading) | 5:11 | not uploaded | CrestApps/CrestApps.OrchardCore |
