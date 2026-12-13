@@ -373,7 +373,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Build a Quiz With Points, Right Answers and a Pass Mark](videos/surveys-quizzes) | 5:55 | [https://youtu.be/eFMfa4WWb9U](https://youtu.be/eFMfa4WWb9U) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Presentation, Navigation, Page Options and Endings](videos/surveys-settings-and-endings) | 5:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Share With Links, QR Codes, a Kiosk and Your Pages](videos/surveys-share-links-and-kiosk) | 5:35 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Templates That Every Survey Starts From](videos/surveys-templates) | 5:26 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Templates That Every Survey Starts From](videos/surveys-templates) | 5:26 | [https://youtu.be/9R8UFvy1fMc](https://youtu.be/9R8UFvy1fMc) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Translate a Survey Into Every Language of Your Site](videos/surveys-translations) | 5:13 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Variables, Quotas, Random Order and Question Pools](videos/surveys-variables-quotas-and-pools) | 5:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Tax E-Filing: File Returns and Record the Agency's Answer](videos/tax-e-filing) | 6:30 | [https://youtu.be/Bi2h4AW4CKw](https://youtu.be/Bi2h4AW4CKw) | CrestApps/CrestApps.OrchardCore |
