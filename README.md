@@ -212,7 +212,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | [https://youtu.be/kpKtkOtVvJs](https://youtu.be/kpKtkOtVvJs) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Notifications, Reminders and Enrollment Workflows](videos/learning-enrollment-workflows-and-notifications) | 4:58 | [https://youtu.be/mAQ2WcSjA70](https://youtu.be/mAQ2WcSjA70) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | [https://youtu.be/UnXPzWaKe1Y](https://youtu.be/UnXPzWaKe1Y) | CrestApps/CrestApps.OrchardCore |
-| [Learning Gradebook: Course Grades, Grade Scales and Quiz Reports](videos/learning-gradebook-and-grade-scales) | 4:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning Gradebook: Course Grades, Grade Scales and Quiz Reports](videos/learning-gradebook-and-grade-scales) | 4:30 | [https://youtu.be/EMAZFC9V9rc](https://youtu.be/EMAZFC9V9rc) | CrestApps/CrestApps.OrchardCore |
 | [Learning Grading: Grade Quiz Answers, Change Scores, Void Attempts](videos/learning-grading) | 5:11 | [https://youtu.be/u_jj3PwiFiI](https://youtu.be/u_jj3PwiFiI) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Find a Course and Take It on the Learner Pages](videos/learning-learner-pages) | 4:25 | [https://youtu.be/Y_q7dp0YHb4](https://youtu.be/Y_q7dp0YHb4) | CrestApps/CrestApps.OrchardCore |
 | [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | [https://youtu.be/w9hxcl-tk8s](https://youtu.be/w9hxcl-tk8s) | CrestApps/CrestApps.OrchardCore |
