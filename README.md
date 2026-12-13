@@ -201,7 +201,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Course Grades: Graded Items, Weights, Grade Categories and Pass Mark](videos/learning-course-grades) | 4:31 | [https://youtu.be/pt0KZPofFZ8](https://youtu.be/pt0KZPofFZ8) | CrestApps/CrestApps.OrchardCore |
 | [Course Outline: Sections, Lesson Order and Release Rules](videos/learning-course-outline-and-release-rules) | 5:04 | [https://youtu.be/U_e5t9vQaJw](https://youtu.be/U_e5t9vQaJw) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Sell Course Seats to Business Accounts](videos/learning-course-seats) | 6:16 | [https://youtu.be/LhlB75D0hhk](https://youtu.be/LhlB75D0hhk) | CrestApps/CrestApps.OrchardCore |
-| [Course Surveys: Feedback Surveys and Choices in a Course](videos/learning-course-surveys) | 5:52 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Course Surveys: Feedback Surveys and Choices in a Course](videos/learning-course-surveys) | 5:52 | [https://youtu.be/pmZwNxEnZI4](https://youtu.be/pmZwNxEnZI4) | CrestApps/CrestApps.OrchardCore |
 | [Courses: Create a Course With Enrollment, Completion and Staff](videos/learning-courses) | 5:44 | [https://youtu.be/bLfxeKFD7Uw](https://youtu.be/bLfxeKFD7Uw) | CrestApps/CrestApps.OrchardCore |
 | [Learning Coursework: Rubrics, Due Dates, Late Work and Hand-Ins](videos/learning-coursework) | 5:31 | [https://youtu.be/AdAbdwSY7iI](https://youtu.be/AdAbdwSY7iI) | CrestApps/CrestApps.OrchardCore |
 | [Learning Coursework: Grade With Rubrics, Feedback and Sign-Off](videos/learning-coursework-grading) | 5:42 | [https://youtu.be/jmZSfI3k-OE](https://youtu.be/jmZSfI3k-OE) | CrestApps/CrestApps.OrchardCore |
