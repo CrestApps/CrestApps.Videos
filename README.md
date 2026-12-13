@@ -192,7 +192,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning: Ask AI Who Is Overdue and Whose Course Access Is Ending](videos/learning-ai-tools-for-staff) | 3:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Learning: An AI Tutor That Answers From Each Learner's Own Courses](videos/learning-ai-tutor) | 4:54 | [https://youtu.be/ULzRbi4Om-U](https://youtu.be/ULzRbi4Om-U) | CrestApps/CrestApps.OrchardCore |
 | [Learning: AI Drafts for Course Authors and Scoring Help for Graders](videos/learning-authoring-assistant-and-scoring-help) | 5:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Certificates: Print, Verify, Renew and Revoke Earned Certifications](videos/learning-certificates-renewal-and-verification) | 6:07 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Certificates: Print, Verify, Renew and Revoke Earned Certifications](videos/learning-certificates-renewal-and-verification) | 6:07 | [https://youtu.be/Z_R444dbdCo](https://youtu.be/Z_R444dbdCo) | CrestApps/CrestApps.OrchardCore |
 | [Certification Paths: Earn and Renew a Certification by Learning](videos/learning-certification-paths) | 6:49 | [https://youtu.be/ZcUWi4KLV7E](https://youtu.be/ZcUWi4KLV7E) | CrestApps/CrestApps.OrchardCore |
 | [Learning Classes: Registration, Waitlist, Roster and Attendance](videos/learning-class-registration-and-attendance) | 4:47 | [https://youtu.be/C4o6GVXlKGc](https://youtu.be/C4o6GVXlKGc) | CrestApps/CrestApps.OrchardCore |
 | [Learning Classes: Dated Sessions, Capacity and Registration Windows](videos/learning-classes) | 5:24 | [https://youtu.be/HzshCdGXGhk](https://youtu.be/HzshCdGXGhk) | CrestApps/CrestApps.OrchardCore |
