@@ -213,7 +213,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning: Notifications, Reminders and Enrollment Workflows](videos/learning-enrollment-workflows-and-notifications) | 4:58 | [https://youtu.be/mAQ2WcSjA70](https://youtu.be/mAQ2WcSjA70) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | [https://youtu.be/UnXPzWaKe1Y](https://youtu.be/UnXPzWaKe1Y) | CrestApps/CrestApps.OrchardCore |
 | [Learning Gradebook: Course Grades, Grade Scales and Quiz Reports](videos/learning-gradebook-and-grade-scales) | 4:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Learning Grading: Grade Quiz Answers, Change Scores, Void Attempts](videos/learning-grading) | 5:11 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Learning Grading: Grade Quiz Answers, Change Scores, Void Attempts](videos/learning-grading) | 5:11 | [https://youtu.be/u_jj3PwiFiI](https://youtu.be/u_jj3PwiFiI) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Find a Course and Take It on the Learner Pages](videos/learning-learner-pages) | 4:25 | [https://youtu.be/Y_q7dp0YHb4](https://youtu.be/Y_q7dp0YHb4) | CrestApps/CrestApps.OrchardCore |
 | [Lessons: Pages, Videos, Files, Links and Acknowledgements in a Course](videos/learning-lessons) | 6:05 | [https://youtu.be/w9hxcl-tk8s](https://youtu.be/w9hxcl-tk8s) | CrestApps/CrestApps.OrchardCore |
 | [Moving Courses from Moodle: Import Course Backups (.mbz)](videos/learning-moodle-import) | 6:38 | [https://youtu.be/adp6P3CL4KA](https://youtu.be/adp6P3CL4KA) | CrestApps/CrestApps.OrchardCore |
