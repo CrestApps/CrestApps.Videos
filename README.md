@@ -367,7 +367,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Publish a Survey and Compare or Restore Its Versions](videos/surveys-publish-and-versions) | 5:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Question Banks, Spreadsheet and QTI Import, Random Draws](videos/surveys-question-banks) | 6:55 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Choice and Text Question Types and Their Settings](videos/surveys-question-types-choice-and-text) | 5:50 | [https://youtu.be/H0Nf09Pyth4](https://youtu.be/H0Nf09Pyth4) | CrestApps/CrestApps.OrchardCore |
-| [Surveys: File Upload, Signature, Text Block and Advanced Questions](videos/surveys-question-types-files-content-and-advanced) | 5:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: File Upload, Signature, Text Block and Advanced Questions](videos/surveys-question-types-files-content-and-advanced) | 5:14 | [https://youtu.be/Jo2vdGFqgfQ](https://youtu.be/Jo2vdGFqgfQ) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Number, Rating, Grid and Date Question Types](videos/surveys-question-types-numbers-grids-and-more) | 5:40 | [https://youtu.be/JuOun84_th0](https://youtu.be/JuOun84_th0) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Quiz Feedback, Review Settings, Time Limits and Score Bands](videos/surveys-quiz-feedback-time-and-bands) | 6:27 | [https://youtu.be/e5qogZqNmKg](https://youtu.be/e5qogZqNmKg) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Build a Quiz With Points, Right Answers and a Pass Mark](videos/surveys-quizzes) | 5:55 | [https://youtu.be/eFMfa4WWb9U](https://youtu.be/eFMfa4WWb9U) | CrestApps/CrestApps.OrchardCore |
