@@ -362,7 +362,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Create a Survey, Poll or Quiz From a Template](videos/surveys-create-a-survey) | 6:35 | [https://youtu.be/89GfjbX3jHU](https://youtu.be/89GfjbX3jHU) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Design Pages, Questions and Choices in the Survey Designer](videos/surveys-designer-pages-and-questions) | 5:57 | [https://youtu.be/sSDIGHncv08](https://youtu.be/sSDIGHncv08) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Personal Invitations, Statuses and Reminders](videos/surveys-invitations) | 6:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Show Questions, Skip Pages and Branch by Answer with Logic](videos/surveys-logic) | 6:15 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Show Questions, Skip Pages and Branch by Answer with Logic](videos/surveys-logic) | 6:15 | [https://youtu.be/uXIWAtGx42o](https://youtu.be/uXIWAtGx42o) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Show a Survey in Pages, Widgets and Text](videos/surveys-pages-widgets-and-shortcodes) | 4:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Publish a Survey and Compare or Restore Its Versions](videos/surveys-publish-and-versions) | 5:45 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Question Banks, Spreadsheet and QTI Import, Random Draws](videos/surveys-question-banks) | 6:55 | [https://youtu.be/shKEp9nX_dE](https://youtu.be/shKEp9nX_dE) | CrestApps/CrestApps.OrchardCore |
