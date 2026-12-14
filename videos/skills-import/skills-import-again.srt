@@ -1,0 +1,36 @@
+1
+00:00:03,204 --> 00:00:07,851
+Importing a file a second time changes nothing that already matches.
+
+2
+00:00:07,851 --> 00:00:12,688
+Here a row with a longer description updates Manual handling, and a row
+
+3
+00:00:12,688 --> 00:00:15,514
+with empty cells keeps French as it is.
+
+4
+00:00:18,001 --> 00:00:20,133
+Two skills can't share a name.
+
+5
+00:00:20,133 --> 00:00:25,048
+This file also puts Spanish under Customer Service, but Spanish is already in
+
+6
+00:00:25,048 --> 00:00:30,021
+Languages, so that row is left out and the import reads Completed with errors.
+
+7
+00:00:37,157 --> 00:00:40,190
+The row counts the rows left out by reason.
+
+8
+00:00:40,190 --> 00:00:45,018
+Its Actions menu offers Download Errors, a file of those rows, each with
+
+9
+00:00:45,018 --> 00:00:49,227
+the reason, so you can rename the skill and import them again.
+

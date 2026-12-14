@@ -1,0 +1,99 @@
+{
+  "title": "Skills Import: Load Skills and Moodle Competency Frameworks from a File | CrestApps for Orchard Core",
+  "description": "A skill catalog usually exists before the site does: in a spreadsheet, or as competency frameworks in Moodle. Typing it in one skill at a time is slow and error-prone. With Content Transfer on, CrestApps Skills imports the whole catalog from one file: your own file with Name, Category, Description and Enabled columns, or a Moodle competency framework export read as it is. Skills are matched by name, so a file can be imported again whenever it changes.\n\nIn this video:\n• Why import skills, and how the import and its two kinds of file fit together\n• The import page: file requirements, the template and the columns\n• Import a file of your own: added skills, categories and disabled skills\n• Import a Moodle competency framework: the framework becomes the category\n• Import again: updates, unchanged rows, and rows left out with Download Errors\n• Who can import skills: Content, Import and the Manage skills and certifications permission",
+  "hashtags": [
+    "OrchardCore",
+    "Workforce",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "skills",
+    "skill catalog",
+    "competency framework",
+    "Moodle",
+    "CSV import",
+    "bulk import",
+    "content transfer",
+    "training",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Calendars, Scheduling and Workforce",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why import skills"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:23",
+      "title": "Open the import page"
+    },
+    {
+      "time": "2:23",
+      "title": "Import a file of your own"
+    },
+    {
+      "time": "3:00",
+      "title": "Import a Moodle competency framework"
+    },
+    {
+      "time": "3:44",
+      "title": "Import again"
+    },
+    {
+      "time": "4:34",
+      "title": "Who can import skills"
+    },
+    {
+      "time": "5:00",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Competencies (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/competencies"
+    },
+    {
+      "label": "Bulk Import and Export (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/administration/import-and-export"
+    },
+    {
+      "label": "Skills (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/skills"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Skills"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/skills.md",
+    "src/CrestApps.Docs/docs/user-manual/workforce/skills-and-certifications.md",
+    "src/CrestApps.Docs/docs/user-manual/learning/competencies.md"
+  ],
+  "length": "5:12",
+  "produced": "2026-12-14"
+}
