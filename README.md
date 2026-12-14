@@ -164,6 +164,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [E-mail Preferences: One Unsubscribe Page for Every Marketing E-mail](videos/email-preferences-page) | 4:51 | [https://youtu.be/bFEBKsCWftY](https://youtu.be/bFEBKsCWftY) | CrestApps/CrestApps.OrchardCore |
 | [Exchange Rates: What Every Invoice Is Worth in Your Reporting Currency](videos/exchange-rates) | 5:04 | [https://youtu.be/rxC5s9zRuDI](https://youtu.be/rxC5s9zRuDI) | CrestApps/CrestApps.OrchardCore |
 | [Field Service: Features, Sample Data, Permissions and Deployment](videos/field-service-administration) | 6:41 | [https://youtu.be/yP68MeDORz0](https://youtu.be/yP68MeDORz0) | CrestApps/CrestApps.OrchardCore |
+| [Field Service Setup Agent: Types, Agreements and Territories by Asking](videos/field-service-ai-setup-agent) | 6:14 | [https://youtu.be/uz_dhMTBMyU](https://youtu.be/uz_dhMTBMyU) | CrestApps/CrestApps.OrchardCore |
 | [Field Service AI Agents: Work Orders and Dispatch in the Admin Chat](videos/field-service-ai-work-orders-and-dispatch-agents) | 5:23 | [https://youtu.be/jv7U8Z72yRc](https://youtu.be/jv7U8Z72yRc) | CrestApps/CrestApps.OrchardCore |
 | [Assets: Track the Equipment You Service, Its Owners and Warranty](videos/field-service-assets) | 5:31 | [https://youtu.be/MYOZcNBB0Ps](https://youtu.be/MYOZcNBB0Ps) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Schedule Visits and Run the Dispatch Board](videos/field-service-dispatch-board) | 6:23 | [https://youtu.be/9HlXZUkrnLY](https://youtu.be/9HlXZUkrnLY) | CrestApps/CrestApps.OrchardCore |
