@@ -30,6 +30,8 @@ A video goes to YouTube when its **release is published**:
 3. **Publish the release** on GitHub. The **Publish video** workflow then:
    - uploads the MP4 with the title, description, chapters, links, tags, captions, thumbnail and playlists of
      `video.json` (scheduled with `publishAt` when it is set);
+   - doesn't notify the channel's subscribers, so a day of uploads doesn't flood them (run `youtube.py publish` with
+     `--notify-subscribers` to send the notification for a video);
    - makes the previous version unlisted when this is `v2` or later, since YouTube can't replace a video's file;
    - commits the YouTube id to `video.json` and the README index, and adds the link to the release notes;
    - opens a pull request in CrestApps.OrchardCore that writes the id into `src/CrestApps.Docs/src/data/videos.json`,
@@ -74,6 +76,8 @@ channel does this once:
   index), which isn't restricted. Record a Studio upload's id in `video.json` as `"youtube": { "id": "...", "url": "https://youtu.be/..." }`.
 - **Quota**: 10,000 units a day by default. A full publish (upload 1,600, captions 400, thumbnail 50, playlist 50,
   plus a playlist lookup) costs about 2,150, so about four videos a day; the audit form can ask for more.
+- **Subscriber notifications**: only an upload can notify subscribers, and the tool turns that off
+  (`notifySubscribers=false`). Changing a video's details, making it unlisted or deleting it never notifies anyone.
 - **Not in the API**: end screens, cards, monetization and pinning a comment are set in YouTube Studio.
 - **Custom thumbnails** need a channel with phone verification or channel history; the tool reports when YouTube
   refuses one.

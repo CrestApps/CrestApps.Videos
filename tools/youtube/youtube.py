@@ -293,6 +293,7 @@ def cmd_publish(args):
         request = youtube.videos().insert(
             part="snippet,status",
             body={"snippet": snippet(video), "status": status},
+            notifySubscribers=args.notify_subscribers,
             media_body=MediaFileUpload(args.file, chunksize=8 * 1024 * 1024, resumable=True),
         )
 
@@ -562,6 +563,7 @@ def main():
         publish.add_argument("--keep-previous", action="store_true", help="leave the previous version as it is")
         publish.add_argument("--force", action="store_true")
         publish.add_argument("--video-id", help="finish this already uploaded video instead of uploading the file again")
+        publish.add_argument("--notify-subscribers", action="store_true", help="tell the channel's subscribers about the new video (default: no notification)")
         publish.set_defaults(run=cmd_publish)
 
     release = commands.add_parser("release")
