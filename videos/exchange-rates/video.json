@@ -1,0 +1,93 @@
+{
+  "title": "Exchange Rates: What Every Invoice Is Worth in Your Reporting Currency | CrestApps for Orchard Core",
+  "description": "A business that bills in dollars, euros and pounds ends the month with totals that cannot be added together. Exchange Rates of CrestApps for Orchard Core keeps a dated rate for each currency you bill in, to the one currency you report in. Rates are entered by hand, or fetched each day when your site has a rate provider. When an invoice is issued, it copies the rate of its issue day onto itself and onto the ledger, and keeps it whatever happens to the rate afterwards.\n\nIn this video:\n• Why exchange rates\n• One settings page and one list\n• The reporting currency, and fetching rates\n• Add a rate: Currency, Converts to, Rate and From\n• The list of rates: one rate per pair and day, edit and delete\n• Where a rate ends up: the invoice and the ledger\n• Good to know: one way is enough, reports, and moving rates",
+  "hashtags": [
+    "OrchardCore",
+    "Ecommerce",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "exchange rates",
+    "currency conversion",
+    "reporting currency",
+    "multi-currency invoicing",
+    "invoices",
+    "ledger",
+    "ecommerce",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Commerce and Store",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why exchange rates"
+    },
+    {
+      "time": "0:43",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:13",
+      "title": "The reporting currency"
+    },
+    {
+      "time": "1:50",
+      "title": "Add a rate"
+    },
+    {
+      "time": "2:33",
+      "title": "The list of rates"
+    },
+    {
+      "time": "3:37",
+      "title": "Where a rate ends up"
+    },
+    {
+      "time": "4:19",
+      "title": "Good to know"
+    },
+    {
+      "time": "4:53",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Exchange rates (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/exchange-rates"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/exchange-rates"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.ExchangeRates"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/exchange-rates.md",
+    "src/CrestApps.Docs/docs/modules/exchange-rates.md"
+  ],
+  "length": "5:04",
+  "produced": "2026-12-14"
+}

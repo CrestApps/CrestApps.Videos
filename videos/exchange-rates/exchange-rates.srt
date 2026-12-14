@@ -1,0 +1,248 @@
+1
+00:00:01,000 --> 00:00:05,337
+When you bill in more than one currency, each invoice should record what
+
+2
+00:00:05,337 --> 00:00:08,061
+it was worth in the currency you report in.
+
+3
+00:00:08,061 --> 00:00:13,120
+This video shows the reporting currency, the list of rates, and where a rate ends up.
+
+4
+00:00:17,720 --> 00:00:22,201
+A business that bills in dollars, euros and pounds ends the month with
+
+5
+00:00:22,201 --> 00:00:25,090
+three totals that cannot be added together.
+
+6
+00:00:25,840 --> 00:00:30,300
+To report in one currency, each invoice has to be converted at the
+
+7
+00:00:30,300 --> 00:00:33,830
+rate of the day it was issued, not at today's rate.
+
+8
+00:00:34,580 --> 00:00:38,207
+Exchange Rates keeps a dated rate for each currency.
+
+9
+00:00:38,207 --> 00:00:42,960
+An invoice copies the rate of its day when it is issued, and keeps it.
+
+10
+00:00:47,160 --> 00:00:49,971
+The feature is called Exchange Rates.
+
+11
+00:00:49,971 --> 00:00:54,940
+It adds two pages, and both need the permission Manage exchange rates.
+
+12
+00:00:55,690 --> 00:01:01,505
+Settings, Commerce, Exchange Rates holds the reporting currency, and the provider that fetches
+
+13
+00:01:01,505 --> 00:01:03,540
+rates when your site has one.
+
+14
+00:01:04,290 --> 00:01:07,878
+Commerce, Exchange Rates is the list of rates:
+
+15
+00:01:07,878 --> 00:01:12,640
+one row for each pair of currencies and each day a rate starts.
+
+16
+00:01:16,838 --> 00:01:19,802
+Open Settings, Commerce, Exchange Rates.
+
+17
+00:01:19,802 --> 00:01:26,248
+Reporting currency is the three-letter code of the currency the store reports in, such as USD.
+
+18
+00:01:27,353 --> 00:01:32,466
+Fetch rates from names a rate provider, when one is installed on your site.
+
+19
+00:01:32,466 --> 00:01:35,685
+Without one, the list offers a single choice:
+
+20
+00:01:35,685 --> 00:01:38,273
+Nowhere, rates are entered by hand.
+
+21
+00:01:38,724 --> 00:01:44,705
+Currencies to fetch lists the codes a provider fetches each day, separated by commas.
+
+22
+00:01:44,705 --> 00:01:47,926
+Rates you enter by hand are never replaced.
+
+23
+00:01:47,926 --> 00:01:49,044
+Click Save.
+
+24
+00:01:53,236 --> 00:01:57,824
+Open Commerce, Exchange Rates, and click Add Exchange Rate.
+
+25
+00:01:57,824 --> 00:02:01,776
+The form has one card, The Rate, with four fields.
+
+26
+00:02:02,228 --> 00:02:05,742
+Currency is the currency the rate converts, here EUR.
+
+27
+00:02:05,742 --> 00:02:11,398
+Converts to is filled in with your reporting currency, and that is usually what you want.
+
+28
+00:02:11,849 --> 00:02:16,519
+Rate is what one unit of the currency is worth in the other.
+
+29
+00:02:16,519 --> 00:02:21,259
+Enter 1.08 when one euro is worth one dollar and eight cents.
+
+30
+00:02:21,710 --> 00:02:24,250
+From is the day the rate takes effect.
+
+31
+00:02:24,250 --> 00:02:27,771
+It holds until a later rate of the same two currencies.
+
+32
+00:02:27,771 --> 00:02:32,390
+Click Save, and the message says documents issued from that day on use it.
+
+33
+00:02:36,595 --> 00:02:40,627
+Each row shows the pair, such as EUR to USD, what one unit
+
+34
+00:02:40,627 --> 00:02:43,651
+is worth, and the day the rate holds from.
+
+35
+00:02:43,651 --> 00:02:45,855
+The latest day is at the top.
+
+36
+00:02:48,506 --> 00:02:53,249
+When the rate moves, add another one for the same pair with a later day.
+
+37
+00:02:53,249 --> 00:02:58,296
+Both stay in the list, and the earlier one still answers for the days before.
+
+38
+00:03:01,442 --> 00:03:03,392
+A pair has one rate per day.
+
+39
+00:03:03,392 --> 00:03:07,004
+Add a second one for the same day, and the form tells you
+
+40
+00:03:07,004 --> 00:03:09,412
+to change the existing rate instead.
+
+41
+00:03:16,488 --> 00:03:21,074
+A rate that a provider fetched shows the provider's name on its row.
+
+42
+00:03:21,074 --> 00:03:24,358
+Once you edit it, it counts as entered by hand.
+
+43
+00:03:27,580 --> 00:03:31,180
+Click Edit to correct a rate, or Delete to remove it.
+
+44
+00:03:31,180 --> 00:03:36,000
+Either way, documents issued already keep the rate they were issued with.
+
+45
+00:03:40,206 --> 00:03:42,742
+Here is a draft invoice in euros.
+
+46
+00:03:42,742 --> 00:03:45,148
+Invoices have their own videos.
+
+47
+00:03:45,148 --> 00:03:49,636
+Click Issue, and the invoice records the rate of its issue day.
+
+48
+00:03:54,882 --> 00:04:00,714
+On the issued invoice, beside Ledger, click Open the transaction.
+
+49
+00:04:00,714 --> 00:04:04,657
+The ledger entry has a line Exchange rate:
+
+50
+00:04:04,657 --> 00:04:07,122
+one EUR equals 1.08 USD.
+
+51
+00:04:07,572 --> 00:04:09,232
+That line is a copy.
+
+52
+00:04:09,232 --> 00:04:14,086
+Change the rate in the list afterwards, and this entry stays as it is.
+
+53
+00:04:14,086 --> 00:04:18,302
+An invoice in a currency with no rate is issued without one.
+
+54
+00:04:22,502 --> 00:04:25,001
+You need each pair one way only.
+
+55
+00:04:25,001 --> 00:04:29,342
+A rate from euros to dollars also converts dollars to euros.
+
+56
+00:04:30,092 --> 00:04:35,544
+In the Report Builder, invoices offer the fields Exchange rate, Total in reporting
+
+57
+00:04:35,544 --> 00:04:41,492
+currency and Still due in reporting currency, so one report can add up several currencies.
+
+58
+00:04:42,242 --> 00:04:46,835
+With a provider chosen, the site fetches the day's rates by itself.
+
+59
+00:04:46,835 --> 00:04:52,372
+A deployment plan carries every rate to another site with the step Exchange rates.
+
+60
+00:04:54,372 --> 00:04:58,877
+A reporting currency, a dated rate for each currency you bill in, and
+
+61
+00:04:58,877 --> 00:05:01,640
+every invoice keeps the rate of its day.
+
+62
+00:05:01,640 --> 00:05:03,202
+Thanks for watching.
+
