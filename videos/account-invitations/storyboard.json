@@ -1,0 +1,261 @@
+{
+  "title": "Inviting people to an account",
+  "output": "account-invitations",
+  "spoken": {
+    "E-mail": "email",
+    "e-mail": "email"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Inviting people to an account",
+      "subtitle": "An account's admin adds its own people, by invitation",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A business that has an account on your site can add its own people. This video shows how an admin of the account invites someone, how that person accepts, and what happens when a link stops working."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why invitations",
+      "subtitle": "The account looks after its own members",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An account is a business you deal with, and its members are the users who sign in for it. People join and leave a business all the time."
+            },
+            {
+              "id": "why-2",
+              "text": "If only your staff could add members, every arrival at a customer would be a request to you, and a wait for them."
+            },
+            {
+              "id": "why-3",
+              "text": "With invitations, an admin of the account adds people from the storefront. The link goes to one e-mail address, and only that address can accept it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One feature, two storefront pages",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Invitations come with the Account Members feature. Members of an account get the entry Account members in the account menu on the storefront."
+            },
+            {
+              "id": "how-2",
+              "text": "The Account Members page lists the members. An admin of the account also sees the waiting invitations and the form Invite a Person."
+            },
+            {
+              "id": "how-3",
+              "text": "The invited person gets an e-mail with a link to the Invitation page. Your staff can still add a member directly, on the Members tab of the account in the admin, which the Accounts video shows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The Account Members page",
+      "subtitle": "Who signs in for the account",
+      "short": "members",
+      "clips": [
+        {
+          "id": "03-members",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mem-1",
+              "text": "Jamie Chen is an admin of the account Fabrikam Supply. Signed in on the storefront, Jamie opens the account menu and chooses Account members."
+            },
+            {
+              "id": "mem-2",
+              "text": "The page names the account and lists its members, each with a user name and an e-mail address. The Admin badge marks the members who manage the account."
+            },
+            {
+              "id": "mem-3",
+              "text": "A member who is not an admin sees this list and nothing else. The invitations and the form are for admins only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Invite a person",
+      "subtitle": "E-mail, role and message",
+      "short": "invite",
+      "clips": [
+        {
+          "id": "04-invite",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inv-1",
+              "text": "Under Invite a Person, Jamie enters the E-mail of the person to invite. It must be the address that person signs in with."
+            },
+            {
+              "id": "inv-2",
+              "text": "Role is Member or Admin. A member buys and works for the account. An admin also manages it for the others, and can invite people too."
+            },
+            {
+              "id": "inv-3",
+              "text": "Message is optional. The person reads it in the e-mail and on the invitation page, so a line that says who is asking helps."
+            },
+            {
+              "id": "inv-4",
+              "text": "Jamie clicks Send the Invitation. The page confirms that Priya is invited, and that the link works for 14 days."
+            },
+            {
+              "id": "inv-5",
+              "text": "The address is listed under Waiting Invitations, with its role, until the person accepts. Inviting the same address again replaces the earlier invitation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The invitation e-mail",
+      "subtitle": "What the invited person receives",
+      "clips": [
+        {
+          "id": "05-email",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "mail-1",
+              "text": "The e-mail has the subject You are invited to join, followed by the name of the account. It carries the admin's message and the link Accept the invitation."
+            },
+            {
+              "id": "mail-2",
+              "text": "It also says until which day the link works. The site needs a working e-mail service to send it. Without one, the invitation is still listed, but the person never gets the link."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Accept the invitation",
+      "subtitle": "Sign in with the invited address",
+      "short": "accept",
+      "clips": [
+        {
+          "id": "06-accept",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Priya opens the link. The Invitation page says which account she is invited to join, shows Jamie's message, and names the address the invitation was sent to."
+            },
+            {
+              "id": "acc-2",
+              "text": "She is not signed in, so the button is Sign In to Accept. She signs in, or creates a user, with that same e-mail address."
+            },
+            {
+              "id": "acc-3",
+              "text": "Back on the page, the button is Accept the Invitation. She clicks it, and the site welcomes her as a member of the account."
+            },
+            {
+              "id": "acc-4",
+              "text": "She lands on the Account Members page, where her name is in the list. For Jamie, her address has left Waiting Invitations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "When a link does not work",
+      "subtitle": "Unconfirmed, taken back, expired",
+      "short": "links",
+      "clips": [
+        {
+          "id": "07-links",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "link-1",
+              "text": "Marcus Hill is invited too, but his e-mail address is not confirmed. The page asks him to confirm it first, and Send the Confirmation E-mail Again sends that e-mail once more."
+            },
+            {
+              "id": "link-2",
+              "text": "Jamie changes her mind about Marcus. Under Waiting Invitations, Take Back cancels his invitation, and the page says it has been taken back."
+            },
+            {
+              "id": "link-3",
+              "text": "His link then says the invitation is not valid any more, and to ask the account for another one. A link older than 14 days says it has expired."
+            },
+            {
+              "id": "link-4",
+              "text": "Two more people are refused when they accept: someone signed in with another address than the one invited, and someone who already belongs to another account. A user is a member of one account only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Invite from a workflow",
+      "subtitle": "A task and two events",
+      "short": "workflow",
+      "clips": [
+        {
+          "id": "08-workflow",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "A workflow can invite people as well. In the workflow editor, the category Accounts has the task Invite to Account."
+            },
+            {
+              "id": "wf-2",
+              "text": "Its Invitation card takes the Account id, the E-mail and the Role. The task leaves through Done when the invitation is made, and through Failed when it is refused."
+            },
+            {
+              "id": "wf-3",
+              "text": "Two events start a workflow: Account Invitation Sent and Account Invitation Accepted. Use the second to greet a member who has just joined, or to tell the account's owner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "An admin of an account invites people by e-mail, and each one joins by accepting with that address. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
