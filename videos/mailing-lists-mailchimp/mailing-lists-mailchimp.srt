@@ -1,0 +1,268 @@
+1
+00:00:01,000 --> 00:00:06,653
+If you send your newsletters with Mailchimp, a mailing list can live in a Mailchimp audience.
+
+2
+00:00:06,653 --> 00:00:11,107
+This video connects the site to Mailchimp, moves a list there, and reads
+
+3
+00:00:11,107 --> 00:00:13,220
+the sync states of its members.
+
+4
+00:00:17,820 --> 00:00:23,440
+Many teams write and send their newsletter in Mailchimp, while people sign up on the website.
+
+5
+00:00:24,190 --> 00:00:28,925
+Copying addresses across by hand is slow, and an unsubscribe made in one
+
+6
+00:00:28,925 --> 00:00:31,050
+place is missed in the other.
+
+7
+00:00:31,800 --> 00:00:37,280
+With the connection, each change on the site goes to Mailchimp, and unsubscribes,
+
+8
+00:00:37,280 --> 00:00:41,060
+bounces and confirmations made in Mailchimp come back.
+
+9
+00:00:45,260 --> 00:00:49,038
+The feature is Mailing Lists Mailchimp, marked Preview.
+
+10
+00:00:49,038 --> 00:00:53,560
+Try it with a test audience before you use it for real subscribers.
+
+11
+00:00:54,310 --> 00:00:58,398
+The connection is one card under Settings, Mailing Lists.
+
+12
+00:00:58,398 --> 00:01:03,330
+The Mailchimp key itself is kept as a secret, under Security, Secrets.
+
+13
+00:01:04,080 --> 00:01:07,701
+Each list chooses Mailchimp in its Provider card.
+
+14
+00:01:07,701 --> 00:01:11,980
+A Mailchimp card then holds the audience, tags and webhook.
+
+15
+00:01:12,730 --> 00:01:17,132
+The site still keeps every member and the evidence of their consent.
+
+16
+00:01:17,132 --> 00:01:19,690
+Mailchimp gets a copy of each change.
+
+17
+00:01:23,906 --> 00:01:27,605
+Open Settings, Mailing Lists, and find the Mailchimp card.
+
+18
+00:01:27,605 --> 00:01:31,826
+Its text explains where to create the key in Mailchimp, and that it
+
+19
+00:01:31,826 --> 00:01:33,676
+is saved as a text secret.
+
+20
+00:01:34,608 --> 00:01:38,804
+In API key secret, choose the secret that holds the key.
+
+21
+00:01:38,804 --> 00:01:41,918
+The key is never kept in these settings.
+
+22
+00:01:41,918 --> 00:01:44,828
+Leaving it empty turns Mailchimp off.
+
+23
+00:01:45,278 --> 00:01:49,319
+Server prefix is the data center of your account, the part after the
+
+24
+00:01:49,319 --> 00:01:51,121
+dash at the end of the key.
+
+25
+00:01:51,121 --> 00:01:53,578
+Leave it empty to take it from the key.
+
+26
+00:01:54,030 --> 00:01:56,599
+Save, then click Test the Connection.
+
+27
+00:01:56,599 --> 00:02:01,198
+A message says that Mailchimp answered and the settings work, or why it
+
+28
+00:02:01,198 --> 00:02:02,810
+could not be reached.
+
+29
+00:02:07,018 --> 00:02:10,946
+Open Mailing Lists, Lists, and click Edit on the list.
+
+30
+00:02:10,946 --> 00:02:16,118
+In the Provider card, choose Mailchimp in Where the list lives, and save.
+
+31
+00:02:16,118 --> 00:02:18,278
+The Mailchimp card appears.
+
+32
+00:02:37,681 --> 00:02:41,404
+Audience is the Mailchimp audience the members are kept in.
+
+33
+00:02:41,404 --> 00:02:45,814
+When the site can reach Mailchimp, you choose it from a list; otherwise
+
+34
+00:02:45,814 --> 00:02:47,761
+you enter the audience's ID.
+
+35
+00:02:49,449 --> 00:02:56,099
+Tags are added to each member sent to Mailchimp, separated by commas, such as website-signup.
+
+36
+00:02:56,549 --> 00:03:00,481
+Tick Send the name in the FNAME and LNAME merge fields, and the
+
+37
+00:03:00,481 --> 00:03:04,299
+first word of the name goes in one and the rest in the other.
+
+38
+00:03:04,750 --> 00:03:08,859
+A merge field row appears for each extra detail the site keeps on
+
+39
+00:03:08,859 --> 00:03:11,059
+members, such as a welcome code.
+
+40
+00:03:11,059 --> 00:03:14,590
+Type the Mailchimp field it goes to, or leave it empty.
+
+41
+00:03:15,041 --> 00:03:19,046
+Once the list is saved, the button Create the Merge Field in Mailchimp
+
+42
+00:03:19,046 --> 00:03:21,471
+adds that field to the audience for you.
+
+43
+00:03:25,664 --> 00:03:28,309
+Confirmation e-mail says who sends it.
+
+44
+00:03:28,309 --> 00:03:33,900
+The site does, unless Confirm sign-ups in the Confirmation card is set to the provider.
+
+45
+00:03:33,900 --> 00:03:36,004
+Then Mailchimp sends its own.
+
+46
+00:03:36,454 --> 00:03:40,728
+Webhook says whether Mailchimp is set to report changes at once.
+
+47
+00:03:40,728 --> 00:03:43,964
+Save the list, then click Register the Webhook.
+
+48
+00:04:08,441 --> 00:04:14,390
+Mailchimp must reach your site from the internet over HTTPS, at the site's base URL.
+
+49
+00:04:14,390 --> 00:04:18,091
+Without the webhook, changes come back once a day.
+
+50
+00:04:22,280 --> 00:04:26,641
+On the Mailing Lists page, the list's badge reads Mailchimp.
+
+51
+00:04:26,641 --> 00:04:30,340
+A red count shows how many members are not synced.
+
+52
+00:04:30,792 --> 00:04:35,795
+On the members page, Syncing means the last change waits to reach Mailchimp.
+
+53
+00:04:35,795 --> 00:04:40,554
+Not synced means Mailchimp did not take it after several tries; point at
+
+54
+00:04:40,554 --> 00:04:42,262
+the badge to read why.
+
+55
+00:04:42,712 --> 00:04:48,275
+Waiting for the provider means the connection is not set up, or the feature is off.
+
+56
+00:04:48,275 --> 00:04:52,962
+Sign-ups keep working, and the changes go out once Mailchimp is back.
+
+57
+00:04:58,062 --> 00:05:02,592
+After you fix the cause, choose Not synced in Show, tick the members,
+
+58
+00:05:02,592 --> 00:05:04,283
+and choose Retry sync.
+
+59
+00:05:04,283 --> 00:05:07,182
+Each member's current state is sent again.
+
+60
+00:05:11,382 --> 00:05:16,102
+On a list the site confirms, a person reaches Mailchimp only once they
+
+61
+00:05:16,102 --> 00:05:19,952
+are subscribed, so nobody gets two confirmation e-mails.
+
+62
+00:05:20,702 --> 00:05:24,335
+Erasing a member deletes the address in Mailchimp for good.
+
+63
+00:05:24,335 --> 00:05:28,192
+Mailchimp will not let it be imported into that audience again.
+
+64
+00:05:28,942 --> 00:05:32,034
+Changing a list's audience forgets its webhook.
+
+65
+00:05:32,034 --> 00:05:35,592
+Register it again, and delete the old one in Mailchimp.
+
+66
+00:05:37,592 --> 00:05:43,221
+People sign up on your site, Mailchimp sends the newsletter, and the two stay in step.
+
+67
+00:05:43,221 --> 00:05:44,812
+Thanks for watching.
+

@@ -1,0 +1,250 @@
+{
+  "title": "Mailing lists in Mailchimp",
+  "output": "mailing-lists-mailchimp",
+  "spoken": {
+    "FNAME": "F name",
+    "LNAME": "L name",
+    "HTTPS": "H.T.T.P.S.",
+    "URL": "U.R.L.",
+    "ID": "I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Mailing lists in Mailchimp",
+      "subtitle": "Keep a list in a Mailchimp audience",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "If you send your newsletters with Mailchimp, a mailing list can live in a Mailchimp audience. This video connects the site to Mailchimp, moves a list there, and reads the sync states of its members."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why connect Mailchimp",
+      "subtitle": "Sign up on your site, send from Mailchimp",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Many teams write and send their newsletter in Mailchimp, while people sign up on the website."
+            },
+            {
+              "id": "why-2",
+              "text": "Copying addresses across by hand is slow, and an unsubscribe made in one place is missed in the other."
+            },
+            {
+              "id": "why-3",
+              "text": "With the connection, each change on the site goes to Mailchimp, and unsubscribes, bounces and confirmations made in Mailchimp come back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A connection, then a card on each list",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The feature is Mailing Lists Mailchimp, marked Preview. Try it with a test audience before you use it for real subscribers."
+            },
+            {
+              "id": "how-2",
+              "text": "The connection is one card under Settings, Mailing Lists. The Mailchimp key itself is kept as a secret, under Security, Secrets."
+            },
+            {
+              "id": "how-3",
+              "text": "Each list chooses Mailchimp in its Provider card. A Mailchimp card then holds the audience, tags and webhook."
+            },
+            {
+              "id": "how-4",
+              "text": "The site still keeps every member and the evidence of their consent. Mailchimp gets a copy of each change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Connect the site",
+      "subtitle": "The Mailchimp card of the settings",
+      "short": "connect",
+      "clips": [
+        {
+          "id": "03-connect",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "con-1",
+              "text": "Open Settings, Mailing Lists, and find the Mailchimp card. Its text explains where to create the key in Mailchimp, and that it is saved as a text secret."
+            },
+            {
+              "id": "con-2",
+              "text": "In API key secret, choose the secret that holds the key. The key is never kept in these settings. Leaving it empty turns Mailchimp off."
+            },
+            {
+              "id": "con-3",
+              "text": "Server prefix is the data center of your account, the part after the dash at the end of the key. Leave it empty to take it from the key."
+            },
+            {
+              "id": "con-4",
+              "text": "Save, then click Test the Connection. A message says that Mailchimp answered and the settings work, or why it could not be reached."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Move a list to Mailchimp",
+      "subtitle": "Provider, audience and tags",
+      "short": "list",
+      "clips": [
+        {
+          "id": "04-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "Open Mailing Lists, Lists, and click Edit on the list. In the Provider card, choose Mailchimp in Where the list lives, and save. The Mailchimp card appears."
+            },
+            {
+              "id": "lst-2",
+              "text": "Audience is the Mailchimp audience the members are kept in. When the site can reach Mailchimp, you choose it from a list; otherwise you enter the audience's ID."
+            },
+            {
+              "id": "lst-3",
+              "text": "Tags are added to each member sent to Mailchimp, separated by commas, such as website-signup."
+            },
+            {
+              "id": "lst-4",
+              "text": "Tick Send the name in the FNAME and LNAME merge fields, and the first word of the name goes in one and the rest in the other."
+            },
+            {
+              "id": "lst-5",
+              "text": "A merge field row appears for each extra detail the site keeps on members, such as a welcome code. Type the Mailchimp field it goes to, or leave it empty."
+            },
+            {
+              "id": "lst-6",
+              "text": "Once the list is saved, the button Create the Merge Field in Mailchimp adds that field to the audience for you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Confirmation and webhook",
+      "subtitle": "Who confirms, and how changes come back",
+      "short": "webhook",
+      "clips": [
+        {
+          "id": "05-webhook",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "hook-1",
+              "text": "Confirmation e-mail says who sends it. The site does, unless Confirm sign-ups in the Confirmation card is set to the provider. Then Mailchimp sends its own."
+            },
+            {
+              "id": "hook-2",
+              "text": "Webhook says whether Mailchimp is set to report changes at once. Save the list, then click Register the Webhook."
+            },
+            {
+              "id": "hook-3",
+              "text": "Mailchimp must reach your site from the internet over HTTPS, at the site's base URL. Without the webhook, changes come back once a day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Follow the sync",
+      "subtitle": "Syncing, waiting and not synced",
+      "short": "sync",
+      "clips": [
+        {
+          "id": "06-sync",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sync-1",
+              "text": "On the Mailing Lists page, the list's badge reads Mailchimp. A red count shows how many members are not synced."
+            },
+            {
+              "id": "sync-2",
+              "text": "On the members page, Syncing means the last change waits to reach Mailchimp. Not synced means Mailchimp did not take it after several tries; point at the badge to read why."
+            },
+            {
+              "id": "sync-3",
+              "text": "Waiting for the provider means the connection is not set up, or the feature is off. Sign-ups keep working, and the changes go out once Mailchimp is back."
+            },
+            {
+              "id": "sync-4",
+              "text": "After you fix the cause, choose Not synced in Show, tick the members, and choose Retry sync. Each member's current state is sent again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "What moves, and what does not",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "On a list the site confirms, a person reaches Mailchimp only once they are subscribed, so nobody gets two confirmation e-mails."
+            },
+            {
+              "id": "know-2",
+              "text": "Erasing a member deletes the address in Mailchimp for good. Mailchimp will not let it be imported into that audience again."
+            },
+            {
+              "id": "know-3",
+              "text": "Changing a list's audience forgets its webhook. Register it again, and delete the old one in Mailchimp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "People sign up on your site, Mailchimp sends the newsletter, and the two stay in step. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
