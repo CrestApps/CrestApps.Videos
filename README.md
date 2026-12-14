@@ -233,6 +233,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Mailing List E-mails and Proof of Consent Settings](videos/mailing-lists-emails-and-consent-settings) | 4:19 | [https://youtu.be/VdvmnRleGQQ](https://youtu.be/VdvmnRleGQQ) | CrestApps/CrestApps.OrchardCore |
 | [Mailing List Members: Find Subscribers and Their Proof of Consent](videos/mailing-lists-members) | 4:43 | [https://youtu.be/6YQq-2fcrYM](https://youtu.be/6YQq-2fcrYM) | CrestApps/CrestApps.OrchardCore |
 | [Newsletter Sign-up Form: Add Visitors to Your Mailing Lists](videos/mailing-lists-sign-up-form) | 4:42 | [https://youtu.be/kP5RXH_Dq3Y](https://youtu.be/kP5RXH_Dq3Y) | CrestApps/CrestApps.OrchardCore |
+| [Welcome Coupon: A One-Time Discount Code for Every New Subscriber](videos/mailing-lists-welcome-coupon) | 4:25 | [https://youtu.be/RfgKZ9nqPHo](https://youtu.be/RfgKZ9nqPHo) | CrestApps/CrestApps.OrchardCore |
 | [Marketing: Email Your Customers by What They Bought](videos/marketing) | 5:59 | [https://youtu.be/Z1LdW9YGNB4](https://youtu.be/Z1LdW9YGNB4) | CrestApps/CrestApps.OrchardCore |
 | [Marketplace and Classifieds: Let Other People Sell on Your Site](videos/marketplace-classifieds) | 8:16 | [https://youtu.be/jopsy233MWw](https://youtu.be/jopsy233MWw) | CrestApps/CrestApps.OrchardCore |
 | [Markets: Sell Abroad in the Shopper's Currency](videos/markets) | 5:20 | [https://youtu.be/PlR1IpEAn8E](https://youtu.be/PlR1IpEAn8E) | CrestApps/CrestApps.OrchardCore |
