@@ -1,0 +1,230 @@
+{
+  "title": "Mailing list e-mails and proof of consent",
+  "output": "mailing-lists-emails-and-consent-settings",
+  "spoken": {
+    "URL": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Mailing list e-mails and proof of consent",
+      "subtitle": "The Mailing Lists settings page",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Mailing lists send people a confirmation e-mail and a welcome e-mail, and keep evidence of each sign-up. This video shows the settings page where you write those e-mails and choose how the evidence is kept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why these settings",
+      "subtitle": "Your wording, and no more personal data than you need",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The first e-mail a subscriber gets from you is the confirmation. It should look and sound like your business."
+            },
+            {
+              "id": "why-2",
+              "text": "Proof of consent includes the network address a person signed up from. That is personal data, and how much of it to keep is your decision."
+            },
+            {
+              "id": "why-3",
+              "text": "One settings page covers both: a layout and a template for each e-mail, and one choice for the address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three e-mails, one layout, one page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The page is Settings, Mailing Lists. It needs the permission Manage the mailing lists settings."
+            },
+            {
+              "id": "how-2",
+              "text": "Mailing lists send three e-mails. Confirm a Sign-Up carries the confirmation link. Welcome goes out once a person is subscribed."
+            },
+            {
+              "id": "how-3",
+              "text": "Confirm the Address of a Subscriber goes to a person who is already subscribed when a welcome offer waits for them to confirm."
+            },
+            {
+              "id": "how-4",
+              "text": "The page has a Proof of Consent card, an E-mail Layout card, and one card for each of the three e-mails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The base URL comes first",
+      "subtitle": "Without it, no e-mail goes out",
+      "short": "base-url",
+      "clips": [
+        {
+          "id": "03-baseurl",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "base-1",
+              "text": "While the site has no base URL, the Mailing Lists pages show a warning: e-mails go out once the site has one, because their confirmation and unsubscribe links are built on it."
+            },
+            {
+              "id": "base-2",
+              "text": "Open Settings, General, enter the address of your site in Base URL, and save. The warning is gone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Proof of consent",
+      "subtitle": "How a sign-up's address is kept",
+      "short": "proof",
+      "clips": [
+        {
+          "id": "04-proof",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "proof-1",
+              "text": "Open Settings, Mailing Lists. In the Proof of Consent card, Keep the address of a sign-up has four choices."
+            },
+            {
+              "id": "proof-2",
+              "text": "Hashed, the recommended one, keeps only a hash. It can confirm that a given address is the one recorded, but it cannot show the address."
+            },
+            {
+              "id": "proof-3",
+              "text": "Encrypted keeps the address protected by the site's keys, and Plain text keeps it as it is. These two are stronger evidence if a mail provider asks for it."
+            },
+            {
+              "id": "proof-4",
+              "text": "Disabled keeps no address. The browser a person used is still kept with the evidence."
+            },
+            {
+              "id": "proof-5",
+              "text": "A change applies to sign-ups from then on, and to the members you already have in the background. A hashed address stays hashed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The e-mail layout",
+      "subtitle": "Your logo and address around every e-mail",
+      "short": "layout",
+      "clips": [
+        {
+          "id": "05-layout",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lay-1",
+              "text": "The E-mail Layout card starts with a text that lists the placeholders you can use, such as the list's name, the member's name, and the confirmation and unsubscribe links."
+            },
+            {
+              "id": "lay-2",
+              "text": "Layout is optional. It is the frame around every mailing list e-mail, such as your logo above and your address below, with the Content placeholder where the e-mail goes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Write an e-mail",
+      "subtitle": "Use my template, Subject and Body",
+      "short": "templates",
+      "clips": [
+        {
+          "id": "06-templates",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tpl-1",
+              "text": "Each e-mail has its own card. In Confirm a Sign-Up, tick Use my template. While it is off, the e-mail goes out as the site builds it, inside your layout."
+            },
+            {
+              "id": "tpl-2",
+              "text": "Subject replaces the e-mail's own subject. Body is the e-mail. The line under it, starting with Also, names the extra placeholders this e-mail offers."
+            },
+            {
+              "id": "tpl-3",
+              "text": "Keep the confirmation link in this template, and the unsubscribe link in every template. The Welcome card and the Confirm the Address of a Subscriber card work the same way."
+            },
+            {
+              "id": "tpl-4",
+              "text": "Click Save. If a template cannot be used, the page says why and nothing is saved until you correct it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "What subscribers get, whatever you write",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "An e-mail whose template fails when it is sent goes out as the site built it, so a mistake never blocks a confirmation."
+            },
+            {
+              "id": "know-2",
+              "text": "The unsubscribe link opens the e-mail preferences page, where a person leaves one list or stops all marketing e-mail. That page has its own video."
+            },
+            {
+              "id": "know-3",
+              "text": "A welcome offer, such as a welcome coupon, is always e-mailed, even on a list that sends no welcome e-mail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One settings page gives mailing list e-mails your wording, and keeps just the evidence you decide to keep. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
