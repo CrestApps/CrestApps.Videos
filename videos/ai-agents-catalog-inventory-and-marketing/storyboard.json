@@ -1,0 +1,245 @@
+{
+  "title": "Store AI Agents: Catalog, Inventory and Marketing",
+  "output": "ai-agents-catalog-inventory-and-marketing",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Store AI Agents: Catalog, Inventory and Marketing",
+      "subtitle": "Ask an assistant to change a price, receive stock and create a coupon",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The store's features come with AI agents. This video gives a staff assistant the Catalog, Inventory and Marketing agents to change a price, receive stock and create a coupon, then lets the Shop Agent help a shopper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why store agents",
+      "subtitle": "One sentence instead of one more form",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Running a store is many small jobs. Put a product on sale. Add the delivery that came in this morning. Make a coupon for the spring campaign."
+            },
+            {
+              "id": "why-2",
+              "text": "Each job has its own page, and its own form to fill in. When you do ten of them in a row, most of the time goes to finding the page."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the store's agents does the job from one sentence, on the same records, and tells you what it did."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An agent per store feature, ticked on an AI profile",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, each store feature adds an agent: a specialist with its own instructions and tools. Products adds the Catalog Agent, Inventory the Inventory Agent, and Checkout the Marketing Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "An agent only has the tools whose features are on. Purchase order tools need Purchase Orders, and email campaign tools need Marketing."
+            },
+            {
+              "id": "how-3",
+              "text": "You tick the agents on the Capabilities tab of an AI profile, and chat with that profile in the admin. AI profiles and the admin chat have their own videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Tick them on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your staff chats with. On the Capabilities tab, the Agents section lists an agent for each store feature that is on, each with a description of the jobs it takes."
+            },
+            {
+              "id": "ag-2",
+              "text": "Tick Catalog Agent, Inventory Agent and Marketing Agent, and click Save. The assistant reads the descriptions, and hands each request to the agent that fits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about the catalog",
+      "subtitle": "Products, prices and a sale",
+      "short": "catalog",
+      "clips": [
+        {
+          "id": "04-catalog",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cat-1",
+              "text": "Open the assistant on Commerce, Products, and ask for the products with their prices. The Catalog Agent answers from the catalog, and a card in the answer shows the step it took."
+            },
+            {
+              "id": "cat-2",
+              "text": "Ask it to put Trail Runner Shoe on sale at fifty-nine dollars until the end of the month, and to publish it. It sets the sale price and its end date. Without publish, it saves a draft."
+            },
+            {
+              "id": "cat-3",
+              "text": "Open the product, and the sale price is there. The same agent sets options, variants and SKUs, checks the product feeds, moderates reviews, and runs the steps of the store setup guide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ask about stock",
+      "subtitle": "On hand, a delivery and purchase orders",
+      "short": "stock",
+      "clips": [
+        {
+          "id": "05-stock",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inv-1",
+              "text": "Ask how many Steel Water Bottles are in stock. The Inventory Agent gives what is on hand, what is held for orders, and what is available to sell."
+            },
+            {
+              "id": "inv-2",
+              "text": "Tell it that forty arrived today. It adjusts the stock and keeps your reason with the change. Open Commerce, Inventory, and the count is forty higher."
+            },
+            {
+              "id": "inv-3",
+              "text": "It also moves stock between locations and imports a stock count. With Purchase Orders on, ask which purchase orders are open, and it lists them with their supplier and status."
+            },
+            {
+              "id": "inv-4",
+              "text": "From there it creates a purchase order, marks it ordered, and receives it into stock when the delivery comes in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ask for a coupon",
+      "subtitle": "A discount code, after you allow it",
+      "short": "coupon",
+      "clips": [
+        {
+          "id": "06-coupon",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mkt-1",
+              "text": "Ask for a coupon: SPRING10, ten percent off any order, until the thirtieth of June. Creating a coupon changes what customers pay, so the assistant shows what it is about to do and waits."
+            },
+            {
+              "id": "mkt-2",
+              "text": "Click Allow, and the coupon is saved. Approvals have their own video. Open Commerce, Coupons, and SPRING10 is in the list."
+            },
+            {
+              "id": "mkt-3",
+              "text": "The Marketing Agent also generates batches of codes and manages automatic discounts. With the Marketing feature on, it reads customer segments, and sends, schedules or cancels an email campaign."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Help a shopper",
+      "subtitle": "The Shop Agent on the website assistant",
+      "short": "shop",
+      "clips": [
+        {
+          "id": "07-shop",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "shop-1",
+              "text": "For shoppers, Agentic Commerce adds the Shop Agent, with Product Listing and Product Feeds on. Tick it on the website assistant, and give the Anonymous role Access AI agent - Shop Agent."
+            },
+            {
+              "id": "shop-2",
+              "text": "Ask as a shopper would for a water bottle under twenty-five dollars. The Shop Agent finds Steel Water Bottle with its price, and points the shopper to where to buy it."
+            },
+            {
+              "id": "shop-3",
+              "text": "On the storefront it also fills the shopper's own cart. It never asks for card details or a sign-in: the shopper pays on your checkout page. The product feeds have their own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent, and the person's own rights",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Each agent has a permission of its own, such as Access AI agent - Inventory Agent. Tick the ones this role may use."
+            },
+            {
+              "id": "perm-2",
+              "text": "The agent's tools still check the person who is chatting. Someone who may not manage stock gets a refusal from the Inventory Agent, as on the Inventory page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the store's agents on an assistant, and a price, a delivery or a coupon is one sentence away. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
