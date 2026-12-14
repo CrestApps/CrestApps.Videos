@@ -367,6 +367,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Skills Import: Load Skills and Moodle Competency Frameworks from a File](videos/skills-import) | 5:12 | [https://youtu.be/GZAwAaY8yvo](https://youtu.be/GZAwAaY8yvo) | CrestApps/CrestApps.OrchardCore |
 | [Skills: Issued Certificates with a QR Code and Public Verification](videos/skills-issued-certificates) | 5:32 | [https://youtu.be/0NyitJgQYiM](https://youtu.be/0NyitJgQYiM) | CrestApps/CrestApps.OrchardCore |
 | [Staff: One Record for Everyone Who Works for You](videos/staff) | 6:39 | [https://youtu.be/HFnSidq5vIE](https://youtu.be/HFnSidq5vIE) | CrestApps/CrestApps.OrchardCore |
+| [Staff and Skills AI Agents: Ask About People, Teams and Certificates](videos/staff-and-skills-ai-agents) | 5:12 | [https://youtu.be/ovf-BaO-Ohg](https://youtu.be/ovf-BaO-Ohg) | CrestApps/CrestApps.OrchardCore |
 | [Staff: Leave, Leavers, Pay Rates and Badge PINs](videos/staff-employment-pay-and-badges) | 5:00 | [https://youtu.be/6XAa7SnTbCk](https://youtu.be/6XAa7SnTbCk) | CrestApps/CrestApps.OrchardCore |
 | [Staff, Teams and Skills: Reports, Workflows, AI Tools and Deployment](videos/staff-reports-workflows-and-deployment) | 6:37 | [https://youtu.be/X9Ie07xD_DM](https://youtu.be/X9Ie07xD_DM) | CrestApps/CrestApps.OrchardCore |
 | [User Audiences: Target People by Team, Skill, Hire Date and Employment](videos/staff-user-audiences) | 4:36 | [https://youtu.be/OOf5jFkWvsU](https://youtu.be/OOf5jFkWvsU) | CrestApps/CrestApps.OrchardCore |
