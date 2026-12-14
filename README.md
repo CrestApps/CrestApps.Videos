@@ -230,6 +230,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning: Sell Courses and Learning Paths in Your Store](videos/learning-selling-courses) | 5:58 | [https://youtu.be/zHlq8GNViqQ](https://youtu.be/zHlq8GNViqQ) | CrestApps/CrestApps.OrchardCore |
 | [Learning (LMS): Setup, Roles, Permissions and Course Categories](videos/learning-setup) | 5:30 | [https://youtu.be/86Gd9-F837g](https://youtu.be/86Gd9-F837g) | CrestApps/CrestApps.OrchardCore |
 | [Mailing Lists: Collect Newsletter Subscribers with Proof of Consent](videos/mailing-lists) | 4:54 | [https://youtu.be/ShagtcY8Lcw](https://youtu.be/ShagtcY8Lcw) | CrestApps/CrestApps.OrchardCore |
+| [Mailing List Members: Find Subscribers and Their Proof of Consent](videos/mailing-lists-members) | 4:43 | [https://youtu.be/6YQq-2fcrYM](https://youtu.be/6YQq-2fcrYM) | CrestApps/CrestApps.OrchardCore |
 | [Newsletter Sign-up Form: Add Visitors to Your Mailing Lists](videos/mailing-lists-sign-up-form) | 4:42 | [https://youtu.be/kP5RXH_Dq3Y](https://youtu.be/kP5RXH_Dq3Y) | CrestApps/CrestApps.OrchardCore |
 | [Marketing: Email Your Customers by What They Bought](videos/marketing) | 5:59 | [https://youtu.be/Z1LdW9YGNB4](https://youtu.be/Z1LdW9YGNB4) | CrestApps/CrestApps.OrchardCore |
 | [Marketplace and Classifieds: Let Other People Sell on Your Site](videos/marketplace-classifieds) | 8:16 | [https://youtu.be/jopsy233MWw](https://youtu.be/jopsy233MWw) | CrestApps/CrestApps.OrchardCore |
