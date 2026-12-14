@@ -1,0 +1,36 @@
+1
+00:00:03,194 --> 00:00:05,972
+A workflow can invite people as well.
+
+2
+00:00:05,972 --> 00:00:11,334
+In the workflow editor, the category Accounts has the task Invite to Account.
+
+3
+00:00:17,258 --> 00:00:21,409
+Its Invitation card takes the Account id, the E-mail and the Role.
+
+4
+00:00:21,409 --> 00:00:26,137
+The task leaves through Done when the invitation is made, and through Failed
+
+5
+00:00:26,137 --> 00:00:27,578
+when it is refused.
+
+6
+00:00:31,635 --> 00:00:33,633
+Two events start a workflow:
+
+7
+00:00:33,633 --> 00:00:37,275
+Account Invitation Sent and Account Invitation Accepted.
+
+8
+00:00:37,275 --> 00:00:41,094
+Use the second to greet a member who has just joined, or to
+
+9
+00:00:41,094 --> 00:00:42,915
+tell the account's owner.
+
