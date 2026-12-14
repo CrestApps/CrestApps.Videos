@@ -1,0 +1,224 @@
+{
+  "title": "The newsletter sign-up form",
+  "output": "mailing-lists-sign-up-form",
+  "spoken": {
+    "ReCaptcha": "ree-captcha"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The newsletter sign-up form",
+      "subtitle": "A widget that adds visitors to your mailing lists",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Mailing List Sign-up widget puts a newsletter form on your site. This video adds the form, shows what visitors see, and follows a sign-up until the address is confirmed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a sign-up widget",
+      "subtitle": "A form that is safe to leave open",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A newsletter grows where visitors can join it: in the footer, beside an article, on a landing page."
+            },
+            {
+              "id": "why-2",
+              "text": "An open form attracts robots, and a careless one tells a stranger whether an address is already subscribed."
+            },
+            {
+              "id": "why-3",
+              "text": "The widget keeps robots out, answers every visitor with the same message, and records what each person agreed to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A widget, its lists, and the confirmation page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The form comes with the Mailing List Sign-up Widget feature. You add it like any widget: in a layer under Design, Widgets, or in a page's flow."
+            },
+            {
+              "id": "how-2",
+              "text": "One card, Sign-up form, holds its settings: the lists it offers, its wording, and a name for where it is."
+            },
+            {
+              "id": "how-3",
+              "text": "After a sign-up, each list does what its Confirmation card says: a confirmation e-mail, or a subscription at once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add the form",
+      "subtitle": "The Sign-up form card",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-widget",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wid-1",
+              "text": "Open Design, Widgets, and add a Mailing List Sign-up widget to the Footer zone. Its editor has the Sign-up form card."
+            },
+            {
+              "id": "wid-2",
+              "text": "Under Mailing lists, tick the lists the form offers. One list is joined at once; with several, visitors tick the ones they want. A list that is off is marked off."
+            },
+            {
+              "id": "wid-3",
+              "text": "Heading and Text appear above the form. Button label is the button's text; leave it empty for Sign up."
+            },
+            {
+              "id": "wid-4",
+              "text": "Tick Ask for the person's name to add a name box to the form."
+            },
+            {
+              "id": "wid-5",
+              "text": "Sign-up place is a name for where the form is, such as footer. The people it signs up keep it, so you can compare sign-ups by where they came from."
+            },
+            {
+              "id": "wid-6",
+              "text": "After signing up is what the visitor reads once they send the form. Leave it empty for the default message, then publish the widget."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "What visitors see",
+      "subtitle": "One list, or a choice of lists",
+      "short": "visitors",
+      "clips": [
+        {
+          "id": "04-form",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "form-1",
+              "text": "On the storefront, the form shows your heading and text, then Your name and Your e-mail. For a signed-in visitor, the e-mail is filled in."
+            },
+            {
+              "id": "form-2",
+              "text": "With one list, the list's consent text is under the boxes. With several, Choose what you want to receive lists each one with its description and consent text."
+            },
+            {
+              "id": "form-3",
+              "text": "The visitor types an address and clicks the button. The form is replaced by your message, or by the default: Thank you! If your address needs to be confirmed, we sent you an e-mail with a link."
+            },
+            {
+              "id": "form-4",
+              "text": "The message is the same whether the address is a first sign-up, already on the list, or refused, so nobody can use the form to find out who is subscribed."
+            },
+            {
+              "id": "form-5",
+              "text": "The form answers differently only when something is missing: an address that is not valid, a challenge that was not passed, or no list ticked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Confirm the address",
+      "subtitle": "The page behind the confirmation link",
+      "short": "confirm",
+      "clips": [
+        {
+          "id": "05-confirm",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cnf-1",
+              "text": "On a double opt-in list, the member is Pending and gets an e-mail with a link. The link opens the page Confirm Your Subscription."
+            },
+            {
+              "id": "cnf-2",
+              "text": "Opening the page changes nothing. The person clicks Confirm, so a mail scanner that opens every link subscribes nobody."
+            },
+            {
+              "id": "cnf-3",
+              "text": "The page then says Thank you, you're subscribed, with the list and the address. In the admin, the member is Subscribed and Verified."
+            },
+            {
+              "id": "cnf-4",
+              "text": "A link that expired, or that a later one replaced, says it doesn't work any more and offers Send Me a New Link."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Keeping robots out",
+      "subtitle": "A trap, a challenge and two limits",
+      "clips": [
+        {
+          "id": "06-robots",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "rob-1",
+              "text": "The form has a hidden field that only robots fill in. A form sent with it is answered as if it worked, and adds nobody."
+            },
+            {
+              "id": "rob-2",
+              "text": "With ReCaptcha turned on and its keys set, every visitor passes a challenge. Until then, the widget's editor shows a warning."
+            },
+            {
+              "id": "rob-3",
+              "text": "A visitor can send the form ten times in ten minutes, and one address gets at most three confirmation e-mails per list in fifteen minutes."
+            },
+            {
+              "id": "rob-4",
+              "text": "A form signs people up only while its widget is published, and only for lists that are offered to people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One widget puts a newsletter form anywhere on your site, and every sign-up arrives with its proof of consent. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
