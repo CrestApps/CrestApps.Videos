@@ -1,0 +1,228 @@
+{
+  "title": "Skills: Import Skills and Competency Frameworks",
+  "output": "skills-import",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "CSV": "C.S.V."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Skills: Import Skills and Competency Frameworks",
+      "subtitle": "A whole skill catalog from one file",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A skill catalog often exists before the site does. This video shows how to import skills from a file of your own, or a competency framework exported from Moodle, and what happens when you import a file again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why import skills",
+      "subtitle": "The catalog is already written somewhere",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Skills are usually listed somewhere already: in a spreadsheet the training team keeps, or as competency frameworks in a learning system such as Moodle."
+            },
+            {
+              "id": "why-2",
+              "text": "Typing dozens of skills into a form, one at a time, is slow, and every one is a chance to misspell a name or put it in the wrong category."
+            },
+            {
+              "id": "why-3",
+              "text": "The import reads the whole file, adds the skills that are missing, updates the ones it knows by name, and tells you about every row it left out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One import, two kinds of file",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Content Transfer feature on, the Skills list gets an Import button, and the Import menu under Content offers Skills and competency frameworks."
+            },
+            {
+              "id": "how-2",
+              "text": "A file of your own needs a Name column, and can add a Category, a Description and Enabled. A Moodle competency framework export is read as it is."
+            },
+            {
+              "id": "how-3",
+              "text": "The import runs in the background and is followed on the Bulk Import list, like every other import. Bulk import and export have their own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Open the import page",
+      "subtitle": "What the file must look like",
+      "short": "page",
+      "clips": [
+        {
+          "id": "03-page",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "imp-1",
+              "text": "Open Content, Skills. The list holds the skills you already have, each with its category. Click Import, beside Add Skill."
+            },
+            {
+              "id": "imp-2",
+              "text": "The Import Skills and competency frameworks page opens. File Requirements says which formats are on, here CSV, that the first row holds the column names, and that their order does not matter."
+            },
+            {
+              "id": "imp-3",
+              "text": "Download template gives a file with the right column names already in its first row, ready to fill in."
+            },
+            {
+              "id": "imp-4",
+              "text": "Columns Requirements explains each column. Name is the only required one: a skill with that name is updated, and any other name adds a skill. Category is the competency framework the skill belongs to."
+            },
+            {
+              "id": "imp-5",
+              "text": "Description is plain text. Enabled takes yes or no; left empty, it keeps a skill as it is and enables a skill that is added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Import a file of your own",
+      "subtitle": "Name, Category, Description and Enabled",
+      "short": "plain",
+      "clips": [
+        {
+          "id": "04-plain",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "plain-1",
+              "text": "This file lists four skills. Spanish is already on the site, French and Manual handling are not, and Ladder safety has Enabled set to no."
+            },
+            {
+              "id": "plain-2",
+              "text": "Under File, choose the file and click Upload. A progress bar shows the upload, then the Bulk Import list opens with the import as its first row."
+            },
+            {
+              "id": "plain-3",
+              "text": "When the status reads Completed, open Content, Skills. French, Manual handling and Ladder safety are listed with their categories, and Ladder safety is marked Disabled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Import a Moodle competency framework",
+      "subtitle": "The framework becomes the category",
+      "short": "moodle",
+      "clips": [
+        {
+          "id": "05-moodle",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "moodle-1",
+              "text": "In Moodle, Export competency framework writes one file per framework. Its first row is the framework, here Customer Service, and every row under it is a competency."
+            },
+            {
+              "id": "moodle-2",
+              "text": "Upload that file on the same page, without changing a column. The import knows the layout, so nothing has to be renamed first."
+            },
+            {
+              "id": "moodle-3",
+              "text": "Each competency becomes a skill, named by its short name, in the category Customer Service. Open Active listening: its description is plain text, without the formatting it had in Moodle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Import again",
+      "subtitle": "Updates, unchanged rows and rows left out",
+      "short": "again",
+      "clips": [
+        {
+          "id": "06-again",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "again-1",
+              "text": "Importing a file a second time changes nothing that already matches. Here a row with a longer description updates Manual handling, and a row with empty cells keeps French as it is."
+            },
+            {
+              "id": "again-2",
+              "text": "Two skills can't share a name. This file also puts Spanish under Customer Service, but Spanish is already in Languages, so that row is left out and the import reads Completed with errors."
+            },
+            {
+              "id": "again-3",
+              "text": "The row counts the rows left out by reason. Its Actions menu offers Download Errors, a file of those rows, each with the reason, so you can rename the skill and import them again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who can import skills",
+      "subtitle": "The Skills permission, not a content type",
+      "short": "who",
+      "clips": [
+        {
+          "id": "07-who",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "The same page opens from Content, Import: the Import button lists Skills and competency frameworks beside the content types that can be imported."
+            },
+            {
+              "id": "who-2",
+              "text": "Skills are not content items, so the page has no Publish imported content option, and only people with Manage skills and certifications can open it and upload a file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Import your own list or a Moodle framework, import it again whenever it changes, and the skill catalog stays in step with the source. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
