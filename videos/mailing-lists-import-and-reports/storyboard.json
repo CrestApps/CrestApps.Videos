@@ -1,0 +1,253 @@
+{
+  "title": "Import and report on mailing list members",
+  "output": "mailing-lists-import-and-reports",
+  "spoken": {
+    "ID": "I.D.",
+    "CSV": "C.S.V."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Import and report on mailing list members",
+      "subtitle": "Bring subscribers in from a file, count them, and move lists between sites",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "People who agreed to your newsletter somewhere else can be imported from a file. This video imports members into a mailing list, follows the import, then reports on members and moves lists to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why import members",
+      "subtitle": "Many people at once, without undoing anyone's no",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Subscribers do not only come from your website. Some signed up at a trade fair, and some are on the list of the system you are leaving."
+            },
+            {
+              "id": "why-2",
+              "text": "Typing them in one at a time takes hours, and a careless import can subscribe someone again who already said stop."
+            },
+            {
+              "id": "why-3",
+              "text": "The import adds many people from one file, keeps the file's name as evidence, and never subscribes an address that unsubscribed or bounced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An import, a data set and two deployment steps",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Importing uses the Content Transfer feature. With it on, the Import page under Content offers Mailing list members to people who may manage the members of mailing lists."
+            },
+            {
+              "id": "how-2",
+              "text": "The Report Builder offers a data set with one row per member, for counts, charts and exports."
+            },
+            {
+              "id": "how-3",
+              "text": "Two deployment steps move the lists, and when you choose so their members, to another site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Prepare the file",
+      "subtitle": "Six columns, two of them required",
+      "short": "file",
+      "clips": [
+        {
+          "id": "03-file",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "file-1",
+              "text": "Open Content, Import. Click Import and choose Mailing list members. The page Import Mailing list members opens."
+            },
+            {
+              "id": "file-2",
+              "text": "File Requirements explains the file. Its first row holds the column names, and their order does not matter. Download a template to start from."
+            },
+            {
+              "id": "file-3",
+              "text": "Two columns are required. List is the technical name of the mailing list the address joins, and Email is the address."
+            },
+            {
+              "id": "file-4",
+              "text": "Name is optional. Status is Subscribed, the default, or Pending. Source is where the person signed up, such as trade-fair, and Tags are separated by commas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Upload and follow the import",
+      "subtitle": "Progress, records and errors",
+      "short": "upload",
+      "clips": [
+        {
+          "id": "04-upload",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "up-1",
+              "text": "Choose your file and click Upload. The Bulk Import page lists the import with its file, its status and its records."
+            },
+            {
+              "id": "up-2",
+              "text": "Progress counts the records processed, and the errors. When rows fail, Download Errors gives you a file with each failed row and the reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What the import does",
+      "subtitle": "Subscribed at once, with no e-mail",
+      "short": "result",
+      "clips": [
+        {
+          "id": "05-result",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "res-1",
+              "text": "Open the list's members and choose Import in Joined through. The imported people are subscribed at once. No e-mail was sent, and no welcome offer is given."
+            },
+            {
+              "id": "res-2",
+              "text": "Open one of them. Evidence of consent says Imported from the file, with the file's name, and Added by names the person who uploaded it."
+            },
+            {
+              "id": "res-3",
+              "text": "A person already on the list stays as they are. An address that unsubscribed, bounced, or stopped all marketing e-mail is never subscribed by an import. Its row fails with the reason."
+            },
+            {
+              "id": "res-4",
+              "text": "A row imported as Pending gets no e-mail either. Send it a confirmation link from the members page, or it is removed when it is not confirmed in time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Report on members",
+      "subtitle": "The Mailing list members data set",
+      "short": "report",
+      "clips": [
+        {
+          "id": "06-report",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "Open Reports, Report Builder, and click New Report. Click Add data set, pick Mailing lists, and add Mailing list members."
+            },
+            {
+              "id": "rep-2",
+              "text": "Each row is one member: List, E-mail, Name, Status, Source, Verified and Sync state, with dates such as Signed up and Unsubscribed."
+            },
+            {
+              "id": "rep-3",
+              "text": "Drag List and Status onto Columns, then Number of rows, to count members by list and status. Use Signed up at to compare where sign-ups came from."
+            },
+            {
+              "id": "rep-4",
+              "text": "The data set shows members only to people with the permission View the members of mailing lists. Exporting a report is how you get members out as a file. The Report Builder has its own videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Move lists to another site",
+      "subtitle": "Two deployment steps",
+      "short": "deploy",
+      "clips": [
+        {
+          "id": "07-deploy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "To move lists to another site, open Tools, Deployments, Plans, and add the step Mailing lists to a plan. It exports every list with its settings, without its members."
+            },
+            {
+              "id": "dep-2",
+              "text": "The step Mailing list members exports the members with the evidence of their consent. Members are personal data, so add it only to move them to a site you trust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Good to know",
+      "subtitle": "Consent, closed lists and outside providers",
+      "clips": [
+        {
+          "id": "08-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "Import only people who gave their consent. The import records the file, not a yes from each person, so keep the paper forms or the old system's records."
+            },
+            {
+              "id": "know-2",
+              "text": "A list that is not offered to people still takes imports, so you can fill a list before you open it."
+            },
+            {
+              "id": "know-3",
+              "text": "On a list kept at an outside provider, imported members are sent to the provider in the background, and their tags are added to the list's own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One file brings your subscribers in with a note of where they came from, and reports and deployment plans take them further. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

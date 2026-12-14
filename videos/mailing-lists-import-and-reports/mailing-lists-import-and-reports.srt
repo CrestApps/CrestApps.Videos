@@ -1,0 +1,284 @@
+1
+00:00:01,000 --> 00:00:06,051
+People who agreed to your newsletter somewhere else can be imported from a file.
+
+2
+00:00:06,051 --> 00:00:11,102
+This video imports members into a mailing list, follows the import, then reports
+
+3
+00:00:11,102 --> 00:00:13,980
+on members and moves lists to another site.
+
+4
+00:00:18,580 --> 00:00:21,444
+Subscribers do not only come from your website.
+
+5
+00:00:21,444 --> 00:00:24,795
+Some signed up at a trade fair, and some are on the list
+
+6
+00:00:24,795 --> 00:00:26,740
+of the system you are leaving.
+
+7
+00:00:27,490 --> 00:00:31,492
+Typing them in one at a time takes hours, and a careless import
+
+8
+00:00:31,492 --> 00:00:34,740
+can subscribe someone again who already said stop.
+
+9
+00:00:35,490 --> 00:00:39,904
+The import adds many people from one file, keeps the file's name as
+
+10
+00:00:39,904 --> 00:00:44,560
+evidence, and never subscribes an address that unsubscribed or bounced.
+
+11
+00:00:48,760 --> 00:00:51,646
+Importing uses the Content Transfer feature.
+
+12
+00:00:51,646 --> 00:00:56,149
+With it on, the Import page under Content offers Mailing list members to
+
+13
+00:00:56,149 --> 00:00:59,440
+people who may manage the members of mailing lists.
+
+14
+00:01:00,190 --> 00:01:04,662
+The Report Builder offers a data set with one row per member, for
+
+15
+00:01:04,662 --> 00:01:06,740
+counts, charts and exports.
+
+16
+00:01:07,490 --> 00:01:12,790
+Two deployment steps move the lists, and when you choose so their members, to another site.
+
+17
+00:01:16,981 --> 00:01:18,762
+Open Content, Import.
+
+18
+00:01:18,762 --> 00:01:22,128
+Click Import and choose Mailing list members.
+
+19
+00:01:22,128 --> 00:01:25,361
+The page Import Mailing list members opens.
+
+20
+00:01:25,811 --> 00:01:28,368
+File Requirements explains the file.
+
+21
+00:01:28,368 --> 00:01:32,996
+Its first row holds the column names, and their order does not matter.
+
+22
+00:01:32,996 --> 00:01:35,431
+Download a template to start from.
+
+23
+00:01:35,881 --> 00:01:37,732
+Two columns are required.
+
+24
+00:01:37,732 --> 00:01:42,210
+List is the technical name of the mailing list the address joins, and
+
+25
+00:01:42,210 --> 00:01:43,821
+Email is the address.
+
+26
+00:01:44,272 --> 00:01:45,867
+Name is optional.
+
+27
+00:01:45,867 --> 00:01:49,474
+Status is Subscribed, the default, or Pending.
+
+28
+00:01:49,474 --> 00:01:56,202
+Source is where the person signed up, such as trade-fair, and Tags are separated by commas.
+
+29
+00:02:00,404 --> 00:02:03,054
+Choose your file and click Upload.
+
+30
+00:02:03,054 --> 00:02:08,754
+The Bulk Import page lists the import with its file, its status and its records.
+
+31
+00:02:09,204 --> 00:02:13,026
+Progress counts the records processed, and the errors.
+
+32
+00:02:13,026 --> 00:02:18,824
+When rows fail, Download Errors gives you a file with each failed row and the reason.
+
+33
+00:02:23,029 --> 00:02:26,927
+Open the list's members and choose Import in Joined through.
+
+34
+00:02:26,927 --> 00:02:29,822
+The imported people are subscribed at once.
+
+35
+00:02:29,822 --> 00:02:33,129
+No e-mail was sent, and no welcome offer is given.
+
+36
+00:02:38,357 --> 00:02:39,691
+Open one of them.
+
+37
+00:02:39,691 --> 00:02:44,332
+Evidence of consent says Imported from the file, with the file's name, and
+
+38
+00:02:44,332 --> 00:02:47,117
+Added by names the person who uploaded it.
+
+39
+00:02:47,567 --> 00:02:50,960
+A person already on the list stays as they are.
+
+40
+00:02:50,960 --> 00:02:58,002
+An address that unsubscribed, bounced, or stopped all marketing e-mail is never subscribed by an import.
+
+41
+00:02:58,002 --> 00:03:00,307
+Its row fails with the reason.
+
+42
+00:03:00,758 --> 00:03:03,992
+A row imported as Pending gets no e-mail either.
+
+43
+00:03:03,992 --> 00:03:08,363
+Send it a confirmation link from the members page, or it is removed
+
+44
+00:03:08,363 --> 00:03:10,698
+when it is not confirmed in time.
+
+45
+00:03:14,906 --> 00:03:18,822
+Open Reports, Report Builder, and click New Report.
+
+46
+00:03:18,822 --> 00:03:23,976
+Click Add data set, pick Mailing lists, and add Mailing list members.
+
+47
+00:03:31,919 --> 00:03:33,975
+Each row is one member:
+
+48
+00:03:33,975 --> 00:03:40,000
+List, E-mail, Name, Status, Source, Verified and Sync state, with dates such as
+
+49
+00:03:40,000 --> 00:03:42,339
+Signed up and Unsubscribed.
+
+50
+00:03:42,789 --> 00:03:47,840
+Drag List and Status onto Columns, then Number of rows, to count members
+
+51
+00:03:47,840 --> 00:03:49,459
+by list and status.
+
+52
+00:03:49,459 --> 00:03:53,279
+Use Signed up at to compare where sign-ups came from.
+
+53
+00:03:58,599 --> 00:04:03,102
+The data set shows members only to people with the permission View the
+
+54
+00:04:03,102 --> 00:04:04,939
+members of mailing lists.
+
+55
+00:04:04,939 --> 00:04:08,613
+Exporting a report is how you get members out as a file.
+
+56
+00:04:08,613 --> 00:04:11,219
+The Report Builder has its own videos.
+
+57
+00:04:15,412 --> 00:04:20,287
+To move lists to another site, open Tools, Deployments, Plans, and add the
+
+58
+00:04:20,287 --> 00:04:22,419
+step Mailing lists to a plan.
+
+59
+00:04:22,419 --> 00:04:26,502
+It exports every list with its settings, without its members.
+
+60
+00:04:33,796 --> 00:04:39,267
+The step Mailing list members exports the members with the evidence of their consent.
+
+61
+00:04:39,267 --> 00:04:44,136
+Members are personal data, so add it only to move them to a site you trust.
+
+62
+00:04:48,336 --> 00:04:51,245
+Import only people who gave their consent.
+
+63
+00:04:51,245 --> 00:04:55,487
+The import records the file, not a yes from each person, so keep
+
+64
+00:04:55,487 --> 00:04:58,516
+the paper forms or the old system's records.
+
+65
+00:04:59,266 --> 00:05:02,684
+A list that is not offered to people still takes imports, so you
+
+66
+00:05:02,684 --> 00:05:04,686
+can fill a list before you open it.
+
+67
+00:05:05,436 --> 00:05:09,466
+On a list kept at an outside provider, imported members are sent to
+
+68
+00:05:09,466 --> 00:05:13,936
+the provider in the background, and their tags are added to the list's own.
+
+69
+00:05:15,936 --> 00:05:19,854
+One file brings your subscribers in with a note of where they came
+
+70
+00:05:19,854 --> 00:05:23,282
+from, and reports and deployment plans take them further.
+
+71
+00:05:23,282 --> 00:05:24,696
+Thanks for watching.
+
