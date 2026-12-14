@@ -1,0 +1,243 @@
+{
+  "title": "Skills: Issued Certificates",
+  "output": "skills-issued-certificates",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "QR": "Q.R.",
+    "PDF": "P.D.F."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Skills: Issued Certificates",
+      "subtitle": "Printed from your design, proven on a public page",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The site can print the certificates it issues, and prove them to anyone who asks. This video shows how to number and design issued certificates, where to find them, and how the public verification page works."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why issued certificates",
+      "subtitle": "Printed from your design, proven on a public page",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A certificate is only worth something if other people can trust it: an employer, a customer, an inspector."
+            },
+            {
+              "id": "why-2",
+              "text": "A file or a sheet of paper is copied in seconds, and it keeps looking valid after the certificate has been withdrawn or has expired."
+            },
+            {
+              "id": "why-3",
+              "text": "With Issued Certificates, each certificate the site issues is printed from your design with a QR code, and a public page shows whether it is valid today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A card, a template and a public page",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on the feature Skills: Issued Certificates. Every certification type under Content, Certification Types then has an Issued Certificates card, for the numbering and the design."
+            },
+            {
+              "id": "how-2",
+              "text": "A design is a content item of the type Certificate Template: the page, the colors, the text and the QR code."
+            },
+            {
+              "id": "how-3",
+              "text": "Certificates are issued by the features that award them, such as a certification path in Learning, which has its own video. They are listed with the others under Content, Certificates, and each one has a verification code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Number the certificates",
+      "subtitle": "The Issued Certificates card",
+      "short": "numbering",
+      "clips": [
+        {
+          "id": "03-numbering",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "type-1",
+              "text": "Open Content, Certification Types and edit a certification type. On the Issued Certificates card, tick Number the certificates the site issues. Each issued certificate then gets the next number of its prefix."
+            },
+            {
+              "id": "type-2",
+              "text": "Number prefix is the text each number starts with. Certificate template chooses the design, and The default design needs no template at all."
+            },
+            {
+              "id": "type-3",
+              "text": "Save, edit the type again, and click Preview a Certificate. A sample certificate opens with a made-up holder, so you can check the design before anyone earns one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Design a certificate template",
+      "subtitle": "Page, colors, QR code and text",
+      "short": "template",
+      "clips": [
+        {
+          "id": "04-template",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tpl-1",
+              "text": "For your own design, open Content, Content Items, and create a Certificate Template. Give it a Title. Background image is a picture stretched over the whole page, behind the text."
+            },
+            {
+              "id": "tpl-2",
+              "text": "Under Page, choose the Paper, US Letter or A4, and whether it is Landscape. Set the Font, the Accent color and the Text color. Frame the page with a border draws a line around the page."
+            },
+            {
+              "id": "tpl-3",
+              "text": "Under QR code, Print the QR code of the verification page puts the code on the certificate, and Left, Top and Size place it. Positions are in points from the top left corner."
+            },
+            {
+              "id": "tpl-4",
+              "text": "Text blocks are the lines of the certificate. Each has its text, position, size and alignment, and can hold placeholders for the holder's name, the number and the dates. Publish the template, choose it on the certification type, and preview again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Find an issued certificate",
+      "subtitle": "Certificate and Verification Page",
+      "short": "list",
+      "clips": [
+        {
+          "id": "05-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Content, Certificates. A certificate the site issued has two buttons, Certificate and Verification Page, and no Edit button: it cannot be changed by hand."
+            },
+            {
+              "id": "list-2",
+              "text": "Certificate opens the printed certificate, with the holder's name, the certification, the dates, the number and the QR code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The verification page",
+      "subtitle": "Anyone can check a certificate",
+      "short": "verify",
+      "clips": [
+        {
+          "id": "06-verify",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ver-1",
+              "text": "Verification Page opens the public page of that certificate. Anyone with the code or the QR code can open it, without signing in."
+            },
+            {
+              "id": "ver-2",
+              "text": "It shows Valid, with the Holder, who it was Issued by, the Number, Issued on, Valid until and the Code. View the Certificate opens the printed certificate."
+            },
+            {
+              "id": "ver-3",
+              "text": "Someone who only has the paper opens Verify a Certificate, types the Verification code printed under the QR code, and clicks Verify. A certificate past its last day shows Expired."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Withdraw a certificate",
+      "subtitle": "Revoked shows at once",
+      "short": "withdraw",
+      "clips": [
+        {
+          "id": "07-withdraw",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wd-1",
+              "text": "An issued certificate cannot be deleted. To take one back, open its Actions menu in Content, Certificates and choose Withdraw. It stops counting at once, and its history is kept."
+            },
+            {
+              "id": "wd-2",
+              "text": "The verification page of a withdrawn certificate shows Revoked, with the day it was revoked, and the printed certificate is not handed out from that page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Workflows and webhooks",
+      "subtitle": "React when a certificate is issued",
+      "short": "automation",
+      "clips": [
+        {
+          "id": "08-automation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "auto-1",
+              "text": "Three workflow events follow issued certificates: Certificate Issued, Certificate Renewed and Certificate Revoked. Each can be limited to chosen Certification types, for example to email holders the link to their verification page."
+            },
+            {
+              "id": "auto-2",
+              "text": "With Webhooks on, the same three moments are events another system can receive. Open Settings, Webhooks, edit a webhook, and choose Certificate issued, Certificate renewed or Certificate revoked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Number them, design them once, and every certificate the site issues can be checked by anyone, at any time. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

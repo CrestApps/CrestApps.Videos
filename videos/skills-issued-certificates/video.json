@@ -1,0 +1,96 @@
+{
+  "title": "Skills: Issued Certificates with a QR Code and Public Verification | CrestApps for Orchard Core",
+  "description": "A certificate is only worth something if other people can trust it, and a sheet of paper keeps looking valid after it has been withdrawn or has expired. With the Issued Certificates feature of CrestApps Skills, each certificate the site issues is numbered, printed from your own design with a QR code, and proven on a public verification page that shows a withdrawal at once.\n\nIn this video:\n• Why issued certificates, and how the card, the template and the public page fit together\n• Number the certificates: the Issued Certificates card of a certification type, and the preview\n• Design a Certificate Template: page, colors, QR code and text blocks\n• Find an issued certificate under Content, Certificates and open the printed certificate\n• The verification page: Valid, Expired, and checking by code\n• Withdraw a certificate: Revoked shows at once\n• Workflow events and webhook events for issued, renewed and revoked certificates",
+  "hashtags": [
+    "OrchardCore",
+    "Workforce",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "certificates",
+    "certificate template",
+    "QR code",
+    "certificate verification",
+    "skills",
+    "certifications",
+    "training",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Calendars, Scheduling and Workforce"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why issued certificates"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:25",
+      "title": "Number the certificates"
+    },
+    {
+      "time": "2:04",
+      "title": "Design a certificate template"
+    },
+    {
+      "time": "3:05",
+      "title": "Find an issued certificate"
+    },
+    {
+      "time": "3:29",
+      "title": "The verification page"
+    },
+    {
+      "time": "4:06",
+      "title": "Withdraw a certificate"
+    },
+    {
+      "time": "4:41",
+      "title": "Workflows and webhooks"
+    },
+    {
+      "time": "5:21",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Skills and Certifications (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/workforce/skills-and-certifications"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/skills"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Skills.IssuedCertificates"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/skills.md",
+    "src/CrestApps.Docs/docs/user-manual/workforce/skills-and-certifications.md"
+  ],
+  "length": "5:32",
+  "produced": "2026-12-14"
+}
