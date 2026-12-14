@@ -1,0 +1,92 @@
+{
+  "title": "Mailing List E-mails and Proof of Consent Settings | CrestApps for Orchard Core",
+  "description": "The first e-mail a subscriber gets from you is the confirmation, and the proof that they agreed includes the network address they signed up from. The Mailing Lists settings page of CrestApps for Orchard Core covers both: a layout and your own template for each mailing list e-mail (Confirm a Sign-Up, Welcome, Confirm the Address of a Subscriber), and a choice of how the address of a sign-up is kept: hashed, encrypted, plain text or not at all. The video also shows why the site's base URL must be set before any e-mail goes out.\n\nIn this video:\n• Why these settings\n• Three e-mails, one layout, one page\n• The base URL comes first\n• Proof of consent: how a sign-up's address is kept\n• The e-mail layout\n• Write an e-mail: Use my template, Subject and Body\n• What subscribers get, whatever you write",
+  "hashtags": [
+    "OrchardCore",
+    "EmailMarketing",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "mailing lists",
+    "email templates",
+    "confirmation email",
+    "welcome email",
+    "proof of consent",
+    "double opt-in",
+    "privacy",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "CRM and Omnichannel",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why these settings"
+    },
+    {
+      "time": "0:43",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:18",
+      "title": "The base URL comes first"
+    },
+    {
+      "time": "1:41",
+      "title": "Proof of consent"
+    },
+    {
+      "time": "2:29",
+      "title": "The e-mail layout"
+    },
+    {
+      "time": "2:54",
+      "title": "Write an e-mail"
+    },
+    {
+      "time": "3:38",
+      "title": "Good to know"
+    },
+    {
+      "time": "4:09",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Mailing Lists (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/mailing-lists"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/mailing-lists"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.MailingLists"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/mailing-lists/index.md"
+  ],
+  "length": "4:19",
+  "produced": "2026-12-14"
+}

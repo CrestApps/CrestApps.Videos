@@ -1,0 +1,252 @@
+1
+00:00:01,000 --> 00:00:05,618
+Mailing lists send people a confirmation e-mail and a welcome e-mail, and keep
+
+2
+00:00:05,618 --> 00:00:07,322
+evidence of each sign-up.
+
+3
+00:00:07,322 --> 00:00:11,776
+This video shows the settings page where you write those e-mails and choose
+
+4
+00:00:11,776 --> 00:00:13,480
+how the evidence is kept.
+
+5
+00:00:18,080 --> 00:00:22,222
+The first e-mail a subscriber gets from you is the confirmation.
+
+6
+00:00:22,222 --> 00:00:25,180
+It should look and sound like your business.
+
+7
+00:00:25,930 --> 00:00:30,373
+Proof of consent includes the network address a person signed up from.
+
+8
+00:00:30,373 --> 00:00:34,640
+That is personal data, and how much of it to keep is your decision.
+
+9
+00:00:35,390 --> 00:00:37,619
+One settings page covers both:
+
+10
+00:00:37,619 --> 00:00:42,450
+a layout and a template for each e-mail, and one choice for the address.
+
+11
+00:00:46,650 --> 00:00:49,000
+The page is Settings, Mailing Lists.
+
+12
+00:00:49,000 --> 00:00:52,580
+It needs the permission Manage the mailing lists settings.
+
+13
+00:00:53,330 --> 00:00:55,619
+Mailing lists send three e-mails.
+
+14
+00:00:55,619 --> 00:00:58,787
+Confirm a Sign-Up carries the confirmation link.
+
+15
+00:00:58,787 --> 00:01:01,780
+Welcome goes out once a person is subscribed.
+
+16
+00:01:02,530 --> 00:01:06,558
+Confirm the Address of a Subscriber goes to a person who is already
+
+17
+00:01:06,558 --> 00:01:10,090
+subscribed when a welcome offer waits for them to confirm.
+
+18
+00:01:10,840 --> 00:01:14,930
+The page has a Proof of Consent card, an E-mail Layout card, and
+
+19
+00:01:14,930 --> 00:01:17,560
+one card for each of the three e-mails.
+
+20
+00:01:21,762 --> 00:01:26,309
+While the site has no base URL, the Mailing Lists pages show a warning:
+
+21
+00:01:26,309 --> 00:01:31,388
+e-mails go out once the site has one, because their confirmation and unsubscribe
+
+22
+00:01:31,388 --> 00:01:33,042
+links are built on it.
+
+23
+00:01:33,493 --> 00:01:39,105
+Open Settings, General, enter the address of your site in Base URL, and save.
+
+24
+00:01:39,105 --> 00:01:40,863
+The warning is gone.
+
+25
+00:01:45,058 --> 00:01:47,321
+Open Settings, Mailing Lists.
+
+26
+00:01:47,321 --> 00:01:52,688
+In the Proof of Consent card, Keep the address of a sign-up has four choices.
+
+27
+00:01:53,145 --> 00:01:56,468
+Hashed, the recommended one, keeps only a hash.
+
+28
+00:01:56,468 --> 00:02:00,794
+It can confirm that a given address is the one recorded, but it
+
+29
+00:02:00,794 --> 00:02:02,675
+cannot show the address.
+
+30
+00:02:03,125 --> 00:02:08,101
+Encrypted keeps the address protected by the site's keys, and Plain text keeps
+
+31
+00:02:08,101 --> 00:02:09,168
+it as it is.
+
+32
+00:02:09,168 --> 00:02:13,255
+These two are stronger evidence if a mail provider asks for it.
+
+33
+00:02:13,707 --> 00:02:15,713
+Disabled keeps no address.
+
+34
+00:02:15,713 --> 00:02:19,727
+The browser a person used is still kept with the evidence.
+
+35
+00:02:20,177 --> 00:02:24,141
+A change applies to sign-ups from then on, and to the members you
+
+36
+00:02:24,141 --> 00:02:26,207
+already have in the background.
+
+37
+00:02:26,207 --> 00:02:28,217
+A hashed address stays hashed.
+
+38
+00:02:32,411 --> 00:02:36,855
+The E-mail Layout card starts with a text that lists the placeholders you
+
+39
+00:02:36,855 --> 00:02:42,591
+can use, such as the list's name, the member's name, and the confirmation and unsubscribe links.
+
+40
+00:02:43,043 --> 00:02:44,463
+Layout is optional.
+
+41
+00:02:44,463 --> 00:02:48,610
+It is the frame around every mailing list e-mail, such as your logo
+
+42
+00:02:48,610 --> 00:02:53,553
+above and your address below, with the Content placeholder where the e-mail goes.
+
+43
+00:02:57,745 --> 00:02:59,822
+Each e-mail has its own card.
+
+44
+00:02:59,822 --> 00:03:02,730
+In Confirm a Sign-Up, tick Use my template.
+
+45
+00:03:02,730 --> 00:03:07,775
+While it is off, the e-mail goes out as the site builds it, inside your layout.
+
+46
+00:03:08,227 --> 00:03:11,390
+Subject replaces the e-mail's own subject.
+
+47
+00:03:11,390 --> 00:03:13,038
+Body is the e-mail.
+
+48
+00:03:13,038 --> 00:03:19,167
+The line under it, starting with Also, names the extra placeholders this e-mail offers.
+
+49
+00:03:19,617 --> 00:03:25,329
+Keep the confirmation link in this template, and the unsubscribe link in every template.
+
+50
+00:03:25,329 --> 00:03:30,797
+The Welcome card and the Confirm the Address of a Subscriber card work the same way.
+
+51
+00:03:31,249 --> 00:03:32,207
+Click Save.
+
+52
+00:03:32,207 --> 00:03:36,040
+If a template cannot be used, the page says why and nothing is
+
+53
+00:03:36,040 --> 00:03:37,899
+saved until you correct it.
+
+54
+00:03:42,099 --> 00:03:45,939
+An e-mail whose template fails when it is sent goes out as the
+
+55
+00:03:45,939 --> 00:03:49,439
+site built it, so a mistake never blocks a confirmation.
+
+56
+00:03:50,189 --> 00:03:55,592
+The unsubscribe link opens the e-mail preferences page, where a person leaves one
+
+57
+00:03:55,592 --> 00:03:58,138
+list or stops all marketing e-mail.
+
+58
+00:03:58,138 --> 00:04:00,249
+That page has its own video.
+
+59
+00:04:00,999 --> 00:04:05,637
+A welcome offer, such as a welcome coupon, is always e-mailed, even on
+
+60
+00:04:05,637 --> 00:04:08,199
+a list that sends no welcome e-mail.
+
+61
+00:04:10,199 --> 00:04:14,767
+One settings page gives mailing list e-mails your wording, and keeps just the
+
+62
+00:04:14,767 --> 00:04:16,638
+evidence you decide to keep.
+
+63
+00:04:16,638 --> 00:04:18,069
+Thanks for watching.
+
