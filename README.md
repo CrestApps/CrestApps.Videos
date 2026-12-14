@@ -358,7 +358,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Stripe: Cards, Apple Pay, Google Pay, Saved Cards and Disputes](videos/stripe-wallets-cards-disputes) | 4:37 | [https://youtu.be/Risxpz0rhnI](https://youtu.be/Risxpz0rhnI) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions and Memberships: Plans, Sign-up and Agreements](videos/subscriptions) | 5:23 | [https://youtu.be/et7VwbG0KWk](https://youtu.be/et7VwbG0KWk) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions: Pause, Resume, Cancel and the Whole Lifecycle](videos/subscriptions-lifecycle) | 4:33 | [https://youtu.be/Lr63-rmJiII](https://youtu.be/Lr63-rmJiII) | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Who May Respond, Anonymity, Schedules and Limits](videos/surveys-access-and-anonymity) | 5:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Who May Respond, Anonymity, Schedules and Limits](videos/surveys-access-and-anonymity) | 5:37 | [https://youtu.be/2RlwFlT92Bs](https://youtu.be/2RlwFlT92Bs) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Create a Survey, Poll or Quiz From a Template](videos/surveys-create-a-survey) | 6:35 | [https://youtu.be/89GfjbX3jHU](https://youtu.be/89GfjbX3jHU) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Design Pages, Questions and Choices in the Survey Designer](videos/surveys-designer-pages-and-questions) | 5:57 | [https://youtu.be/sSDIGHncv08](https://youtu.be/sSDIGHncv08) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Personal Invitations, Statuses and Reminders](videos/surveys-invitations) | 6:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
