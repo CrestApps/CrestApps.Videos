@@ -1,0 +1,222 @@
+{
+  "title": "User Audiences from Staff, Teams and Skills",
+  "output": "staff-user-audiences",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "User Audiences from Staff, Teams and Skills",
+      "subtitle": "Groups of people that keep themselves up to date",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An audience is a group of people chosen by rules. This video builds audiences from the rules that Staff, Teams and Skills add: team membership, skills, certifications, hire date and employment type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why audiences",
+      "subtitle": "A list that follows your records",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Many features target a group of people: a course everyone in the service desk must take, a survey for field staff, a page only some people see."
+            },
+            {
+              "id": "why-2",
+              "text": "A list of names kept by hand is out of date the day someone joins a team, learns a skill or passes their probation."
+            },
+            {
+              "id": "why-3",
+              "text": "An audience describes the group instead. Its rules read the staff records, teams and skills you already keep, so the group changes when they do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Audiences, rules and the people in them",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The User Audiences feature of the Users module adds Content, User Audiences and the rule In a role. Staff, Teams and Skills each add rules of their own."
+            },
+            {
+              "id": "how-2",
+              "text": "An audience has a name, a technical name other features keep, and rules. People match every rule, or any one of them."
+            },
+            {
+              "id": "how-3",
+              "text": "Membership is worked out when it is read, so the People page always shows who is in the audience today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add an audience",
+      "subtitle": "General and Membership",
+      "short": "add",
+      "clips": [
+        {
+          "id": "03-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "aud-1",
+              "text": "Open Content, User Audiences. Features define some audiences themselves, such as Staff. They are marked Defined by a feature: you can see their people, but not change them. Click Add Audience."
+            },
+            {
+              "id": "aud-2",
+              "text": "On the General card, enter the Name, Spanish speakers in Seattle. Technical name is what other features keep to find the audience, so it can't change later. Add a Description for your team."
+            },
+            {
+              "id": "aud-3",
+              "text": "On the Membership card, Who is in it is People who match every rule, or People who match any rule. Keep every rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Rules from teams and skills",
+      "subtitle": "Who is in a team, who holds a skill",
+      "short": "teams-skills",
+      "clips": [
+        {
+          "id": "04-teams-skills",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rule-1",
+              "text": "Under Rules, choose Member of a team or its sub-teams, and pick Seattle Depot. That takes in everyone in Seattle Depot, Service Desk and Install Crew A, with memberships that hold today."
+            },
+            {
+              "id": "rule-2",
+              "text": "Click Add Rule, choose Holds a skill, and pick Spanish. Holds a valid certification works the same way for certification types, and counts only certificates that are valid today."
+            },
+            {
+              "id": "rule-2b",
+              "text": "Within one rule, a person matches any of the values you pick, so two skills in one rule mean either skill. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "See who is in it",
+      "subtitle": "The People page",
+      "short": "people",
+      "clips": [
+        {
+          "id": "05-people",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ppl-1",
+              "text": "Click People on the audience. The page says how many people match the rules today, and lists Sofia Reyes and Jamie Chen, with their e-mail."
+            },
+            {
+              "id": "ppl-2",
+              "text": "Rules match user accounts. Daniel Okafor works in the Service Desk, but his staff record has no account, so he is never in an audience until it has one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Rules from staff records",
+      "subtitle": "Hire date and employment type",
+      "short": "staff",
+      "clips": [
+        {
+          "id": "06-staff",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rule-3",
+              "text": "Add a second audience, Full-time staff past probation. Choose Hired at least some days ago, and type 90 in Days since hire. Only active staff members count."
+            },
+            {
+              "id": "rule-4",
+              "text": "Click Add Rule, choose Employment type, and pick Full time. Keep People who match every rule, and click Save."
+            },
+            {
+              "id": "ppl-3",
+              "text": "People lists Priya Patel, Sofia Reyes and Marcus Hill. Jamie Chen joined less than ninety days ago, so she is not in it yet. She joins by herself when the day comes."
+            },
+            {
+              "id": "ppl-4",
+              "text": "On the list, each audience says how many rules it matches. Edit changes the rules, and Delete, in the Actions menu, warns that features targeting the audience stop finding anyone in it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where audiences are used",
+      "subtitle": "Learning, surveys and layers",
+      "clips": [
+        {
+          "id": "07-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Required learning enrolls everyone in an audience in a course, and the people who join it later. It has its own video."
+            },
+            {
+              "id": "use-2",
+              "text": "A survey can be open to an audience only, and a course item can open to an audience instead of named learners."
+            },
+            {
+              "id": "use-3",
+              "text": "A layer rule can test whether the signed-in user is in an audience, to show widgets to that group only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Describe the group once, with the teams, skills and staff records you already keep, and the audience stays current by itself. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
