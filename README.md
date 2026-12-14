@@ -393,7 +393,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Build a Quiz With Points, Right Answers and a Pass Mark](videos/surveys-quizzes) | 5:55 | [https://youtu.be/eFMfa4WWb9U](https://youtu.be/eFMfa4WWb9U) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Read, Filter, Void and Delete Responses](videos/surveys-responses) | 6:43 | [https://youtu.be/WqxBvVldEzs](https://youtu.be/WqxBvVldEzs) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Export Responses to CSV or Excel, and Track Who Answered](videos/surveys-responses-report-and-export) | 5:59 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Results per Question, NPS, Comparisons and Trends](videos/surveys-results) | 5:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Results per Question, NPS, Comparisons and Trends](videos/surveys-results) | 5:56 | [https://youtu.be/HSFnMFqcHo0](https://youtu.be/HSFnMFqcHo0) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Presentation, Navigation, Page Options and Endings](videos/surveys-settings-and-endings) | 5:28 | [https://youtu.be/-jZTsBn5HZA](https://youtu.be/-jZTsBn5HZA) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Share With Links, QR Codes, a Kiosk and Your Pages](videos/surveys-share-links-and-kiosk) | 5:35 | [https://youtu.be/prhbjs08iWc](https://youtu.be/prhbjs08iWc) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Templates That Every Survey Starts From](videos/surveys-templates) | 5:26 | [https://youtu.be/9R8UFvy1fMc](https://youtu.be/9R8UFvy1fMc) | CrestApps/CrestApps.OrchardCore |
