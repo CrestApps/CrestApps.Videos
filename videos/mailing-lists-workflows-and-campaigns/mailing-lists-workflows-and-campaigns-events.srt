@@ -1,0 +1,24 @@
+1
+00:00:03,203 --> 00:00:07,227
+In the Activities list, show the Events and open Mailing Lists.
+
+2
+00:00:07,227 --> 00:00:12,943
+Mailing List Member Subscribed starts a workflow when a member of a list becomes subscribed.
+
+3
+00:00:15,796 --> 00:00:20,816
+Mailing List Member Verified starts when a member proves they own the address.
+
+4
+00:00:20,816 --> 00:00:26,016
+Mailing List Member Unsubscribed starts when a member is unsubscribed or cleaned.
+
+5
+00:00:26,466 --> 00:00:32,555
+Each event hands the workflow the list, and the member's e-mail, name, status and source.
+
+6
+00:00:32,555 --> 00:00:36,976
+The next task can use them, for example to tell the sales team.
+
