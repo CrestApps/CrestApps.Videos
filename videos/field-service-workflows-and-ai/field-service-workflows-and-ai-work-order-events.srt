@@ -1,0 +1,64 @@
+1
+00:00:03,182 --> 00:00:07,224
+Open Workflows, create a workflow, and open its editor.
+
+2
+00:00:07,224 --> 00:00:11,797
+In the Activities list, the Work Orders group holds the events:
+
+3
+00:00:11,797 --> 00:00:18,225
+Work Order Created, Work Order Status Changed, Work Order Completed, Service Level Warning,
+
+4
+00:00:18,225 --> 00:00:20,412
+and Service Level Breached.
+
+5
+00:00:20,864 --> 00:00:23,729
+Click Work Order Completed to add it.
+
+6
+00:00:23,729 --> 00:00:27,460
+Its Settings card has one field, Work order types.
+
+7
+00:00:27,460 --> 00:00:32,724
+Choose the types it reacts to, or leave it empty to start for every type.
+
+8
+00:00:33,174 --> 00:00:40,762
+The event gives the workflow the work order's number, type, status, priority, summary, customer and territory.
+
+9
+00:00:40,762 --> 00:00:46,190
+Status Changed adds the previous status, and the two service level events add
+
+10
+00:00:46,190 --> 00:00:48,414
+the target that is at stake.
+
+11
+00:00:48,866 --> 00:00:52,904
+Click its Done outcome and choose a task, such as a Notify that
+
+12
+00:00:52,904 --> 00:00:55,947
+thanks the customer, and publish the workflow.
+
+13
+00:00:55,947 --> 00:01:01,566
+Service Level Warning, used the same way, can tell a supervisor while there is still time.
+
+14
+00:01:02,017 --> 00:01:07,813
+Service Agreement Expiring, in the same group, starts once when an agreement comes
+
+15
+00:01:07,813 --> 00:01:10,448
+within its notice of its end date.
+
+16
+00:01:10,448 --> 00:01:15,717
+It carries the agreement's number, name and end date, for a renewal offer.
+

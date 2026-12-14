@@ -1,0 +1,292 @@
+1
+00:00:01,000 --> 00:00:06,207
+A workflow can start when a work order, a service agreement or a visit changes.
+
+2
+00:00:06,207 --> 00:00:10,801
+An AI assistant can create work orders, find a technician, and tell a
+
+3
+00:00:10,801 --> 00:00:12,945
+customer when to expect them.
+
+4
+00:00:12,945 --> 00:00:14,660
+This video shows both.
+
+5
+00:00:19,260 --> 00:00:22,221
+Much of field service is routine follow-up.
+
+6
+00:00:22,221 --> 00:00:26,692
+A service level is about to be missed, and a supervisor should know.
+
+7
+00:00:26,692 --> 00:00:30,680
+A job is completed, and the customer should get a thank-you.
+
+8
+00:00:31,430 --> 00:00:34,487
+Workflows watch for those moments and act.
+
+9
+00:00:34,487 --> 00:00:39,010
+Work Orders and Dispatch add their events to the workflow editor.
+
+10
+00:00:39,760 --> 00:00:43,069
+AI assistants answer the questions people ask all day:
+
+11
+00:00:43,069 --> 00:00:47,370
+what is the status of this job, who can take it, where is my technician.
+
+12
+00:00:51,570 --> 00:00:55,734
+In the workflow editor, the Work Orders group holds the events of work
+
+13
+00:00:55,734 --> 00:01:00,500
+orders and service agreements, and the Dispatch group holds the events of visits.
+
+14
+00:01:01,250 --> 00:01:05,810
+Each event hands the workflow the record that changed, so the tasks after
+
+15
+00:01:05,810 --> 00:01:09,100
+it can use its number, its status and its customer.
+
+16
+00:01:09,850 --> 00:01:13,967
+With the Orchard Core AI Agent feature on, the tools of an AI
+
+17
+00:01:13,967 --> 00:01:16,671
+profile include a Field Service group.
+
+18
+00:01:16,671 --> 00:01:19,620
+You tick the tools each assistant may use.
+
+19
+00:01:23,802 --> 00:01:27,844
+Open Workflows, create a workflow, and open its editor.
+
+20
+00:01:27,844 --> 00:01:32,417
+In the Activities list, the Work Orders group holds the events:
+
+21
+00:01:32,417 --> 00:01:38,845
+Work Order Created, Work Order Status Changed, Work Order Completed, Service Level Warning,
+
+22
+00:01:38,845 --> 00:01:41,032
+and Service Level Breached.
+
+23
+00:01:41,484 --> 00:01:44,349
+Click Work Order Completed to add it.
+
+24
+00:01:44,349 --> 00:01:48,080
+Its Settings card has one field, Work order types.
+
+25
+00:01:48,080 --> 00:01:53,344
+Choose the types it reacts to, or leave it empty to start for every type.
+
+26
+00:01:53,794 --> 00:02:01,382
+The event gives the workflow the work order's number, type, status, priority, summary, customer and territory.
+
+27
+00:02:01,382 --> 00:02:06,810
+Status Changed adds the previous status, and the two service level events add
+
+28
+00:02:06,810 --> 00:02:09,034
+the target that is at stake.
+
+29
+00:02:09,486 --> 00:02:13,524
+Click its Done outcome and choose a task, such as a Notify that
+
+30
+00:02:13,524 --> 00:02:16,567
+thanks the customer, and publish the workflow.
+
+31
+00:02:16,567 --> 00:02:22,186
+Service Level Warning, used the same way, can tell a supervisor while there is still time.
+
+32
+00:02:22,637 --> 00:02:28,433
+Service Agreement Expiring, in the same group, starts once when an agreement comes
+
+33
+00:02:28,433 --> 00:02:31,068
+within its notice of its end date.
+
+34
+00:02:31,068 --> 00:02:36,337
+It carries the agreement's number, name and end date, for a renewal offer.
+
+35
+00:02:40,558 --> 00:02:43,211
+The Dispatch group has three events.
+
+36
+00:02:43,211 --> 00:02:47,948
+Visit Assigned starts when a visit is scheduled, reassigned or moved.
+
+37
+00:02:48,423 --> 00:02:53,539
+Visit Status Changed starts when a visit is dispatched, on its way, on
+
+38
+00:02:53,539 --> 00:02:57,174
+site, paused, completed, incomplete or canceled.
+
+39
+00:02:57,174 --> 00:03:01,415
+On its Settings card, Statuses limits it to some of them.
+
+40
+00:03:01,415 --> 00:03:03,973
+Leave it empty for every change.
+
+41
+00:03:04,423 --> 00:03:08,752
+Visit At Risk starts when a visit becomes at risk, with the Reason.
+
+42
+00:03:08,752 --> 00:03:13,733
+Each carries the visit and work order numbers, the technicians, and the times.
+
+43
+00:03:14,183 --> 00:03:17,466
+Open a No heat work order and complete it.
+
+44
+00:03:17,466 --> 00:03:19,722
+The notice appears at once.
+
+45
+00:03:19,722 --> 00:03:22,252
+Then open Workflows, Instances:
+
+46
+00:03:22,252 --> 00:03:26,013
+the workflow started by itself, and has finished.
+
+47
+00:03:30,217 --> 00:03:37,298
+With the Orchard Core AI Agent feature on, open Artificial Intelligence, Profiles, and edit a profile.
+
+48
+00:03:37,298 --> 00:03:42,805
+On the Capabilities tab, under Tools, the Field Service group lists the tools.
+
+49
+00:03:42,805 --> 00:03:45,887
+Seven of them are made for conversations.
+
+50
+00:03:46,348 --> 00:03:51,712
+Create a work order makes one from a conversation, such as a customer's call.
+
+51
+00:03:51,712 --> 00:03:55,784
+Work order status gives its status, due times and visits.
+
+52
+00:03:55,784 --> 00:04:00,438
+Summarize a work order gives a technician its details and history.
+
+53
+00:04:00,889 --> 00:04:04,692
+Find a technician lists who can do a visit on a day, and
+
+54
+00:04:04,692 --> 00:04:06,348
+why the others can't.
+
+55
+00:04:06,348 --> 00:04:11,009
+Optimize and explain a day proposes a better day, and applies only the
+
+56
+00:04:11,009 --> 00:04:13,217
+moves the dispatcher approves.
+
+57
+00:04:13,217 --> 00:04:17,449
+Reschedule a visit moves a visit to another time or technician.
+
+58
+00:04:17,902 --> 00:04:22,009
+Where is my technician is for an assistant that talks to customers.
+
+59
+00:04:22,009 --> 00:04:26,341
+It finds the caller's visit by their phone number or tracking link, and
+
+60
+00:04:26,341 --> 00:04:30,842
+gives only the status, the arrival window and the technician's first name.
+
+61
+00:04:31,292 --> 00:04:34,313
+Tick the tools this assistant may use, and save.
+
+62
+00:04:34,313 --> 00:04:38,845
+Every tool except Where is my technician works only for a signed-in person,
+
+63
+00:04:38,845 --> 00:04:41,922
+with the same permission the admin page asks for.
+
+64
+00:04:42,373 --> 00:04:46,786
+The rest of the group reads and changes work orders, visits, assets and
+
+65
+00:04:46,786 --> 00:04:48,964
+their setup from the admin chat.
+
+66
+00:04:48,964 --> 00:04:53,033
+Those tools, and the field service agents, have their own videos.
+
+67
+00:04:57,233 --> 00:05:02,413
+Warn a supervisor when an urgent work order is close to missing its response time.
+
+68
+00:05:03,163 --> 00:05:07,023
+Ask the customer for a review when their work order is completed.
+
+69
+00:05:07,773 --> 00:05:11,443
+Offer a renewal when a service agreement is about to end.
+
+70
+00:05:12,193 --> 00:05:17,353
+Let customers ask an assistant where their technician is, instead of calling the office.
+
+71
+00:05:19,353 --> 00:05:24,282
+Workflows react to work orders and visits, and assistants answer for them, each
+
+72
+00:05:24,282 --> 00:05:26,486
+within the permissions you gave.
+
+73
+00:05:26,486 --> 00:05:27,993
+Thanks for watching.
+
