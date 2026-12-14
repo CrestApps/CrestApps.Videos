@@ -1,0 +1,320 @@
+1
+00:00:01,000 --> 00:00:06,506
+Mailbox providers judge every sender by how much it sends, how much bounces
+
+2
+00:00:06,506 --> 00:00:08,886
+and how many people complain.
+
+3
+00:00:08,886 --> 00:00:12,964
+This video shows how an email address protects itself:
+
+4
+00:00:12,964 --> 00:00:20,850
+sending limits, warm-up, sending health, the unsubscribe link, a broadcast by email, and the suppression list.
+
+5
+00:00:25,450 --> 00:00:30,610
+Gmail, Outlook and Yahoo watch how much an address sends and how steadily,
+
+6
+00:00:30,610 --> 00:00:35,190
+how many of its emails bounce, and how many are reported as spam.
+
+7
+00:00:35,940 --> 00:00:40,333
+A burst of bulk mail from a quiet address is slowed down, then
+
+8
+00:00:40,333 --> 00:00:42,465
+sent to spam, then blocked.
+
+9
+00:00:42,465 --> 00:00:47,440
+And the block lands on the address and its domain, not on one campaign.
+
+10
+00:00:48,190 --> 00:00:53,078
+So each email address paces its bulk mail, pauses when servers push back,
+
+11
+00:00:53,078 --> 00:00:57,410
+and never writes again to an address that bounced or complained.
+
+12
+00:01:01,610 --> 00:01:06,851
+Limits, warm-up and sending health are on the Email card of each address,
+
+13
+00:01:06,851 --> 00:01:11,230
+under Interaction Center, Management, Omnichannel Addresses.
+
+14
+00:01:11,980 --> 00:01:18,940
+The suppression list is one list for the whole site, under Interaction Center, Management, Email Suppressions.
+
+15
+00:01:19,690 --> 00:01:24,455
+Bulk mail means broadcasts, campaign opening emails and follow-ups.
+
+16
+00:01:24,455 --> 00:01:29,220
+A person's own replies to a customer are never held back or paused.
+
+17
+00:01:33,422 --> 00:01:39,629
+Open Interaction Center, Management, Omnichannel Addresses, and edit an email address.
+
+18
+00:01:39,629 --> 00:01:43,002
+On the Email card, scroll to Sending limits.
+
+19
+00:01:43,453 --> 00:01:47,178
+Emails per hour and Emails per day cap the address.
+
+20
+00:01:47,178 --> 00:01:52,407
+Emails per hour to one domain caps what one mailbox provider receives, and
+
+21
+00:01:52,407 --> 00:01:55,414
+Seconds between emails spaces the sends.
+
+22
+00:01:55,414 --> 00:01:57,113
+Zero means no limit.
+
+23
+00:01:57,563 --> 00:02:00,397
+Bulk mail over a limit does not fail.
+
+24
+00:02:00,397 --> 00:02:04,747
+It waits its turn and goes out later, at the address's pace.
+
+25
+00:02:04,747 --> 00:02:09,493
+Automated replies wait for room under the hourly and daily limits.
+
+26
+00:02:09,944 --> 00:02:14,091
+Warm up this address is for an address with no sending history.
+
+27
+00:02:14,091 --> 00:02:18,840
+The daily limit starts at First day's emails, and doubles every day until
+
+28
+00:02:18,840 --> 00:02:20,764
+it reaches Emails per day.
+
+29
+00:02:24,955 --> 00:02:29,944
+Sending health, last 7 days, shows what the address sent, how much bounced,
+
+30
+00:02:29,944 --> 00:02:34,933
+how many spam complaints came back, and where it stands against its limits.
+
+31
+00:02:34,933 --> 00:02:38,135
+A badge says Healthy, Needs attention or Poor.
+
+32
+00:02:38,585 --> 00:02:43,806
+Pause bulk sending when bounces or spam complaints run high stops broadcasts and
+
+33
+00:02:43,806 --> 00:02:48,420
+campaigns once five percent of the week's emails bounce, or three in a
+
+34
+00:02:48,420 --> 00:02:50,605
+thousand are reported as spam.
+
+35
+00:02:52,205 --> 00:02:56,242
+A paused address shows Bulk sending paused, with the reason.
+
+36
+00:02:56,242 --> 00:03:00,401
+A mail server that asks the address to slow down pauses it for
+
+37
+00:03:00,401 --> 00:03:04,805
+a while by itself, and the held mail goes out when the pause ends.
+
+38
+00:03:05,555 --> 00:03:10,499
+After a pause for poor health, remove the addresses that bounce, tick Resume
+
+39
+00:03:10,499 --> 00:03:12,972
+bulk sending when I save, and save.
+
+40
+00:03:12,972 --> 00:03:15,805
+Health is then measured from that moment.
+
+41
+00:03:20,010 --> 00:03:25,791
+Add an unsubscribe link to bulk and campaign email is ticked on every address.
+
+42
+00:03:25,791 --> 00:03:30,747
+Broadcasts, campaign opening emails and follow-ups carry the link.
+
+43
+00:03:30,747 --> 00:03:33,570
+Replies in a conversation never do.
+
+44
+00:03:34,020 --> 00:03:38,542
+Under Send through, bulk mail needs The address's own SMTP server.
+
+45
+00:03:38,542 --> 00:03:43,943
+Only that way of sending adds the one-click unsubscribe header the large mailbox
+
+46
+00:03:43,943 --> 00:03:49,910
+providers require, and the card warns you when the address uses the site's email service.
+
+47
+00:03:51,510 --> 00:03:54,836
+The link opens the site's e-mail preferences page.
+
+48
+00:03:54,836 --> 00:03:59,588
+A customer who unsubscribes there is opted out of email, and every contact
+
+49
+00:03:59,588 --> 00:04:02,380
+with that address is marked Do not email.
+
+50
+00:04:06,574 --> 00:04:11,716
+A broadcast by email is made like one by text, under Messaging, Broadcasts.
+
+51
+00:04:11,716 --> 00:04:15,905
+Give it a name, and under Send from choose an email address:
+
+52
+00:04:15,905 --> 00:04:18,889
+a Subject line appears above the Message.
+
+53
+00:04:18,889 --> 00:04:23,014
+Pick the recipients, then type the subject and the message.
+
+54
+00:04:38,610 --> 00:04:41,408
+Queue it, and the list shows its progress:
+
+55
+00:04:41,408 --> 00:04:45,488
+Sent, Queued for emails held back by the limits or waiting for a
+
+56
+00:04:45,488 --> 00:04:48,869
+retry, Failed, and Skipped for people who opted out.
+
+57
+00:04:48,869 --> 00:04:52,890
+The status reads Sending until the queued emails have gone out.
+
+58
+00:04:57,084 --> 00:05:01,071
+Open Interaction Center, Management, Email Suppressions.
+
+59
+00:05:01,071 --> 00:05:05,894
+Nothing is sent to these addresses, from any of your email addresses.
+
+60
+00:05:06,344 --> 00:05:08,830
+Each row shows why it is here:
+
+61
+00:05:08,830 --> 00:05:14,217
+Bounced, Kept bouncing, Spam complaint or Added by hand, and since when.
+
+62
+00:05:14,217 --> 00:05:18,154
+Bounces and complaints add addresses by themselves.
+
+63
+00:05:18,605 --> 00:05:21,500
+Add an Address suppresses one by hand.
+
+64
+00:05:21,500 --> 00:05:25,515
+Enter the Email address and a Note, and click Suppress.
+
+65
+00:05:29,574 --> 00:05:33,509
+Remove takes an address off the list so it can be emailed again.
+
+66
+00:05:33,509 --> 00:05:36,376
+Do that only when you know the address works.
+
+67
+00:05:36,376 --> 00:05:39,074
+Tick several rows to remove them together.
+
+68
+00:05:42,789 --> 00:05:47,610
+To carry the list to another site, open Tools, Deployments, Plans, and add
+
+69
+00:05:47,610 --> 00:05:50,503
+the Email Suppression List step to a plan.
+
+70
+00:05:50,503 --> 00:05:53,999
+It exports every suppressed address with its reason.
+
+71
+00:05:58,199 --> 00:06:02,396
+Authenticate your sending domain with your provider:
+
+72
+00:06:02,396 --> 00:06:04,277
+SPF, DKIM and DMARC.
+
+73
+00:06:04,277 --> 00:06:08,619
+Large mailbox providers refuse bulk mail without them.
+
+74
+00:06:09,369 --> 00:06:14,981
+Send campaigns through a sending service, set as the address's own SMTP server,
+
+75
+00:06:14,981 --> 00:06:18,349
+and connect its bounce and complaint webhook.
+
+76
+00:06:19,099 --> 00:06:23,575
+Keep campaign mail on its own address, so a campaign that goes badly
+
+77
+00:06:23,575 --> 00:06:26,539
+cannot hurt the address customers reply to.
+
+78
+00:06:28,539 --> 00:06:33,333
+Limits pace your bulk mail, pauses protect the address, and the suppression list
+
+79
+00:06:33,333 --> 00:06:35,730
+remembers who must not be written to.
+
+80
+00:06:35,730 --> 00:06:37,179
+Thanks for watching.
+

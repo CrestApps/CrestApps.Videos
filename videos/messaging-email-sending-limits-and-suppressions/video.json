@@ -1,0 +1,98 @@
+{
+  "title": "Messaging: Email Sending Limits, Warm-Up and the Suppression List | CrestApps for Orchard Core",
+  "description": "Mailbox providers judge every sender by how much it sends, how much bounces and how many people report it as spam; a burst of bulk mail is slowed, sent to spam, then blocked. In the Email Messaging Channel of CrestApps for Orchard Core, each email address paces its bulk mail, pauses when servers push back, and never writes again to an address that bounced or complained. This video shows the sending limits and warm-up of an address, its sending health and pauses, the unsubscribe link, a broadcast by email with its progress, and the Email Suppressions list.\n\nIn this video:\n• Why limits and suppressions, and where they are\n• Sending limits: per hour, per day, per receiving domain, seconds between emails, and warm-up\n• Sending health, pauses and Resume bulk sending\n• The unsubscribe link, and why bulk mail needs the address's own SMTP server\n• A broadcast by email: subject, Sent, Queued, Failed and Skipped\n• Email Suppressions: reasons, Add an Address and Remove\n• What you set up outside the platform",
+  "hashtags": [
+    "OrchardCore",
+    "EmailDeliverability",
+    "Email",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "email deliverability",
+    "sending limits",
+    "email warm-up",
+    "suppression list",
+    "bounces",
+    "spam complaints",
+    "unsubscribe",
+    "email broadcast",
+    "omnichannel messaging",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Messaging and SMS"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:22",
+      "title": "Why limits and suppressions"
+    },
+    {
+      "time": "0:58",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:30",
+      "title": "Sending limits and warm-up"
+    },
+    {
+      "time": "2:21",
+      "title": "Sending health and pauses"
+    },
+    {
+      "time": "3:16",
+      "title": "The unsubscribe link"
+    },
+    {
+      "time": "4:03",
+      "title": "A broadcast by email"
+    },
+    {
+      "time": "4:53",
+      "title": "The suppression list"
+    },
+    {
+      "time": "5:55",
+      "title": "What you set up outside"
+    },
+    {
+      "time": "6:27",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email channel: send email at volume",
+      "url": "https://orchardcore.crestapps.com/docs/omnichannel/email#send-email-at-volume"
+    },
+    {
+      "label": "Messaging (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/messaging"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Omnichannel.Messaging.Email"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/omnichannel/email.md",
+    "src/CrestApps.Docs/docs/user-manual/messaging.md"
+  ],
+  "length": "6:38",
+  "produced": "2026-12-14"
+}
