@@ -1,0 +1,220 @@
+{
+  "title": "Surveys: grade responses",
+  "output": "surveys-grading",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: grade responses",
+      "subtitle": "The answers a person must score",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Some quiz answers cannot be scored by the site: an essay, an explanation, an uploaded file. This video shows the grading queue, how to grade a response, and how to change a score afterwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why grading",
+      "subtitle": "The answers a person must score",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A quiz scores choices, numbers and short texts by itself, from the key. A long text or an uploaded file has no key: a person has to read it."
+            },
+            {
+              "id": "why-2",
+              "text": "Until that happens the response is not finished. Its score is missing points, and it cannot say passed or not passed."
+            },
+            {
+              "id": "why-3",
+              "text": "Grading puts every response that waits in one queue, so a grader can read each answer, give its points, and move on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Queue, grade page, history",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "It starts in the designer. A question that has points but no key is scored by a grader, and its author can write guidance for graders."
+            },
+            {
+              "id": "how-2",
+              "text": "When someone completes the quiz, the response is marked Needs grading and appears under Surveys, Grading."
+            },
+            {
+              "id": "how-3",
+              "text": "A grader opens it on the grade page, gives points and a comment for each answer, adds overall feedback, and saves."
+            },
+            {
+              "id": "how-4",
+              "text": "After that, a total can still be changed, with a reason. The response keeps a history of every change of its score."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The grading queue",
+      "subtitle": "Surveys, Grading",
+      "short": "The grading queue",
+      "clips": [
+        {
+          "id": "03-queue",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "queue-1",
+              "text": "Open Surveys, Grading. The list shows the completed responses with questions a person must score, across all the surveys you may grade."
+            },
+            {
+              "id": "queue-2",
+              "text": "Each row shows the response and the respondent, the survey, the number of questions to grade, and when the response was completed."
+            },
+            {
+              "id": "queue-3",
+              "text": "To see one survey only, open the actions menu of that survey in the survey list and click Grading. Your own responses are never in your list: nobody grades their own work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Grade a response",
+      "subtitle": "Answer, guidance, points, comment",
+      "short": "Grade a response",
+      "clips": [
+        {
+          "id": "04-grade",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "grade-1",
+              "text": "Click Grade on a row. The Response card shows the survey, the respondent, when the response was completed, and the score so far."
+            },
+            {
+              "id": "grade-2",
+              "text": "Below, each question has a card. The questions the site scored already show their points. The one that waits carries the badge Needs grading."
+            },
+            {
+              "id": "grade-3",
+              "text": "Read the Answer, then the Guidance: the note the question's author wrote for graders. Respondents never see it."
+            },
+            {
+              "id": "grade-4",
+              "text": "Enter the Points, up to the most the question allows, and a Comment that explains them."
+            },
+            {
+              "id": "grade-5",
+              "text": "If an AI assistant helped you score the answer, tick I used AI help to grade this answer, so the response records it."
+            },
+            {
+              "id": "grade-6",
+              "text": "At the bottom, Overall feedback is a note on the whole response. Click Save Grades. The response gets its final score and leaves the queue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Change a score",
+      "subtitle": "A different total, or score again",
+      "short": "Change or recompute a score",
+      "clips": [
+        {
+          "id": "05-change",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chg-1",
+              "text": "The grade page has one more card: Change the Total Score. Use it when the total must differ from the sum of the points, for example for a bonus."
+            },
+            {
+              "id": "chg-2",
+              "text": "Enter the New score and a Reason, then click Change Score. The reason is required and kept with the response, which then counts as graded."
+            },
+            {
+              "id": "chg-3",
+              "text": "The second button, Score Again, computes the score once more with the key of the response's version. Scores a grader gave are kept."
+            },
+            {
+              "id": "chg-4",
+              "text": "Every change is listed under Score History: when it happened, what kind of change it was, the score before and after, and the reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Who is told, who may grade",
+      "subtitle": "Notices, permissions, anonymity",
+      "clips": [
+        {
+          "id": "06-who",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "With notifications on, the survey's owner gets a notice when a response needs grading, and a signed-in respondent gets one when their response is graded."
+            },
+            {
+              "id": "who-2",
+              "text": "Grading needs the permission Grade survey responses, or Grade responses of own surveys for the surveys you own."
+            },
+            {
+              "id": "who-3",
+              "text": "When another module limits score changes, such as Override grades on a course quiz, a grader without that right only scores the answers that need grading. The other points are read-only."
+            },
+            {
+              "id": "who-4",
+              "text": "On an anonymous survey, responses wait in the queue until the survey has enough completed responses. They show a code and the day only, and no notice is sent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Grading gives every answer a reader: one queue, points and comments for each answer, and a history of every change. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
