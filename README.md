@@ -369,6 +369,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Staff: One Record for Everyone Who Works for You](videos/staff) | 6:39 | [https://youtu.be/HFnSidq5vIE](https://youtu.be/HFnSidq5vIE) | CrestApps/CrestApps.OrchardCore |
 | [Staff: Leave, Leavers, Pay Rates and Badge PINs](videos/staff-employment-pay-and-badges) | 5:00 | [https://youtu.be/6XAa7SnTbCk](https://youtu.be/6XAa7SnTbCk) | CrestApps/CrestApps.OrchardCore |
 | [Staff, Teams and Skills: Reports, Workflows, AI Tools and Deployment](videos/staff-reports-workflows-and-deployment) | 6:37 | [https://youtu.be/X9Ie07xD_DM](https://youtu.be/X9Ie07xD_DM) | CrestApps/CrestApps.OrchardCore |
+| [User Audiences: Target People by Team, Skill, Hire Date and Employment](videos/staff-user-audiences) | 4:36 | [https://youtu.be/OOf5jFkWvsU](https://youtu.be/OOf5jFkWvsU) | CrestApps/CrestApps.OrchardCore |
 | [Store Credit, Loyalty Points and Referrals](videos/store-credit-loyalty-referrals) | 5:40 | [https://youtu.be/Fj5tPfvyvt4](https://youtu.be/Fj5tPfvyvt4) | CrestApps/CrestApps.OrchardCore |
 | [Store Profile: Name, Logo, Tax ID, Policies and Address in One Place](videos/store-profile) | 4:14 | [https://youtu.be/Z6R24BvfSFk](https://youtu.be/Z6R24BvfSFk) | CrestApps/CrestApps.OrchardCore |
 | [Stripe: Cards, Apple Pay, Google Pay, Saved Cards and Disputes](videos/stripe-wallets-cards-disputes) | 4:37 | [https://youtu.be/Risxpz0rhnI](https://youtu.be/Risxpz0rhnI) | CrestApps/CrestApps.OrchardCore |
@@ -390,6 +391,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Quiz Results, Item Analysis and Regrading a Quiz](videos/surveys-quiz-results-and-regrading) | 5:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Build a Quiz With Points, Right Answers and a Pass Mark](videos/surveys-quizzes) | 5:55 | [https://youtu.be/eFMfa4WWb9U](https://youtu.be/eFMfa4WWb9U) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Read, Filter, Void and Delete Responses](videos/surveys-responses) | 6:43 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Export Responses to CSV or Excel, and Track Who Answered](videos/surveys-responses-report-and-export) | 5:59 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Results per Question, NPS, Comparisons and Trends](videos/surveys-results) | 5:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Presentation, Navigation, Page Options and Endings](videos/surveys-settings-and-endings) | 5:28 | [https://youtu.be/-jZTsBn5HZA](https://youtu.be/-jZTsBn5HZA) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Share With Links, QR Codes, a Kiosk and Your Pages](videos/surveys-share-links-and-kiosk) | 5:35 | [https://youtu.be/prhbjs08iWc](https://youtu.be/prhbjs08iWc) | CrestApps/CrestApps.OrchardCore |
