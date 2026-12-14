@@ -364,6 +364,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Shipping: Zones, Methods, Pickup and Shipments for Your Store](videos/shipping) | 5:33 | [https://youtu.be/Ik7CZJ5HBxI](https://youtu.be/Ik7CZJ5HBxI) | CrestApps/CrestApps.OrchardCore |
 | [Site Administration Walkthroughs: Fields, Roles, Users and Imports](videos/site-administration-walkthroughs) | 5:14 | [https://youtu.be/f1en3LF024s](https://youtu.be/f1en3LF024s) | CrestApps/CrestApps.OrchardCore |
 | [Wizards, Recipes and Shared Resources: Guided Steps and Quick Setups](videos/site-wizard-recipes) | 5:50 | [https://youtu.be/zUdxT1apl6o](https://youtu.be/zUdxT1apl6o) | CrestApps/CrestApps.OrchardCore |
+| [Skills Import: Load Skills and Moodle Competency Frameworks from a File](videos/skills-import) | 5:12 | [https://youtu.be/GZAwAaY8yvo](https://youtu.be/GZAwAaY8yvo) | CrestApps/CrestApps.OrchardCore |
 | [Staff: One Record for Everyone Who Works for You](videos/staff) | 6:39 | [https://youtu.be/HFnSidq5vIE](https://youtu.be/HFnSidq5vIE) | CrestApps/CrestApps.OrchardCore |
 | [Staff: Leave, Leavers, Pay Rates and Badge PINs](videos/staff-employment-pay-and-badges) | 5:00 | [https://youtu.be/6XAa7SnTbCk](https://youtu.be/6XAa7SnTbCk) | CrestApps/CrestApps.OrchardCore |
 | [Staff, Teams and Skills: Reports, Workflows, AI Tools and Deployment](videos/staff-reports-workflows-and-deployment) | 6:37 | [https://youtu.be/X9Ie07xD_DM](https://youtu.be/X9Ie07xD_DM) | CrestApps/CrestApps.OrchardCore |
@@ -385,6 +386,8 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Number, Rating, Grid and Date Question Types](videos/surveys-question-types-numbers-grids-and-more) | 5:40 | [https://youtu.be/JuOun84_th0](https://youtu.be/JuOun84_th0) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Quiz Feedback, Review Settings, Time Limits and Score Bands](videos/surveys-quiz-feedback-time-and-bands) | 6:27 | [https://youtu.be/e5qogZqNmKg](https://youtu.be/e5qogZqNmKg) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Build a Quiz With Points, Right Answers and a Pass Mark](videos/surveys-quizzes) | 5:55 | [https://youtu.be/eFMfa4WWb9U](https://youtu.be/eFMfa4WWb9U) | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Read, Filter, Void and Delete Responses](videos/surveys-responses) | 6:43 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Results per Question, NPS, Comparisons and Trends](videos/surveys-results) | 5:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Presentation, Navigation, Page Options and Endings](videos/surveys-settings-and-endings) | 5:28 | [https://youtu.be/-jZTsBn5HZA](https://youtu.be/-jZTsBn5HZA) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Share With Links, QR Codes, a Kiosk and Your Pages](videos/surveys-share-links-and-kiosk) | 5:35 | [https://youtu.be/prhbjs08iWc](https://youtu.be/prhbjs08iWc) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Templates That Every Survey Starts From](videos/surveys-templates) | 5:26 | [https://youtu.be/9R8UFvy1fMc](https://youtu.be/9R8UFvy1fMc) | CrestApps/CrestApps.OrchardCore |
