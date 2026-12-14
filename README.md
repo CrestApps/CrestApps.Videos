@@ -160,6 +160,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Connected Data in Reports and Pipelines: Live, Imported and Permissions](videos/data-connectors-reports-and-pipelines) | 3:04 | [https://youtu.be/R4E1JfMprKw](https://youtu.be/R4E1JfMprKw) | CrestApps/CrestApps.OrchardCore |
 | [Do Not Call Lists: Never Call a Number You Must Not Call](videos/do-not-call-lists) | 7:56 | [https://youtu.be/_TpY5tEpzBc](https://youtu.be/_TpY5tEpzBc) | CrestApps/CrestApps.OrchardCore |
 | [Digital Downloads: Sell Files and Deliver Them Safely](videos/downloads) | 5:11 | [https://youtu.be/Nq_HJ8uxs8k](https://youtu.be/Nq_HJ8uxs8k) | CrestApps/CrestApps.OrchardCore |
+| [Exchange Rates: What Every Invoice Is Worth in Your Reporting Currency](videos/exchange-rates) | 5:04 | [https://youtu.be/rxC5s9zRuDI](https://youtu.be/rxC5s9zRuDI) | CrestApps/CrestApps.OrchardCore |
 | [Field Service: Features, Sample Data, Permissions and Deployment](videos/field-service-administration) | 6:41 | [https://youtu.be/yP68MeDORz0](https://youtu.be/yP68MeDORz0) | CrestApps/CrestApps.OrchardCore |
 | [Assets: Track the Equipment You Service, Its Owners and Warranty](videos/field-service-assets) | 5:31 | [https://youtu.be/MYOZcNBB0Ps](https://youtu.be/MYOZcNBB0Ps) | CrestApps/CrestApps.OrchardCore |
 | [Dispatch: Schedule Visits and Run the Dispatch Board](videos/field-service-dispatch-board) | 6:23 | [https://youtu.be/9HlXZUkrnLY](https://youtu.be/9HlXZUkrnLY) | CrestApps/CrestApps.OrchardCore |
