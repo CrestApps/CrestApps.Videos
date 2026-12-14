@@ -1,0 +1,231 @@
+{
+  "title": "Field Service Setup Agent: Types, Agreements and Territories by Asking",
+  "output": "field-service-ai-setup-agent",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Field Service Setup Agent: Types, Agreements and Territories by Asking",
+      "subtitle": "Set up field service in a conversation",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Field Service Setup Agent keeps the setup of field service: work order types, checklists, service agreements and territories. This video gives it to an assistant, shows the tools behind it, and sets up each of them by asking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a setup agent",
+      "subtitle": "Setup is many small forms",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Setting up field service means many small records. A checklist, then the type that uses it. An agreement with its visits. A territory with its postal codes."
+            },
+            {
+              "id": "why-2",
+              "text": "Each has its own page and its own rules. A type needs its checklist first. An agreement can only be deleted while it is a draft."
+            },
+            {
+              "id": "why-3",
+              "text": "The setup agent knows those rules. You say what you want, it reads what is there, and it saves through the same checks as the admin pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One agent, two groups of tools",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, an AI profile lists Field Service Setup Agent under Agents, on its Capabilities tab."
+            },
+            {
+              "id": "how-2",
+              "text": "Under Tools, the Field Service group holds the tools of work orders, visits, assets, their settings and service agreements. The Geo group holds the territory tools."
+            },
+            {
+              "id": "how-3",
+              "text": "Give an assistant the agent, or tick single tools. Either way, each tool asks for the permission of its admin page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The agent and its tools",
+      "subtitle": "What to tick on the Capabilities tab",
+      "short": "capabilities",
+      "clips": [
+        {
+          "id": "03-capabilities",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cap-1",
+              "text": "Open Artificial Intelligence, Profiles, edit a profile, and open the Capabilities tab. Under Agents, Field Service Setup Agent says what it sets up: work order settings, service agreements and territories."
+            },
+            {
+              "id": "cap-2",
+              "text": "Its tools are also listed under Tools, to tick one by one instead. In the Field Service group, List, Get, Save and Delete work order setting keep the types, checklists, service levels and sub-statuses."
+            },
+            {
+              "id": "cap-3",
+              "text": "Get, Save, Run and Delete service agreement keep the agreements with visits. The same group has the work order, visit and asset tools: List assets, Get asset and Record asset meter reading."
+            },
+            {
+              "id": "cap-4",
+              "text": "The Geo group has List, Save, Delete and Find Service Territory, and Select All in a group ticks all its tools. Here, tick the agent, and Find Service Territory, which the agent doesn't have. Then click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Types and checklists",
+      "subtitle": "Read first, then save",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "04-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open the assistant and ask it to list the work order types. It answers with Boiler service and No heat, from Field Service, Work Order Types."
+            },
+            {
+              "id": "set-2",
+              "text": "Ask for a checklist, Heat pump check, with three yes or no questions. The agent reads the fields a checklist has, then saves it. It is in Field Service, Checklists, ready to edit."
+            },
+            {
+              "id": "set-3",
+              "text": "Ask for a work order type, Heat pump service, ninety minutes long, with that checklist and the Standard service level. A type names its checklists and service level, so those are made first."
+            },
+            {
+              "id": "set-4",
+              "text": "Ask it to delete the Boiler safety check checklist. It refuses, because a type still uses it. A type with work orders is kept the same way."
+            },
+            {
+              "id": "set-5",
+              "text": "Sub-statuses and service levels work the same. For service levels, the person also needs the Manage service level policies permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Service agreements",
+      "subtitle": "Saving and running ask first",
+      "short": "agreements",
+      "clips": [
+        {
+          "id": "05-agreements",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sa-1",
+              "text": "Ask for a draft service agreement, Boiler care plan, with Fabrikam Apartments: a Boiler service visit every six months, made fourteen days ahead, included. It looks up the account first, and each card asks Allow this action? Click Allow on each."
+            },
+            {
+              "id": "sa-2",
+              "text": "Ask it to make the agreement active and make the work orders that are due. It asks before each, because an active agreement makes work orders by itself. The answer says how many were made."
+            },
+            {
+              "id": "sa-3",
+              "text": "Ask to see the agreement, and it gives the terms, the next visit dates of each schedule and the work orders made. It deletes only a draft, and cancels any other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Territories",
+      "subtitle": "Find, add and change them",
+      "short": "territories",
+      "clips": [
+        {
+          "id": "06-territories",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ter-1",
+              "text": "Ask which territory covers postal code 0 2 1 3 9, and it answers Cambridge. A street address is first looked up with your maps provider, which can be a billable call."
+            },
+            {
+              "id": "ter-2",
+              "text": "Ask for a territory, Somerville, under Boston, with three postal codes. It is in Field Service, Territories, under its parent."
+            },
+            {
+              "id": "ter-3",
+              "text": "When it changes a territory, the members you don't mention are kept. When it deletes one, the child territories move up to its parent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Other records and permissions",
+      "subtitle": "What it can only read, and who may use it",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "07-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rec-1",
+              "text": "Ask what asset types there are. The agent lists Boiler and Service van, but asset types are read-only for it. You change them on Assets, Asset Types."
+            },
+            {
+              "id": "rec-2",
+              "text": "Open Access Control, Roles, and edit a role. Access AI agent - Field Service Setup Agent lets its people use the agent. Its tools still ask for the permissions that manage work order settings, agreements and territories."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Say what the setup should be, and the Field Service Setup Agent makes it, through the same rules as the admin pages. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
