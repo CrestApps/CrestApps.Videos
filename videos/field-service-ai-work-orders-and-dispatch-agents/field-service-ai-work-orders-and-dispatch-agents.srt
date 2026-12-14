@@ -1,0 +1,296 @@
+1
+00:00:01,000 --> 00:00:06,076
+Field Service comes with AI agents that work with your work orders and visits.
+
+2
+00:00:06,076 --> 00:00:10,970
+This video gives an assistant the Work Orders Agent and the Dispatch Agent,
+
+3
+00:00:10,970 --> 00:00:15,321
+then asks it to find, change and complete work orders, and to plan
+
+4
+00:00:15,321 --> 00:00:16,650
+a day of visits.
+
+5
+00:00:21,250 --> 00:00:24,322
+A dispatcher's day is full of small lookups.
+
+6
+00:00:24,322 --> 00:00:26,719
+Which work orders are still open?
+
+7
+00:00:26,719 --> 00:00:29,115
+Who can take this visit tomorrow?
+
+8
+00:00:29,115 --> 00:00:32,310
+What is left before this job can be completed?
+
+9
+00:00:33,060 --> 00:00:35,547
+Each answer is on a page somewhere:
+
+10
+00:00:35,547 --> 00:00:39,976
+the work orders list, the dispatch board, a work order's checklist.
+
+11
+00:00:39,976 --> 00:00:43,070
+Finding it means leaving what you were doing.
+
+12
+00:00:43,820 --> 00:00:47,849
+An assistant with the field service agents answers in the chat, from the
+
+13
+00:00:47,849 --> 00:00:51,000
+same records, and makes the change when you ask for it.
+
+14
+00:00:55,200 --> 00:01:01,337
+With the Orchard Core AI Agent feature on, Work Orders and Dispatch each add an agent:
+
+15
+00:01:01,337 --> 00:01:05,540
+a specialist with its own instructions and its own tools.
+
+16
+00:01:06,290 --> 00:01:10,663
+You tick the agents an assistant may hand jobs to on the Capabilities
+
+17
+00:01:10,663 --> 00:01:12,296
+tab of its AI profile.
+
+18
+00:01:12,296 --> 00:01:14,570
+AI profiles have their own video.
+
+19
+00:01:15,320 --> 00:01:19,075
+Each agent has a permission of its own, and its tools still ask
+
+20
+00:01:19,075 --> 00:01:22,830
+for the field service permission of the person who is chatting.
+
+21
+00:01:27,024 --> 00:01:32,734
+Open Artificial Intelligence, Profiles, and edit the profile your staff chats with.
+
+22
+00:01:32,734 --> 00:01:38,444
+On the Capabilities tab, the Agents section lists Work Orders Agent, Dispatch Agent
+
+23
+00:01:38,444 --> 00:01:40,754
+and Field Service Setup Agent.
+
+24
+00:01:45,635 --> 00:01:47,821
+Each agent says what it does.
+
+25
+00:01:47,821 --> 00:01:53,879
+Work Orders Agent creates, finds and changes work orders, answers their checklists, records
+
+26
+00:01:53,879 --> 00:01:55,878
+parts, and completes them.
+
+27
+00:01:55,878 --> 00:01:59,625
+It also reads assets and records their meter readings.
+
+28
+00:02:00,076 --> 00:02:03,811
+Dispatch Agent works with visits and the dispatch board:
+
+29
+00:02:03,811 --> 00:02:07,788
+who can do a visit, moving it, its status, a better day, and
+
+30
+00:02:07,788 --> 00:02:09,536
+the field service KPIs.
+
+31
+00:02:09,986 --> 00:02:12,838
+Tick Work Orders Agent and Dispatch Agent.
+
+32
+00:02:12,838 --> 00:02:17,175
+Under Tools, a note says how many tools are hidden because an agent
+
+33
+00:02:17,175 --> 00:02:19,196
+you ticked already has them.
+
+34
+00:02:19,196 --> 00:02:20,206
+Click Save.
+
+35
+00:02:24,406 --> 00:02:29,305
+Open the assistant on any admin page, and ask which work orders are open.
+
+36
+00:02:29,305 --> 00:02:33,523
+A card shows the step it takes, and the answer lists each work
+
+37
+00:02:33,523 --> 00:02:36,066
+order's number, summary and status.
+
+38
+00:02:41,303 --> 00:02:42,976
+Ask it to create one:
+
+39
+00:02:42,976 --> 00:02:47,501
+a No heat work order for Priya Patel at 12 Alder Street, Cambridge.
+
+40
+00:02:47,501 --> 00:02:52,893
+Give it the problem, the contact and the address, and it answers with the number.
+
+41
+00:02:53,542 --> 00:02:57,337
+Ask it to put that work order on hold, waiting on parts, with
+
+42
+00:02:57,337 --> 00:02:59,659
+a note that the igniter is ordered.
+
+43
+00:02:59,659 --> 00:03:03,963
+It accepts only the moves the current status allows, and the note goes
+
+44
+00:03:03,963 --> 00:03:06,002
+into the work order's history.
+
+45
+00:03:07,382 --> 00:03:11,755
+Ask it to complete a work order, and allow the action when it asks.
+
+46
+00:03:11,755 --> 00:03:16,247
+When a required answer, the signature or a photo is missing, it tells
+
+47
+00:03:16,247 --> 00:03:19,122
+you what is missing and completes nothing.
+
+48
+00:03:19,574 --> 00:03:24,853
+It answers a checklist the same way, and records a part used on a line.
+
+49
+00:03:24,853 --> 00:03:29,584
+Ask for a reading of 1250 run hours on the Training boiler, and
+
+50
+00:03:29,584 --> 00:03:31,984
+the asset's meter is updated.
+
+51
+00:03:36,172 --> 00:03:38,150
+Ask what tomorrow looks like.
+
+52
+00:03:38,150 --> 00:03:42,898
+The Dispatch Agent gives each technician with their shift, time off and visits
+
+53
+00:03:42,898 --> 00:03:46,062
+in order, and the visits still waiting for a time.
+
+54
+00:03:50,782 --> 00:03:53,348
+Ask who can take one of the waiting visits.
+
+55
+00:03:53,348 --> 00:03:57,642
+It lists the technicians who can, best first, and says why the others can't.
+
+56
+00:03:58,093 --> 00:04:01,191
+Ask it to give the visit to Ana Field at ten.
+
+57
+00:04:01,191 --> 00:04:07,023
+The visit moves with the same checks as on the dispatch board, so nobody is double-booked.
+
+58
+00:04:09,216 --> 00:04:10,952
+Ask for a better day.
+
+59
+00:04:10,952 --> 00:04:15,647
+It first only proposes the moves, with the travel before and after.
+
+60
+00:04:15,647 --> 00:04:18,476
+It applies just the moves you approve.
+
+61
+00:04:18,957 --> 00:04:23,230
+It also pins a visit, moves it to Dispatched, En route, On site
+
+62
+00:04:23,230 --> 00:04:25,149
+or Paused, and closes it.
+
+63
+00:04:25,149 --> 00:04:30,907
+En route tells the customer when customer notices are on, and closing a visit is final.
+
+64
+00:04:33,222 --> 00:04:37,657
+Ask how the month went, and it gives the field service KPIs for
+
+65
+00:04:37,657 --> 00:04:41,642
+those dates, such as first-time fix and on-time arrival.
+
+66
+00:04:45,841 --> 00:04:49,398
+Open Access Control, Roles, and edit a role.
+
+67
+00:04:49,398 --> 00:04:54,876
+The permissions Access AI agent - Work Orders Agent and Access AI agent
+
+68
+00:04:54,876 --> 00:04:59,571
+- Dispatch Agent let the people in that role use each agent.
+
+69
+00:05:00,022 --> 00:05:02,871
+The agent's tools still check the person.
+
+70
+00:05:02,871 --> 00:05:07,599
+Someone with only View work orders gets answers, and a request to change
+
+71
+00:05:07,599 --> 00:05:10,752
+a work order is refused, as on the admin page.
+
+72
+00:05:12,752 --> 00:05:17,064
+Tick the Work Orders and Dispatch agents on an assistant, and your staff
+
+73
+00:05:17,064 --> 00:05:20,934
+can ask for the work order, the technician or the day they need.
+
+74
+00:05:20,934 --> 00:05:22,372
+Thanks for watching.
+
