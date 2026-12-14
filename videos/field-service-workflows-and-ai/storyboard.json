@@ -1,0 +1,224 @@
+{
+  "title": "Field Service: Workflows and AI Tools",
+  "output": "field-service-workflows-and-ai",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Field Service: Workflows and AI Tools",
+      "subtitle": "React to work orders and visits, and let an assistant help",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A workflow can start when a work order, a service agreement or a visit changes. An AI assistant can create work orders, find a technician, and tell a customer when to expect them. This video shows both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why workflows and AI tools",
+      "subtitle": "The follow-up nobody has to remember",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Much of field service is routine follow-up. A service level is about to be missed, and a supervisor should know. A job is completed, and the customer should get a thank-you."
+            },
+            {
+              "id": "why-2",
+              "text": "Workflows watch for those moments and act. Work Orders and Dispatch add their events to the workflow editor."
+            },
+            {
+              "id": "why-3",
+              "text": "AI assistants answer the questions people ask all day: what is the status of this job, who can take it, where is my technician."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two groups of events, one group of tools",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "In the workflow editor, the Work Orders group holds the events of work orders and service agreements, and the Dispatch group holds the events of visits."
+            },
+            {
+              "id": "how-2",
+              "text": "Each event hands the workflow the record that changed, so the tasks after it can use its number, its status and its customer."
+            },
+            {
+              "id": "how-3",
+              "text": "With the Orchard Core AI Agent feature on, the tools of an AI profile include a Field Service group. You tick the tools each assistant may use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Work order events",
+      "subtitle": "Created, status changed, service level, completed",
+      "short": "work-order-events",
+      "clips": [
+        {
+          "id": "03-work-order-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "Open Workflows, create a workflow, and open its editor. In the Activities list, the Work Orders group holds the events: Work Order Created, Work Order Status Changed, Work Order Completed, Service Level Warning, and Service Level Breached."
+            },
+            {
+              "id": "wf-2",
+              "text": "Click Work Order Completed to add it. Its Settings card has one field, Work order types. Choose the types it reacts to, or leave it empty to start for every type."
+            },
+            {
+              "id": "wf-3",
+              "text": "The event gives the workflow the work order's number, type, status, priority, summary, customer and territory. Status Changed adds the previous status, and the two service level events add the target that is at stake."
+            },
+            {
+              "id": "wf-4",
+              "text": "Click its Done outcome and choose a task, such as a Notify that thanks the customer, and publish the workflow. Service Level Warning, used the same way, can tell a supervisor while there is still time."
+            },
+            {
+              "id": "wf-5",
+              "text": "Service Agreement Expiring, in the same group, starts once when an agreement comes within its notice of its end date. It carries the agreement's number, name and end date, for a renewal offer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Visit events",
+      "subtitle": "Assigned, status changed, at risk",
+      "short": "visit-events",
+      "clips": [
+        {
+          "id": "04-visit-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "vis-1",
+              "text": "The Dispatch group has three events. Visit Assigned starts when a visit is scheduled, reassigned or moved."
+            },
+            {
+              "id": "vis-2",
+              "text": "Visit Status Changed starts when a visit is dispatched, on its way, on site, paused, completed, incomplete or canceled. On its Settings card, Statuses limits it to some of them. Leave it empty for every change."
+            },
+            {
+              "id": "vis-3",
+              "text": "Visit At Risk starts when a visit becomes at risk, with the Reason. Each carries the visit and work order numbers, the technicians, and the times."
+            },
+            {
+              "id": "vis-4",
+              "text": "Open a No heat work order and complete it. The notice appears at once. Then open Workflows, Instances: the workflow started by itself, and has finished."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "AI tools",
+      "subtitle": "What an assistant may do in field service",
+      "short": "ai-tools",
+      "clips": [
+        {
+          "id": "05-ai-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "With the Orchard Core AI Agent feature on, open Artificial Intelligence, Profiles, and edit a profile. On the Capabilities tab, under Tools, the Field Service group lists the tools. Seven of them are made for conversations."
+            },
+            {
+              "id": "ai-2",
+              "text": "Create a work order makes one from a conversation, such as a customer's call. Work order status gives its status, due times and visits. Summarize a work order gives a technician its details and history."
+            },
+            {
+              "id": "ai-3",
+              "text": "Find a technician lists who can do a visit on a day, and why the others can't. Optimize and explain a day proposes a better day, and applies only the moves the dispatcher approves. Reschedule a visit moves a visit to another time or technician."
+            },
+            {
+              "id": "ai-4",
+              "text": "Where is my technician is for an assistant that talks to customers. It finds the caller's visit by their phone number or tracking link, and gives only the status, the arrival window and the technician's first name."
+            },
+            {
+              "id": "ai-5",
+              "text": "Tick the tools this assistant may use, and save. Every tool except Where is my technician works only for a signed-in person, with the same permission the admin page asks for."
+            },
+            {
+              "id": "ai-6",
+              "text": "The rest of the group reads and changes work orders, visits, assets and their setup from the admin chat. Those tools, and the field service agents, have their own videos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Use cases",
+      "subtitle": "Four ways to put them to work",
+      "clips": [
+        {
+          "id": "06-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Warn a supervisor when an urgent work order is close to missing its response time."
+            },
+            {
+              "id": "use-2",
+              "text": "Ask the customer for a review when their work order is completed."
+            },
+            {
+              "id": "use-3",
+              "text": "Offer a renewal when a service agreement is about to end."
+            },
+            {
+              "id": "use-4",
+              "text": "Let customers ask an assistant where their technician is, instead of calling the office."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Workflows react to work orders and visits, and assistants answer for them, each within the permissions you gave. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

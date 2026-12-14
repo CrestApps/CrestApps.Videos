@@ -1,0 +1,89 @@
+{
+  "title": "Field Service: Workflow Events and AI Tools for Work Orders and Visits | CrestApps for Orchard Core",
+  "description": "Much of field service is routine follow-up: a service level is about to be missed and a supervisor should know, a job is completed and the customer should get a thank-you. CrestApps Work Orders and Dispatch add their events to the Orchard Core workflow editor, and a group of AI tools lets an assistant create work orders, find a technician and tell a customer when their technician comes.\n\nIn this video:\n• Why workflows and AI tools, and how the events and the tools are grouped\n• Work order events: created, status changed, completed, service level warning and breached, and Service Agreement Expiring\n• Visit events: Visit Assigned, Visit Status Changed and Visit At Risk\n• AI tools: the Field Service group of an AI profile, and the seven tools made for conversations\n• Four use cases",
+  "hashtags": [
+    "OrchardCore",
+    "FieldService",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "field service",
+    "workflows",
+    "automation",
+    "AI tools",
+    "AI assistant",
+    "work orders",
+    "dispatch",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Field Service",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why workflows and AI tools"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:20",
+      "title": "Work order events"
+    },
+    {
+      "time": "2:37",
+      "title": "Visit events"
+    },
+    {
+      "time": "3:27",
+      "title": "AI tools"
+    },
+    {
+      "time": "4:54",
+      "title": "Use cases"
+    },
+    {
+      "time": "5:18",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Work Orders (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/field-service/work-orders"
+    },
+    {
+      "label": "Dispatch (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/dispatch"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Dispatch"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/work-orders.md",
+    "src/CrestApps.Docs/docs/modules/dispatch.md"
+  ],
+  "length": "5:29",
+  "produced": "2026-12-14"
+}
