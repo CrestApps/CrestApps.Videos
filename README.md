@@ -12,6 +12,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 <!-- videos:start -->
 | Video | Length | YouTube | Source |
 | --- | --- | --- | --- |
+| [Account Invitations: Let a Business Add Its Own People to Its Account](videos/account-invitations) | 5:46 | [https://youtu.be/1-T3NW-DTBc](https://youtu.be/1-T3NW-DTBc) | CrestApps/CrestApps.OrchardCore |
 | [Accounts: One Record for Every Business You Work With](videos/accounts) | 7:31 | [https://youtu.be/owrqjsPpXgw](https://youtu.be/owrqjsPpXgw) | CrestApps/CrestApps.OrchardCore |
 | [Accounts and B2B for Administrators: Permissions, Reports, Deployment](videos/accounts-b2b-administration) | 6:50 | [https://youtu.be/-fzQfvQDDuk](https://youtu.be/-fzQfvQDDuk) | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: Structured Data for Search Engines and AI](videos/advanced-seo) | 5:57 | [https://youtu.be/pTG4X6c5GkI](https://youtu.be/pTG4X6c5GkI) | CrestApps/CrestApps.OrchardCore |
