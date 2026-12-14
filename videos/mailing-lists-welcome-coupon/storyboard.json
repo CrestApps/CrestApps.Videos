@@ -1,0 +1,226 @@
+{
+  "title": "The welcome coupon",
+  "output": "mailing-lists-welcome-coupon",
+  "spoken": {
+    "CSV": "C.S.V."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The welcome coupon",
+      "subtitle": "A one-time discount code for each address that joins a list",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A mailing list can thank each person who joins with a discount code of their own. This video sets up the welcome coupon on a list and follows a code from the sign-up to the member's page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a welcome coupon",
+      "subtitle": "A reason to sign up that cannot be shared",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Ten percent off your first order is a common reason to join a newsletter. It works, until the code ends up on a coupon site."
+            },
+            {
+              "id": "why-2",
+              "text": "One shared code can be used by anyone, as often as they like, and nothing ties it to a subscriber."
+            },
+            {
+              "id": "why-3",
+              "text": "The welcome coupon gives each address its own code, once per list, and only after the sign-up is real."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A coupon in Checkout, a card on the list",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The Mailing List Welcome Coupon feature needs Checkout and Mailing Lists. It adds a Welcome Coupon card to every list's editor."
+            },
+            {
+              "id": "how-2",
+              "text": "The codes are generated from one of your Checkout coupons, and work like it: the same discount, dates, products and limits."
+            },
+            {
+              "id": "how-3",
+              "text": "The list's Confirmation card and the coupon card together decide when a person gets the code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Prepare the coupon",
+      "subtitle": "Only the generated codes work",
+      "short": "coupon",
+      "clips": [
+        {
+          "id": "03-coupon",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cpn-1",
+              "text": "The welcome codes come from a coupon with a code the buyer types, not an automatic discount. Coupons have their own video."
+            },
+            {
+              "id": "cpn-2",
+              "text": "On the coupon, tick Only the generated codes work. The coupon's own code then cannot be shared; only the codes made for each subscriber are accepted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Turn it on for a list",
+      "subtitle": "The Welcome Coupon card",
+      "short": "card",
+      "clips": [
+        {
+          "id": "04-card",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "card-1",
+              "text": "Open Mailing Lists, Lists, and click Edit on the list. In the Welcome Coupon card, tick Give each new address a welcome coupon."
+            },
+            {
+              "id": "card-2",
+              "text": "Coupon is the coupon the codes work like. Code prefix is how each code starts, such as WELCOME and a dash."
+            },
+            {
+              "id": "card-3",
+              "text": "Valid for, in days, is how long a code works after it is issued. Left empty, a code follows the coupon's end, and it never works past that."
+            },
+            {
+              "id": "card-4",
+              "text": "Issue the code has two choices. Once the address is verified is the safer one. At sign-up issues the code without waiting."
+            },
+            {
+              "id": "card-5",
+              "text": "Delivered by is The site e-mails the code, unless the list's outside provider can send it from the member's profile. Then click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What a subscriber gets",
+      "subtitle": "On the confirmation page and by e-mail",
+      "short": "subscriber",
+      "clips": [
+        {
+          "id": "05-subscriber",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "On a double opt-in list, a visitor signs up and clicks Confirm on the confirmation page. The page then shows Your welcome offer with the code and the discount."
+            },
+            {
+              "id": "sub-2",
+              "text": "Under it, Good until gives the code's end, and Use My Offer opens the store with the code applied. The page says the code was also sent by e-mail."
+            },
+            {
+              "id": "sub-3",
+              "text": "A code appears on a web page only once the address is verified. On a single opt-in list, the welcome e-mail carries a link to confirm the address and claim the code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "See who got a code",
+      "subtitle": "The member's page and the coupon",
+      "short": "codes",
+      "clips": [
+        {
+          "id": "06-codes",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "code-1",
+              "text": "On the member's page, the Membership card shows Welcome code and Welcome code end."
+            },
+            {
+              "id": "code-2",
+              "text": "On the coupon's page, a line counts the unique codes generated and used, and Download them offers every code as a spreadsheet file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "One code per address",
+      "subtitle": "Who gets one, and who does not",
+      "clips": [
+        {
+          "id": "07-rules",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "rules-1",
+              "text": "Each address gets one code per list, ever. Unsubscribing and signing up again gives no second code."
+            },
+            {
+              "id": "rules-2",
+              "text": "Another spelling of the same mailbox, such as an alias with a plus sign, gets no second code either."
+            },
+            {
+              "id": "rules-3",
+              "text": "Members you add yourself or import never get a code. People who join through a form or a workflow do."
+            },
+            {
+              "id": "rules-4",
+              "text": "The welcome coupon is always e-mailed, even when the list's Send a welcome e-mail is off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The welcome coupon gives every subscriber a code of their own, once, and only for a real address. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
