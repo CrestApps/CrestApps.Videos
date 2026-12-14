@@ -1,0 +1,231 @@
+{
+  "title": "Omnichannel AI Email Automation",
+  "output": "omnichannel-email-ai-automation",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Omnichannel AI Email Automation",
+      "subtitle": "An AI profile that answers and sends email",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Email does not have to wait for a free agent. This video shows an AI profile working the email channel: the feature and the email starting points, the AI answering customers' email, the AI writing first, and the safeguards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why automate email",
+      "subtitle": "First answers without the wait",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Most email asks something the business has already answered many times: opening hours, a return, the state of an order. Customers still wait hours for a person."
+            },
+            {
+              "id": "why-2",
+              "text": "With email automation, an AI profile answers from the facts you give it, in the same thread, and gathers what your team needs for anything it cannot resolve."
+            },
+            {
+              "id": "why-3",
+              "text": "It can also write first: an opening email to every contact of a campaign, the replies, and the follow-ups. And it hands the customer to a person when one is needed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A feature, a profile and two ways in",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The feature Email Omnichannel Automation adds the AI to the email channel. It needs an email address that is set up, as the setup video shows."
+            },
+            {
+              "id": "how-2",
+              "text": "An AI profile holds the instructions and the opening email. Two starting points come with the feature: Customer care by email and Qualify leads by email."
+            },
+            {
+              "id": "how-3",
+              "text": "The customer writes first when an email entry point routes to an AI agent. The AI writes first when you load automatic activities on the Email channel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The feature and the profile",
+      "subtitle": "Start from an email starting point",
+      "short": "Create the AI profile",
+      "clips": [
+        {
+          "id": "03-profile",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pro-1",
+              "text": "Open Tools, Features, and enable Email Omnichannel Automation. It builds on the AI features, Omnichannel Management and Contact Center Business Hours, which are already on here."
+            },
+            {
+              "id": "pro-2",
+              "text": "Open Artificial Intelligence, Profiles, and click Add Profile. Under the Email category there are two starting points: Qualify leads by email and Customer care by email. Start from Customer care by email."
+            },
+            {
+              "id": "pro-3",
+              "text": "Pick a chat deployment and save the profile. Start the conversation automatically is on, and the Opening message is the first email the AI sends. Its first line, Subject and a colon, becomes the subject of that email."
+            },
+            {
+              "id": "pro-4",
+              "text": "In the instructions, fill in the section About the business with your own facts. The AI answers only from them and from what the customer tells it, and says so when it does not know."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Let the AI answer email",
+      "subtitle": "Route an entry point to an AI agent",
+      "short": "AI agent on an entry point",
+      "clips": [
+        {
+          "id": "04-entry-point",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "Open Interaction Center, Management, Inbound Entry Points, and edit the email entry point. Under Route to, choose AI agent, pick the profile in the AI agent list, and save."
+            },
+            {
+              "id": "ai-2",
+              "text": "A customer's first email to the address then starts an automated conversation. The AI waits at least fifteen seconds, in case another email follows, and answers in the same thread."
+            },
+            {
+              "id": "ai-3",
+              "text": "Here Jamie Chen asked about a return. The conversation stays out of the inbox. Open the contact, click List Activities, and choose Review AI Conversation to read the email and the AI's answer."
+            },
+            {
+              "id": "ai-4",
+              "text": "A person gets the email instead when the entry point is closed, when someone already has an open conversation with the customer, or when the customer's last AI conversation ended less than an hour ago."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Let the AI write first",
+      "subtitle": "An automatic load on the Email channel",
+      "short": "Automatic load by email",
+      "clips": [
+        {
+          "id": "05-load",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "load-1",
+              "text": "The AI can also open the conversation. Open Interaction Center, Management, Load Activities, click Add Activity Load, and choose Automatic, as for automated texts."
+            },
+            {
+              "id": "load-2",
+              "text": "Pick the subject, the campaign and the AI profile. Then, under Channel, choose Email, and under Address, the email address the opening emails are sent from."
+            },
+            {
+              "id": "load-3",
+              "text": "Each contact receives the opening email at their first valid email address. The AI answers the replies in the same thread, and the Re-engagement cadence follows up within Business hours, with the unsubscribe link."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Safeguards",
+      "subtitle": "Anybody can write to an address",
+      "clips": [
+        {
+          "id": "06-safeguards",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "safe-1",
+              "text": "Anybody can write to an email address, so automated replies are limited. The profile's own tools are never offered on an email reply: the only one is the handoff to a person, when the subject allows it."
+            },
+            {
+              "id": "safe-2",
+              "text": "Automatic mail, such as an out-of-office reply, is never answered. A customer who only asks to unsubscribe is marked Do not email, and the activity is cancelled."
+            },
+            {
+              "id": "safe-3",
+              "text": "The AI sends at most five emails in a conversation within an hour. Past that it stops and hands the conversation to a person, so two automated mailboxes never write to each other without end."
+            },
+            {
+              "id": "safe-4",
+              "text": "An inbound subject set up for the address brings the dispositions and the handoff queue. When the conversation ends, the AI picks a disposition and saves a summary, and a handoff copies the transcript to the queue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "What to use it for",
+      "subtitle": "Three ways to start",
+      "clips": [
+        {
+          "id": "07-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Answer the support address at night and on weekends, and let people take over in the morning."
+            },
+            {
+              "id": "use-2",
+              "text": "Email every lead of a trade show, and hand the ones who are ready to the sales queue."
+            },
+            {
+              "id": "use-3",
+              "text": "Follow up on quiet customers by email, only during business hours, and stop when they ask."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give the AI a profile, an address and its facts, and email gets a first answer in minutes while your people take the conversations that need them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
