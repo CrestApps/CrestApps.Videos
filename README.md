@@ -235,7 +235,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Memberships: Sell Access and Open Content to Members](videos/memberships) | 4:03 | [https://youtu.be/46pt22gW-pI](https://youtu.be/46pt22gW-pI) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Set Up the Email Channel, Addresses and Entry Points](videos/messaging-email-setup) | 6:57 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 5:43 | [https://youtu.be/Tk8ChfZiVNs](https://youtu.be/Tk8ChfZiVNs) | CrestApps/CrestApps.OrchardCore |
-| [Messaging Inbox Filters: One Person, One Queue, One Campaign](videos/messaging-inbox-filters) | 4:09 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Messaging Inbox Filters: One Person, One Queue, One Campaign](videos/messaging-inbox-filters) | 4:09 | [https://youtu.be/FGw3hu5w6M0](https://youtu.be/FGw3hu5w6M0) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Setup: Connect SMS and Start Receiving Texts](videos/messaging-setup) | 5:59 | [https://youtu.be/qglLcS_dp8s](https://youtu.be/qglLcS_dp8s) | CrestApps/CrestApps.OrchardCore |
 | [Text Messages with Telnyx: Set Up the Telnyx SMS Provider](videos/messaging-telnyx-sms) | 5:16 | [https://youtu.be/_HpAJWPXqOM](https://youtu.be/_HpAJWPXqOM) | CrestApps/CrestApps.OrchardCore |
