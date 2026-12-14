@@ -391,7 +391,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Quiz Feedback, Review Settings, Time Limits and Score Bands](videos/surveys-quiz-feedback-time-and-bands) | 6:27 | [https://youtu.be/e5qogZqNmKg](https://youtu.be/e5qogZqNmKg) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Quiz Results, Item Analysis and Regrading a Quiz](videos/surveys-quiz-results-and-regrading) | 5:28 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Build a Quiz With Points, Right Answers and a Pass Mark](videos/surveys-quizzes) | 5:55 | [https://youtu.be/eFMfa4WWb9U](https://youtu.be/eFMfa4WWb9U) | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Read, Filter, Void and Delete Responses](videos/surveys-responses) | 6:43 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Read, Filter, Void and Delete Responses](videos/surveys-responses) | 6:43 | [https://youtu.be/WqxBvVldEzs](https://youtu.be/WqxBvVldEzs) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Export Responses to CSV or Excel, and Track Who Answered](videos/surveys-responses-report-and-export) | 5:59 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Results per Question, NPS, Comparisons and Trends](videos/surveys-results) | 5:56 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Presentation, Navigation, Page Options and Endings](videos/surveys-settings-and-endings) | 5:28 | [https://youtu.be/-jZTsBn5HZA](https://youtu.be/-jZTsBn5HZA) | CrestApps/CrestApps.OrchardCore |
