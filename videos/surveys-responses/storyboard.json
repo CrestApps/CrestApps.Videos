@@ -1,0 +1,276 @@
+{
+  "title": "Surveys: read and manage responses",
+  "output": "surveys-responses",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: read and manage responses",
+      "subtitle": "Every answer, one response at a time",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Every time someone answers a survey, the site keeps a response. This video shows the Responses page: how to find a response, read it answer by answer, and void or delete the ones that should not count."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a list of responses",
+      "subtitle": "Totals hide the single answer",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Totals tell you how a survey went. But sometimes you need one answer: the customer who complained, or the learner who asks what they wrote."
+            },
+            {
+              "id": "why-2",
+              "text": "And some responses should not count at all: a test you gave yourself, a duplicate, or an answer someone sent by mistake."
+            },
+            {
+              "id": "why-3",
+              "text": "The Responses page keeps every response of a survey, with its status, its version, its times, who gave it and every answer."
+            },
+            {
+              "id": "why-4",
+              "text": "On an anonymous survey the same page protects people: it names nobody, and it hides groups too small to be safe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A list, a response, two ways to remove",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each survey has its own Responses page. It is in the survey's side menu, under Analyze, and in the row menu of the survey list."
+            },
+            {
+              "id": "how-2",
+              "text": "A response opens on its own page, with a summary, the answers page by page, the scores of a quiz, and the pages the person visited."
+            },
+            {
+              "id": "how-3",
+              "text": "There are two ways to take a response out. Void keeps it in the list but leaves it out of results. Delete removes it for good."
+            },
+            {
+              "id": "how-4",
+              "text": "Reading needs the permission View responses of own surveys or of all surveys. Voiding and deleting need Void and delete survey responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Open the responses",
+      "subtitle": "One row per response",
+      "short": "Open the responses",
+      "clips": [
+        {
+          "id": "03-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Open Surveys, Surveys. On the row of a survey, open the actions menu and click Responses. From any page of the survey, Responses is under Analyze in the side menu."
+            },
+            {
+              "id": "open-2",
+              "text": "Each row is one response. It starts with the response number, then a status badge: Completed, In progress, Screened out, Abandoned or Voided."
+            },
+            {
+              "id": "open-3",
+              "text": "The other badges show the version the person answered, when they started, how long they took, and the respondent. A visitor who did not sign in shows as Guest."
+            },
+            {
+              "id": "open-4",
+              "text": "On a quiz, a row also shows the score as a percentage, Passed or Not passed, and Needs grading while an answer waits for a person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Search and filter",
+      "subtitle": "Status, version, collector, test responses",
+      "short": "Search and filter",
+      "clips": [
+        {
+          "id": "04-filter",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "filter-1",
+              "text": "To find one response, type its number in the search box and press Enter."
+            },
+            {
+              "id": "filter-2",
+              "text": "The first filter is the status. Pick In progress to see who started and has not finished, or Abandoned for responses left idle too long."
+            },
+            {
+              "id": "filter-3",
+              "text": "The second filter is the version of the survey, and the third is the collector, the link or list the response came through."
+            },
+            {
+              "id": "filter-4",
+              "text": "The last filter is for test responses. The Preview button starts one: you answer the survey as a respondent, and the response is left out of results and limits."
+            },
+            {
+              "id": "filter-5",
+              "text": "Pick With test responses to list them. A test response carries the badge Test."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Read one response",
+      "subtitle": "Summary, answers, scores, page visits",
+      "short": "Read one response",
+      "clips": [
+        {
+          "id": "05-read",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "read-1",
+              "text": "Click View on a row. The Summary card shows the survey, the status, the respondent, when the response was started and completed, and when the person accepted the survey's statement, if it has one."
+            },
+            {
+              "id": "read-2",
+              "text": "The Answers card shows every question with the answer this person gave, in the order of the survey."
+            },
+            {
+              "id": "read-3",
+              "text": "Page Visits lists each page the person saw, when they entered it and how long they stayed. It shows where someone slowed down or gave up."
+            },
+            {
+              "id": "read-4",
+              "text": "A quiz response adds a Score line to the summary, with the points, the percentage and Passed or Not passed, and a card named Score by Category."
+            },
+            {
+              "id": "read-5",
+              "text": "Two more cards appear when the response has something to show: Variables, for values the survey's logic set, and Score History, for every change of the score."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Void or delete",
+      "subtitle": "Take a response out of the results",
+      "short": "Void or delete a response",
+      "clips": [
+        {
+          "id": "06-remove",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rem-1",
+              "text": "To take a response out of the results, open its actions menu and click Void. A voided response stays in the list, with the status Voided, but no result counts it."
+            },
+            {
+              "id": "rem-2",
+              "text": "Delete removes the response and its answers. This cannot be undone, so the site asks you to confirm."
+            },
+            {
+              "id": "rem-3",
+              "text": "To handle many at once, tick the rows, then pick Void or Delete in the bulk actions menu at the top of the list."
+            },
+            {
+              "id": "rem-4",
+              "text": "The same two buttons are at the bottom of a response's own page. You cannot void or delete a response you gave yourself: someone else must."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Anonymous surveys",
+      "subtitle": "Nobody named, small groups hidden",
+      "short": "Responses of an anonymous survey",
+      "clips": [
+        {
+          "id": "07-anonymous",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "anon-1",
+              "text": "This survey is anonymous, and only two people answered. The list stays empty, with a notice: the responses are hidden until enough of them match, so no one can be recognized."
+            },
+            {
+              "id": "anon-2",
+              "text": "That threshold is the survey's minimum group size. A status that too few responses share is left out of the list as well."
+            },
+            {
+              "id": "anon-3",
+              "text": "Once responses show, they name nobody. Each has a short code instead of a number, you search by the whole code, and times show the day only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "When upkeep stops",
+      "subtitle": "A warning on the list",
+      "clips": [
+        {
+          "id": "08-upkeep",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "up-1",
+              "text": "Every hour the site looks after responses: it marks idle ones as abandoned, submits those whose time ran out, and applies the survey's retention."
+            },
+            {
+              "id": "up-2",
+              "text": "If that keeps failing on a response, a warning appears above the list and the row gets the badge Upkeep stopped. Show Them lists those rows, and Try Again puts them back in line for the next run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The Responses page keeps every answer within reach: find a response, read it, and void or delete what should not count. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

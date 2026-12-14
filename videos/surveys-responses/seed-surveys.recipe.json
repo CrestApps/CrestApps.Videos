@@ -1,0 +1,761 @@
+{
+  "name": "SurveysResultsSeed",
+  "displayName": "Surveys: seed for the results videos",
+  "description": "Adds the Store visit survey, the Lunch poll and the Product knowledge quiz (version 1, with the wrong key on the warranty question), each published with a public link.",
+  "author": "CrestApps",
+  "website": "https://crestapps.com",
+  "version": "1.0.0",
+  "issetuprecipe": false,
+  "categories": [
+    "surveys"
+  ],
+  "tags": [
+    "surveys",
+    "samples",
+    "quiz"
+  ],
+  "steps": [
+    {
+      "name": "Surveys",
+      "Surveys": [
+        {
+          "ItemId": "41trm79ktjb40wp9h1e3z7c2pv",
+          "Name": "store-visit-survey",
+          "Title": "Store visit survey",
+          "Kind": "Survey",
+          "Status": "Open",
+          "Draft": {
+            "SchemaVersion": 1,
+            "Title": "Tell us about your visit",
+            "Introduction": "<p>Five short questions about your last visit to a Contoso store.</p>",
+            "Pages": [
+              {
+                "Id": "42m4n5ss3py1qqh2cfdd88np58",
+                "Name": "page_1",
+                "Title": "Your visit",
+                "Questions": [
+                  {
+                    "Id": "4j2gq3xr774g3qfw3jagxrkmp1",
+                    "Name": "q_store",
+                    "ControlType": "SingleChoice",
+                    "Title": "Which store did you visit?",
+                    "Required": true,
+                    "Choices": [
+                      {
+                        "Id": "4z0p5db6dqbn1q4qbr0xsc0jha",
+                        "Value": "downtown",
+                        "Text": "Downtown"
+                      },
+                      {
+                        "Id": "4z2c51gcrce8043wfeyhza0epb",
+                        "Value": "riverside",
+                        "Text": "Riverside"
+                      },
+                      {
+                        "Id": "4nbf726p83ykf1hedthfthfab3",
+                        "Value": "airport",
+                        "Text": "Airport"
+                      }
+                    ]
+                  },
+                  {
+                    "Id": "452jdnqk25ba5esz8g9b4c15ab",
+                    "Name": "q_csat",
+                    "ControlType": "Rating",
+                    "Title": "How satisfied are you with your visit?",
+                    "Required": true,
+                    "Settings": {
+                      "Min": 1,
+                      "Max": 5,
+                      "Style": "Stars",
+                      "MinLabel": "Very unsatisfied",
+                      "MaxLabel": "Very satisfied",
+                      "Metric": "Csat"
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": "47ywsn3j2vwbt2t9t198ms85kq",
+                "Name": "page_2",
+                "Title": "Tell us more",
+                "Questions": [
+                  {
+                    "Id": "4d5qtvjwp5fm2nfrcbvyyw60g9",
+                    "Name": "q_nps",
+                    "ControlType": "Rating",
+                    "Title": "How likely are you to recommend us to a friend or colleague?",
+                    "Required": true,
+                    "Settings": {
+                      "Min": 0,
+                      "Max": 10,
+                      "Style": "Numbers",
+                      "MinLabel": "Not at all likely",
+                      "MaxLabel": "Extremely likely",
+                      "Metric": "Nps"
+                    }
+                  },
+                  {
+                    "Id": "4n27hsjsq8z677kxvxry6mnw67",
+                    "Name": "q_liked",
+                    "ControlType": "MultipleChoice",
+                    "Title": "What did you like?",
+                    "Choices": [
+                      {
+                        "Id": "4t7rnkjx46trpvgtwvp4zmt0m4",
+                        "Value": "friendly-staff",
+                        "Text": "Friendly staff"
+                      },
+                      {
+                        "Id": "49keaw1dzpd4tn0rxca72evmz1",
+                        "Value": "short-wait",
+                        "Text": "Short wait"
+                      },
+                      {
+                        "Id": "4537ek2grwyyk14g635genp9bh",
+                        "Value": "clean-store",
+                        "Text": "Clean store"
+                      },
+                      {
+                        "Id": "41vryg2yc2h4235k409phxxstp",
+                        "Value": "good-prices",
+                        "Text": "Good prices"
+                      }
+                    ]
+                  },
+                  {
+                    "Id": "47ah6akpzvr7r62026bk39sehz",
+                    "Name": "q_comment",
+                    "ControlType": "LongText",
+                    "Title": "What could we do better?",
+                    "Settings": {
+                      "Rows": 4
+                    }
+                  }
+                ]
+              }
+            ],
+            "Endings": [
+              {
+                "Id": "4y5389jcbv5vpwf0yh0wq6973p",
+                "Name": "thanks",
+                "Title": "Thank you",
+                "Message": "<p>Thank you for your answers.</p>",
+                "Outcome": "Completed",
+                "IsDefault": true
+              }
+            ]
+          },
+          "PublishedVersionNumber": 1,
+          "Tags": [
+            "seed"
+          ],
+          "Access": {
+            "Audience": "Anyone",
+            "Anonymity": "Identified",
+            "Limits": {
+              "Uniqueness": "None"
+            }
+          },
+          "Versions": [
+            {
+              "ItemId": "4xwmgg9btydwehep6dk59ap86d",
+              "Number": 1,
+              "Definition": {
+                "SchemaVersion": 1,
+                "Title": "Tell us about your visit",
+                "Introduction": "<p>Five short questions about your last visit to a Contoso store.</p>",
+                "Pages": [
+                  {
+                    "Id": "42m4n5ss3py1qqh2cfdd88np58",
+                    "Name": "page_1",
+                    "Title": "Your visit",
+                    "Questions": [
+                      {
+                        "Id": "4j2gq3xr774g3qfw3jagxrkmp1",
+                        "Name": "q_store",
+                        "ControlType": "SingleChoice",
+                        "Title": "Which store did you visit?",
+                        "Required": true,
+                        "Choices": [
+                          {
+                            "Id": "4z0p5db6dqbn1q4qbr0xsc0jha",
+                            "Value": "downtown",
+                            "Text": "Downtown"
+                          },
+                          {
+                            "Id": "4z2c51gcrce8043wfeyhza0epb",
+                            "Value": "riverside",
+                            "Text": "Riverside"
+                          },
+                          {
+                            "Id": "4nbf726p83ykf1hedthfthfab3",
+                            "Value": "airport",
+                            "Text": "Airport"
+                          }
+                        ]
+                      },
+                      {
+                        "Id": "452jdnqk25ba5esz8g9b4c15ab",
+                        "Name": "q_csat",
+                        "ControlType": "Rating",
+                        "Title": "How satisfied are you with your visit?",
+                        "Required": true,
+                        "Settings": {
+                          "Min": 1,
+                          "Max": 5,
+                          "Style": "Stars",
+                          "MinLabel": "Very unsatisfied",
+                          "MaxLabel": "Very satisfied",
+                          "Metric": "Csat"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "Id": "47ywsn3j2vwbt2t9t198ms85kq",
+                    "Name": "page_2",
+                    "Title": "Tell us more",
+                    "Questions": [
+                      {
+                        "Id": "4d5qtvjwp5fm2nfrcbvyyw60g9",
+                        "Name": "q_nps",
+                        "ControlType": "Rating",
+                        "Title": "How likely are you to recommend us to a friend or colleague?",
+                        "Required": true,
+                        "Settings": {
+                          "Min": 0,
+                          "Max": 10,
+                          "Style": "Numbers",
+                          "MinLabel": "Not at all likely",
+                          "MaxLabel": "Extremely likely",
+                          "Metric": "Nps"
+                        }
+                      },
+                      {
+                        "Id": "4n27hsjsq8z677kxvxry6mnw67",
+                        "Name": "q_liked",
+                        "ControlType": "MultipleChoice",
+                        "Title": "What did you like?",
+                        "Choices": [
+                          {
+                            "Id": "4t7rnkjx46trpvgtwvp4zmt0m4",
+                            "Value": "friendly-staff",
+                            "Text": "Friendly staff"
+                          },
+                          {
+                            "Id": "49keaw1dzpd4tn0rxca72evmz1",
+                            "Value": "short-wait",
+                            "Text": "Short wait"
+                          },
+                          {
+                            "Id": "4537ek2grwyyk14g635genp9bh",
+                            "Value": "clean-store",
+                            "Text": "Clean store"
+                          },
+                          {
+                            "Id": "41vryg2yc2h4235k409phxxstp",
+                            "Value": "good-prices",
+                            "Text": "Good prices"
+                          }
+                        ]
+                      },
+                      {
+                        "Id": "47ah6akpzvr7r62026bk39sehz",
+                        "Name": "q_comment",
+                        "ControlType": "LongText",
+                        "Title": "What could we do better?",
+                        "Settings": {
+                          "Rows": 4
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "Endings": [
+                  {
+                    "Id": "4y5389jcbv5vpwf0yh0wq6973p",
+                    "Name": "thanks",
+                    "Title": "Thank you",
+                    "Message": "<p>Thank you for your answers.</p>",
+                    "Outcome": "Completed",
+                    "IsDefault": true
+                  }
+                ]
+              },
+              "PublishedUtc": "2026-11-20T00:00:00Z",
+              "Notes": "Seed"
+            }
+          ],
+          "Collectors": [
+            {
+              "ItemId": "41gqvt0pgj8hg0k0kwk7nanwjb",
+              "Name": "Public link",
+              "Kind": "WebLink",
+              "Status": "Open",
+              "IsDefault": true
+            }
+          ]
+        },
+        {
+          "ItemId": "4sdtvrb46cpk1fxzabnx4vamcy",
+          "Name": "lunch-poll",
+          "Title": "Lunch poll",
+          "Kind": "Poll",
+          "Status": "Open",
+          "Draft": {
+            "SchemaVersion": 1,
+            "Title": "Team lunch",
+            "Pages": [
+              {
+                "Id": "4w3nrrah6txycbpcmrfw0aapfr",
+                "Name": "page_1",
+                "Questions": [
+                  {
+                    "Id": "4zrahemac0328hfb8y6d0q1f5t",
+                    "Name": "q_lunch",
+                    "ControlType": "SingleChoice",
+                    "Title": "Where should the team lunch be?",
+                    "Required": true,
+                    "Choices": [
+                      {
+                        "Id": "42kr72y2jrxg43w4axvbnars2p",
+                        "Value": "pizza",
+                        "Text": "Pizza"
+                      },
+                      {
+                        "Id": "4hp1q77wnhw5x3f7p561amqpj1",
+                        "Value": "sushi",
+                        "Text": "Sushi"
+                      },
+                      {
+                        "Id": "43z9b6mnngsf9m198gj19x30rd",
+                        "Value": "tacos",
+                        "Text": "Tacos"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "Endings": [
+              {
+                "Id": "4yckp4tq8kpp7ynrbhdrdqhrhn",
+                "Name": "thanks",
+                "Title": "Thank you",
+                "Message": "<p>Thank you for your answers.</p>",
+                "Outcome": "Completed",
+                "IsDefault": true
+              }
+            ],
+            "Review": {
+              "ResultsVisibility": "Always"
+            }
+          },
+          "PublishedVersionNumber": 1,
+          "Tags": [
+            "seed"
+          ],
+          "Access": {
+            "Audience": "Anyone",
+            "Anonymity": "Identified",
+            "Limits": {
+              "Uniqueness": "None"
+            }
+          },
+          "Versions": [
+            {
+              "ItemId": "48epfm3kn20ty5vnh6bsh0gbfh",
+              "Number": 1,
+              "Definition": {
+                "SchemaVersion": 1,
+                "Title": "Team lunch",
+                "Pages": [
+                  {
+                    "Id": "4w3nrrah6txycbpcmrfw0aapfr",
+                    "Name": "page_1",
+                    "Questions": [
+                      {
+                        "Id": "4zrahemac0328hfb8y6d0q1f5t",
+                        "Name": "q_lunch",
+                        "ControlType": "SingleChoice",
+                        "Title": "Where should the team lunch be?",
+                        "Required": true,
+                        "Choices": [
+                          {
+                            "Id": "42kr72y2jrxg43w4axvbnars2p",
+                            "Value": "pizza",
+                            "Text": "Pizza"
+                          },
+                          {
+                            "Id": "4hp1q77wnhw5x3f7p561amqpj1",
+                            "Value": "sushi",
+                            "Text": "Sushi"
+                          },
+                          {
+                            "Id": "43z9b6mnngsf9m198gj19x30rd",
+                            "Value": "tacos",
+                            "Text": "Tacos"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "Endings": [
+                  {
+                    "Id": "4yckp4tq8kpp7ynrbhdrdqhrhn",
+                    "Name": "thanks",
+                    "Title": "Thank you",
+                    "Message": "<p>Thank you for your answers.</p>",
+                    "Outcome": "Completed",
+                    "IsDefault": true
+                  }
+                ],
+                "Review": {
+                  "ResultsVisibility": "Always"
+                }
+              },
+              "PublishedUtc": "2026-11-20T00:00:00Z",
+              "Notes": "Seed"
+            }
+          ],
+          "Collectors": [
+            {
+              "ItemId": "4vc4ty9tkrk6t7nx44qarnsz92",
+              "Name": "Public link",
+              "Kind": "WebLink",
+              "Status": "Open",
+              "IsDefault": true
+            }
+          ]
+        },
+        {
+          "ItemId": "41716yjew99fyb2cck100g0h80",
+          "Name": "product-knowledge-quiz",
+          "Title": "Product knowledge quiz",
+          "Kind": "Quiz",
+          "Status": "Open",
+          "Draft": {
+            "SchemaVersion": 1,
+            "Title": "Product knowledge quiz",
+            "Introduction": "<p>Four questions; you need 60% to pass. A person scores the last answer.</p>",
+            "ScoreCategories": [
+              {
+                "Id": "4xgdze9nfgpej0f9yd7hc3r706",
+                "Name": "products",
+                "Title": "Products"
+              },
+              {
+                "Id": "41zd9f3227hd3bavbwqpc9ygxj",
+                "Name": "service",
+                "Title": "Service"
+              }
+            ],
+            "Pages": [
+              {
+                "Id": "450dsvbj9x9kef31pghzve0cmm",
+                "Name": "page_1",
+                "Title": "Questions",
+                "Questions": [
+                  {
+                    "Id": "40k06t8apdsyf83qctbyn9fcas",
+                    "Name": "q_warranty",
+                    "ControlType": "SingleChoice",
+                    "Title": "How long is the standard warranty?",
+                    "Required": true,
+                    "Choices": [
+                      {
+                        "Id": "4jpysm4nzncr9kpq965ep2sv76",
+                        "Value": "one-year",
+                        "Text": "One year"
+                      },
+                      {
+                        "Id": "42n84yd76hn7skzs2geawm0rvf",
+                        "Value": "two-years",
+                        "Text": "Two years"
+                      },
+                      {
+                        "Id": "4kjkgx6f09dpa0axf7smsry63x",
+                        "Value": "five-years",
+                        "Text": "Five years"
+                      }
+                    ],
+                    "Scoring": {
+                      "Points": 1,
+                      "CategoryId": "4xgdze9nfgpej0f9yd7hc3r706",
+                      "CorrectChoiceIds": [
+                        "4jpysm4nzncr9kpq965ep2sv76"
+                      ],
+                      "IncorrectFeedback": "Check the warranty card."
+                    }
+                  },
+                  {
+                    "Id": "4rxvsca2sxsygqv2sa0py6zqv0",
+                    "Name": "q_payment",
+                    "ControlType": "MultipleChoice",
+                    "Title": "Which payment methods does the store accept?",
+                    "Required": true,
+                    "Choices": [
+                      {
+                        "Id": "4fj8rbqyvaccc5a9dhmahc98je",
+                        "Value": "cash",
+                        "Text": "Cash"
+                      },
+                      {
+                        "Id": "49vxzb9cz2zks307papbc1ykva",
+                        "Value": "card",
+                        "Text": "Card"
+                      },
+                      {
+                        "Id": "4aw9k1b03g73t5svfzhrgzsx5g",
+                        "Value": "gift-card",
+                        "Text": "Gift card"
+                      },
+                      {
+                        "Id": "4d8bbdfymyw24dzc5zyd3ebx4c",
+                        "Value": "cheque",
+                        "Text": "Cheque"
+                      }
+                    ],
+                    "Scoring": {
+                      "Points": 2,
+                      "CategoryId": "4xgdze9nfgpej0f9yd7hc3r706",
+                      "PartialCredit": true,
+                      "CorrectChoiceIds": [
+                        "4fj8rbqyvaccc5a9dhmahc98je",
+                        "49vxzb9cz2zks307papbc1ykva",
+                        "4aw9k1b03g73t5svfzhrgzsx5g"
+                      ]
+                    }
+                  },
+                  {
+                    "Id": "4z33k8mwqfxjcanwd42p95pf24",
+                    "Name": "q_brand",
+                    "ControlType": "ShortText",
+                    "Title": "Which brand makes the Trail Runner shoe?",
+                    "Required": true,
+                    "Scoring": {
+                      "Points": 1,
+                      "CategoryId": "4xgdze9nfgpej0f9yd7hc3r706",
+                      "AcceptedAnswers": [
+                        "Contoso"
+                      ]
+                    }
+                  },
+                  {
+                    "Id": "41sw14q7zwab176gj8xxsb7wvz",
+                    "Name": "q_greeting",
+                    "ControlType": "LongText",
+                    "Title": "Describe how you greet a customer who walks in.",
+                    "Required": true,
+                    "Settings": {
+                      "Rows": 4
+                    },
+                    "Scoring": {
+                      "Points": 6,
+                      "CategoryId": "41zd9f3227hd3bavbwqpc9ygxj",
+                      "GraderGuidance": "Look for a greeting, an offer to help and a friendly tone: 2 points each."
+                    }
+                  }
+                ]
+              }
+            ],
+            "Endings": [
+              {
+                "Id": "4dre58q4f24daxg3wd9ja6v6fq",
+                "Name": "thanks",
+                "Title": "Thank you",
+                "Message": "<p>Thank you for your answers.</p>",
+                "Outcome": "Completed",
+                "IsDefault": true
+              }
+            ],
+            "Scoring": {
+              "Enabled": true,
+              "PassMarkPercent": 60,
+              "DefaultPoints": 1,
+              "ShowScoreToRespondent": true
+            },
+            "Review": {
+              "ImmediatelyAfter": "Score, Responses"
+            }
+          },
+          "PublishedVersionNumber": 1,
+          "Tags": [
+            "seed"
+          ],
+          "Access": {
+            "Audience": "SignedIn",
+            "Anonymity": "Identified",
+            "Limits": {
+              "Uniqueness": "SignedInUser"
+            }
+          },
+          "Versions": [
+            {
+              "ItemId": "4gv3k98yjebee6h1hg9t8wsjmb",
+              "Number": 1,
+              "Definition": {
+                "SchemaVersion": 1,
+                "Title": "Product knowledge quiz",
+                "Introduction": "<p>Four questions; you need 60% to pass. A person scores the last answer.</p>",
+                "ScoreCategories": [
+                  {
+                    "Id": "4xgdze9nfgpej0f9yd7hc3r706",
+                    "Name": "products",
+                    "Title": "Products"
+                  },
+                  {
+                    "Id": "41zd9f3227hd3bavbwqpc9ygxj",
+                    "Name": "service",
+                    "Title": "Service"
+                  }
+                ],
+                "Pages": [
+                  {
+                    "Id": "450dsvbj9x9kef31pghzve0cmm",
+                    "Name": "page_1",
+                    "Title": "Questions",
+                    "Questions": [
+                      {
+                        "Id": "40k06t8apdsyf83qctbyn9fcas",
+                        "Name": "q_warranty",
+                        "ControlType": "SingleChoice",
+                        "Title": "How long is the standard warranty?",
+                        "Required": true,
+                        "Choices": [
+                          {
+                            "Id": "4jpysm4nzncr9kpq965ep2sv76",
+                            "Value": "one-year",
+                            "Text": "One year"
+                          },
+                          {
+                            "Id": "42n84yd76hn7skzs2geawm0rvf",
+                            "Value": "two-years",
+                            "Text": "Two years"
+                          },
+                          {
+                            "Id": "4kjkgx6f09dpa0axf7smsry63x",
+                            "Value": "five-years",
+                            "Text": "Five years"
+                          }
+                        ],
+                        "Scoring": {
+                          "Points": 1,
+                          "CategoryId": "4xgdze9nfgpej0f9yd7hc3r706",
+                          "CorrectChoiceIds": [
+                            "4jpysm4nzncr9kpq965ep2sv76"
+                          ],
+                          "IncorrectFeedback": "Check the warranty card."
+                        }
+                      },
+                      {
+                        "Id": "4rxvsca2sxsygqv2sa0py6zqv0",
+                        "Name": "q_payment",
+                        "ControlType": "MultipleChoice",
+                        "Title": "Which payment methods does the store accept?",
+                        "Required": true,
+                        "Choices": [
+                          {
+                            "Id": "4fj8rbqyvaccc5a9dhmahc98je",
+                            "Value": "cash",
+                            "Text": "Cash"
+                          },
+                          {
+                            "Id": "49vxzb9cz2zks307papbc1ykva",
+                            "Value": "card",
+                            "Text": "Card"
+                          },
+                          {
+                            "Id": "4aw9k1b03g73t5svfzhrgzsx5g",
+                            "Value": "gift-card",
+                            "Text": "Gift card"
+                          },
+                          {
+                            "Id": "4d8bbdfymyw24dzc5zyd3ebx4c",
+                            "Value": "cheque",
+                            "Text": "Cheque"
+                          }
+                        ],
+                        "Scoring": {
+                          "Points": 2,
+                          "CategoryId": "4xgdze9nfgpej0f9yd7hc3r706",
+                          "PartialCredit": true,
+                          "CorrectChoiceIds": [
+                            "4fj8rbqyvaccc5a9dhmahc98je",
+                            "49vxzb9cz2zks307papbc1ykva",
+                            "4aw9k1b03g73t5svfzhrgzsx5g"
+                          ]
+                        }
+                      },
+                      {
+                        "Id": "4z33k8mwqfxjcanwd42p95pf24",
+                        "Name": "q_brand",
+                        "ControlType": "ShortText",
+                        "Title": "Which brand makes the Trail Runner shoe?",
+                        "Required": true,
+                        "Scoring": {
+                          "Points": 1,
+                          "CategoryId": "4xgdze9nfgpej0f9yd7hc3r706",
+                          "AcceptedAnswers": [
+                            "Contoso"
+                          ]
+                        }
+                      },
+                      {
+                        "Id": "41sw14q7zwab176gj8xxsb7wvz",
+                        "Name": "q_greeting",
+                        "ControlType": "LongText",
+                        "Title": "Describe how you greet a customer who walks in.",
+                        "Required": true,
+                        "Settings": {
+                          "Rows": 4
+                        },
+                        "Scoring": {
+                          "Points": 6,
+                          "CategoryId": "41zd9f3227hd3bavbwqpc9ygxj",
+                          "GraderGuidance": "Look for a greeting, an offer to help and a friendly tone: 2 points each."
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "Endings": [
+                  {
+                    "Id": "4dre58q4f24daxg3wd9ja6v6fq",
+                    "Name": "thanks",
+                    "Title": "Thank you",
+                    "Message": "<p>Thank you for your answers.</p>",
+                    "Outcome": "Completed",
+                    "IsDefault": true
+                  }
+                ],
+                "Scoring": {
+                  "Enabled": true,
+                  "PassMarkPercent": 60,
+                  "DefaultPoints": 1,
+                  "ShowScoreToRespondent": true
+                },
+                "Review": {
+                  "ImmediatelyAfter": "Score, Responses"
+                }
+              },
+              "PublishedUtc": "2026-11-20T00:00:00Z",
+              "Notes": "Seed"
+            }
+          ],
+          "Collectors": [
+            {
+              "ItemId": "4ywb5nma6rg01e7jbxnkf2xhq3",
+              "Name": "Public link",
+              "Kind": "WebLink",
+              "Status": "Open",
+              "IsDefault": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
