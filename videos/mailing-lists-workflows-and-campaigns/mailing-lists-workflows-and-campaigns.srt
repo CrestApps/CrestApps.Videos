@@ -1,0 +1,252 @@
+1
+00:00:01,000 --> 00:00:05,314
+Mailing lists work with workflows and with Marketing campaigns.
+
+2
+00:00:05,314 --> 00:00:10,379
+This video signs people up from a workflow, reacts when a member subscribes
+
+3
+00:00:10,379 --> 00:00:13,380
+or leaves, and sends a campaign to a list.
+
+4
+00:00:17,980 --> 00:00:20,999
+The sign-up widget is one way onto a list.
+
+5
+00:00:20,999 --> 00:00:25,592
+Your contact form, your registration page or an event form may be a
+
+6
+00:00:25,592 --> 00:00:27,290
+better moment to ask.
+
+7
+00:00:28,040 --> 00:00:32,245
+And a subscriber is worth more when something happens next:
+
+8
+00:00:32,245 --> 00:00:36,580
+a note to the sales team, a record in your CRM, a newsletter.
+
+9
+00:00:37,330 --> 00:00:42,109
+Two workflow tasks and three workflow events connect lists to the rest of
+
+10
+00:00:42,109 --> 00:00:45,920
+the site, and a campaign can take a list as its audience.
+
+11
+00:00:50,120 --> 00:00:55,096
+With the Workflows feature on, the workflow editor has a Mailing Lists category,
+
+12
+00:00:55,096 --> 00:00:56,890
+for tasks and for events.
+
+13
+00:00:57,640 --> 00:01:02,556
+The tasks are Subscribe to Mailing List and Unsubscribe from Mailing List.
+
+14
+00:01:02,556 --> 00:01:07,410
+The events are Mailing List Member Subscribed, Verified and Unsubscribed.
+
+15
+00:01:08,160 --> 00:01:12,728
+With the Marketing feature on, a campaign under Commerce, Campaigns can go to
+
+16
+00:01:12,728 --> 00:01:14,710
+the members of a mailing list.
+
+17
+00:01:18,912 --> 00:01:23,607
+Open Design, Workflows, and edit a workflow that receives a form.
+
+18
+00:01:23,607 --> 00:01:29,097
+In the Activities list, open the Mailing Lists category and drag Subscribe to
+
+19
+00:01:29,097 --> 00:01:31,412
+Mailing List onto the canvas.
+
+20
+00:01:32,530 --> 00:01:35,711
+Mailing list takes the list's technical name.
+
+21
+00:01:35,711 --> 00:01:40,950
+E-mail takes the address, usually a value from the form, and Name is optional.
+
+22
+00:01:41,579 --> 00:01:46,553
+Sign-up place is a name for where the person signed up, such as contact-form.
+
+23
+00:01:46,553 --> 00:01:50,029
+A member keeps it, and you can filter members by it.
+
+24
+00:01:52,330 --> 00:01:55,329
+The task signs the address up as the list says.
+
+25
+00:01:55,329 --> 00:01:59,743
+On a double opt-in list, the person still gets a confirmation e-mail and
+
+26
+00:01:59,743 --> 00:02:01,950
+stays pending until they confirm.
+
+27
+00:02:02,401 --> 00:02:04,488
+The task has two outcomes.
+
+28
+00:02:04,488 --> 00:02:07,749
+Done continues when the sign-up is accepted.
+
+29
+00:02:07,749 --> 00:02:12,771
+Failed is for a list that was not found, or a sign-up the list refused.
+
+30
+00:02:13,222 --> 00:02:18,097
+On the members page, the person shows Workflow under Joined through, and the
+
+31
+00:02:18,097 --> 00:02:21,842
+workflow's name is kept as evidence of where they agreed.
+
+32
+00:02:26,051 --> 00:02:30,482
+Unsubscribe from Mailing List takes a Mailing list and an E-mail.
+
+33
+00:02:30,482 --> 00:02:35,101
+Leave Mailing list empty to unsubscribe the address from every list.
+
+34
+00:02:42,297 --> 00:02:46,849
+Use it when something else ends the relationship, such as a closed account.
+
+35
+00:02:46,849 --> 00:02:51,007
+It takes Done when it has run, and Failed when no address was given.
+
+36
+00:02:55,210 --> 00:02:59,235
+In the Activities list, show the Events and open Mailing Lists.
+
+37
+00:02:59,235 --> 00:03:04,950
+Mailing List Member Subscribed starts a workflow when a member of a list becomes subscribed.
+
+38
+00:03:07,803 --> 00:03:12,824
+Mailing List Member Verified starts when a member proves they own the address.
+
+39
+00:03:12,824 --> 00:03:18,023
+Mailing List Member Unsubscribed starts when a member is unsubscribed or cleaned.
+
+40
+00:03:18,474 --> 00:03:24,562
+Each event hands the workflow the list, and the member's e-mail, name, status and source.
+
+41
+00:03:24,562 --> 00:03:28,984
+The next task can use them, for example to tell the sales team.
+
+42
+00:03:33,180 --> 00:03:36,887
+Open Commerce, Campaigns, and click Add Campaign.
+
+43
+00:03:36,887 --> 00:03:40,324
+In the General card, Send to has two choices:
+
+44
+00:03:40,324 --> 00:03:44,840
+The customers of a segment, or The members of a mailing list.
+
+45
+00:03:45,291 --> 00:03:49,818
+Choose The members of a mailing list, then pick the list in Mailing list.
+
+46
+00:03:49,818 --> 00:03:53,141
+Only lists that are offered to people can be chosen.
+
+47
+00:03:54,219 --> 00:03:58,783
+The campaign goes to the list's subscribed members, as the list is when
+
+48
+00:03:58,783 --> 00:04:03,169
+each batch goes out, except addresses that stopped marketing e-mail.
+
+49
+00:04:03,620 --> 00:04:07,657
+In the Email card, remember that a member is not a customer:
+
+50
+00:04:07,657 --> 00:04:11,145
+the name is the one they gave, and it may be empty.
+
+51
+00:04:11,145 --> 00:04:15,550
+Set Preview as to Someone who gave no name to check your greeting.
+
+52
+00:04:22,916 --> 00:04:27,838
+The unsubscribe link of each e-mail unsubscribes the person from this list.
+
+53
+00:04:27,838 --> 00:04:31,606
+Writing and sending campaigns is in the Marketing video.
+
+54
+00:04:35,806 --> 00:04:39,018
+A workflow that signs people up must ask first.
+
+55
+00:04:39,018 --> 00:04:43,140
+Put the list's consent text beside a box on your form, and run
+
+56
+00:04:43,140 --> 00:04:45,746
+the task only when the box is ticked.
+
+57
+00:04:46,496 --> 00:04:51,302
+With the Email Messaging Channel on, an address it suppresses, such as one
+
+58
+00:04:51,302 --> 00:04:54,966
+that bounces for good, is marked Cleaned on every list.
+
+59
+00:04:55,716 --> 00:04:59,561
+The same channel's broadcasts can go to a mailing list too, so a
+
+60
+00:04:59,561 --> 00:05:02,966
+site without a store can still write to its subscribers.
+
+61
+00:05:04,966 --> 00:05:09,467
+Workflows bring people onto your lists and react when they join or leave,
+
+62
+00:05:09,467 --> 00:05:11,404
+and campaigns write to them.
+
+63
+00:05:11,404 --> 00:05:12,886
+Thanks for watching.
+

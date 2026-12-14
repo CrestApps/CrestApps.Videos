@@ -1,0 +1,238 @@
+{
+  "title": "Mailing lists in workflows and campaigns",
+  "output": "mailing-lists-workflows-and-campaigns",
+  "spoken": {
+    "CRM": "C.R.M."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Mailing lists in workflows and campaigns",
+      "subtitle": "Sign people up from any form, react to members, and write to a list",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Mailing lists work with workflows and with Marketing campaigns. This video signs people up from a workflow, reacts when a member subscribes or leaves, and sends a campaign to a list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why connect your lists",
+      "subtitle": "More ways in, and something that happens next",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The sign-up widget is one way onto a list. Your contact form, your registration page or an event form may be a better moment to ask."
+            },
+            {
+              "id": "why-2",
+              "text": "And a subscriber is worth more when something happens next: a note to the sales team, a record in your CRM, a newsletter."
+            },
+            {
+              "id": "why-3",
+              "text": "Two workflow tasks and three workflow events connect lists to the rest of the site, and a campaign can take a list as its audience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A workflow category and a choice on the campaign",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Workflows feature on, the workflow editor has a Mailing Lists category, for tasks and for events."
+            },
+            {
+              "id": "how-2",
+              "text": "The tasks are Subscribe to Mailing List and Unsubscribe from Mailing List. The events are Mailing List Member Subscribed, Verified and Unsubscribed."
+            },
+            {
+              "id": "how-3",
+              "text": "With the Marketing feature on, a campaign under Commerce, Campaigns can go to the members of a mailing list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Sign people up from a workflow",
+      "subtitle": "The Subscribe to Mailing List task",
+      "short": "subscribe",
+      "clips": [
+        {
+          "id": "03-subscribe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "Open Design, Workflows, and edit a workflow that receives a form. In the Activities list, open the Mailing Lists category and drag Subscribe to Mailing List onto the canvas."
+            },
+            {
+              "id": "sub-2",
+              "text": "Mailing list takes the list's technical name. E-mail takes the address, usually a value from the form, and Name is optional."
+            },
+            {
+              "id": "sub-3",
+              "text": "Sign-up place is a name for where the person signed up, such as contact-form. A member keeps it, and you can filter members by it."
+            },
+            {
+              "id": "sub-4",
+              "text": "The task signs the address up as the list says. On a double opt-in list, the person still gets a confirmation e-mail and stays pending until they confirm."
+            },
+            {
+              "id": "sub-5",
+              "text": "The task has two outcomes. Done continues when the sign-up is accepted. Failed is for a list that was not found, or a sign-up the list refused."
+            },
+            {
+              "id": "sub-6",
+              "text": "On the members page, the person shows Workflow under Joined through, and the workflow's name is kept as evidence of where they agreed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Unsubscribe from a workflow",
+      "subtitle": "One list, or every list",
+      "short": "unsubscribe",
+      "clips": [
+        {
+          "id": "04-unsubscribe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "unsub-1",
+              "text": "Unsubscribe from Mailing List takes a Mailing list and an E-mail. Leave Mailing list empty to unsubscribe the address from every list."
+            },
+            {
+              "id": "unsub-2",
+              "text": "Use it when something else ends the relationship, such as a closed account. It takes Done when it has run, and Failed when no address was given."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "React to members",
+      "subtitle": "Subscribed, Verified and Unsubscribed events",
+      "short": "events",
+      "clips": [
+        {
+          "id": "05-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "In the Activities list, show the Events and open Mailing Lists. Mailing List Member Subscribed starts a workflow when a member of a list becomes subscribed."
+            },
+            {
+              "id": "ev-2",
+              "text": "Mailing List Member Verified starts when a member proves they own the address. Mailing List Member Unsubscribed starts when a member is unsubscribed or cleaned."
+            },
+            {
+              "id": "ev-3",
+              "text": "Each event hands the workflow the list, and the member's e-mail, name, status and source. The next task can use them, for example to tell the sales team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Send a campaign to a list",
+      "subtitle": "The Send to choice of a Marketing campaign",
+      "short": "campaign",
+      "clips": [
+        {
+          "id": "06-campaign",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "camp-1",
+              "text": "Open Commerce, Campaigns, and click Add Campaign. In the General card, Send to has two choices: The customers of a segment, or The members of a mailing list."
+            },
+            {
+              "id": "camp-2",
+              "text": "Choose The members of a mailing list, then pick the list in Mailing list. Only lists that are offered to people can be chosen."
+            },
+            {
+              "id": "camp-3",
+              "text": "The campaign goes to the list's subscribed members, as the list is when each batch goes out, except addresses that stopped marketing e-mail."
+            },
+            {
+              "id": "camp-4",
+              "text": "In the Email card, remember that a member is not a customer: the name is the one they gave, and it may be empty. Set Preview as to Someone who gave no name to check your greeting."
+            },
+            {
+              "id": "camp-5",
+              "text": "The unsubscribe link of each e-mail unsubscribes the person from this list. Writing and sending campaigns is in the Marketing video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "Consent, bounces and broadcasts",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "A workflow that signs people up must ask first. Put the list's consent text beside a box on your form, and run the task only when the box is ticked."
+            },
+            {
+              "id": "know-2",
+              "text": "With the Email Messaging Channel on, an address it suppresses, such as one that bounces for good, is marked Cleaned on every list."
+            },
+            {
+              "id": "know-3",
+              "text": "The same channel's broadcasts can go to a mailing list too, so a site without a store can still write to its subscribers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Workflows bring people onto your lists and react when they join or leave, and campaigns write to them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
