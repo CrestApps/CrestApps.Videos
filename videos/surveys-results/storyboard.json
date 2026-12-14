@@ -1,0 +1,282 @@
+{
+  "title": "Surveys: read the results",
+  "output": "surveys-results",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: read the results",
+      "subtitle": "From answers to what they mean",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The answers are in. This video shows how to read them: the Survey Results report with a chart for every question, comparisons, the trend over time, the completion funnel, and totals you can show to respondents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why results",
+      "subtitle": "From answers to what they mean",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "One response tells you about one person. To decide anything, you need the totals: how many answered, what most of them said, and whether it is getting better."
+            },
+            {
+              "id": "why-2",
+              "text": "Copying answers into a spreadsheet gives you that once. The next response makes it out of date."
+            },
+            {
+              "id": "why-3",
+              "text": "The survey reports total the responses each time you open them, with a chart for every question and filters to compare groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Results, and the Surveys reports",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Every survey has a Results link in its side menu. It opens the Survey Results report, already set to that survey."
+            },
+            {
+              "id": "how-2",
+              "text": "The same report, and the other survey reports, are in the admin menu under Reports, Surveys."
+            },
+            {
+              "id": "how-3",
+              "text": "Every report has the same filters at the top: the survey, its versions, the collector, a date range, and whether test responses count."
+            },
+            {
+              "id": "how-4",
+              "text": "The reports need the Reports feature. You see a survey in them when you may view its responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Open the results",
+      "subtitle": "Completed, started, completion rate",
+      "short": "Open the results",
+      "clips": [
+        {
+          "id": "03-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Open a survey and click Results, under Analyze in the side menu. The Survey Results report opens for this survey."
+            },
+            {
+              "id": "open-2",
+              "text": "The first figures sum up the survey. Completed responses counts the finished ones, and Started counts every response begun in these days, finished or not."
+            },
+            {
+              "id": "open-3",
+              "text": "Completion rate is the share of started responses that were finished, and Median time is how long a typical respondent took."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Results per question",
+      "subtitle": "Choices, ratings and text",
+      "short": "Results per question",
+      "clips": [
+        {
+          "id": "04-questions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "q-1",
+              "text": "Below, every question has its own section. A choice question shows a bar for each choice, with the count and the share, and how many responses answered it."
+            },
+            {
+              "id": "q-2",
+              "text": "A rating or number question shows the Average, the Median, the Lowest and the Highest answer, then a chart of how the answers are distributed."
+            },
+            {
+              "id": "q-3",
+              "text": "A rating set to show the Net Promoter Score adds the score itself, with the share of Promoters, Passives and Detractors. Here it is 25."
+            },
+            {
+              "id": "q-4",
+              "text": "A rating set to show customer satisfaction adds CSAT: the share of the two highest ratings."
+            },
+            {
+              "id": "q-5",
+              "text": "A text question lists its latest answers, so you can read what people wrote without opening each response."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Filter and compare",
+      "subtitle": "Version, collector, dates, Compare by",
+      "short": "Filter and compare the results",
+      "clips": [
+        {
+          "id": "05-filter",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "f-1",
+              "text": "The filters are at the top. Survey switches to another survey. Versions is set to Published version: pick All versions to count the responses of earlier versions too."
+            },
+            {
+              "id": "f-2",
+              "text": "Collector keeps the responses of one link or list. The date range matches the day a response was finished, or started when it is not finished yet."
+            },
+            {
+              "id": "f-3",
+              "text": "Include test responses adds the responses given through Preview. A preview runs the draft, so pick All versions to see it. Click Show to apply the filters."
+            },
+            {
+              "id": "f-4",
+              "text": "Compare by splits the results. Pick a choice question, here the store visited, and click Show."
+            },
+            {
+              "id": "f-5",
+              "text": "The report adds a table for each other choice question, with one column per store. Each column counts the responses that chose that answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The trend over time",
+      "subtitle": "Satisfaction Trend",
+      "short": "Satisfaction Trend",
+      "clips": [
+        {
+          "id": "06-trend",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "trend-1",
+              "text": "Open Reports, Surveys, Satisfaction Trend, and choose the survey. In Question, pick a rating, score or number question."
+            },
+            {
+              "id": "trend-2",
+              "text": "Group sets the period: By day, By week or By month. Click Show: each row is one period, with the number of answers and their average."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where people leave",
+      "subtitle": "Completion Funnel",
+      "short": "Completion Funnel",
+      "clips": [
+        {
+          "id": "07-funnel",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fun-1",
+              "text": "Open Reports, Surveys, Completion Funnel, and choose the survey. The Pages table has one row for each page of the survey."
+            },
+            {
+              "id": "fun-2",
+              "text": "Reached is how many respondents got to the page, and Share of starts is that number against everyone who started."
+            },
+            {
+              "id": "fun-3",
+              "text": "Left here counts unfinished and abandoned responses whose last page it is, and Median time is how long people spent on the page. A page many people leave is a page to shorten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Totals for respondents",
+      "subtitle": "A poll shows how everyone answered",
+      "short": "Show the totals to respondents",
+      "clips": [
+        {
+          "id": "08-public",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "A poll can show its totals to the people who answer. In the designer's Survey Settings, on the Scoring tab, the card What Respondents See has Totals of all responses: Never, After they answer, After the survey closes, or Always."
+            },
+            {
+              "id": "pub-2",
+              "text": "Set to Always, the survey's first page has the link See the results. The Results page shows the number of responses and, for each choice question, a bar with the share and the count."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Anonymous surveys",
+      "subtitle": "Small groups stay hidden",
+      "clips": [
+        {
+          "id": "09-anonymous",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "anon-1",
+              "text": "On an anonymous survey, the reports show nothing until enough responses match your filters. That number is the survey's minimum group size."
+            },
+            {
+              "id": "anon-2",
+              "text": "The same rule applies to comparisons and trends: a group or a period with too few answers is hidden, and the report says how many were left out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "The survey reports turn responses into totals, comparisons and trends, each time you open them. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
