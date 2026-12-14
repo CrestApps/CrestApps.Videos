@@ -1,0 +1,228 @@
+{
+  "title": "Staff and Skills AI Agents in the Admin Chat",
+  "output": "staff-and-skills-ai-agents",
+  "spoken": {
+    "AI": "A.I.",
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Staff and Skills AI Agents in the Admin Chat",
+      "subtitle": "Ask an assistant about people, teams and skills",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Staff and Skills come with AI agents that work with your people records. This video gives an assistant the Staff Agent and the Skills Agent, then asks it about staff, teams, skills and certificates in the admin chat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why staff and skills agents",
+      "subtitle": "The answer is one question away",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A manager's questions about people are small and frequent. Who reports to whom? Who is on the service desk today? Who speaks Spanish? Whose certificate runs out next month?"
+            },
+            {
+              "id": "why-2",
+              "text": "Each answer sits on its own page: the staff directory, a team, the skills list, the certificates. Finding it means leaving what you were doing."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the staff and skills agents answers in the chat, from the same records, and makes the change when you ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Agents, their tools, and who may use them",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Staff adds the Staff Agent and Skills adds the Skills Agent: specialists with their own instructions and tools."
+            },
+            {
+              "id": "how-2",
+              "text": "You tick the agents an assistant may hand jobs to on the Capabilities tab of its AI profile. AI profiles and agents in general have their own video."
+            },
+            {
+              "id": "how-3",
+              "text": "Each agent has a permission of its own, and every tool still checks the permission of its admin page for the person who is chatting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Tick them on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cap-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your managers chat with. On the Capabilities tab, Agents lists Staff Agent and Skills Agent, each with what it does."
+            },
+            {
+              "id": "cap-2",
+              "text": "Under Tools, the Staff group holds Find staff, Reporting line, and the tools that get, save, terminate and delete staff members and their capabilities. Teams adds List Team Members, and Skills holds the tools for skills, certificates and the skills people hold."
+            },
+            {
+              "id": "cap-3",
+              "text": "Tick both agents instead, and they bring those tools with them: a note says how many tools are hidden because a ticked agent already has them. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about staff",
+      "subtitle": "Records, reporting lines and capabilities",
+      "short": "staff",
+      "clips": [
+        {
+          "id": "04-staff",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "staff-1",
+              "text": "Open the assistant on Staff, All Staff, and ask for Sofia Reyes's record. A step card shows the hand-off to the Staff Agent, which finds her first, then answers with her job title, manager and team."
+            },
+            {
+              "id": "staff-2",
+              "text": "Ask it to add Lee Park, an installer reporting to Priya Patel, in Install Crew A. The agent saves the staff member, and the directory behind the chat lists Lee Park."
+            },
+            {
+              "id": "staff-3",
+              "text": "Ask who reports to Priya Patel. The answer lists the people who report to her, Lee Park included."
+            },
+            {
+              "id": "staff-4",
+              "text": "Ask it to end Elena Rossi's employment. Terminating cannot be undone, so the chat first asks Allow this action? The agent needs her employee number or e-mail, since a name alone only lists who matches."
+            },
+            {
+              "id": "staff-5",
+              "text": "Capabilities work the same way. Ask for an Inspector capability for staff who check finished installs, and it appears under Staff, Capabilities as a custom capability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ask about teams",
+      "subtitle": "Who is in a team, and changing teams",
+      "short": "teams",
+      "clips": [
+        {
+          "id": "05-teams",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "team-1",
+              "text": "Ask who is in Seattle Depot today. The answer lists everyone in it, with the people of its sub-teams, Service Desk and Install Crew A, counted in."
+            },
+            {
+              "id": "team-2",
+              "text": "Ask for a crew called Install Crew B under Seattle Depot. The team is saved through the same rules as the team editor, and Content, Teams shows it in the tree."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ask about skills and certificates",
+      "subtitle": "Who can do it, and the proof",
+      "short": "skills",
+      "clips": [
+        {
+          "id": "06-skills",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "skill-1",
+              "text": "Ask who speaks Spanish at level three or above. The Skills Agent finds the holders and their levels, here Sofia Reyes."
+            },
+            {
+              "id": "skill-2",
+              "text": "Ask it to give Jamie Chen Boiler servicing at level two. Boiler servicing requires a Gas safety certificate, so the answer says the skill does not count until Jamie holds a valid one."
+            },
+            {
+              "id": "skill-3",
+              "text": "Ask which certificates expire in the next sixty days. The answer lists Marcus Hill's Gas safety certificate, with the day it runs out."
+            },
+            {
+              "id": "skill-4",
+              "text": "Ask it to record a Gas safety certificate for Jamie Chen and mark it as checked. A recorded certificate starts as Pending check; once checked it is Valid, and her Boiler servicing counts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent, and the person's own rights",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "07-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Access AI agent - Staff Agent and Access AI agent - Skills Agent let the people in that role use each agent."
+            },
+            {
+              "id": "perm-2",
+              "text": "The tools still check the person. Someone with View staff but not Manage staff gets answers about staff, and a request to change a record is refused, as on the admin page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the Staff and Skills agents on an assistant, and your managers can ask for the person, the team or the skill they need. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
