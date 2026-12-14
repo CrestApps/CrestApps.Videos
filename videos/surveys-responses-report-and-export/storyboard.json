@@ -1,0 +1,243 @@
+{
+  "title": "Surveys: the responses report and export",
+  "output": "surveys-responses-report-and-export",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: the responses report and export",
+      "subtitle": "Every response in one table",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "This video shows the survey reports that work on whole tables: every response with its answers, exported to CSV or Excel, who has answered and who has not, activity across surveys, and survey data in your own reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a responses report",
+      "subtitle": "Every response in one table",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Charts sum a survey up. For a closer look, or to hand the data to someone else, you need the table behind them: one row per response, with every answer."
+            },
+            {
+              "id": "why-2",
+              "text": "For a survey your staff must complete, you need another table: who has answered, and who has not yet."
+            },
+            {
+              "id": "why-3",
+              "text": "Both are reports. You read them on screen with filters, and you export them as a file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three reports and a data source",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Survey Responses is under Reports, Surveys. It lists the responses of one survey and exports them to CSV, and to Excel when the Excel export feature is on."
+            },
+            {
+              "id": "how-2",
+              "text": "Survey Participation, in the same menu, compares a survey with a user audience and shows who completed it."
+            },
+            {
+              "id": "how-3",
+              "text": "Survey Activity counts completed responses for every survey, and the responses that wait for a grader. It is also a widget for the admin dashboard."
+            },
+            {
+              "id": "how-4",
+              "text": "And the Surveys data source gives the same data to the Report Builder and to data pipelines, for reports and exports you design yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The Survey Responses report",
+      "subtitle": "A row per response, a column per question",
+      "short": "The Survey Responses report",
+      "clips": [
+        {
+          "id": "03-report",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "Open Reports, Surveys, Survey Responses, choose a survey and click Show. Each row is one response."
+            },
+            {
+              "id": "rep-2",
+              "text": "The first columns describe the response: Number, Status, Respondent, Version, Started, Completed and Time taken. Score, Percent and Passed are filled in for a quiz."
+            },
+            {
+              "id": "rep-3",
+              "text": "Then comes one column for each question, across every version of the survey, with the answer this person gave."
+            },
+            {
+              "id": "rep-4",
+              "text": "Colors help you scan. Net Promoter Score answers are red from zero to six, amber at seven and eight, and green at nine and ten. On a quiz, a score below the pass mark is red."
+            },
+            {
+              "id": "rep-5",
+              "text": "The report lists completed responses. To see others, change Status: In progress, Screened out, Abandoned, Voided, or Every status."
+            },
+            {
+              "id": "rep-6",
+              "text": "It shows a hundred rows at a time. A note under the title says which rows you see, and the Page filter moves to the next ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Export to CSV or Excel",
+      "subtitle": "The whole table as a file",
+      "short": "Export responses",
+      "clips": [
+        {
+          "id": "04-export",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "exp-1",
+              "text": "Set the filters first: the survey, the versions, the collector, the dates and the status. The export follows them."
+            },
+            {
+              "id": "exp-2",
+              "text": "Then open Export, above the table, and choose the CSV or the Excel format. The browser downloads the file."
+            },
+            {
+              "id": "exp-3",
+              "text": "The file holds every response that matches the filters, not only the page on screen, with the same columns: one row per response, one column per question."
+            },
+            {
+              "id": "exp-4",
+              "text": "On an identified survey the file names who responded. On an anonymous survey it names nobody, shows days only, and has no rows until enough responses match."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Who has answered",
+      "subtitle": "Survey Participation",
+      "short": "Survey Participation",
+      "clips": [
+        {
+          "id": "05-participation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "par-1",
+              "text": "Open Reports, Surveys, Survey Participation. Choose a survey, set Versions to All versions, and in Audience pick one of the survey's audiences. Then click Show."
+            },
+            {
+              "id": "par-2",
+              "text": "The figures show the number of Members, how many Completed the survey, and the Participation: the share of members who did."
+            },
+            {
+              "id": "par-3",
+              "text": "The Members table lists each person with the status Completed or Not yet, and when they last completed it. The people marked Not yet are the ones to remind."
+            },
+            {
+              "id": "par-4",
+              "text": "This report needs a survey that records who responds. An anonymous survey does not, so the report says so instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Activity across surveys",
+      "subtitle": "Survey Activity and its widget",
+      "short": "Survey Activity",
+      "clips": [
+        {
+          "id": "06-activity",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "act-1",
+              "text": "Open Reports, Surveys, Survey Activity. It needs no survey: it shows the Completed responses of the chosen days and the number Waiting for a grader, in total and for each survey."
+            },
+            {
+              "id": "act-2",
+              "text": "The same report is a dashboard widget named Survey Activity. Add it to the admin dashboard like any report widget, and the figures of the last days greet you when you sign in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Your own reports",
+      "subtitle": "The Surveys data source",
+      "short": "Survey data in the Report Builder",
+      "clips": [
+        {
+          "id": "07-builder",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "rb-1",
+              "text": "For a report of your own, open Reports, Report Builder and start a report. Among the data sources, Surveys offers data sets for surveys, versions, questions, responses, answers, category scores, page visits, and invitations when Survey Invitations is on."
+            },
+            {
+              "id": "rb-2",
+              "text": "It also has one data set for each published survey, named after the survey, with a column per question: the same table as the Survey Responses report, ready to group, chart and filter."
+            },
+            {
+              "id": "rb-3",
+              "text": "Data pipelines read the same data sets, for example to send the responses of a survey to a file every week. Responses to an anonymous survey appear there the day after they are given."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Survey Responses puts every answer in one table and in a file, and Participation and Activity show who answered and how much. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

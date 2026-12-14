@@ -1,0 +1,236 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.138
+This video shows the survey reports that work on whole tables:
+
+00:00:05.138 --> 00:00:10.068
+every response with its answers, exported to CSV or Excel, who has answered
+
+00:00:10.068 --> 00:00:15.180
+and who has not, activity across surveys, and survey data in your own reports.
+
+00:00:19.780 --> 00:00:21.602
+Charts sum a survey up.
+
+00:00:21.602 --> 00:00:25.686
+For a closer look, or to hand the data to someone else, you
+
+00:00:25.686 --> 00:00:27.760
+need the table behind them:
+
+00:00:27.760 --> 00:00:30.650
+one row per response, with every answer.
+
+00:00:31.400 --> 00:00:35.656
+For a survey your staff must complete, you need another table:
+
+00:00:35.656 --> 00:00:38.410
+who has answered, and who has not yet.
+
+00:00:39.160 --> 00:00:40.571
+Both are reports.
+
+00:00:40.571 --> 00:00:45.110
+You read them on screen with filters, and you export them as a file.
+
+00:00:49.310 --> 00:00:52.665
+Survey Responses is under Reports, Surveys.
+
+00:00:52.665 --> 00:00:57.528
+It lists the responses of one survey and exports them to CSV, and
+
+00:00:57.528 --> 00:01:01.020
+to Excel when the Excel export feature is on.
+
+00:01:01.770 --> 00:01:07.356
+Survey Participation, in the same menu, compares a survey with a user audience
+
+00:01:07.356 --> 00:01:09.550
+and shows who completed it.
+
+00:01:10.300 --> 00:01:16.978
+Survey Activity counts completed responses for every survey, and the responses that wait for a grader.
+
+00:01:16.978 --> 00:01:20.070
+It is also a widget for the admin dashboard.
+
+00:01:20.820 --> 00:01:25.127
+And the Surveys data source gives the same data to the Report Builder
+
+00:01:25.127 --> 00:01:29.320
+and to data pipelines, for reports and exports you design yourself.
+
+00:01:33.517 --> 00:01:39.321
+Open Reports, Surveys, Survey Responses, choose a survey and click Show.
+
+00:01:39.321 --> 00:01:41.627
+Each row is one response.
+
+00:01:47.575 --> 00:01:50.913
+The first columns describe the response:
+
+00:01:50.913 --> 00:01:56.499
+Number, Status, Respondent, Version, Started, Completed and Time taken.
+
+00:01:56.499 --> 00:02:00.635
+Score, Percent and Passed are filled in for a quiz.
+
+00:02:01.085 --> 00:02:05.917
+Then comes one column for each question, across every version of the survey,
+
+00:02:05.917 --> 00:02:08.215
+with the answer this person gave.
+
+00:02:08.666 --> 00:02:10.496
+Colors help you scan.
+
+00:02:10.496 --> 00:02:15.445
+Net Promoter Score answers are red from zero to six, amber at seven
+
+00:02:15.445 --> 00:02:18.360
+and eight, and green at nine and ten.
+
+00:02:18.360 --> 00:02:21.886
+On a quiz, a score below the pass mark is red.
+
+00:02:22.336 --> 00:02:25.523
+The report lists completed responses.
+
+00:02:25.523 --> 00:02:28.116
+To see others, change Status:
+
+00:02:28.116 --> 00:02:33.156
+In progress, Screened out, Abandoned, Voided, or Every status.
+
+00:02:35.198 --> 00:02:37.559
+It shows a hundred rows at a time.
+
+00:02:37.559 --> 00:02:41.454
+A note under the title says which rows you see, and the Page
+
+00:02:41.454 --> 00:02:43.578
+filter moves to the next ones.
+
+00:02:47.771 --> 00:02:49.813
+Set the filters first:
+
+00:02:49.813 --> 00:02:55.063
+the survey, the versions, the collector, the dates and the status.
+
+00:02:55.063 --> 00:02:57.251
+The export follows them.
+
+00:02:58.744 --> 00:03:04.310
+Then open Export, above the table, and choose the CSV or the Excel format.
+
+00:03:04.310 --> 00:03:06.884
+The browser downloads the file.
+
+00:03:07.335 --> 00:03:12.219
+The file holds every response that matches the filters, not only the page
+
+00:03:12.219 --> 00:03:14.630
+on screen, with the same columns:
+
+00:03:14.630 --> 00:03:17.845
+one row per response, one column per question.
+
+00:03:18.304 --> 00:03:22.132
+On an identified survey the file names who responded.
+
+00:03:22.132 --> 00:03:26.868
+On an anonymous survey it names nobody, shows days only, and has no
+
+00:03:26.868 --> 00:03:29.464
+rows until enough responses match.
+
+00:03:33.657 --> 00:03:36.834
+Open Reports, Surveys, Survey Participation.
+
+00:03:36.834 --> 00:03:41.726
+Choose a survey, set Versions to All versions, and in Audience pick one
+
+00:03:41.726 --> 00:03:43.759
+of the survey's audiences.
+
+00:03:43.759 --> 00:03:45.157
+Then click Show.
+
+00:03:53.080 --> 00:03:58.311
+The figures show the number of Members, how many Completed the survey, and the Participation:
+
+00:03:58.311 --> 00:04:00.160
+the share of members who did.
+
+00:04:00.611 --> 00:04:05.108
+The Members table lists each person with the status Completed or Not yet,
+
+00:04:05.108 --> 00:04:07.271
+and when they last completed it.
+
+00:04:07.271 --> 00:04:10.401
+The people marked Not yet are the ones to remind.
+
+00:04:10.852 --> 00:04:14.454
+This report needs a survey that records who responds.
+
+00:04:14.454 --> 00:04:18.482
+An anonymous survey does not, so the report says so instead.
+
+00:04:22.709 --> 00:04:25.585
+Open Reports, Surveys, Survey Activity.
+
+00:04:25.585 --> 00:04:27.183
+It needs no survey:
+
+00:04:27.183 --> 00:04:32.297
+it shows the Completed responses of the chosen days and the number Waiting
+
+00:04:32.297 --> 00:04:35.429
+for a grader, in total and for each survey.
+
+00:04:45.925 --> 00:04:49.664
+The same report is a dashboard widget named Survey Activity.
+
+00:04:49.664 --> 00:04:53.913
+Add it to the admin dashboard like any report widget, and the figures
+
+00:04:53.913 --> 00:04:56.745
+of the last days greet you when you sign in.
+
+00:05:00.945 --> 00:05:06.450
+For a report of your own, open Reports, Report Builder and start a report.
+
+00:05:06.450 --> 00:05:13.263
+Among the data sources, Surveys offers data sets for surveys, versions, questions, responses,
+
+00:05:13.263 --> 00:05:19.525
+answers, category scores, page visits, and invitations when Survey Invitations is on.
+
+00:05:20.275 --> 00:05:24.911
+It also has one data set for each published survey, named after the
+
+00:05:24.911 --> 00:05:27.514
+survey, with a column per question:
+
+00:05:27.514 --> 00:05:32.975
+the same table as the Survey Responses report, ready to group, chart and filter.
+
+00:05:33.725 --> 00:05:38.604
+Data pipelines read the same data sets, for example to send the responses
+
+00:05:38.604 --> 00:05:41.013
+of a survey to a file every week.
+
+00:05:41.013 --> 00:05:46.015
+Responses to an anonymous survey appear there the day after they are given.
+
+00:05:48.015 --> 00:05:52.611
+Survey Responses puts every answer in one table and in a file, and
+
+00:05:52.611 --> 00:05:56.696
+Participation and Activity show who answered and how much.
+
+00:05:56.696 --> 00:05:58.355
+Thanks for watching.
+
