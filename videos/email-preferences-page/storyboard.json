@@ -1,0 +1,227 @@
+{
+  "title": "The e-mail preferences page",
+  "output": "email-preferences-page",
+  "spoken": {
+    "e-mail": "email",
+    "E-mail": "Email"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The e-mail preferences page",
+      "subtitle": "What people see when they click unsubscribe",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Every marketing e-mail your site sends ends with an unsubscribe link, and every link opens the same page. This video shows what people see there, what each button does, and what your site keeps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why one preferences page",
+      "subtitle": "Leaving has to be as clear as joining",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People who get your newsletter must be able to stop it, and the law in most countries says so too."
+            },
+            {
+              "id": "why-2",
+              "text": "If every kind of e-mail had its own unsubscribe page, a person who wants less e-mail would have to find each one."
+            },
+            {
+              "id": "why-3",
+              "text": "One page answers every link. A person leaves the one list the e-mail came from, picks the lists they want, or stops all marketing e-mail at once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A signed link, a page, and no sign-in",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The feature is called E-mail Preferences. You do not turn it on yourself: Mailing Lists, Marketing and the Email Messaging Channel turn it on."
+            },
+            {
+              "id": "how-2",
+              "text": "Each link is made for one address and one thing to stop, such as a mailing list. The link itself lets the person in, without an account."
+            },
+            {
+              "id": "how-3",
+              "text": "Opening the page changes nothing. Only a button does, so a mail scanner that follows every link unsubscribes nobody."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Leaving one list",
+      "subtitle": "Unsubscribe, then the offer to stop everything",
+      "short": "list",
+      "clips": [
+        {
+          "id": "03-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "one-1",
+              "text": "Jamie clicks the unsubscribe link at the end of the Weekly News e-mail. The page asks: Unsubscribe from Weekly News? It names the address, and adds that all marketing e-mail can be stopped too."
+            },
+            {
+              "id": "one-2",
+              "text": "There are two buttons. Unsubscribe leaves this list only. Stop All Marketing E-mail leaves every list and stops campaigns as well."
+            },
+            {
+              "id": "one-3",
+              "text": "Jamie clicks Unsubscribe. The page confirms, You're unsubscribed, and says the address won't get Weekly News any more."
+            },
+            {
+              "id": "one-4",
+              "text": "Under the confirmation, the page asks once more: Stop all our marketing e-mail too? The button is there for a person who wants that."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Your Subscriptions",
+      "subtitle": "A switch for every list",
+      "short": "subscriptions",
+      "clips": [
+        {
+          "id": "04-subscriptions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "Lower on the same page, Your Subscriptions lists every mailing list the address is on, and the lists you offer to everyone, each with a switch."
+            },
+            {
+              "id": "sub-2",
+              "text": "Jamie switches Product Updates off, switches Monthly Offers on, and clicks Save Preferences. Turning one off leaves the others as they are."
+            },
+            {
+              "id": "sub-3",
+              "text": "The page says Your preferences are saved. A list that asks people to confirm sends its e-mail first, and its switch shows that it is waiting for that confirmation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Stopping all marketing",
+      "subtitle": "One button, and what the site keeps",
+      "short": "stop-all",
+      "clips": [
+        {
+          "id": "05-stopall",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "all-1",
+              "text": "A link that is not tied to a list, such as the one in a campaign e-mail, asks: Unsubscribe from all marketing e-mail? It has a single button, Unsubscribe."
+            },
+            {
+              "id": "all-2",
+              "text": "Priya clicks it. The page says she is unsubscribed from all marketing e-mail, and that e-mails she asked for, such as order and account notices, still come."
+            },
+            {
+              "id": "all-3",
+              "text": "In the admin, open Commerce, Customers, and Priya's record. Accepts marketing is unticked, and she has left every mailing list."
+            },
+            {
+              "id": "all-4",
+              "text": "The site keeps the request for the address itself. It holds for a person who is not a customer, and it stays when you erase their data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "When a link does not work",
+      "subtitle": "Old links and deleted lists",
+      "short": "old-link",
+      "clips": [
+        {
+          "id": "06-oldlink",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "old-1",
+              "text": "A link works for about four hundred days. An older or damaged one shows This link doesn't work any more, and asks the person to use the link in a newer e-mail."
+            },
+            {
+              "id": "old-2",
+              "text": "When the list was deleted since the e-mail went out, the page still answers. It offers one button, Stop All Marketing E-mail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "Mail apps, the base URL and deployment",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "Mail apps such as Gmail can show their own unsubscribe button. For campaigns sent from an address with its own mail server, that button does what the link does."
+            },
+            {
+              "id": "know-2",
+              "text": "The links are built on your site's base URL, under Settings, General. Without it, mailing list e-mails and campaigns do not go out."
+            },
+            {
+              "id": "know-3",
+              "text": "A person who stopped all marketing can join a list again with a sign-up form. A deployment plan carries the stop requests to another site with the step Address opt-outs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One page behind every unsubscribe link: leave a list, choose your lists, or stop all marketing e-mail, and the site remembers. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
