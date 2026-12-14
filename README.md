@@ -25,6 +25,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Agreements: Support Contracts, Covered Hours and Usage](videos/agreements) | 5:44 | [https://youtu.be/OEkbA3TEJ4s](https://youtu.be/OEkbA3TEJ4s) | CrestApps/CrestApps.OrchardCore |
 | [Agent-to-Agent (A2A): Specialist AI Agents Across Systems](videos/ai-a2a) | 5:16 | [https://youtu.be/Yf0FfborI2o](https://youtu.be/Yf0FfborI2o) | CrestApps/CrestApps.OrchardCore |
 | [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
+| [Store AI Agents: Prices, Stock, Coupons and Shopper Help by Chat](videos/ai-agents-catalog-inventory-and-marketing) | 5:41 | [https://youtu.be/718W4KzL6XI](https://youtu.be/718W4KzL6XI) | CrestApps/CrestApps.OrchardCore |
 | [AI API Keys: Let Programs and Web Pages Use Your AI](videos/ai-api-keys) | 5:17 | [https://youtu.be/l4hJI6NkMLw](https://youtu.be/l4hJI6NkMLw) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat: Talk to Your Assistants in the Admin and on Your Website](videos/ai-chat) | 8:05 | [https://youtu.be/a2S4QqdEbLc](https://youtu.be/a2S4QqdEbLc) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat Analytics: Resolution, Ratings, Extracted Data and Conversion Goals](videos/ai-chat-analytics) | 4:34 | [https://youtu.be/9E3qt3gbGuQ](https://youtu.be/9E3qt3gbGuQ) | CrestApps/CrestApps.OrchardCore |
