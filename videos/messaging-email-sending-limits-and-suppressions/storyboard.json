@@ -1,0 +1,275 @@
+{
+  "title": "Messaging: Email Sending Limits and Suppressions",
+  "output": "messaging-email-sending-limits-and-suppressions",
+  "spoken": {
+    "SMTP": "S.M.T.P.",
+    "SPF": "S.P.F.",
+    "DKIM": "D-kim",
+    "DMARC": "D-mark"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Messaging: Email Sending Limits and Suppressions",
+      "subtitle": "Send at volume without being blocked",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Mailbox providers judge every sender by how much it sends, how much bounces and how many people complain. This video shows how an email address protects itself: sending limits, warm-up, sending health, the unsubscribe link, a broadcast by email, and the suppression list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why limits and suppressions",
+      "subtitle": "A sender is judged by its history",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Gmail, Outlook and Yahoo watch how much an address sends and how steadily, how many of its emails bounce, and how many are reported as spam."
+            },
+            {
+              "id": "why-2",
+              "text": "A burst of bulk mail from a quiet address is slowed down, then sent to spam, then blocked. And the block lands on the address and its domain, not on one campaign."
+            },
+            {
+              "id": "why-3",
+              "text": "So each email address paces its bulk mail, pauses when servers push back, and never writes again to an address that bounced or complained."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Email card and one list",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Limits, warm-up and sending health are on the Email card of each address, under Interaction Center, Management, Omnichannel Addresses."
+            },
+            {
+              "id": "how-2",
+              "text": "The suppression list is one list for the whole site, under Interaction Center, Management, Email Suppressions."
+            },
+            {
+              "id": "how-3",
+              "text": "Bulk mail means broadcasts, campaign opening emails and follow-ups. A person's own replies to a customer are never held back or paused."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Sending limits and warm-up",
+      "subtitle": "Pace the bulk mail of an address",
+      "short": "Sending limits",
+      "clips": [
+        {
+          "id": "03-limits",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lim-1",
+              "text": "Open Interaction Center, Management, Omnichannel Addresses, and edit an email address. On the Email card, scroll to Sending limits."
+            },
+            {
+              "id": "lim-2",
+              "text": "Emails per hour and Emails per day cap the address. Emails per hour to one domain caps what one mailbox provider receives, and Seconds between emails spaces the sends. Zero means no limit."
+            },
+            {
+              "id": "lim-3",
+              "text": "Bulk mail over a limit does not fail. It waits its turn and goes out later, at the address's pace. Automated replies wait for room under the hourly and daily limits."
+            },
+            {
+              "id": "lim-4",
+              "text": "Warm up this address is for an address with no sending history. The daily limit starts at First day's emails, and doubles every day until it reaches Emails per day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Sending health and pauses",
+      "subtitle": "Bounces, complaints and Resume",
+      "short": "Sending health",
+      "clips": [
+        {
+          "id": "04-health",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "hlt-1",
+              "text": "Sending health, last 7 days, shows what the address sent, how much bounced, how many spam complaints came back, and where it stands against its limits. A badge says Healthy, Needs attention or Poor."
+            },
+            {
+              "id": "hlt-2",
+              "text": "Pause bulk sending when bounces or spam complaints run high stops broadcasts and campaigns once five percent of the week's emails bounce, or three in a thousand are reported as spam."
+            }
+          ]
+        },
+        {
+          "id": "04-paused",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "hlt-3",
+              "text": "A paused address shows Bulk sending paused, with the reason. A mail server that asks the address to slow down pauses it for a while by itself, and the held mail goes out when the pause ends."
+            },
+            {
+              "id": "hlt-4",
+              "text": "After a pause for poor health, remove the addresses that bounce, tick Resume bulk sending when I save, and save. Health is then measured from that moment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The unsubscribe link",
+      "subtitle": "Required of bulk senders",
+      "short": "The unsubscribe link",
+      "clips": [
+        {
+          "id": "05-unsubscribe",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "uns-1",
+              "text": "Add an unsubscribe link to bulk and campaign email is ticked on every address. Broadcasts, campaign opening emails and follow-ups carry the link. Replies in a conversation never do."
+            },
+            {
+              "id": "uns-2",
+              "text": "Under Send through, bulk mail needs The address's own SMTP server. Only that way of sending adds the one-click unsubscribe header the large mailbox providers require, and the card warns you when the address uses the site's email service."
+            }
+          ]
+        },
+        {
+          "id": "05-optout",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "uns-3",
+              "text": "The link opens the site's e-mail preferences page. A customer who unsubscribes there is opted out of email, and every contact with that address is marked Do not email."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "A broadcast by email",
+      "subtitle": "Subject, progress and skipped people",
+      "short": "Broadcast by email",
+      "clips": [
+        {
+          "id": "06-broadcast",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bro-1",
+              "text": "A broadcast by email is made like one by text, under Messaging, Broadcasts. Give it a name, and under Send from choose an email address: a Subject line appears above the Message. Pick the recipients, then type the subject and the message."
+            },
+            {
+              "id": "bro-2",
+              "text": "Queue it, and the list shows its progress: Sent, Queued for emails held back by the limits or waiting for a retry, Failed, and Skipped for people who opted out. The status reads Sending until the queued emails have gone out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The suppression list",
+      "subtitle": "Addresses nothing is sent to",
+      "short": "Email Suppressions",
+      "clips": [
+        {
+          "id": "07-suppressions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sup-1",
+              "text": "Open Interaction Center, Management, Email Suppressions. Nothing is sent to these addresses, from any of your email addresses."
+            },
+            {
+              "id": "sup-2",
+              "text": "Each row shows why it is here: Bounced, Kept bouncing, Spam complaint or Added by hand, and since when. Bounces and complaints add addresses by themselves."
+            },
+            {
+              "id": "sup-3",
+              "text": "Add an Address suppresses one by hand. Enter the Email address and a Note, and click Suppress."
+            },
+            {
+              "id": "sup-4",
+              "text": "Remove takes an address off the list so it can be emailed again. Do that only when you know the address works. Tick several rows to remove them together."
+            },
+            {
+              "id": "sup-5",
+              "text": "To carry the list to another site, open Tools, Deployments, Plans, and add the Email Suppression List step to a plan. It exports every suppressed address with its reason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "What you set up outside",
+      "subtitle": "Three habits of a good sender",
+      "clips": [
+        {
+          "id": "08-outside",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "out-1",
+              "text": "Authenticate your sending domain with your provider: SPF, DKIM and DMARC. Large mailbox providers refuse bulk mail without them."
+            },
+            {
+              "id": "out-2",
+              "text": "Send campaigns through a sending service, set as the address's own SMTP server, and connect its bounce and complaint webhook."
+            },
+            {
+              "id": "out-3",
+              "text": "Keep campaign mail on its own address, so a campaign that goes badly cannot hurt the address customers reply to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Limits pace your bulk mail, pauses protect the address, and the suppression list remembers who must not be written to. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
