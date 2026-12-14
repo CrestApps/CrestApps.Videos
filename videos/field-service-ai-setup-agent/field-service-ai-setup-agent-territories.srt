@@ -1,0 +1,28 @@
+1
+00:00:03,195 --> 00:00:08,673
+Ask which territory covers postal code 0 2 1 3 9, and it answers Cambridge.
+
+2
+00:00:08,673 --> 00:00:13,814
+A street address is first looked up with your maps provider, which can
+
+3
+00:00:13,814 --> 00:00:15,505
+be a billable call.
+
+4
+00:00:19,269 --> 00:00:24,356
+Ask for a territory, Somerville, under Boston, with three postal codes.
+
+5
+00:00:24,356 --> 00:00:28,319
+It is in Field Service, Territories, under its parent.
+
+6
+00:00:29,023 --> 00:00:33,503
+When it changes a territory, the members you don't mention are kept.
+
+7
+00:00:33,503 --> 00:00:37,803
+When it deletes one, the child territories move up to its parent.
+
