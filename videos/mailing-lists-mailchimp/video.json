@@ -1,0 +1,93 @@
+{
+  "title": "Mailchimp: Keep a Mailing List in a Mailchimp Audience | CrestApps for Orchard Core",
+  "description": "Many teams send their newsletter with Mailchimp while people sign up on the website, and copying addresses by hand misses unsubscribes. The Mailing Lists Mailchimp feature (a preview) of CrestApps for Orchard Core keeps a mailing list in a Mailchimp audience: each change on the site goes to Mailchimp, and unsubscribes, bounces and confirmations made in Mailchimp come back by webhook and a daily check. This video connects the site with an API key kept as a secret, moves a list to Mailchimp, walks through the Mailchimp card (audience, tags, merge fields, confirmation e-mail, webhook), and reads the sync states of members, including Retry sync.\n\nIn this video:\n• Why connect Mailchimp\n• A connection, then a card on each list\n• Connect the site: the Mailchimp card of the settings\n• Move a list to Mailchimp: provider, audience and tags\n• Confirmation e-mail and webhook\n• Follow the sync: syncing, waiting and not synced\n• What moves, and what does not",
+  "hashtags": [
+    "OrchardCore",
+    "EmailMarketing",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "Mailchimp",
+    "Mailchimp audience",
+    "mailing lists",
+    "newsletter",
+    "email marketing",
+    "webhook",
+    "sync subscribers",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "CRM and Omnichannel",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:14",
+      "title": "Why connect Mailchimp"
+    },
+    {
+      "time": "0:42",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:20",
+      "title": "Connect the site"
+    },
+    {
+      "time": "2:03",
+      "title": "Move a list to Mailchimp"
+    },
+    {
+      "time": "3:22",
+      "title": "Confirmation and webhook"
+    },
+    {
+      "time": "4:19",
+      "title": "Follow the sync"
+    },
+    {
+      "time": "5:08",
+      "title": "Good to know"
+    },
+    {
+      "time": "5:36",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Keep a mailing list in Mailchimp (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/mailing-lists/mailchimp"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/mailing-lists-mailchimp"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.MailingLists.Mailchimp"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/mailing-lists/mailchimp.md",
+    "src/CrestApps.Docs/docs/modules/mailing-lists-mailchimp.md"
+  ],
+  "length": "5:46",
+  "produced": "2026-12-14"
+}
