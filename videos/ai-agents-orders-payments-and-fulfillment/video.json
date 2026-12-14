@@ -1,0 +1,112 @@
+{
+  "title": "Store AI Agents: Orders, Refunds, Shipments and Bookings by Chat | CrestApps for Orchard Core",
+  "description": "A customer asks where an order is, and the answer is spread over the order, its payment and its shipments. Then comes the fix: ship it, refund it, or issue a gift card. CrestApps Orders, Shipping and Bookings add AI agents that read those records, explain what is holding an order, and make the change from the admin chat, within the permissions of the person who asks.\n\nIn this video:\n• Why order agents, and how the agents, their features and the AI profile fit together\n• Give an assistant the agents: the four agents on the Capabilities tab of an AI profile\n• Ask about orders: orders paid but not shipped, why an order is stuck, and a draft order\n• Ship an order: what an order still has to ship, and a shipment marked shipped with a carrier and tracking number\n• Refunds and gift cards: preview a refund, issue a gift card, and the other jobs of the Payments Agent\n• Ask about bookings: upcoming bookings with the balance owed, and the dates of a bookable product\n• Who may use the agents: the Access AI agent permissions on a role, and the person's own order permissions",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "CrestApps",
+    "Ecommerce"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI agent",
+    "AI assistant",
+    "admin chat",
+    "orders",
+    "refunds",
+    "shipments",
+    "tracking number",
+    "gift cards",
+    "bookings",
+    "order management",
+    "ecommerce",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Commerce and Store",
+    "Payments, Orders and Fulfillment"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:15",
+      "title": "Why order agents"
+    },
+    {
+      "time": "0:45",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:22",
+      "title": "Give an assistant the agents"
+    },
+    {
+      "time": "1:52",
+      "title": "Ask about orders"
+    },
+    {
+      "time": "2:38",
+      "title": "Ship an order"
+    },
+    {
+      "time": "3:21",
+      "title": "Refunds and gift cards"
+    },
+    {
+      "time": "4:05",
+      "title": "Ask about bookings"
+    },
+    {
+      "time": "4:31",
+      "title": "Who may use the agents"
+    },
+    {
+      "time": "4:50",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Tools, Agents and Connections (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/tools-and-agents"
+    },
+    {
+      "label": "Carts and orders (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/carts-and-orders"
+    },
+    {
+      "label": "Shipping (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/shipping"
+    },
+    {
+      "label": "AI tools (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/ai/tools"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Orders"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/tools-and-agents.md",
+    "src/CrestApps.Docs/docs/modules/carts-and-orders.md",
+    "src/CrestApps.Docs/docs/modules/shipping.md",
+    "src/CrestApps.Docs/docs/modules/bookings.md"
+  ],
+  "length": "5:01",
+  "produced": "2026-12-14"
+}

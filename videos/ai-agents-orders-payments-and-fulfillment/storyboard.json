@@ -1,0 +1,233 @@
+{
+  "title": "Store AI Agents: Orders, Payments, Fulfillment and Bookings",
+  "output": "ai-agents-orders-payments-and-fulfillment",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Store AI Agents: Orders, Payments, Fulfillment and Bookings",
+      "subtitle": "Ask an assistant why an order is stuck, ship it, and issue a gift card",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Orders, payments, shipping and bookings each come with an AI agent. This video gives an assistant those four agents, then asks it about a stuck order, ships it, issues a gift card and looks up a booking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why order agents",
+      "subtitle": "Where is my order, answered in one place",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A customer writes: where is my order? To answer, you open the order, then its payment, then its shipments, and read three pages."
+            },
+            {
+              "id": "why-2",
+              "text": "Then you ship it, or refund it, or make a gift card to say sorry. Each of those is another page and another form."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the order agents reads the same records, explains what is holding an order, and makes the change when you ask."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Four agents, and the features their tools need",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Orders adds the Orders Agent and the Payments Agent, Shipping adds the Fulfillment Agent, and Bookings adds the Bookings Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "An agent only has the tools whose features are on. Return tools need Returns, gift card tools need Gift Cards, and carrier labels need a carrier."
+            },
+            {
+              "id": "how-3",
+              "text": "You tick the agents on the Capabilities tab of an AI profile. Tools that email a customer, move money or cannot be undone ask you first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Tick them on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, edit the profile your staff chats with, and open the Capabilities tab. Under Agents, tick Orders Agent, Payments Agent, Fulfillment Agent and Bookings Agent."
+            },
+            {
+              "id": "ag-2",
+              "text": "Each description says which jobs the agent takes. The assistant reads them, and hands an order question to the Orders Agent and a refund to the Payments Agent. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about orders",
+      "subtitle": "Find them, explain them, draft one",
+      "short": "orders",
+      "clips": [
+        {
+          "id": "04-orders",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ord-1",
+              "text": "Open the assistant on Commerce, Orders, and ask which orders are paid but not shipped. The Orders Agent lists them with their number, customer and total."
+            },
+            {
+              "id": "ord-2",
+              "text": "Ask why Jamie Chen's order has not shipped. The agent runs a diagnosis on the order, and says in plain words where it stands: paid, and not shipped yet."
+            },
+            {
+              "id": "ord-3",
+              "text": "Ask for a draft order: two Steel Water Bottles for Priya Patel. The draft appears in the Orders list, ready to review. The agent also changes drafts and quotes, cancels orders, and handles return requests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ship an order",
+      "subtitle": "What is left to ship, and a shipment with tracking",
+      "short": "fulfillment",
+      "clips": [
+        {
+          "id": "05-fulfillment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ful-1",
+              "text": "Ask what Jamie's order still has to ship. The Fulfillment Agent lists the lines that are waiting, and the shipments the order already has."
+            },
+            {
+              "id": "ful-2",
+              "text": "Ask it to ship everything with Contoso Freight and a tracking number. Shipping can email the buyer, so the assistant asks first: click Allow. On the order, the shipment shows as shipped, with the carrier and the number."
+            },
+            {
+              "id": "ful-3",
+              "text": "It also marks a shipment delivered or returned, tests the shipping rates of a destination, and sends a paid order to a fulfillment partner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Refunds and gift cards",
+      "subtitle": "A preview first, then the action",
+      "short": "payments",
+      "clips": [
+        {
+          "id": "06-payments",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pay-1",
+              "text": "Ask for a preview of a full refund of Marcus Hill's order. The Payments Agent shows what would go back to the customer, and refunds nothing until you ask for it."
+            },
+            {
+              "id": "pay-2",
+              "text": "Ask for a fifty dollar gift card for Jamie Chen, without emailing it. A gift card is money the holder can spend, so the assistant asks first. Click Allow, and the card is under Commerce, Gift Cards."
+            },
+            {
+              "id": "pay-3",
+              "text": "The same agent lists payment attempts and payment issues and settles them, and adjusts a customer's store credit or loyalty points."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Ask about bookings",
+      "subtitle": "Upcoming bookings and the dates of a product",
+      "short": "bookings",
+      "clips": [
+        {
+          "id": "07-bookings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "book-1",
+              "text": "Ask which bookings are coming up. The Bookings Agent lists them with the customer, the date and the status, and marks one completed or no-show when you say so."
+            },
+            {
+              "id": "book-2",
+              "text": "Ask which dates the Alpine Lakes Tour has. It lists each departure with its capacity and price, and it adds a date or closes one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Each agent has its own permission on a role, such as Access AI agent - Payments Agent, under Access Control, Roles. The tools still check the person: someone who may not refund orders cannot refund through the assistant either."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the order agents on an assistant, and a stuck order, a shipment, a refund preview or a gift card is one question away. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
