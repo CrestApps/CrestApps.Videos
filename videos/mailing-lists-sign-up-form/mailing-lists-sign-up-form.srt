@@ -1,0 +1,248 @@
+1
+00:00:01,000 --> 00:00:05,201
+The Mailing List Sign-up widget puts a newsletter form on your site.
+
+2
+00:00:05,201 --> 00:00:09,629
+This video adds the form, shows what visitors see, and follows a sign-up
+
+3
+00:00:09,629 --> 00:00:11,730
+until the address is confirmed.
+
+4
+00:00:16,330 --> 00:00:19,630
+A newsletter grows where visitors can join it:
+
+5
+00:00:19,630 --> 00:00:23,310
+in the footer, beside an article, on a landing page.
+
+6
+00:00:24,060 --> 00:00:29,054
+An open form attracts robots, and a careless one tells a stranger whether
+
+7
+00:00:29,054 --> 00:00:31,520
+an address is already subscribed.
+
+8
+00:00:32,270 --> 00:00:37,076
+The widget keeps robots out, answers every visitor with the same message, and
+
+9
+00:00:37,076 --> 00:00:39,450
+records what each person agreed to.
+
+10
+00:00:43,650 --> 00:00:47,842
+The form comes with the Mailing List Sign-up Widget feature.
+
+11
+00:00:47,842 --> 00:00:49,939
+You add it like any widget:
+
+12
+00:00:49,939 --> 00:00:53,750
+in a layer under Design, Widgets, or in a page's flow.
+
+13
+00:00:54,500 --> 00:00:57,816
+One card, Sign-up form, holds its settings:
+
+14
+00:00:57,816 --> 00:01:02,350
+the lists it offers, its wording, and a name for where it is.
+
+15
+00:01:03,100 --> 00:01:07,871
+After a sign-up, each list does what its Confirmation card says:
+
+16
+00:01:07,871 --> 00:01:11,620
+a confirmation e-mail, or a subscription at once.
+
+17
+00:01:15,821 --> 00:01:21,174
+Open Design, Widgets, and add a Mailing List Sign-up widget to the Footer zone.
+
+18
+00:01:21,174 --> 00:01:23,881
+Its editor has the Sign-up form card.
+
+19
+00:01:30,663 --> 00:01:34,488
+Under Mailing lists, tick the lists the form offers.
+
+20
+00:01:34,488 --> 00:01:39,830
+One list is joined at once; with several, visitors tick the ones they want.
+
+21
+00:01:39,830 --> 00:01:42,403
+A list that is off is marked off.
+
+22
+00:01:42,853 --> 00:01:45,680
+Heading and Text appear above the form.
+
+23
+00:01:45,680 --> 00:01:49,953
+Button label is the button's text; leave it empty for Sign up.
+
+24
+00:01:51,494 --> 00:01:55,354
+Tick Ask for the person's name to add a name box to the form.
+
+25
+00:01:55,805 --> 00:01:59,618
+Sign-up place is a name for where the form is, such as footer.
+
+26
+00:01:59,618 --> 00:02:03,431
+The people it signs up keep it, so you can compare sign-ups by
+
+27
+00:02:03,431 --> 00:02:04,945
+where they came from.
+
+28
+00:02:05,397 --> 00:02:09,721
+After signing up is what the visitor reads once they send the form.
+
+29
+00:02:09,721 --> 00:02:13,867
+Leave it empty for the default message, then publish the widget.
+
+30
+00:02:18,072 --> 00:02:24,041
+On the storefront, the form shows your heading and text, then Your name and Your e-mail.
+
+31
+00:02:24,041 --> 00:02:27,532
+For a signed-in visitor, the e-mail is filled in.
+
+32
+00:02:27,984 --> 00:02:32,037
+With one list, the list's consent text is under the boxes.
+
+33
+00:02:32,037 --> 00:02:36,787
+With several, Choose what you want to receive lists each one with its
+
+34
+00:02:36,787 --> 00:02:39,004
+description and consent text.
+
+35
+00:02:39,454 --> 00:02:42,944
+The visitor types an address and clicks the button.
+
+36
+00:02:42,944 --> 00:02:46,739
+The form is replaced by your message, or by the default:
+
+37
+00:02:46,739 --> 00:02:47,718
+Thank you!
+
+38
+00:02:47,718 --> 00:02:52,554
+If your address needs to be confirmed, we sent you an e-mail with a link.
+
+39
+00:02:53,005 --> 00:02:57,485
+The message is the same whether the address is a first sign-up, already
+
+40
+00:02:57,485 --> 00:03:01,266
+on the list, or refused, so nobody can use the form to find
+
+41
+00:03:01,266 --> 00:03:02,895
+out who is subscribed.
+
+42
+00:03:03,346 --> 00:03:07,353
+The form answers differently only when something is missing:
+
+43
+00:03:07,353 --> 00:03:12,636
+an address that is not valid, a challenge that was not passed, or no list ticked.
+
+44
+00:03:16,837 --> 00:03:21,775
+On a double opt-in list, the member is Pending and gets an e-mail with a link.
+
+45
+00:03:21,775 --> 00:03:25,067
+The link opens the page Confirm Your Subscription.
+
+46
+00:03:25,631 --> 00:03:28,109
+Opening the page changes nothing.
+
+47
+00:03:28,109 --> 00:03:33,891
+The person clicks Confirm, so a mail scanner that opens every link subscribes nobody.
+
+48
+00:03:34,343 --> 00:03:39,764
+The page then says Thank you, you're subscribed, with the list and the address.
+
+49
+00:03:39,764 --> 00:03:43,463
+In the admin, the member is Subscribed and Verified.
+
+50
+00:03:43,913 --> 00:03:48,457
+A link that expired, or that a later one replaced, says it doesn't
+
+51
+00:03:48,457 --> 00:03:51,613
+work any more and offers Send Me a New Link.
+
+52
+00:03:55,813 --> 00:03:59,462
+The form has a hidden field that only robots fill in.
+
+53
+00:03:59,462 --> 00:04:03,853
+A form sent with it is answered as if it worked, and adds nobody.
+
+54
+00:04:04,603 --> 00:04:09,945
+With ReCaptcha turned on and its keys set, every visitor passes a challenge.
+
+55
+00:04:09,945 --> 00:04:13,463
+Until then, the widget's editor shows a warning.
+
+56
+00:04:14,213 --> 00:04:18,269
+A visitor can send the form ten times in ten minutes, and one
+
+57
+00:04:18,269 --> 00:04:23,233
+address gets at most three confirmation e-mails per list in fifteen minutes.
+
+58
+00:04:23,983 --> 00:04:27,923
+A form signs people up only while its widget is published, and only
+
+59
+00:04:27,923 --> 00:04:30,243
+for lists that are offered to people.
+
+60
+00:04:32,243 --> 00:04:36,846
+One widget puts a newsletter form anywhere on your site, and every sign-up
+
+61
+00:04:36,846 --> 00:04:39,147
+arrives with its proof of consent.
+
+62
+00:04:39,147 --> 00:04:40,643
+Thanks for watching.
+
