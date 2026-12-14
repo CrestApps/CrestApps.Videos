@@ -174,6 +174,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Work Orders: Create a Job and Work It to Completion](videos/field-service-work-orders) | 6:02 | [https://youtu.be/BKEYvbQ1oMI](https://youtu.be/BKEYvbQ1oMI) | CrestApps/CrestApps.OrchardCore |
 | [Work Orders from Bookings, Calls and Service Agreements](videos/field-service-work-orders-from-bookings-and-agreements) | 5:33 | [https://youtu.be/DlK_q1ZaARQ](https://youtu.be/DlK_q1ZaARQ) | CrestApps/CrestApps.OrchardCore |
 | [Work Orders: Set Up Service Levels, Checklists and Job Types](videos/field-service-work-orders-setup) | 6:31 | [https://youtu.be/zntrK_qPZt0](https://youtu.be/zntrK_qPZt0) | CrestApps/CrestApps.OrchardCore |
+| [Field Service: Workflow Events and AI Tools for Work Orders and Visits](videos/field-service-workflows-and-ai) | 5:29 | [https://youtu.be/CeIa9Aypxc4](https://youtu.be/CeIa9Aypxc4) | CrestApps/CrestApps.OrchardCore |
 | [Fundraising: Run a Donation Campaign With Tax Receipts](videos/fundraising) | 5:14 | [https://youtu.be/cadjonCpk1k](https://youtu.be/cadjonCpk1k) | CrestApps/CrestApps.OrchardCore |
 | [Territories and Maps: Service Areas, Geocoding and Travel Times](videos/geo-territories) | 6:13 | [https://youtu.be/J2d9y5toAzc](https://youtu.be/J2d9y5toAzc) | CrestApps/CrestApps.OrchardCore |
 | [Gift Cards: Sell, Issue and Pay with a Code](videos/gift-cards) | 6:21 | [https://youtu.be/eXgOhLnrcYg](https://youtu.be/eXgOhLnrcYg) | CrestApps/CrestApps.OrchardCore |
