@@ -1,0 +1,236 @@
+{
+  "title": "Exchange rates",
+  "output": "exchange-rates",
+  "spoken": {
+    "USD": "U.S.D.",
+    "EUR": "E.U.R.",
+    "GBP": "G.B.P."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Exchange rates",
+      "subtitle": "What each invoice is worth in the currency you report in",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "When you bill in more than one currency, each invoice should record what it was worth in the currency you report in. This video shows the reporting currency, the list of rates, and where a rate ends up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why exchange rates",
+      "subtitle": "Totals in several currencies do not add up",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A business that bills in dollars, euros and pounds ends the month with three totals that cannot be added together."
+            },
+            {
+              "id": "why-2",
+              "text": "To report in one currency, each invoice has to be converted at the rate of the day it was issued, not at today's rate."
+            },
+            {
+              "id": "why-3",
+              "text": "Exchange Rates keeps a dated rate for each currency. An invoice copies the rate of its day when it is issued, and keeps it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One settings page and one list",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The feature is called Exchange Rates. It adds two pages, and both need the permission Manage exchange rates."
+            },
+            {
+              "id": "how-2",
+              "text": "Settings, Commerce, Exchange Rates holds the reporting currency, and the provider that fetches rates when your site has one."
+            },
+            {
+              "id": "how-3",
+              "text": "Commerce, Exchange Rates is the list of rates: one row for each pair of currencies and each day a rate starts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The reporting currency",
+      "subtitle": "Settings, Commerce, Exchange Rates",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Commerce, Exchange Rates. Reporting currency is the three-letter code of the currency the store reports in, such as USD."
+            },
+            {
+              "id": "set-2",
+              "text": "Fetch rates from names a rate provider, when one is installed on your site. Without one, the list offers a single choice: Nowhere, rates are entered by hand."
+            },
+            {
+              "id": "set-3",
+              "text": "Currencies to fetch lists the codes a provider fetches each day, separated by commas. Rates you enter by hand are never replaced. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Add a rate",
+      "subtitle": "Currency, Converts to, Rate and From",
+      "short": "add",
+      "clips": [
+        {
+          "id": "04-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "Open Commerce, Exchange Rates, and click Add Exchange Rate. The form has one card, The Rate, with four fields."
+            },
+            {
+              "id": "add-2",
+              "text": "Currency is the currency the rate converts, here EUR. Converts to is filled in with your reporting currency, and that is usually what you want."
+            },
+            {
+              "id": "add-3",
+              "text": "Rate is what one unit of the currency is worth in the other. Enter 1.08 when one euro is worth one dollar and eight cents."
+            },
+            {
+              "id": "add-4",
+              "text": "From is the day the rate takes effect. It holds until a later rate of the same two currencies. Click Save, and the message says documents issued from that day on use it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The list of rates",
+      "subtitle": "One rate per pair and day",
+      "short": "list",
+      "clips": [
+        {
+          "id": "05-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Each row shows the pair, such as EUR to USD, what one unit is worth, and the day the rate holds from. The latest day is at the top."
+            },
+            {
+              "id": "list-2",
+              "text": "When the rate moves, add another one for the same pair with a later day. Both stay in the list, and the earlier one still answers for the days before."
+            },
+            {
+              "id": "list-3",
+              "text": "A pair has one rate per day. Add a second one for the same day, and the form tells you to change the existing rate instead."
+            },
+            {
+              "id": "list-4",
+              "text": "A rate that a provider fetched shows the provider's name on its row. Once you edit it, it counts as entered by hand."
+            },
+            {
+              "id": "list-5",
+              "text": "Click Edit to correct a rate, or Delete to remove it. Either way, documents issued already keep the rate they were issued with."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Where a rate ends up",
+      "subtitle": "On the invoice and on the ledger",
+      "short": "used",
+      "clips": [
+        {
+          "id": "06-used",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "Here is a draft invoice in euros. Invoices have their own videos. Click Issue, and the invoice records the rate of its issue day."
+            },
+            {
+              "id": "use-2",
+              "text": "On the issued invoice, beside Ledger, click Open the transaction. The ledger entry has a line Exchange rate: one EUR equals 1.08 USD."
+            },
+            {
+              "id": "use-3",
+              "text": "That line is a copy. Change the rate in the list afterwards, and this entry stays as it is. An invoice in a currency with no rate is issued without one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Good to know",
+      "subtitle": "One way is enough, reports, and moving rates",
+      "clips": [
+        {
+          "id": "07-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "You need each pair one way only. A rate from euros to dollars also converts dollars to euros."
+            },
+            {
+              "id": "know-2",
+              "text": "In the Report Builder, invoices offer the fields Exchange rate, Total in reporting currency and Still due in reporting currency, so one report can add up several currencies."
+            },
+            {
+              "id": "know-3",
+              "text": "With a provider chosen, the site fetches the day's rates by itself. A deployment plan carries every rate to another site with the step Exchange rates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "A reporting currency, a dated rate for each currency you bill in, and every invoice keeps the rate of its day. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
