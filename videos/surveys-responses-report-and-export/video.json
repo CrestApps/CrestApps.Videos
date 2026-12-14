@@ -1,0 +1,94 @@
+{
+  "title": "Surveys: Export Responses to CSV or Excel, and Track Who Answered | CrestApps for Orchard Core",
+  "description": "Sooner or later someone asks for the raw data: every response in one table, in a file they can open in Excel. Someone else asks who has not answered yet, and a manager wants last week's numbers without opening each survey. The CrestApps Surveys module covers all three with reports: Survey Responses lists every response with a column per question and exports it to CSV or Excel, Survey Participation shows who in an audience has completed a survey, and Survey Activity counts responses across surveys, also as a dashboard widget. For anything else, the Surveys data source feeds the Report Builder and data pipelines.\n\nIn this video:\n• Why a table of responses, and how the reports are organized\n• The Survey Responses report: one row per response, a column per question\n• The Status and Page filters, and the colors of scores\n• Export to CSV or Excel\n• Survey Participation: who has answered and who has not\n• Survey Activity, and its dashboard widget\n• The Surveys data source in the Report Builder and data pipelines",
+  "hashtags": [
+    "OrchardCore",
+    "Surveys",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "surveys",
+    "export survey responses",
+    "CSV",
+    "Excel",
+    "survey participation",
+    "survey reports",
+    "Report Builder",
+    "dashboard widget",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Reports and Data",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why a responses report"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:30",
+      "title": "The Survey Responses report"
+    },
+    {
+      "time": "2:44",
+      "title": "Export to CSV or Excel"
+    },
+    {
+      "time": "3:30",
+      "title": "Who has answered"
+    },
+    {
+      "time": "4:19",
+      "title": "Activity across surveys"
+    },
+    {
+      "time": "4:57",
+      "title": "Your own reports"
+    },
+    {
+      "time": "5:47",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Export responses (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/surveys/export"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/surveys/data-pipelines"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Surveys"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/surveys/export.md",
+    "src/CrestApps.Docs/docs/user-manual/surveys/view-results.md",
+    "src/CrestApps.Docs/docs/modules/surveys/data-pipelines.md"
+  ],
+  "length": "5:59"
+}
