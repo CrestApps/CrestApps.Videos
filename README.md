@@ -262,7 +262,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Messaging: Read and Answer Customer Email in the Shared Inbox](videos/messaging-email-inbox) | 4:51 | [https://youtu.be/19xhbRno66o](https://youtu.be/19xhbRno66o) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Email Sending Limits, Warm-Up and the Suppression List](videos/messaging-email-sending-limits-and-suppressions) | 6:38 | [https://youtu.be/cdiHRQfBaTw](https://youtu.be/cdiHRQfBaTw) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Set Up the Email Channel, Addresses and Entry Points](videos/messaging-email-setup) | 6:57 | [https://youtu.be/vj8AhTR15f0](https://youtu.be/vj8AhTR15f0) | CrestApps/CrestApps.OrchardCore |
-| [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 6:38 | [https://youtu.be/Tk8ChfZiVNs](https://youtu.be/Tk8ChfZiVNs) | CrestApps/CrestApps.OrchardCore |
+| [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 6:38 | [https://youtu.be/tvDAjz8H9dw](https://youtu.be/tvDAjz8H9dw) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Inbox Filters: One Person, One Queue, One Campaign](videos/messaging-inbox-filters) | 4:09 | [https://youtu.be/FGw3hu5w6M0](https://youtu.be/FGw3hu5w6M0) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing Rules: Give Unowned Conversations to an Agent](videos/messaging-routing-rules) | 5:30 | [https://youtu.be/BV_IAOvmhVA](https://youtu.be/BV_IAOvmhVA) | CrestApps/CrestApps.OrchardCore |
