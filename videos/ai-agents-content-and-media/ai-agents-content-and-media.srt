@@ -1,0 +1,340 @@
+1
+00:00:01,000 --> 00:00:05,133
+The site comes with AI agents that look after its content.
+
+2
+00:00:05,133 --> 00:00:09,654
+This video gives an assistant six of them, then asks it to write
+
+3
+00:00:09,654 --> 00:00:14,627
+and publish pages, add fields, fill a menu, tidy the media library, add
+
+4
+00:00:14,627 --> 00:00:17,340
+a redirect and build a search index.
+
+5
+00:00:21,940 --> 00:00:24,844
+Running a site is full of small jobs.
+
+6
+00:00:24,844 --> 00:00:29,098
+Post the holiday hours, add a field to a type, put a page
+
+7
+00:00:29,098 --> 00:00:33,150
+in the menu, rename an image, redirect an old address.
+
+8
+00:00:33,900 --> 00:00:37,929
+Each one lives on its own admin screen, and each screen has its
+
+9
+00:00:37,929 --> 00:00:39,388
+own way of working.
+
+10
+00:00:39,388 --> 00:00:42,950
+Doing them all takes longer than knowing what you want.
+
+11
+00:00:43,700 --> 00:00:47,473
+With the content agents, you say what you want in the admin chat.
+
+12
+00:00:47,473 --> 00:00:51,352
+The assistant does it on the same screens' rules, and you check the
+
+13
+00:00:51,352 --> 00:00:52,680
+result on the page.
+
+14
+00:00:56,880 --> 00:01:02,872
+With the Orchard Core AI Agent feature on, each part of the site adds its agent:
+
+15
+00:01:02,872 --> 00:01:09,770
+Contents adds the Content Agent, Content Types the Content Type Agent, Media the Media Agent.
+
+16
+00:01:10,520 --> 00:01:16,004
+Menus, taxonomies and the home page belong to the Site Structure Agent.
+
+17
+00:01:16,004 --> 00:01:22,415
+Sitemaps, robots.txt, URL rewriting and structured data belong to the SEO Agent, and
+
+18
+00:01:22,415 --> 00:01:26,190
+search indexes and queries to the Search Agent.
+
+19
+00:01:26,940 --> 00:01:30,332
+An agent only gets the tools whose features are on.
+
+20
+00:01:30,332 --> 00:01:34,675
+You tick agents on the Capabilities tab of an AI profile, which the
+
+21
+00:01:34,675 --> 00:01:36,520
+AI agents video explains.
+
+22
+00:01:40,708 --> 00:01:47,063
+Open Artificial Intelligence, Profiles, and edit Admin Assistant, the profile of the admin chat.
+
+23
+00:01:47,063 --> 00:01:51,861
+On the Capabilities tab, type agent in Search agents, and the agents of
+
+24
+00:01:51,861 --> 00:01:55,038
+this site are listed with what each one does.
+
+25
+00:01:58,400 --> 00:02:05,842
+Tick Content Agent, Content Type Agent, Site Structure Agent, Media Agent, SEO Agent and Search Agent.
+
+26
+00:02:05,842 --> 00:02:11,078
+Their tools leave the Tools list below, because the agents bring them.
+
+27
+00:02:11,078 --> 00:02:12,250
+Click Save.
+
+28
+00:02:16,452 --> 00:02:21,472
+On Content, Content Items, open the assistant with the round button, and ask
+
+29
+00:02:21,472 --> 00:02:23,798
+which articles are still drafts.
+
+30
+00:02:23,798 --> 00:02:29,002
+A card shows the hand-off to the Content Agent, and the answer names the draft.
+
+31
+00:02:32,226 --> 00:02:37,024
+Ask it to write an article called Holiday hours, with the closing times,
+
+32
+00:02:37,024 --> 00:02:38,500
+and to publish it.
+
+33
+00:02:38,500 --> 00:02:44,036
+It answers with a link, and the list behind the chat shows the article as published.
+
+34
+00:02:44,487 --> 00:02:48,419
+Ask it to add the Sunday hours to Opening hours, and publish.
+
+35
+00:02:48,419 --> 00:02:49,768
+Open the article:
+
+36
+00:02:49,768 --> 00:02:53,347
+the body has the extra line, and the rest is as it was.
+
+37
+00:02:53,957 --> 00:03:00,229
+The same agent clones, unpublishes and schedules items, lists, compares and restores their
+
+38
+00:03:00,229 --> 00:03:02,777
+versions, and works with widgets.
+
+39
+00:03:02,777 --> 00:03:06,697
+Deleting an item or a draft waits for you to allow it.
+
+40
+00:03:10,904 --> 00:03:15,243
+Ask the assistant to add a Location text field and a Starts date
+
+41
+00:03:15,243 --> 00:03:17,660
+and time field to the Event type.
+
+42
+00:03:17,660 --> 00:03:22,184
+The Content Type Agent reads the type first, then adds both fields.
+
+43
+00:03:22,635 --> 00:03:27,363
+Open Content, Content Definition, Content Types, and edit Event.
+
+44
+00:03:27,363 --> 00:03:29,862
+The two fields are on its part.
+
+45
+00:03:29,862 --> 00:03:33,374
+Removing a field, a part or a whole type asks:
+
+46
+00:03:33,374 --> 00:03:34,995
+Allow this action?
+
+47
+00:03:39,196 --> 00:03:44,601
+Ask it to put Opening hours, Holiday hours and Returns policy in the Main Menu.
+
+48
+00:03:44,601 --> 00:03:50,006
+The Site Structure Agent finds each page and adds a menu item that links to it.
+
+49
+00:03:50,006 --> 00:03:51,278
+Open the menu:
+
+50
+00:03:51,278 --> 00:03:54,776
+the three items are there, and you click Publish.
+
+51
+00:03:58,101 --> 00:04:01,337
+Ask it to make Spring Open House the home page.
+
+52
+00:04:01,337 --> 00:04:03,658
+The card asks Allow this action?
+
+53
+00:04:03,658 --> 00:04:05,917
+Click Allow, and open the site:
+
+54
+00:04:05,917 --> 00:04:09,641
+the event is the home page, under the three menu items.
+
+55
+00:04:11,041 --> 00:04:16,516
+It reads and changes taxonomy terms the same way, and the custom admin menus.
+
+56
+00:04:16,516 --> 00:04:22,321
+Deleting a menu item or a term also deletes everything under it, so it asks first.
+
+57
+00:04:26,523 --> 00:04:28,853
+Ask what is in the banners folder.
+
+58
+00:04:28,853 --> 00:04:32,523
+The Media Agent lists the files with their size and type.
+
+59
+00:04:37,761 --> 00:04:41,415
+Ask it to rename spring-banner to open-house-banner.
+
+60
+00:04:41,415 --> 00:04:43,557
+Open Content, Media Library:
+
+61
+00:04:43,557 --> 00:04:45,322
+the file has its name.
+
+62
+00:04:45,322 --> 00:04:50,551
+A move does not change content that uses the old path, and the agent says so.
+
+63
+00:04:51,002 --> 00:04:53,144
+Ask it to delete logo-old.
+
+64
+00:04:53,144 --> 00:04:57,628
+Files deleted here are gone for good, so the card asks first.
+
+65
+00:04:57,628 --> 00:05:00,842
+Allow it, and the file leaves the library.
+
+66
+00:05:05,038 --> 00:05:11,096
+Ask the assistant to redirect the address hours to Opening hours, permanently.
+
+67
+00:05:11,096 --> 00:05:16,576
+A redirect changes live requests at once, so the SEO Agent asks first.
+
+68
+00:05:16,576 --> 00:05:17,658
+Allow it.
+
+69
+00:05:21,298 --> 00:05:24,081
+Open Configuration, URL Rewriting:
+
+70
+00:05:24,081 --> 00:05:25,820
+the rule is listed.
+
+71
+00:05:25,820 --> 00:05:31,524
+Type hours after the site's address, and the browser lands on Opening hours.
+
+72
+00:05:31,524 --> 00:05:35,558
+The same agent manages sitemaps and structured data.
+
+73
+00:05:36,009 --> 00:05:42,564
+Ask the Search Agent to create a Lucene index named SiteSearch for articles and events.
+
+74
+00:05:42,564 --> 00:05:46,159
+Open Search, Indexes, and the index is there.
+
+75
+00:05:47,160 --> 00:05:50,137
+Ask it to search SiteSearch for returns.
+
+76
+00:05:50,137 --> 00:05:54,796
+It runs the search the way visitors do, and answers with the pages
+
+77
+00:05:54,796 --> 00:05:57,190
+it found, Returns policy first.
+
+78
+00:06:01,386 --> 00:06:04,910
+Open Access Control, Roles, and edit Editor.
+
+79
+00:06:04,910 --> 00:06:10,617
+Each agent has its own permission, such as Access AI agent - Content Agent.
+
+80
+00:06:10,617 --> 00:06:13,576
+Tick only the agents the role needs.
+
+81
+00:06:16,204 --> 00:06:21,966
+The tools inside an agent still check the person's own rights, as the admin page would.
+
+82
+00:06:21,966 --> 00:06:27,294
+Someone who may not manage URL rewriting asks for a redirect and gets a refusal.
+
+83
+00:06:29,294 --> 00:06:33,452
+Tick the content agents on your admin assistant, say what the site needs,
+
+84
+00:06:33,452 --> 00:06:35,505
+and check the result on the page.
+
+85
+00:06:35,505 --> 00:06:36,874
+Thanks for watching.
+
