@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:03.203 --> 00:00:07.764
+Open Design, Workflows, and edit a workflow that texts a contact.
+
+00:00:07.764 --> 00:00:10.205
+Open its Send Text Message task.
+
+00:00:10.205 --> 00:00:14.509
+From, To and Message say what is sent, and Agent can name the
+
+00:00:14.509 --> 00:00:17.143
+person the conversation belongs to.
+
+00:00:27.624 --> 00:00:29.236
+Campaign is optional.
+
+00:00:29.236 --> 00:00:33.953
+It takes an expression that gives the identifier of the campaign the text
+
+00:00:33.953 --> 00:00:37.894
+is sent for, and the conversation is moved to that campaign.
+
+00:00:38.345 --> 00:00:42.987
+Leave Campaign empty to use the campaign of the activity that started the
+
+00:00:42.987 --> 00:00:47.336
+workflow, such as the dialer call that a disposition was applied to.
+
+00:00:47.336 --> 00:00:50.275
+For most campaign workflows, empty is right.
+
