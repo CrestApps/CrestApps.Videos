@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:03.193 --> 00:00:08.380
+Open Artificial Intelligence, Tool Instances, and click Add Tool Instance.
+
+00:00:08.380 --> 00:00:11.946
+Available Sources lists the kinds you can create:
+
+00:00:11.946 --> 00:00:17.457
+an HTTP API Request, three kinds of documentation search, and a website search.
+
+00:00:17.457 --> 00:00:20.763
+More kinds appear when their features are on.
+
+00:00:21.214 --> 00:00:26.743
+Click Add on HTTP API Request, to call a web service such as your order system.
+
+00:00:26.743 --> 00:00:29.475
+In the General card, give it a Name.
+
+00:00:29.475 --> 00:00:34.484
+The AI's function name is built from it, so it cannot be changed later.
+
+00:00:34.935 --> 00:00:39.628
+The Description tells the AI what the tool is for and when to use it.
+
+00:00:39.628 --> 00:00:45.259
+Be specific, for example, looks up the status of a customer's order by order number.
+
+00:00:45.259 --> 00:00:51.015
+Between several instances of one kind, the description is how the AI tells them apart.
+
+00:00:51.466 --> 00:00:56.593
+In the Request card, enter the Base URL, the HTTP method and a Timeout.
+
+00:00:56.593 --> 00:01:01.853
+Under Model provided values, untick what the AI should not supply itself.
+
+00:01:01.853 --> 00:01:07.646
+The Parameters card, which says exactly what the tool accepts, has its own video.
+
+00:01:08.096 --> 00:01:14.065
+In the Authentication card, choose the Authentication type and enter its credentials.
+
+00:01:14.065 --> 00:01:16.755
+Your technical team provides these.
+
+00:01:16.755 --> 00:01:21.346
+A secret such as an API key is encrypted, and never shown again.
+
+00:01:21.796 --> 00:01:22.755
+Click Save.
+
+00:01:22.755 --> 00:01:27.099
+The instance appears in the list with its Source and its Function name,
+
+00:01:27.099 --> 00:01:29.186
+ready to be given to a profile.
+
