@@ -1,0 +1,237 @@
+{
+  "title": "Back Office AI Agents: Customers, Accounts, Invoices and Balances",
+  "output": "ai-agents-customers-accounts-and-billing",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Back Office AI Agents: Customers, Accounts, Invoices and Balances",
+      "subtitle": "Ask an assistant about a customer, an account, or what is owed",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Customers, business accounts and what they owe each come with an AI agent. This video gives an assistant the Customer Agent, the Account Agent, the Invoicing Agent, the Transactions Agent and the Subscriptions Agent, and asks it the questions a back office gets every day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why back office agents",
+      "subtitle": "One place to ask about a customer and a balance",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The back office answers the same questions all day. What is this customer's address? Who may order for this account? Which invoices are overdue?"
+            },
+            {
+              "id": "why-2",
+              "text": "The answers live in different places: the customer's profile, the account, the invoices, the transactions. You open each one, and copy between them."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with these agents looks in all of them, answers in the chat, and records the change you ask for."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Five agents, each with the tools of its features",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Customers adds the Customer Agent, Accounts the Account Agent, Invoicing the Invoicing Agent, Transactions the Transactions Agent, and Subscriptions the Subscriptions Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "Each agent only has the tools whose features are on. Price list tools need Accounts B2B, estimate tools need Invoicing Estimates, and payment terms need Payment Terms."
+            },
+            {
+              "id": "how-3",
+              "text": "You tick the agents on the Capabilities tab of an AI profile. Issuing or voiding an invoice, recording a payment, and changing who may buy for an account ask you first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Tick them on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, edit the profile your staff chats with, and open the Capabilities tab. Under Agents, tick Customer Agent, Account Agent, Invoicing Agent, Transactions Agent and Subscriptions Agent."
+            },
+            {
+              "id": "ag-2",
+              "text": "Click Save. The description beside each agent says which jobs it takes, and that is what the assistant reads to pick one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about a customer",
+      "subtitle": "Profile, addresses and privacy requests",
+      "short": "customers",
+      "clips": [
+        {
+          "id": "04-customers",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cus-1",
+              "text": "Open the assistant on Commerce, Customers, and ask for Jamie Chen. The Customer Agent shows the profile, the addresses and the recent orders, with store credit and loyalty points when those features are on."
+            },
+            {
+              "id": "cus-2",
+              "text": "Ask it to add a shipping address for Jamie. Open the customer, and the address is in the address book."
+            },
+            {
+              "id": "cus-3",
+              "text": "The agent also adds a person as a customer, and handles a privacy request: it exports a customer's personal data, or erases it after you allow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ask about an account",
+      "subtitle": "Members, locations and buying terms",
+      "short": "accounts",
+      "clips": [
+        {
+          "id": "05-accounts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Ask about the account Fabrikam Supply. The Account Agent gives its owner, its members and its locations, and with Accounts B2B, its payment terms, its credit limit and how much of it is used."
+            },
+            {
+              "id": "acc-2",
+              "text": "Ask it to add Priya Patel as a member of the account. Changing who may buy for an account asks you first: click Allow, and she is in the account's members list."
+            },
+            {
+              "id": "acc-3",
+              "text": "The agent also adds locations, sets the account team, and manages price lists and the business buying terms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ask about invoices",
+      "subtitle": "What is owed, and a draft invoice",
+      "short": "invoices",
+      "clips": [
+        {
+          "id": "06-invoices",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inv-1",
+              "text": "Ask what customers owe on open invoices. The Invoicing Agent sums the receivables, and lists the overdue invoices with their numbers and due dates."
+            },
+            {
+              "id": "inv-2",
+              "text": "Ask it to draft an invoice for Fabrikam Supply: ten hours of consulting at ninety dollars. The draft appears under Commerce, Invoices. Issuing it is a separate step that asks you first."
+            },
+            {
+              "id": "inv-3",
+              "text": "It also records a payment, issues a credit note, and voids or writes off an invoice. With the matching features, it sends estimates and statements, and pauses a recurring plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Balances and subscriptions",
+      "subtitle": "Transactions, notes and recurring billing",
+      "short": "balances",
+      "clips": [
+        {
+          "id": "07-balances",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "trn-1",
+              "text": "Open the assistant on Commerce, Transactions, and ask what customers still owe on transactions. The Transactions Agent lists the open ones with their balance. Ask it to add a note to the transaction of Jamie Chen's order that Jamie promised to pay on Friday, and the note is on the transaction."
+            },
+            {
+              "id": "trn-2",
+              "text": "It also records a payment received outside the site, sends a reminder, and keeps a customer out of reminders and late fees."
+            },
+            {
+              "id": "sub-1",
+              "text": "Ask which subscriptions are active. The Subscriptions Agent lists them with their status, and pauses, resumes or cancels one. It also works with installment plans and memberships."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Each agent has its own permission on a role, such as Access AI agent - Invoicing Agent. The tools still check the person who is chatting: someone who may only view invoices gets answers, and no changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the customer and billing agents on an assistant, and the back office asks one place for a customer, an account or a balance. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
