@@ -1,38 +1,40 @@
-# Customers and Companies
+# Customers
 
-**Feature:** `CrestApps.OrchardCore.Customers` (with Store Credit, Loyalty Points, Referrals and Checkout details), `CrestApps.OrchardCore.Addresses` (address suggestions) and `CrestApps.OrchardCore.Companies` · **Length:** see `video.json`
+**Feature:** `CrestApps.OrchardCore.Customers` (Customers)
 
-Why a store needs more than a list of emails, how customers, accounts and companies fit together, and how to find, add
-and edit a customer, keep an address book, give store credit and loyalty points, set up checkout, privacy, address
-suggestions, rewards and referrals, answer a privacy request, what a signed-in customer sees in **My Account**, create a
-price list, add a company with buyers, payment terms, locations and a purchase order number, how approvals and budgets
-work, and punchout. The video shows the admin and the storefront only: no code or configuration files. The title,
-description, tags and chapters YouTube shows are in `video.json`.
+The **Customers** list under **Commerce** with its search and filter, adding and editing a customer (the **General**,
+**Business** and **Contact** cards), the address book, **Settings > Commerce > Customers** and the address
+suggestions key, a privacy request (**Download Data**, **Erase Personal Data**), and what a signed-in customer
+manages under **Account details** and **Addresses**. A slide chapter says when a business is a customer and when it
+is an account that buys on terms. This is the next version of the published video of this slug: v1 also taught
+companies, price lists, approvals and punchout (chapters 10 to 13), which are accounts today and have their own
+videos (`b2b-accounts`, `b2b-price-lists-approvals-quotes`), and store credit, loyalty and referrals, which
+`store-credit-loyalty-referrals` covers. The video shows the admin and the storefront only: no code or configuration
+files.
 
 ## Recording it again
 
-The video was recorded on a **fresh site** with fake data only (`example.com` addresses, `555` phone numbers, made-up
-company names), so it needs no mask script. Nothing reaches a payment or messaging provider.
+Setup recipe **Online store** (`newsite <name> OnlineStore`), site name **Contoso**, behind the dead proxy. No extra
+feature is needed (Customers is part of the recipe).
 
-1. Build CrestApps.OrchardCore's `src/Startup/CrestApps.OrchardCore.Cms.Web` and run it with `ORCHARD_APP_DATA` pointing at
-   an empty folder outside both repositories, on `http://localhost:5375`, with `HTTP_PROXY`/`HTTPS_PROXY` set to
-   `http://127.0.0.1:9` so nothing reaches a provider.
-2. Set the site up with the **Online store** recipe, site name **Contoso**, SQLite, user `admin` and password `Password1!`.
-3. Delete the **Shop** product listing that the setup recipe made (**Content > Product Listings**), then run the
-   **Product listing: online store sample** recipe under **Tools > Recipes**. It adds the sample store with two sample customers.
-   (Both recipes make a listing at `/shop`, so the second one fails while the first one's listing exists.)
-4. Sign the recorder in, then let it enable the features, make the fake buyers, customers and a first company:
+Seed data (exact values in `shots.md`): customers with accounts (**Jamie Chen**, **Priya Patel**), a guest (**Marcus
+Hill**), a business (**Contoso Supplies**), a disabled customer, **Avery Stone** with one paid order (erased on
+camera), and the storefront user `jamie` for the account clip.
 
-   ```bash
-   cd .agents/skills/crestapps-video-producer/scripts/recorder
-   dotnet build -c Release -p:VideoScenes=<repo>/videos/customers-companies/recorder
-   export VIDEO_ROOT=<repo>/videos/customers-companies VIDEO_BASE_URL=http://localhost:5375 VIDEO_USER_NAME=admin VIDEO_PASSWORD=Password1!
-   <bin>/Recorder setup
-   <bin>/Recorder prepare
-   ```
+Clips, in order: `03-find`, `04-edit`, `05-addresses`, `06-settings`, `07-privacy` (erases Avery Stone: restore the
+snapshot before another take), `08-account`. Chapters 01, 02, 09 and 10 are slides.
 
-   `prepare` also saves a sign-in for the buyer Jamie Chen (`state-jamie.json`, git-ignored) that the **My Account** clip uses.
-5. Copy the site's `App_Data` aside, narrate (`scripts/narrate.py videos/customers-companies`) and record the clips in
-   order. Clips change the site: `06-credit` gives Jamie Chen the credit and points that `09-account` shows, `10-pricelist`
-   creates the **Wholesale** list that `11-company` selects, and `08-privacy` erases a customer, so restore the copy
-   before recording a clip again.
+`published-youtube.json` holds the `youtube` block of the published `video.json` on `public/main`: the recording
+session puts it back into `video.json` (the release then becomes v2 and unlists v1).
+
+## What the recording session did
+
+- Built a Blank-free OnlineStore site named Contoso (the Online store recipe, then the **Product listing: online store
+  sample** recipe after deleting the setup recipe's Shop listing) and turned on the Test payment provider and the address
+  suggestions feature. No Google Places key is saved.
+- Seeded through the storefront with fake buyers: Jamie Chen, Priya Patel and Avery Stone as signed-in buyers with one
+  paid order each, Marcus Hill as a guest, plus Contoso Supplies and Sam Carter (guest customers of the sample recipe)
+  and the disabled customer Dana Reed. Jamie's address is the default for billing and shipping.
+- Recorded the clips in order on one copy of the site: `04-edit` adds Ortiz Outfitters, which `05-addresses` opens, and
+  `07-privacy` erases Avery Stone, so restore the seeded copy before another take. `08-account` signs Jamie in by itself.
+- The new customer is listed under its company name, **Ortiz Outfitters**, because a business shows its company.
