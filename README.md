@@ -262,10 +262,10 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Messaging: Read and Answer Customer Email in the Shared Inbox](videos/messaging-email-inbox) | 4:51 | [https://youtu.be/19xhbRno66o](https://youtu.be/19xhbRno66o) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Email Sending Limits, Warm-Up and the Suppression List](videos/messaging-email-sending-limits-and-suppressions) | 6:38 | [https://youtu.be/cdiHRQfBaTw](https://youtu.be/cdiHRQfBaTw) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Set Up the Email Channel, Addresses and Entry Points](videos/messaging-email-setup) | 6:57 | [https://youtu.be/vj8AhTR15f0](https://youtu.be/vj8AhTR15f0) | CrestApps/CrestApps.OrchardCore |
-| [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 5:43 | [https://youtu.be/Tk8ChfZiVNs](https://youtu.be/Tk8ChfZiVNs) | CrestApps/CrestApps.OrchardCore |
+| [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 6:38 | [https://youtu.be/Tk8ChfZiVNs](https://youtu.be/Tk8ChfZiVNs) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Inbox Filters: One Person, One Queue, One Campaign](videos/messaging-inbox-filters) | 4:09 | [https://youtu.be/FGw3hu5w6M0](https://youtu.be/FGw3hu5w6M0) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
-| [Messaging Routing Rules: Give Unowned Conversations to an Agent](videos/messaging-routing-rules) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Messaging Routing Rules: Give Unowned Conversations to an Agent](videos/messaging-routing-rules) | 5:30 | [https://youtu.be/BV_IAOvmhVA](https://youtu.be/BV_IAOvmhVA) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing Rules: Who Gets the Conversation](videos/messaging-routing-rules-agents-and-picking) | 5:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Messaging Setup: Connect SMS and Start Receiving Texts](videos/messaging-setup) | 5:59 | [https://youtu.be/qglLcS_dp8s](https://youtu.be/qglLcS_dp8s) | CrestApps/CrestApps.OrchardCore |
 | [Text Messages with Telnyx: Set Up the Telnyx SMS Provider](videos/messaging-telnyx-sms) | 5:16 | [https://youtu.be/_HpAJWPXqOM](https://youtu.be/_HpAJWPXqOM) | CrestApps/CrestApps.OrchardCore |
@@ -288,7 +288,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Subject Flows: Who Works the Follow-Up, the Dialer or an Agent](videos/omnichannel-subject-flow-follow-ups) | 4:52 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Subject Flows: What Happens After Each Disposition](videos/omnichannel-subject-flows) | 4:00 | [https://youtu.be/dY7qYWvuUpA](https://youtu.be/dY7qYWvuUpA) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Subjects: Outbound and Inbound, Manual and Automated](videos/omnichannel-subjects) | 4:07 | [https://youtu.be/4aoKdOZecFA](https://youtu.be/4aoKdOZecFA) | CrestApps/CrestApps.OrchardCore |
-| [Omnichannel Workflows: Contact Center and CRM Automation](videos/omnichannel-workflows) | 7:02 | [https://youtu.be/VaRSjW6yL1A](https://youtu.be/VaRSjW6yL1A) | CrestApps/CrestApps.OrchardCore |
+| [Omnichannel Workflows: Contact Center and CRM Automation](videos/omnichannel-workflows) | 7:19 | [https://youtu.be/VaRSjW6yL1A](https://youtu.be/VaRSjW6yL1A) | CrestApps/CrestApps.OrchardCore |
 | [Orders: Find, Refund, Cancel and Create Orders](videos/orders) | 7:03 | [https://youtu.be/HzERrW-lhiA](https://youtu.be/HzERrW-lhiA) | CrestApps/CrestApps.OrchardCore |
 | [Quotes, Order Bump, Add Items and Disputes in Your Store](videos/orders-quotes-disputes) | 5:24 | [https://youtu.be/KPJZuiGCjkY](https://youtu.be/KPJZuiGCjkY) | CrestApps/CrestApps.OrchardCore |
 | [Payment Terms: Net Days, End of Month and Early-Payment Discounts](videos/payment-terms) | 6:01 | [https://youtu.be/yaTTS99E5Cc](https://youtu.be/yaTTS99E5Cc) | CrestApps/CrestApps.OrchardCore |
