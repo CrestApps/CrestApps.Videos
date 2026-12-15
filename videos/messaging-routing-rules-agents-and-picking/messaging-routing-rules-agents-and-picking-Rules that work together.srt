@@ -1,0 +1,40 @@
+1
+00:00:03,209 --> 00:00:05,509
+Rules in order make a fallback.
+
+2
+00:00:05,509 --> 00:00:10,730
+Here, the rule with order ten gives texts to the Sales line to the Sales team.
+
+3
+00:00:10,730 --> 00:00:15,578
+The rule with order twenty takes every conversation, and gives it to any
+
+4
+00:00:15,578 --> 00:00:18,499
+agent who works the conversation's queue.
+
+5
+00:00:18,949 --> 00:00:22,024
+A text to the Sales line tries the first rule.
+
+6
+00:00:22,024 --> 00:00:26,163
+If nobody on the team is available, that rule is skipped and the
+
+7
+00:00:26,163 --> 00:00:27,759
+second rule is tried.
+
+8
+00:00:29,187 --> 00:00:33,397
+If that finds nobody either, the conversation stays in the inbox.
+
+9
+00:00:33,397 --> 00:00:38,378
+Each rule ticked for waiting messages tries again every minute after its wait,
+
+10
+00:00:38,378 --> 00:00:40,157
+until an agent is there.
+

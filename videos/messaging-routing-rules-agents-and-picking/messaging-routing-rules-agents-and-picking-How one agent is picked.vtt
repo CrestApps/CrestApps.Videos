@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:03.192 --> 00:00:04.961
+Pick has three choices.
+
+00:00:04.961 --> 00:00:09.354
+Round robin gives the conversation to the agent who got one from a
+
+00:00:09.354 --> 00:00:14.112
+routing rule longest ago, so conversations go around the agents in turn.
+
+00:00:14.563 --> 00:00:18.990
+Fewest open conversations picks the agent who holds the fewest.
+
+00:00:18.990 --> 00:00:24.315
+Least busy counts open conversations and live calls together, and a live call
+
+00:00:24.315 --> 00:00:26.753
+weighs as several conversations.
+
+00:00:27.203 --> 00:00:32.191
+Only agents available for messaging picks agents whose Available switch is on and
+
+00:00:32.191 --> 00:00:34.771
+who have the inbox open at that moment.
+
+00:00:34.771 --> 00:00:39.873
+Clear it to also give conversations to agents who are away; they find them waiting.
+
+00:00:40.324 --> 00:00:45.124
+Skip agents at their conversation limit leaves out an agent who already holds
+
+00:00:45.124 --> 00:00:48.015
+as many conversations as their limit allows.
+
+00:00:48.015 --> 00:00:49.924
+Live calls count toward it.
+

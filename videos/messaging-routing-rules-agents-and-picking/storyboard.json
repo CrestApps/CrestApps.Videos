@@ -1,0 +1,253 @@
+{
+  "title": "Messaging Routing Rules: Who Gets the Conversation",
+  "output": "messaging-routing-rules-agents-and-picking",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Routing Rules: Who Gets the Conversation",
+      "subtitle": "Eligible agents, and how one is picked",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A routing rule gives a conversation to one agent. This video shows the Who Gets the Conversation card: where the eligible agents come from, how one of them is picked, who is left out, and how several rules work together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why the choice matters",
+      "subtitle": "The right person, fairly",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Giving a conversation to an agent is two decisions: who is eligible, and which of them gets this one."
+            },
+            {
+              "id": "why-2",
+              "text": "Eligible can mean the people on shift in a queue, a team, a role, or a few named people."
+            },
+            {
+              "id": "why-3",
+              "text": "And the pick should be fair, and should not land on someone who is away or already full."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Agents, Pick and two checkboxes",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "On a rule, Agents chooses where the eligible agents come from. There are five sources."
+            },
+            {
+              "id": "how-2",
+              "text": "Pick chooses one of them: in turn, by the fewest open conversations, or by the least work."
+            },
+            {
+              "id": "how-3",
+              "text": "Two checkboxes leave out agents who are not in the inbox, and agents at their conversation limit."
+            },
+            {
+              "id": "how-4",
+              "text": "A rule that finds nobody passes the conversation to the next rule, so rules in order make a fallback chain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Agents from a queue",
+      "subtitle": "Signed in, or everyone who works it",
+      "short": "Agents from a queue",
+      "clips": [
+        {
+          "id": "03-queue",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "q-1",
+              "text": "Open Messaging, Routing Rules, and edit a rule. On the Who Gets the Conversation card, Agents signed in to a queue takes the agents signed in to the queue right now, whatever their presence, but not those who are offline."
+            },
+            {
+              "id": "q-2",
+              "text": "Every agent who works a queue takes every agent allowed to take the queue's work, signed in or not."
+            },
+            {
+              "id": "q-3",
+              "text": "For both, Queue names the queue to use. The conversation's own queue follows each conversation. A conversation that belongs to no queue, such as a text a workflow sent, takes the agents of any queue."
+            },
+            {
+              "id": "q-4",
+              "text": "To limit a rule to one department, pick that queue by name. Where the queue requires skills, only agents who have them are picked, as for calls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Teams, roles and users",
+      "subtitle": "Three more sources",
+      "short": "Teams, roles and users",
+      "clips": [
+        {
+          "id": "04-people",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "p-1",
+              "text": "Members of teams shows a Teams list. The rule takes the members of the teams you pick, and of the teams under them. Saving with no team picked shows Choose at least one team, and nothing is saved."
+            },
+            {
+              "id": "p-2",
+              "text": "Users in roles shows a Roles list, and Specific users lets you search for people and pick them one by one."
+            },
+            {
+              "id": "p-3",
+              "text": "Whatever the source, only users with an agent profile can get conversations. A profile is created the first time a person opens the messaging inbox."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "How one agent is picked",
+      "subtitle": "Pick, availability and the limit",
+      "short": "How one agent is picked",
+      "clips": [
+        {
+          "id": "05-pick",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pick-1",
+              "text": "Pick has three choices. Round robin gives the conversation to the agent who got one from a routing rule longest ago, so conversations go around the agents in turn."
+            },
+            {
+              "id": "pick-2",
+              "text": "Fewest open conversations picks the agent who holds the fewest. Least busy counts open conversations and live calls together, and a live call weighs as several conversations."
+            },
+            {
+              "id": "pick-3",
+              "text": "Only agents available for messaging picks agents whose Available switch is on and who have the inbox open at that moment. Clear it to also give conversations to agents who are away; they find them waiting."
+            },
+            {
+              "id": "pick-4",
+              "text": "Skip agents at their conversation limit leaves out an agent who already holds as many conversations as their limit allows. Live calls count toward it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Available switch",
+      "subtitle": "What agents do, and do not, have to set",
+      "clips": [
+        {
+          "id": "06-available",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "av-1",
+              "text": "Agents find the Available switch at the top of the inbox, across from the name of the list. It is on until they turn it off, so they set nothing for a rule to work."
+            },
+            {
+              "id": "av-2",
+              "text": "An agent who turns it off, or who closes the inbox, stops being picked after a short while."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Rules that work together",
+      "subtitle": "A fallback chain",
+      "short": "Rules that work together",
+      "clips": [
+        {
+          "id": "07-chain",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ch-1",
+              "text": "Rules in order make a fallback. Here, the rule with order ten gives texts to the Sales line to the Sales team. The rule with order twenty takes every conversation, and gives it to any agent who works the conversation's queue."
+            },
+            {
+              "id": "ch-2",
+              "text": "A text to the Sales line tries the first rule. If nobody on the team is available, that rule is skipped and the second rule is tried."
+            },
+            {
+              "id": "ch-3",
+              "text": "If that finds nobody either, the conversation stays in the inbox. Each rule ticked for waiting messages tries again every minute after its wait, until an agent is there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "When agents are not picked",
+      "subtitle": "Three things to check",
+      "clips": [
+        {
+          "id": "08-fix",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "fix-1",
+              "text": "If a conversation stays unassigned, check the rule first: it is enabled, its moment is ticked, and its channels, numbers, queues and campaigns include the conversation."
+            },
+            {
+              "id": "fix-2",
+              "text": "Then check the people: the source finds someone, and for a queue, someone is signed in to it."
+            },
+            {
+              "id": "fix-3",
+              "text": "Last, check that they have the inbox open with Available on, or clear that checkbox, and that they are below their conversation limit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose where the agents come from and how one is picked, and stack rules so a conversation always finds someone. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
