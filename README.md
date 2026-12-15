@@ -456,7 +456,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Contact Center Workforce AI Agent: Forecasts, Intraday and Adherence](videos/workforce-contact-center-ai-planning-agent) | 6:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Forecasting: Staff Every 15 Minutes to Your Service Goal](videos/workforce-contact-center-forecasting) | 6:34 | [https://youtu.be/1HLP2nHaPWo](https://youtu.be/1HLP2nHaPWo) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Intraday: Watch the Day, Offer Hours, Plan Headcount](videos/workforce-contact-center-intraday) | 5:42 | [https://youtu.be/KR7k9rV_4Do](https://youtu.be/KR7k9rV_4Do) | CrestApps/CrestApps.OrchardCore |
-| [Contact Center Forecasting: Manage Forecasts, Events and Capacity Plans](videos/workforce-contact-center-managing-forecasts) | 4:33 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Forecasting: Manage Forecasts, Events and Capacity Plans](videos/workforce-contact-center-managing-forecasts) | 4:33 | [https://youtu.be/t51JxPm3maM](https://youtu.be/t51JxPm3maM) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | [https://youtu.be/YgqF2cEDcXQ](https://youtu.be/YgqF2cEDcXQ) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | [https://youtu.be/BhabsQM1ptA](https://youtu.be/BhabsQM1ptA) | CrestApps/CrestApps.OrchardCore |
 | [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | [https://youtu.be/yStiZf0Gh6E](https://youtu.be/yStiZf0Gh6E) | CrestApps/CrestApps.OrchardCore |
