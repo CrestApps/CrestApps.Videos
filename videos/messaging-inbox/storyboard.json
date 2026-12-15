@@ -70,7 +70,7 @@
             },
             {
               "id": "how-4",
-              "text": "The Customer card on the right shows who the customer is, and which contact records match their number."
+              "text": "The Customer card on the right shows who the customer is, and which contact and lead records match their number."
             }
           ]
         }
@@ -79,7 +79,7 @@
     {
       "id": "03",
       "title": "Open the inbox",
-      "subtitle": "Search, filter and the Available switch",
+      "subtitle": "Search, filter, unread and the Available switch",
       "clips": [
         {
           "id": "03-open",
@@ -91,7 +91,7 @@
             },
             {
               "id": "open-2",
-              "text": "Type in Search to narrow the list. The Filter button chooses All conversations, My conversations or Unassigned, each with a count."
+              "text": "Type in Search to narrow the list. The filter button chooses All Conversations, My Conversations, Favorites or Unassigned, each with a count. More Filters narrows the list to one person, queue or campaign."
             },
             {
               "id": "open-3",
@@ -99,7 +99,11 @@
             },
             {
               "id": "open-4",
-              "text": "The star button shows your favorite customers, and the blue button with the pencil starts a new conversation."
+              "text": "The envelope button shows unread conversations only. It works with every filter and keeps the counts in step, and an Unread badge appears under the buttons. Click it again to show all conversations."
+            },
+            {
+              "id": "open-5",
+              "text": "The star button shows your favorite customers, and the blue button with the pencil starts a conversation."
             }
           ]
         }
@@ -116,18 +120,26 @@
           "steps": [
             {
               "id": "rep-1",
-              "text": "Click a customer to open the conversation. The chip at the top says where it sits: here, in the Support shared inbox."
+              "text": "Click a customer to open the conversation. The header shows the customer's name and number. When the conversation is linked to a record, the name opens it, with a Contact or a Lead badge."
             },
             {
               "id": "rep-2",
-              "text": "Click Claim to make yourself the owner. The conversation leaves the shared inbox, and no other agent can reply to it by accident."
+              "text": "The chip beside it says where the conversation sits: here, in the Support shared inbox. The line under the header shows our number, the one the conversation runs on, and its status."
+            },
+            {
+              "id": "rep-card",
+              "text": "The Customer card on the right lists the contact and lead records that match the number. View Lead opens a lead, and View Account opens a contact."
             },
             {
               "id": "rep-3",
-              "text": "Type your reply in the message box. Press Enter or click the send arrow to send, and Shift and Enter to start a new line. Replying to a conversation nobody holds claims it for you too."
+              "text": "Click Claim to make yourself the owner. The conversation leaves the shared inbox, and no other agent can reply to it by accident."
             },
             {
               "id": "rep-4",
+              "text": "Type your reply in the message box. Press Enter or click the send arrow to send, and Shift and Enter to start a line. Replying to a conversation nobody holds claims it for you too."
+            },
+            {
+              "id": "rep-5",
               "text": "Your message joins the thread. The delivery of a text depends on the SMS provider, which the administrator sets up once."
             }
           ]
@@ -153,7 +165,7 @@
             },
             {
               "id": "cls-3",
-              "text": "Mark spam closes a conversation that is not from a real customer. Use it, rather than Close, for texts you do not want in the list."
+              "text": "Mark Spam closes a conversation that is not from a real customer. Use it, rather than Close, for texts you do not want in the list."
             }
           ]
         }
@@ -170,7 +182,7 @@
           "steps": [
             {
               "id": "fav-1",
-              "text": "Click Add to favorites on a customer you text often. The button then reads Favorite, and clicking it again removes the customer."
+              "text": "Click Add to Favorites on a customer you text often. The button then reads Favorite, and clicking it again removes the customer. The Customer card has the same button."
             },
             {
               "id": "fav-2",
@@ -211,7 +223,7 @@
     },
     {
       "id": "08",
-      "title": "Start a new conversation",
+      "title": "Start a conversation",
       "subtitle": "Write first",
       "clips": [
         {
@@ -228,7 +240,7 @@
             },
             {
               "id": "new-3",
-              "text": "Write your message and click Send. One recipient starts a conversation, and several recipients each get their own private conversation."
+              "text": "Write your message and click Send. One recipient starts a conversation. Several recipients each get the message on their own, and a conversation opens when one of them replies."
             }
           ]
         }
