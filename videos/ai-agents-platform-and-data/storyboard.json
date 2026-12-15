@@ -1,0 +1,241 @@
+{
+  "title": "Platform AI Agents: Data Connectors, Webhooks, Tenant Hierarchy and the Admin Inbox",
+  "output": "ai-agents-platform-and-data",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Platform AI Agents: Data Connectors, Webhooks, Tenant Hierarchy and the Admin Inbox",
+      "subtitle": "Ask an assistant to connect, notify and look things up",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Some of the site's AI agents work with its data and its neighbors: outside data, webhooks, parent and child tenants, and the admin's daily inbox. This video gives an assistant five of them and puts each to work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why platform agents",
+      "subtitle": "Plumbing jobs, asked in plain words",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some admin jobs are plumbing. Connect a spreadsheet so reports can read it, tell another system when something happens, find out why it is not hearing anything."
+            },
+            {
+              "id": "why-2",
+              "text": "Others are lookups: where is this setting, who changed that page, remind me on Monday. Each takes a few screens you rarely open."
+            },
+            {
+              "id": "why-3",
+              "text": "With the platform agents, you ask in the admin chat, and the assistant does the job and points you to the page that shows it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Five agents, and where they come from",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Data Connectors adds the Data Connectors Agent, and Webhooks adds the Webhooks Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "Tenant Hierarchy adds two: the Parent Tenants Agent on the Default tenant, and the Tenant Hierarchy Agent inside each parent tenant, for its child tenants."
+            },
+            {
+              "id": "how-3",
+              "text": "The Admin Inbox Agent covers admin pages, the audit trail, notifications, messages, timelines and approvals. The Reports and Report Builder agents have their own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Four agents on this tenant",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, edit Admin Assistant, and open the Capabilities tab. Under Agents, tick Data Connectors Agent, Webhooks Agent, Parent Tenants Agent and Admin Inbox Agent, then click Save."
+            },
+            {
+              "id": "ag-2",
+              "text": "The Tenant Hierarchy Agent is not in this list. It appears on a parent tenant, where the child tenants live."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Connect outside data",
+      "subtitle": "The Data Connectors Agent",
+      "short": "data-connectors",
+      "clips": [
+        {
+          "id": "04-data",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dc-1",
+              "text": "Ask for a media files connection named Demo files, reading the demo data folder. Saving a connection asks first. Allow it, then ask it to test the connection: it finds a readable file."
+            },
+            {
+              "id": "dc-2",
+              "text": "Ask for a data set named Customers from that file, and a preview. The answer shows the first rows. Open Tools, Data Connectors, Data Sets, and preview Customers: the same rows."
+            },
+            {
+              "id": "dc-3",
+              "text": "It also saves HTTP API and Elasticsearch connections. No tool takes a password or key: it gives you the link to the page where you enter it. Deleting asks first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Webhooks",
+      "subtitle": "The Webhooks Agent",
+      "short": "webhooks",
+      "clips": [
+        {
+          "id": "05-webhooks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wh-1",
+              "text": "Ask for a webhook named Quality tool that sends AI conversation ended to an example address. It asks first, saves it, and tells you to copy the signing secret from the webhook's page."
+            },
+            {
+              "id": "wh-2",
+              "text": "Open Settings, Webhooks: Quality tool is listed. Ask the agent to send it a test ping, and allow it. The receiver can't be reached from this site, so the ping fails."
+            },
+            {
+              "id": "wh-3",
+              "text": "Ask why the receiver is not getting events. It lists the deliveries with their error, which is what the webhook's Deliveries page shows. Rotating the secret and deleting ask first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Parent and child tenants",
+      "subtitle": "The Parent Tenants Agent",
+      "short": "tenant-hierarchy",
+      "clips": [
+        {
+          "id": "06-tenants",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pt-1",
+              "text": "Ask for the tenant hierarchy. The Parent Tenants Agent lists the parent tenants with their children, orphaned children, and the tenants that could become parents. Multi-Tenancy, Tenant Hierarchy shows the same."
+            },
+            {
+              "id": "pt-2",
+              "text": "It makes a tenant a parent, suspends or resumes a parent with its children, and moves or detaches a child. Removing a parent asks first, and needs its exact name."
+            },
+            {
+              "id": "pt-3",
+              "text": "Inside a parent tenant, the Tenant Hierarchy Agent creates child tenants, turns their features on or off, and decides who may enter them. The Tenant Hierarchy videos show those screens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The admin's inbox",
+      "subtitle": "The Admin Inbox Agent",
+      "short": "admin-inbox",
+      "clips": [
+        {
+          "id": "07-inbox",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "in-1",
+              "text": "Ask where webhooks are set up. The Admin Inbox Agent searches the admin menu and answers with the path and a link."
+            },
+            {
+              "id": "in-2",
+              "text": "Ask who changed content today. It reads the audit trail: Jamie published Shipping times. Open Audit Trail, and the event is at the top."
+            },
+            {
+              "id": "in-3",
+              "text": "Ask for the details of that event. The agent reads the one event: the article, its version, who published it and when. On the Audit Trail page, View Details shows the same."
+            },
+            {
+              "id": "in-4",
+              "text": "It also sends a notification, an email or a text message after you allow it, to the person you name. With Timeline and Approvals on, it adds notes to a record's timeline and decides approval requests, only as you say."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Access AI agent - Webhooks Agent and the other agents each have their own permission, and their tools still check the person's own rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give the platform agents to your administrators' assistant, and connect data, check webhooks, see the tenants and clear the inbox by asking. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

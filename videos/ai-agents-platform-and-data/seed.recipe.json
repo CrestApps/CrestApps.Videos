@@ -1,0 +1,420 @@
+{
+  "name": "AdminAssistantSeed",
+  "displayName": "Admin assistant seed",
+  "description": "Seed data for the three built-in AI agent videos (content and media; users, security and settings; platform and data): features, content types, content, a menu, media files, a rate-limit policy, a workflow and the Admin Assistant chat profile.",
+  "author": "CrestApps",
+  "website": "https://orchardcore.crestapps.com",
+  "version": "1.0.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "feature",
+      "enable": [
+        "OrchardCore.Contents",
+        "OrchardCore.ContentTypes",
+        "OrchardCore.Title",
+        "OrchardCore.Autoroute",
+        "OrchardCore.Html",
+        "OrchardCore.ContentFields",
+        "OrchardCore.Media",
+        "OrchardCore.Menu",
+        "OrchardCore.Taxonomies",
+        "OrchardCore.Liquid",
+        "OrchardCore.Shortcodes",
+        "OrchardCore.HomeRoute",
+        "OrchardCore.AdminMenu",
+        "OrchardCore.Roles",
+        "OrchardCore.Workflows",
+        "OrchardCore.Notifications",
+        "OrchardCore.AuditTrail",
+        "OrchardCore.Deployment",
+        "OrchardCore.Sitemaps",
+        "OrchardCore.Seo",
+        "OrchardCore.UrlRewriting",
+        "OrchardCore.Indexing",
+        "OrchardCore.Search",
+        "OrchardCore.Lucene",
+        "OrchardCore.Queries",
+        "OrchardCore.RateLimits",
+        "OrchardCore.BackgroundTasks",
+        "OrchardCore.Tenants",
+        "OrchardCore.Tenants.FeatureProfiles",
+        "OrchardCore.Email",
+        "CrestApps.OrchardCore.Recipes",
+        "CrestApps.OrchardCore.OpenAI.Azure",
+        "CrestApps.OrchardCore.AI.Agent",
+        "CrestApps.OrchardCore.AI.Chat",
+        "CrestApps.OrchardCore.AI.Chat.AdminWidget",
+        "CrestApps.OrchardCore.Webhooks",
+        "CrestApps.OrchardCore.AI.Webhooks",
+        "CrestApps.OrchardCore.DataConnectors",
+        "CrestApps.OrchardCore.DataConnectors.Files",
+        "CrestApps.OrchardCore.TenantHierarchy.Platform"
+      ],
+      "disable": []
+    },
+    {
+      "name": "ContentDefinition",
+      "ContentTypes": [
+        {
+          "Name": "Article",
+          "DisplayName": "Article",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": true,
+              "Versionable": true,
+              "Securable": true
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "0"
+                }
+              }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "1"
+                },
+                "AutoroutePartSettings": {
+                  "Pattern": "{{ ContentItem | display_text | slugify }}",
+                  "AllowCustomPath": true
+                }
+              }
+            },
+            {
+              "PartName": "HtmlBodyPart",
+              "Name": "HtmlBodyPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Event",
+          "DisplayName": "Event",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": true,
+              "Versionable": true,
+              "Securable": true
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "0"
+                }
+              }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "1"
+                },
+                "AutoroutePartSettings": {
+                  "Pattern": "{{ ContentItem | display_text | slugify }}",
+                  "AllowCustomPath": true
+                }
+              }
+            },
+            {
+              "PartName": "HtmlBodyPart",
+              "Name": "HtmlBodyPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "2"
+                }
+              }
+            },
+            {
+              "PartName": "Event",
+              "Name": "Event",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "3"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "ContentParts": [
+        {
+          "Name": "Event",
+          "Settings": {
+            "ContentPartSettings": {
+              "Attachable": false
+            }
+          },
+          "ContentPartFieldDefinitionRecords": []
+        }
+      ]
+    },
+    {
+      "name": "content",
+      "data": [
+        {
+          "ContentItemId": "4seedarticlereturns0000000",
+          "ContentItemVersionId": "4seedarticlereturns0000000v1",
+          "ContentType": "Article",
+          "DisplayText": "Returns policy",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Returns policy"
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>You can return any Contoso product within 30 days of delivery. Keep the receipt and the original box.</p>"
+          },
+          "AutoroutePart": {
+            "Path": "returns-policy",
+            "SetHomepage": false
+          }
+        },
+        {
+          "ContentItemId": "4seedarticlehours000000000",
+          "ContentItemVersionId": "4seedarticlehours000000000v1",
+          "ContentType": "Article",
+          "DisplayText": "Opening hours",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Opening hours"
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>The Contoso Store is open Monday to Saturday, 9:00 to 18:00.</p>"
+          },
+          "AutoroutePart": {
+            "Path": "opening-hours",
+            "SetHomepage": false
+          }
+        },
+        {
+          "ContentItemId": "4seedarticleshipping000000",
+          "ContentItemVersionId": "4seedarticleshipping000000v1",
+          "ContentType": "Article",
+          "DisplayText": "Shipping times",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Shipping times"
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>Orders placed before noon ship the same day.</p>"
+          },
+          "AutoroutePart": {
+            "Path": "shipping-times",
+            "SetHomepage": false
+          }
+        },
+        {
+          "ContentItemId": "4seedarticlesale0000000000",
+          "ContentItemVersionId": "4seedarticlesale0000000000v1",
+          "ContentType": "Article",
+          "DisplayText": "Summer sale 2025",
+          "Latest": true,
+          "Published": false,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Summer sale 2025"
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>The summer sale has ended.</p>"
+          },
+          "AutoroutePart": {
+            "Path": "summer-sale-2025",
+            "SetHomepage": false
+          }
+        },
+        {
+          "ContentItemId": "4seedeventopenhouse0000000",
+          "ContentItemVersionId": "4seedeventopenhouse0000000v1",
+          "ContentType": "Event",
+          "DisplayText": "Spring Open House",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Spring Open House"
+          },
+          "HtmlBodyPart": {
+            "Html": "<p>Meet the Contoso team, try the spring range and bring your questions.</p>"
+          },
+          "AutoroutePart": {
+            "Path": "spring-open-house",
+            "SetHomepage": false
+          }
+        },
+        {
+          "ContentItemId": "4seedmenumain0000000000000",
+          "ContentItemVersionId": "4seedmenumain0000000000000v1",
+          "ContentType": "Menu",
+          "DisplayText": "Main Menu",
+          "Latest": true,
+          "Published": true,
+          "Owner": "admin",
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Main Menu"
+          },
+          "AliasPart": {
+            "Alias": "main-menu"
+          },
+          "MenuPart": {},
+          "MenuItemsListPart": {
+            "MenuItems": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "media",
+      "Files": [
+        {
+          "TargetPath": "banners/spring-banner.png",
+          "Base64": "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"
+        },
+        {
+          "TargetPath": "banners/logo.png",
+          "Base64": "iVBORw0KGgoAAAANSUhEUgAAAeAAAACgCAIAAABbmSgaAAAEDklEQVR42u3ba2iVdRzA8d9z5hxjXhBsUEu02xCpdWHNyBGNpE2lg9nlRDUKIkJdM3pRmRHBNGOYUFuxxhoEwdBgTSl3xDZIDVdk2sVg2Cod7UU3E3Kp09aLejG3kkMRdPl8Xh0efv//gf8DXx7Ow0lmVm4IAP55Uo4AQKABEGgAgQZAoAEEGgCBBkCgAQQaAIEGEGgABBoAgQYQaAAEGkCgARBoAIEGQKABEGgAgQZAoAEEGgCBBkCgAQQaAIEGEGgABBpAoAEQaAAEGkCgARBoAIEGQKABEGgAgQZAoAEEGgCBBhBoAAQaAIEGEGgABBpAoAEQaAAEGkCgARBoAIEGQKABEGgAgQZAoAEEGgCBBhBoAAQaAIEGEGgABBpAoAEQaAAEGkCgARBoAIEGQKABBBqA/1aga28q622v3dqc6WhcVlI8NfeFq+6ucPoAf1egr7969rKFcxcv70jXbWrr3Ne0pib3tfUCDXBWk/7K4hV3lK9r3XX8xKmI6On7Ysl1F+dPSs2YVvj86uqiwvxjP43Ur9/+9ffHBrJ17Z3755eVTJ9S0Ni+582dBx+979qiwsmvbbx15druscPpqtK7llw6GtHQsuvAZ9+M28fdAv5XkpmVG/704o86HyjPtJ0cOT32YsuTi3vf/XLz9k9vr55XVTFnecO2wbdWrWvd3bJ57+zzpm9pylxxS2tEDGTrLqppHjdcVTGnPNN27jlTHqqdn5dKxu3jbgF+4shVXl4y8eKCK2d19fZHRFdvf+VVsyIilUo6tn0SEYeGjk4rKjjL8I49n7/wxKKS4qkr13ZP3AdAoHM1MHjkskuKf3sUT6J5zaKISJLx1T45cvrojyd+/Twao2c8wJ85/ODT2ZZNe+9dennT4zUT9wEQ6Fy1v75/9f0LJufnRcTNN8wtyM+LiN0fHE5XlUZEuqr0nX2DEfHz6OjvfHGSpFLJ2OH3Ph7a2px5/8DQiobuhddcMHEfgPCSMEddPf0Xnj+j5+Xa734Y/vbI8CMbeyLiqRd3PvdY9T3psuHjp+rXZ/9obd+HX736zNKHG3eMHb7txnnZl+5MJcmzr/S98fbBXPYBCC8JAQj/JARAoAEEGgCBBhBoAAQaQKABEGgABBpAoAEQaACBBkCgARBoAIEGQKABBBoAgQYQaAAEGgCBBhBoAAQaQKABEGgABBpAoAEQaACBBkCgAQQaAIEGQKABBBoAgQYQaAAEGgCBBhBoAAQaQKABEGgAgXYEAAINgEADCDQAAg0g0AAINAACDSDQAAg0gEADINAACDSAQAMg0AACDYBAAwg0AAINgEADCDQAAg0g0AAINAACDSDQAAg0gEADINAAAg2AQAMg0AACDYBAAwg0AAINgEAD/Fv8AgLr8dQg/EonAAAAAElFTkSuQmCC"
+        },
+        {
+          "TargetPath": "banners/logo-old.png",
+          "Base64": "iVBORw0KGgoAAAANSUhEUgAAAeAAAACgCAIAAABbmSgaAAAE8klEQVR42u3cz0tUaxzA4fc4A2PFxEAkSbsoagxl8AdMUgSRi2iRy9RsF0KLswj8B1q5DBf+AzpptIgokGjRwjaRNTGgmwpnEW3sB5QSlaN3cUgkp+jeC5cr8zyr8fg97yu+8FHOiFEcxwGA/58m3wIAgQZAoAEEGgCBBhBoAAQaAIEGEGgABBpAoAEQaAAEGkCgARBoAIEGQKABBBoAgQZAoAEEGgCBBhBoAAQaAIEGEGgABBpAoAEQaACBBkCgARBoAIEGQKABBBoAgQZAoAEEGgCBBhBoAAQaQKABEGgABBpAoAEQaACBBkCgARBoAIEGQKABBBoAgQZAoAEEGgCBBhBoAAQaQKABEGgABBpAoAEQaACBBkCgARBoAIEGQKABBBoAgQYQ6J3k+PHjqVTqD4dTqVRbW5uTBhou0CdOnBgdHY3jeGRkJJfL/fmNZ8+e/Wc7ZrPZrq6uWq22/VNjY2Pbr9Rqte7u7mw267CBBgr00aNHu7q6bty4MT4+Pjc3NzQ09B8EulgsLiws/K1bFhcXi8WiwwZ2lvS/ufnMmTP379///v17EsGOjo5UKrVnz56BgYFMJvP169fp6elPnz6NjY09fvz40KFDu3btmp2drVQq586dy2QyV69enZqa2jpcKBSKxeLGxsa9e/fevn370zrJpvl8vlQqhRD27t1bdyCbzV68eHH37t3v3r1LrlSr1d7e3ocPHzpvoFEC3dra+ubNm80PZ2ZmQgj9/f3Pnz9/+vRpT0/PhQsXJicn0+n0ysrK+Pj4vn374jiuVCqzs7OnT5+emJi4fPny1uFjx45dv349l8v19fU1NTX9tE6yS0tLy8ePH+tulAz09/eXy+X5+fn29vbOzs4QwocPH/bv3++wgQZ6xBFF0faLhw8fLpfLIYRyuXzkyJFk7MmTJyGE9+/fNzc3/2Z4cXFxeHg4l8tNTU1tXyf8eNNvfX297kaba7548SKEsLCwkEyur6+n02mHDTRQoJeXlw8ePLgZ60uXLtWtdq1W+/LlS/J6Y2PjN4kvlUqPHj06efLk4OBg3fqHEFZXVzOZzK9+PCQF31w8mWlubl5dXXXYQAMFem5u7vz588kvp52dncmLly9fFgqFEEKhUHj16lXyC2ydjZuaoijaOry0tBTHcbVanZycbGtr275O+PFAubW1te5GmwPt7e0hhI6OjuTKgQMHqtWqwwZC4zyDLpfLLS0to6OjKysrnz9/vn37dgjh7t27AwMDvb293759u3nz5q/uff369ZUrV27durV1uKen59q1a1EUPXjwoFKp1F3n2bNn+Xy+Wq1u32h5ebmvr+/OnTtDQ0OnTp1aWlpaW1sLIeTz+fn5eYcN7CxRHMc77CuOouHh4VKpVPdPoes+8RgcHNx8CxFAoAEI/hcHgEADINAAAg2AQAMg0AACDYBAAwg0AAINgEADCDQAAg0g0AAINAACDSDQAAg0gEADINAAAg2AQAMg0AACDYBAAwg0AAINgEADCDQAAg0g0AAINIBAAyDQAAg0gEADINAAAg2AQAMg0AACDYBAAwg0AAININAACDQAAg0g0AAINIBAAyDQAAg0gEADINAAAg2AQAMg0AACDYBAAwg0AAININAACDQAAg0g0AAINIBAAyDQAAg0gEADINAAAg2AQAMINAACDYBAAwg0AAIN0Aj+AvV/gzmsNqABAAAAAElFTkSuQmCC"
+        },
+        {
+          "TargetPath": "demo-data/customers.csv",
+          "Base64": "TmFtZSxFbWFpbCxDaXR5LFNpbmNlCkphbWllIENoZW4samFtaWUuY2hlbkBleGFtcGxlLmNvbSxCb3N0b24sMjAyMQpQcml5YSBQYXRlbCxwcml5YS5wYXRlbEBleGFtcGxlLmNvbSxDYW1icmlkZ2UsMjAyMgpNYXJjdXMgSGlsbCxtYXJjdXMuaGlsbEBleGFtcGxlLmNvbSxTb21lcnZpbGxlLDIwMjMKRGFuYSBCcm9va3MsZGFuYS5icm9va3NAZXhhbXBsZS5jb20sQm9zdG9uLDIwMjQK"
+        }
+      ]
+    },
+    {
+      "name": "CreateOrUpdateRateLimitPolicies",
+      "policies": [
+        {
+          "Name": "Public API",
+          "Description": "Limits calls to the site's web API.",
+          "IsEnabled": false,
+          "Scope": "Endpoint",
+          "Path": "/api",
+          "Limiters": [
+            {
+              "Id": "4seedlimiterpublicapi00000",
+              "Source": "FixedWindow",
+              "Properties": {
+                "FixedWindowRateLimiterData": {
+                  "PermitLimit": 100,
+                  "WindowSeconds": 60,
+                  "QueueLimit": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WorkflowType",
+      "data": [
+        {
+          "WorkflowTypeId": "4seedworkflownotify000000",
+          "Name": "Announce published events",
+          "IsEnabled": true,
+          "IsSingleton": false,
+          "LockTimeout": 0,
+          "LockExpiration": 0,
+          "DeleteFinishedWorkflows": false,
+          "Activities": [
+            {
+              "ActivityId": "4seedactpublished0000000000",
+              "Name": "ContentPublishedEvent",
+              "X": 40,
+              "Y": 80,
+              "IsStart": true,
+              "Properties": {
+                "ContentTypeFilter": [
+                  "Event"
+                ],
+                "ActivityMetadata": {
+                  "Title": "An event is published"
+                }
+              }
+            },
+            {
+              "ActivityId": "4seedactnotify00000000000000",
+              "Name": "NotifyTask",
+              "X": 420,
+              "Y": 80,
+              "IsStart": false,
+              "Properties": {
+                "NotificationType": "Success",
+                "Message": {
+                  "Expression": "The event is live."
+                },
+                "ActivityMetadata": {
+                  "Title": "Tell the editor"
+                }
+              }
+            }
+          ],
+          "Transitions": [
+            {
+              "Id": 0,
+              "SourceActivityId": "4seedactpublished0000000000",
+              "SourceOutcomeName": "Done",
+              "DestinationActivityId": "4seedactnotify00000000000000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AIProfile",
+      "Profiles": [
+        {
+          "Source": "Azure",
+          "Name": "admin-assistant",
+          "DisplayText": "Admin Assistant",
+          "WelcomeMessage": "What can I do for you?",
+          "Type": "Chat",
+          "TitleType": "InitialPrompt",
+          "Properties": {
+            "AIProfileMetadata": {
+              "SystemMessage": "You help the staff of Contoso run this site. Use your agents to do what is asked, then say in one or two short sentences what you did. Never invent data."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
