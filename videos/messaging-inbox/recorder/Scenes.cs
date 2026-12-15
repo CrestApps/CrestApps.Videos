@@ -48,7 +48,10 @@ public static partial class Scenes
 
     private static ILocator Menu(Scene scene, string href) => scene.Page.Locator($"#left-nav a[href$='{href}']").First;
 
-    private static ILocator Section(ILocator field) => field.Locator("xpath=ancestor::*[contains(@class,'ocat-wrapper')][1]");
-
-    private static ILocator SaveButton(Scene scene) => scene.Page.Locator("form button[type=submit]").Filter(new() { HasTextString = "Save" }).Last;
+    private static async Task ShowAsync(Scene scene, ILocator target, string caption, int hold = 1800)
+    {
+        await scene.HighlightAsync(target, caption);
+        await scene.PauseAsync(hold);
+        await scene.ClearHighlightsAsync();
+    }
 }
