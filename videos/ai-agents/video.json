@@ -1,6 +1,6 @@
 {
   "title": "AI Agents: Specialists Your AI Assistant Can Call | CrestApps for Orchard Core",
-  "description": "An AI agent is a profile with a narrow job, its own instructions and its own tools, that another assistant can call. This video creates an agent in CrestApps for Orchard Core, lets an assistant use it, and tours the site tools.\n\nIn this video:\n• Agent or tool\n• Creating a profile of type Agent, its description and availability\n• Letting an assistant use the agent on the Capabilities tab\n• The Orchard Core AI Agent tools\n• Writing a good agent",
+  "description": "One assistant that carries every tool is slow, costly and hard to trust. An AI agent is a profile with a narrow job, its own instructions and its own tools, that another assistant calls when a request fits it. This video creates an agent in CrestApps for Orchard Core, lets an assistant use it, shows the agents that come with the site's features, and sets who may use each one.\n\nIn this video:\n• Agent or tool\n• Creating a profile of type Agent: Description, Availability and Let this agent use its tools\n• Letting an assistant use the agent on the Capabilities tab\n• The agents that come with the site, and why you tick the agent or its tools, not both\n• Who can use an agent: Access any AI agent, and Access AI agent for one agent\n• Trying an agent on its own with Invoke Profile\n• Writing a good agent",
   "hashtags": [
     "OrchardCore",
     "AI",
@@ -13,6 +13,7 @@
     "AI profiles",
     "AI assistant",
     "multi-agent",
+    "agent permissions",
     "ASP.NET Core",
     ".NET",
     "CMS"
@@ -29,31 +30,35 @@
       "title": "Introduction"
     },
     {
-      "time": "0:20",
+      "time": "0:12",
       "title": "Agent or tool?"
     },
     {
-      "time": "0:51",
+      "time": "0:48",
       "title": "Create an agent"
     },
     {
-      "time": "1:29",
+      "time": "1:52",
       "title": "Let an assistant use it"
     },
     {
-      "time": "1:49",
-      "title": "Site tools"
+      "time": "2:20",
+      "title": "Agents that come with the site"
     },
     {
-      "time": "2:20",
+      "time": "3:01",
+      "title": "Who can use an agent"
+    },
+    {
+      "time": "3:46",
       "title": "Try it on its own"
     },
     {
-      "time": "2:47",
+      "time": "4:13",
       "title": "Writing a good agent"
     },
     {
-      "time": "3:12",
+      "time": "4:38",
       "title": "Wrap-up"
     }
   ],
@@ -71,11 +76,6 @@
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {
-    "id": "jXRlmWtw-00",
-    "url": "https://youtu.be/jXRlmWtw-00",
-    "version": "v1"
-  },
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.AI.Agent"
@@ -84,5 +84,11 @@
     "src/CrestApps.Docs/docs/user-manual/ai/tools-and-agents.md",
     "src/CrestApps.Docs/docs/ai/agent.md"
   ],
-  "length": "3:22"
+  "length": "4:52",
+  "produced": "2026-12-15",
+  "youtube": {
+    "id": "jXRlmWtw-00",
+    "url": "https://youtu.be/jXRlmWtw-00",
+    "version": "v1"
+  }
 }
