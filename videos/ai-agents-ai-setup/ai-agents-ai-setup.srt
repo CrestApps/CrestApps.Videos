@@ -1,0 +1,372 @@
+1
+00:00:01,000 --> 00:00:06,068
+The site comes with five AI agents that look after the AI features themselves.
+
+2
+00:00:06,068 --> 00:00:10,532
+This video gives them to the admin assistant, then asks it to create
+
+3
+00:00:10,532 --> 00:00:15,660
+a profile, price a deployment, add an MCP connection and read the chat figures.
+
+4
+00:00:20,260 --> 00:00:22,878
+Setting up the AI means many pages:
+
+5
+00:00:22,878 --> 00:00:30,220
+profiles and their capabilities, deployments and their prices, connections to other systems, and the reports.
+
+6
+00:00:30,970 --> 00:00:33,531
+Small jobs on those pages add up:
+
+7
+00:00:33,531 --> 00:00:38,720
+a profile for a new team, a changed price, a figure for a weekly meeting.
+
+8
+00:00:39,470 --> 00:00:43,296
+With the AI agents, you ask the admin assistant instead.
+
+9
+00:00:43,296 --> 00:00:48,110
+It makes the change on the same records, and each page shows the result.
+
+10
+00:00:52,310 --> 00:00:56,535
+With Orchard Core AI Agent on, five agents are listed:
+
+11
+00:00:56,535 --> 00:01:02,027
+AI Profiles, AI Models, AI Integrations, AI Operations and AI Knowledge.
+
+12
+00:01:02,027 --> 00:01:06,040
+Each one is a specialist with its own instructions.
+
+13
+00:01:06,790 --> 00:01:10,468
+An agent only carries the tools whose features are on.
+
+14
+00:01:10,468 --> 00:01:14,758
+The MCP tools come with the MCP client, the chat figures with AI
+
+15
+00:01:14,758 --> 00:01:17,210
+Chat Session Analytics, and so on.
+
+16
+00:01:17,960 --> 00:01:20,046
+Each agent has its own permission.
+
+17
+00:01:20,046 --> 00:01:24,322
+The tools that change something still check the permission of the person who
+
+18
+00:01:24,322 --> 00:01:26,460
+is chatting, as the admin pages do.
+
+19
+00:01:30,663 --> 00:01:38,500
+Open Artificial Intelligence, Profiles, and edit the profile of the admin assistant, here Contoso admin assistant.
+
+20
+00:01:38,500 --> 00:01:44,443
+On the Capabilities tab, the Agents list shows the five AI agents next to the others.
+
+21
+00:01:44,894 --> 00:01:47,426
+Each agent says what it does.
+
+22
+00:01:47,426 --> 00:01:52,347
+AI Profiles Agent works with profiles, templates and personas.
+
+23
+00:01:52,347 --> 00:01:59,294
+AI Models Agent works with connections, deployments and their prices, voices and API keys.
+
+24
+00:01:59,744 --> 00:02:06,630
+AI Integrations Agent handles tool instances, MCP and A2A connections, and the site's
+
+25
+00:02:06,630 --> 00:02:09,051
+MCP prompts and resources.
+
+26
+00:02:09,051 --> 00:02:15,634
+AI Operations Agent reads conversations, memory, quality, tests and chat figures.
+
+27
+00:02:15,634 --> 00:02:19,114
+AI Knowledge Agent handles data sources.
+
+28
+00:02:19,564 --> 00:02:21,108
+Tick the five agents.
+
+29
+00:02:21,108 --> 00:02:25,282
+A note under Tools says how many tools are hidden, because a ticked
+
+30
+00:02:25,282 --> 00:02:27,112
+agent already brings them.
+
+31
+00:02:27,112 --> 00:02:28,084
+Click Save.
+
+32
+00:02:32,286 --> 00:02:37,114
+Open the assistant, and ask for a chat profile named Returns helper, which
+
+33
+00:02:37,114 --> 00:02:42,606
+answers questions about returns in two sentences, with the Search Content Items tool.
+
+34
+00:02:44,229 --> 00:02:47,268
+The AI Profiles Agent creates the profile.
+
+35
+00:02:47,268 --> 00:02:51,890
+Choosing its tools changes what it can do, so that step asks first:
+
+36
+00:02:51,890 --> 00:02:53,409
+Allow this action?
+
+37
+00:02:53,409 --> 00:02:54,549
+Click Allow.
+
+38
+00:02:54,999 --> 00:02:57,191
+Then ask it to check the profile.
+
+39
+00:02:57,191 --> 00:03:01,970
+It reports whether the deployments exist, whether the model can call tools, and
+
+40
+00:03:01,970 --> 00:03:04,219
+whether every tool is still there.
+
+41
+00:03:04,671 --> 00:03:11,732
+In Artificial Intelligence, Profiles, Returns helper is listed, with Search Content Items ticked.
+
+42
+00:03:11,732 --> 00:03:17,011
+Its Versions page shows each change, noted as made by the AI assistant.
+
+43
+00:03:19,648 --> 00:03:24,799
+The agent never changes the assistant you are chatting with, or the agents it uses.
+
+44
+00:03:24,799 --> 00:03:29,198
+For those, it names the admin page where you make the change yourself.
+
+45
+00:03:33,412 --> 00:03:37,904
+Ask which deployments the site has, and which one chats by default.
+
+46
+00:03:37,904 --> 00:03:42,272
+The AI Models Agent lists each one with its provider, what it can
+
+47
+00:03:42,272 --> 00:03:44,672
+do, and the profiles that use it.
+
+48
+00:03:47,321 --> 00:03:50,418
+Ask it to price the Contoso chat deployment:
+
+49
+00:03:50,418 --> 00:03:56,053
+forty cents per million input tokens, and one dollar sixty per million output tokens.
+
+50
+00:03:56,053 --> 00:04:00,141
+The prices only feed the cost estimates of the usage report.
+
+51
+00:04:00,591 --> 00:04:05,143
+Open Artificial Intelligence, Deployments, and edit Contoso chat.
+
+52
+00:04:05,143 --> 00:04:07,771
+The Pricing card shows both prices.
+
+53
+00:04:07,771 --> 00:04:10,079
+Keys are never taken or shown:
+
+54
+00:04:10,079 --> 00:04:12,131
+a person enters them here.
+
+55
+00:04:16,321 --> 00:04:21,198
+Ask the assistant to add an MCP connection named Contoso docs, at the
+
+56
+00:04:21,198 --> 00:04:23,929
+address of the documentation server.
+
+57
+00:04:23,929 --> 00:04:28,350
+A connection reaches outside the site, so the card asks first.
+
+58
+00:04:28,350 --> 00:04:29,521
+Click Allow.
+
+59
+00:04:29,971 --> 00:04:34,549
+The AI Integrations Agent saves it with no sign-in, and repeats the address.
+
+60
+00:04:34,549 --> 00:04:37,955
+If the server needs a key, it gives you the link to the
+
+61
+00:04:37,955 --> 00:04:40,411
+connection's page, where you enter it.
+
+62
+00:04:40,864 --> 00:04:45,608
+Open Artificial Intelligence, Model Context Protocol, MCP Hosts.
+
+63
+00:04:45,608 --> 00:04:49,809
+Contoso docs is listed, and its page shows the endpoint.
+
+64
+00:04:49,809 --> 00:04:55,094
+You give the connection to a profile on that profile's Capabilities tab.
+
+65
+00:04:59,295 --> 00:05:03,121
+Ask what your latest conversations with the assistant were about.
+
+66
+00:05:03,121 --> 00:05:07,270
+The AI Operations Agent lists them with their titles and times, and can
+
+67
+00:05:07,270 --> 00:05:08,725
+read any one of them.
+
+68
+00:05:11,030 --> 00:05:14,815
+Ask how many chats the assistant had in the last seven days.
+
+69
+00:05:14,815 --> 00:05:19,345
+The answer gives the figures it found, such as sessions and messages, and
+
+70
+00:05:19,345 --> 00:05:21,180
+says which period it used.
+
+71
+00:05:21,631 --> 00:05:26,686
+Open Reports, Artificial Intelligence Reports, AI Chat Session Analytics.
+
+72
+00:05:26,686 --> 00:05:29,245
+The report shows the same figures:
+
+73
+00:05:29,245 --> 00:05:31,421
+the same number of sessions.
+
+74
+00:05:32,181 --> 00:05:37,388
+With AI Quality on, the same agent sums up quality scores, lists alerts,
+
+75
+00:05:37,388 --> 00:05:41,661
+and turns a conversation that went wrong into a test case.
+
+76
+00:05:45,861 --> 00:05:50,589
+AI Knowledge Agent works with the knowledge the assistants answer from:
+
+77
+00:05:50,589 --> 00:05:56,851
+it creates and syncs data sources, fills them from folders and websites, and test-searches them.
+
+78
+00:05:57,601 --> 00:06:02,608
+It needs a search service for the knowledge base index, such as Elasticsearch
+
+79
+00:06:02,608 --> 00:06:04,117
+or Azure AI Search.
+
+80
+00:06:04,117 --> 00:06:08,641
+Syncing and crawling run in the background, and use embedding tokens.
+
+81
+00:06:09,391 --> 00:06:14,707
+Across the five agents, a step that deletes, reaches outside the site, or
+
+82
+00:06:14,707 --> 00:06:17,668
+changes access asks Allow this action?
+
+83
+00:06:17,668 --> 00:06:20,091
+Reading and listing never ask.
+
+84
+00:06:24,307 --> 00:06:29,344
+Open Access Control, Roles, and edit a role, here AI managers.
+
+85
+00:06:29,344 --> 00:06:34,307
+Access AI agent - AI Profiles Agent, and the same for each AI
+
+86
+00:06:34,307 --> 00:06:37,937
+agent, lets the people in that role use it.
+
+87
+00:06:40,745 --> 00:06:44,526
+The tools that make changes still check the person.
+
+88
+00:06:44,526 --> 00:06:50,296
+Without Manage AI profiles, the AI Profiles Agent creates and changes no profile,
+
+89
+00:06:50,296 --> 00:06:52,286
+as on the Profiles page.
+
+90
+00:06:52,286 --> 00:06:54,475
+Grant both, and click Save.
+
+91
+00:06:56,475 --> 00:07:00,735
+Tick the five AI agents on the admin assistant, and the AI setup
+
+92
+00:07:00,735 --> 00:07:04,873
+is one question away, with every change on its own admin page.
+
+93
+00:07:04,873 --> 00:07:06,455
+Thanks for watching.
+
