@@ -1,0 +1,304 @@
+1
+00:00:01,000 --> 00:00:05,557
+An external tool is a learning application on another site that works with
+
+2
+00:00:05,557 --> 00:00:08,063
+your courses through the LTI standard.
+
+3
+00:00:08,063 --> 00:00:12,848
+This video shows how an administrator registers a tool, decides what it learns
+
+4
+00:00:12,848 --> 00:00:16,380
+about people, and gives its provider the site's details.
+
+5
+00:00:20,980 --> 00:00:23,864
+Some activities are not yours to build:
+
+6
+00:00:23,864 --> 00:00:27,582
+a simulator, a virtual lab, a publisher's exercises.
+
+7
+00:00:27,582 --> 00:00:33,030
+They run on their provider's site, with their own sign-in and their own scores.
+
+8
+00:00:33,780 --> 00:00:38,948
+Without a connection, learners get a second password, and somebody types the scores
+
+9
+00:00:38,948 --> 00:00:40,690
+into the course by hand.
+
+10
+00:00:41,440 --> 00:00:44,146
+With LTI, your site is the platform.
+
+11
+00:00:44,146 --> 00:00:49,171
+A learner opens the activity from the course, already signed in, and the
+
+12
+00:00:49,171 --> 00:00:51,232
+tool sends the score back.
+
+13
+00:00:51,232 --> 00:00:54,260
+The tool never gets the person's user id.
+
+14
+00:00:58,460 --> 00:01:00,726
+The feature is External Tools.
+
+15
+00:01:00,726 --> 00:01:05,384
+It turns on the site's OpenID server and Secrets, where the key that
+
+16
+00:01:05,384 --> 00:01:09,160
+signs every launch is kept and replaced on a schedule.
+
+17
+00:01:09,910 --> 00:01:16,530
+Tools are registered under Learning, External Tools, by people with the permission Manage external tools.
+
+18
+00:01:17,280 --> 00:01:19,151
+Registering is an exchange.
+
+19
+00:01:19,151 --> 00:01:23,459
+The provider gives you the tool's addresses and keys, and you give the
+
+20
+00:01:23,459 --> 00:01:26,350
+provider the platform details the site shows.
+
+21
+00:01:30,554 --> 00:01:35,167
+A tool signs in on its own to read a roster or post a score.
+
+22
+00:01:35,167 --> 00:01:42,158
+Open Security, OpenID Connect, Settings, Authorization Server, turn on the token endpoint, and
+
+23
+00:01:42,158 --> 00:01:44,954
+allow the client credentials flow.
+
+24
+00:01:45,405 --> 00:01:50,107
+Then open Token Validation, under the same Settings, and choose this site as
+
+25
+00:01:50,107 --> 00:01:52,458
+the server whose tokens it accepts.
+
+26
+00:01:52,458 --> 00:01:54,695
+This is done once for every tool.
+
+27
+00:01:58,873 --> 00:02:02,707
+Open Learning, External Tools and click Add External Tool.
+
+28
+00:02:02,707 --> 00:02:06,840
+On the Tool card, Name is what course authors pick the tool by,
+
+29
+00:02:06,840 --> 00:02:10,493
+Notes are for your team, and Can be launched is ticked.
+
+30
+00:02:10,943 --> 00:02:15,132
+On the Client card, Client ID is the tool's id on your site.
+
+31
+00:02:15,132 --> 00:02:19,510
+The site keeps it as an OpenID application with the same id, so
+
+32
+00:02:19,510 --> 00:02:23,063
+it cannot be one another application already uses.
+
+33
+00:02:23,514 --> 00:02:28,759
+Redirect URIs are where the tool receives its launches, one per line.
+
+34
+00:02:28,759 --> 00:02:34,914
+A launch to any other address is refused, and every address must start with https.
+
+35
+00:02:35,364 --> 00:02:39,732
+The site checks the tool's messages with the tool's public keys.
+
+36
+00:02:39,732 --> 00:02:44,099
+Enter the Tool's JWKS URL, which is read when you save, or paste
+
+37
+00:02:44,099 --> 00:02:47,718
+the provider's public key set in the field below it.
+
+38
+00:02:47,718 --> 00:02:49,714
+Never paste a private key.
+
+39
+00:02:50,167 --> 00:02:56,028
+On the Launch card, Deployment ID is proposed for you and is sent with every launch.
+
+40
+00:02:56,028 --> 00:03:01,172
+Login initiation URL is where every launch starts, and Target link URI is
+
+41
+00:03:01,172 --> 00:03:03,777
+the tool's default launch address.
+
+42
+00:03:04,229 --> 00:03:08,924
+Deep Linking URL is where course staff pick content from the tool; leave
+
+43
+00:03:08,924 --> 00:03:11,873
+it empty when the tool does not offer that.
+
+44
+00:03:11,873 --> 00:03:16,689
+Custom parameters are sent with every launch, one name and value per line.
+
+45
+00:03:20,880 --> 00:03:26,179
+On the Privacy and Services card, What the tool learns has three levels:
+
+46
+00:03:26,179 --> 00:03:30,798
+an anonymous id only, the id and the person's name, or the id,
+
+47
+00:03:30,798 --> 00:03:33,380
+the name and the e-mail address.
+
+48
+00:03:33,830 --> 00:03:38,465
+The tool always gets an id made for it, never the person's user id.
+
+49
+00:03:38,465 --> 00:03:43,290
+The level applies to launches, to custom parameters and to the roster.
+
+50
+00:03:43,740 --> 00:03:48,011
+May read the course roster lets the tool list the learners and staff
+
+51
+00:03:48,011 --> 00:03:50,031
+of the courses it is used in.
+
+52
+00:03:50,031 --> 00:03:54,302
+May post grades lets it send scores, and a fully graded score counts
+
+53
+00:03:54,302 --> 00:03:56,149
+in the learner's progress.
+
+54
+00:03:56,149 --> 00:03:57,130
+Click Save.
+
+55
+00:04:01,326 --> 00:04:04,729
+The site confirms that the tool has been registered.
+
+56
+00:04:04,729 --> 00:04:09,776
+Open the tool again and scroll to the Platform Details card, which is read only.
+
+57
+00:04:10,227 --> 00:04:15,234
+It lists the Issuer, which is your site's address, the Client ID and
+
+58
+00:04:15,234 --> 00:04:21,595
+the Deployment ID, the Authorization endpoint, the Token endpoint, the Platform JWKS URL
+
+59
+00:04:21,595 --> 00:04:24,167
+and the Deep Linking return URL.
+
+60
+00:04:24,619 --> 00:04:27,698
+Copy these values and send them to the provider.
+
+61
+00:04:27,698 --> 00:04:32,489
+The tool cannot be launched until the provider has entered them on their side.
+
+62
+00:04:36,679 --> 00:04:40,131
+In the list, each tool has badges under Services:
+
+63
+00:04:40,131 --> 00:04:45,090
+its client id, Deep Linking, Roster and Grades when they are allowed, and
+
+64
+00:04:45,090 --> 00:04:48,919
+the privacy level, Anonymous, Name, or Name and e-mail.
+
+65
+00:04:49,370 --> 00:04:52,855
+To stop a tool, edit it and untick Can be launched.
+
+66
+00:04:52,855 --> 00:04:59,031
+Every launch stops and its service requests are refused, and the list shows the badge Disabled.
+
+67
+00:04:59,031 --> 00:05:01,660
+Tick it again to bring the tool back.
+
+68
+00:05:02,112 --> 00:05:04,557
+Delete removes the tool for good:
+
+69
+00:05:04,557 --> 00:05:09,382
+its course items stop launching, and its OpenID application is removed.
+
+70
+00:05:09,382 --> 00:05:11,952
+The site asks you to confirm first.
+
+71
+00:05:12,403 --> 00:05:17,534
+Tools receive learners' data and post their grades, so Manage external tools is
+
+72
+00:05:17,534 --> 00:05:20,673
+a permission of its own under Security, Roles.
+
+73
+00:05:20,673 --> 00:05:23,993
+Only the Administrator role has it to begin with.
+
+74
+00:05:25,993 --> 00:05:30,564
+Register a tool once, choose what it learns about people, and hand its
+
+75
+00:05:30,564 --> 00:05:32,729
+provider the platform details.
+
+76
+00:05:32,729 --> 00:05:34,293
+Thanks for watching.
+
