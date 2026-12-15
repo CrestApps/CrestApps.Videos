@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using Microsoft.Playwright;
 
 namespace Recorder;
@@ -10,11 +11,26 @@ public static partial class Scenes
 
     private static ILocator LinkNamed(Scene scene, string name) => scene.Page.GetByRole(AriaRole.Link, new() { Name = name, Exact = true }).First;
 
+    private static ILocator ButtonNamed(Scene scene, string name) => scene.Page.GetByRole(AriaRole.Button, new() { Name = name, Exact = true }).First;
+
     private static ILocator Field(Scene scene, string id) => scene.Page.Locator("#" + id);
+
+    private static ILocator Text(Scene scene, string text) => scene.Page.GetByText(text, new() { Exact = false }).First;
 
     private static Task ClearAsync(Scene scene) => scene.ClearHighlightsAsync();
 
-    private static string State(string user) => Path.Combine(Root, $"state-{user}.json");
+    private static async Task ShowAsync(Scene scene, ILocator locator, string caption, int pause = 2400)
+    {
+        await locator.ScrollIntoViewIfNeededAsync();
+        await scene.HighlightAsync(locator, caption);
+        await scene.PauseAsync(pause);
+        await ClearAsync(scene);
+    }
+
+    private static async Task TabAsync(Scene scene, string name)
+    {
+        await scene.ClickAsync(scene.Page.Locator("a.nav-link").Filter(new() { HasTextString = name }).First, pauseAfter: 900);
+    }
 
     // ----- Clips -----
 
@@ -22,192 +38,131 @@ public static partial class Scenes
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
 
-        await scene.OpenAsync("/Admin/companies");
+        await scene.OpenAsync("/Admin/Contents/ContentItems/Account");
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("terms-1", async () =>
         {
-            await scene.HighlightAsync(Menu(scene, "/Admin/companies"), "Commerce > Companies");
-            await scene.PauseAsync(2200);
+            await scene.HighlightAsync(Menu(scene, "/Admin/Contents/ContentItems/Account"), "Accounts");
+            await scene.PauseAsync(2000);
             await ClearAsync(scene);
-            await scene.ClickAndWaitForNavigationAsync(LinkNamed(scene, "Northwind Traders"));
-            await scene.HighlightAsync(Field(scene, "Buyers_0__User"), "Admin");
-            await scene.PauseAsync(1800);
-            await ClearAsync(scene);
-            await scene.HighlightAsync(Field(scene, "Buyers_1__User"), "Buyer");
+            var row = scene.Page.Locator("li.list-group-item").Filter(new() { HasTextString = "Northwind Traders" }).First;
+            await scene.ClickAndWaitForNavigationAsync(row.GetByRole(AriaRole.Link, new() { Name = "Edit", Exact = true }));
+            await TabAsync(scene, "Business");
+            await ShowAsync(scene, scene.Page.Locator("label[for=B2BAccountPart_Enabled]"), "Buys as a business", 2600);
+            await ShowAsync(scene, Field(scene, "B2BAccountPart_OrderLimits_0__Limit").Locator("xpath=ancestor::div[contains(@class,'row')][1]"), "Riley: admin", 2200);
+            await ShowAsync(scene, Field(scene, "B2BAccountPart_OrderLimits_1__Limit").Locator("xpath=ancestor::div[contains(@class,'row')][1]"), "Morgan: buyer", 2200);
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("terms-2", async () =>
         {
-            await Field(scene, "Buyers_1__OrderLimit").FillAsync(string.Empty);
-            await scene.TypeAsync(Field(scene, "Buyers_1__OrderLimit"), "300", delay: 90);
-            await scene.HighlightAsync(Field(scene, "Buyers_1__OrderLimit"), "Order limit");
+            await ShowAsync(scene, Field(scene, "B2BAccountPart_OrderLimits_1__Limit"), "Order limit", 3200);
+            await ShowAsync(scene, Text(scene, "The account's members buy for it."), "What a limit does", 3200);
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("terms-3", async () =>
         {
-            await scene.HighlightAsync(Field(scene, "NetDays"), "Net days");
-            await scene.PauseAsync(3000);
-            await ClearAsync(scene);
-            await Field(scene, "DepositPercent").FillAsync(string.Empty);
-            await scene.TypeAsync(Field(scene, "DepositPercent"), "20", delay: 90);
-            await scene.HighlightAsync(Field(scene, "DepositPercent"), "Deposit (%)");
-            await scene.PauseAsync(2200);
-            await ClearAsync(scene);
-            await Field(scene, "CreditLimit").FillAsync(string.Empty);
-            await scene.TypeAsync(Field(scene, "CreditLimit"), "5000", delay: 90);
-            await scene.HighlightAsync(Field(scene, "CreditLimit"), "Credit limit");
+            await ShowAsync(scene, Field(scene, "B2BAccountPart_NetDays"), "Net days", 2800);
+            await ShowAsync(scene, Field(scene, "B2BAccountPart_DepositPercent"), "Deposit (%)", 2800);
+            await ShowAsync(scene, Field(scene, "B2BAccountPart_MonthlyBudget"), "Monthly budget", 2800);
+            await ShowAsync(scene, scene.Page.Locator("label[for=B2BAccountPart_RequirePurchaseOrder]"), "Purchase order number", 3000);
         });
-
-        await ClearAsync(scene);
-
-        await scene.StepAsync("terms-4", async () =>
-        {
-            await Field(scene, "MonthlyBudget").FillAsync(string.Empty);
-            await scene.TypeAsync(Field(scene, "MonthlyBudget"), "2000", delay: 90);
-            await scene.HighlightAsync(Field(scene, "MonthlyBudget"), "Monthly budget");
-            await scene.PauseAsync(2200);
-            await ClearAsync(scene);
-
-            if (!await Field(scene, "RequirePurchaseOrder").IsCheckedAsync())
-            {
-                await scene.ClickAsync(Field(scene, "RequirePurchaseOrder"), pauseAfter: 600);
-            }
-            else
-            {
-                await scene.HighlightAsync(Field(scene, "RequirePurchaseOrder"), "Purchase order required");
-                await scene.PauseAsync(1500);
-            }
-        });
-
-        await scene.StepAsync("terms-5", async () =>
-        {
-            await scene.ClickAndWaitForNavigationAsync(Save(scene.Page));
-        });
-    }
-
-    // Fills the Contact and Shipping steps as a buyer would, quickly (the narration says "as usual").
-    private static async Task ContactAndShippingAsync(Scene scene)
-    {
-        var page = scene.Page;
-        await page.Locator("#Contact_Name").FillAsync("Morgan Lee");
-        await page.Locator("#Contact_Email").FillAsync("morgan.lee@example.com");
-        await scene.ClickAndWaitForNavigationAsync(page.Locator("#checkout-submit"));
-
-        await page.Locator("#Shipping_Address_Country").SelectOptionAsync("US");
-        await Task.Delay(1000);
-        await page.Locator("#Shipping_Address_Name").FillAsync("Morgan Lee");
-        await page.Locator("#Shipping_Address_AddressLine1").FillAsync("1 Pioneer Square");
-        await page.Locator("#Shipping_Address_City").FillAsync("Seattle");
-        await page.Locator("#Shipping_Address_Region").SelectOptionAsync("WA");
-        await page.Locator("#Shipping_Address_PostalCode").FillAsync("98104");
-        await scene.ClickAndWaitForNavigationAsync(page.Locator("#checkout-submit"));
-        await page.Locator("label[for^='Shipping_RateId']").First.ClickAsync();
-        await scene.ClickAndWaitForNavigationAsync(page.Locator("#checkout-submit"));
     }
 
     private static async Task BuyerAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
-        await using var scene = await NewSceneAsync(browser, directory, durations, State("morgan"));
+        var state = await BuyerStateAsync(browser, "morgan");
+        await using var scene = await NewSceneAsync(browser, directory, durations, state);
 
-        await scene.OpenAsync("/shop");
+        await scene.OpenAsync("/shop/contoso-minimal-watch");
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("buyer-1", async () =>
         {
-            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Add to cart" }).First, pauseAfter: 1500);
+            var quantity = scene.Page.Locator("input[name=quantity]").First;
+            await quantity.FillAsync(string.Empty);
+            await scene.TypeAsync(quantity, "3", delay: 90);
+            await scene.ClickAsync(scene.Page.Locator("button:has-text('Add to Cart')").First, pauseAfter: 1800);
             await scene.NavigateAsync("/cart");
-            await scene.Page.Locator("input[type=number]").First.FillAsync(string.Empty);
-            await scene.TypeAsync(scene.Page.Locator("input[type=number]").First, "3", delay: 90);
-            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Update" }).First, pauseAfter: 2500);
-            await scene.HighlightAsync(scene.Page.GetByText("Subtotal (3 items)"), "Over the order limit of $300");
+            await scene.PauseAsync(800);
+            await ShowAsync(scene, Text(scene, "Subtotal (3 items)"), "More than the $300 limit", 2600);
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a:has-text('Checkout'), button:has-text('Checkout')").Last);
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("buyer-2", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Checkout" }).First);
-            await ContactAndShippingAsync(scene);
+            await scene.PauseAsync(900);
+            await scene.ClickAndWaitForNavigationAsync(Field(scene, "checkout-submit"));
+            await scene.PauseAsync(900);
+            await scene.ClickAndWaitForNavigationAsync(Field(scene, "checkout-submit"));
+            await ShowAsync(scene, Text(scene, "You're ordering for Northwind Traders."), "Ordering for the account", 2600);
+            await ShowAsync(scene, Text(scene, "An account admin has to approve this order first"), "Why it needs approval", 3800);
         });
 
         await scene.StepAsync("buyer-3", async () =>
         {
-            await scene.HighlightAsync(scene.Page.GetByText("You're ordering for Northwind Traders."), "Ordering for the company");
-            await scene.PauseAsync(2500);
-            await ClearAsync(scene);
-            await scene.HighlightAsync(scene.Page.GetByText("A company admin has to approve this order first"), "Why it needs approval");
-            await scene.PauseAsync(3500);
-            await ClearAsync(scene);
-            await scene.TypeAsync(Field(scene, "CheckoutFlow_PurchaseOrderNumber"), "PO-2026-0412", delay: 70);
+            await scene.TypeAsync(Field(scene, "CheckoutFlow_PurchaseOrderNumber"), "PO-4471", delay: 90);
             await scene.HighlightAsync(Field(scene, "CheckoutFlow_PurchaseOrderNumber"), "Purchase order number");
+            await scene.PauseAsync(1600);
+            await ClearAsync(scene);
+            await scene.ClickAsync(Field(scene, "CheckoutFlow_RequestApproval"), pauseAfter: 600);
+            await ShowAsync(scene, Text(scene, "Your account's admins are emailed."), "Ask for approval", 3000);
+            await scene.ClickAndWaitForNavigationAsync(Field(scene, "checkout-submit"));
+            await ShowAsync(scene, Text(scene, "Sent for approval."), "Sent for approval", 3200);
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("buyer-4", async () =>
         {
-            await scene.ClickAsync(Field(scene, "CheckoutFlow_RequestApproval"), pauseAfter: 900);
-            await scene.ClickAndWaitForNavigationAsync(Field(scene, "checkout-submit"));
-            await scene.HighlightAsync(scene.Page.GetByText("This order is waiting for a company admin's approval"), "Waiting for approval");
-        });
-
-        await ClearAsync(scene);
-
-        await scene.StepAsync("buyer-5", async () =>
-        {
             await scene.NavigateAsync("/account/orders");
-            await scene.PauseAsync(1500);
+            await scene.PauseAsync(1800);
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href*='/account/orders/']").First);
-            await scene.HighlightAsync(scene.Page.GetByText("Waiting for approval: it's over your order limit"), "Waiting for approval");
+            await ShowAsync(scene, Text(scene, "Waiting for approval: it's over your order limit"), "Waiting for approval", 3800);
         });
     }
 
     private static async Task ApproveAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
-        await using var scene = await NewSceneAsync(browser, directory, durations, State("riley"));
+        var state = await BuyerStateAsync(browser, "riley");
+        await using var scene = await NewSceneAsync(browser, directory, durations, state);
 
-        await scene.OpenAsync("/account/company");
+        await scene.OpenAsync("/account");
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("approve-1", async () =>
         {
-            await scene.HighlightAsync(scene.Page.GetByText("1 order waiting for your approval"), "Waiting for your approval");
-            await scene.PauseAsync(3000);
-            await ClearAsync(scene);
-            await scene.HighlightAsync(scene.Page.GetByText("morgan asked"), "Who asked, and why");
+            await scene.ClickAndWaitForNavigationAsync(LinkNamed(scene, "Business account"));
+            await ShowAsync(scene, Text(scene, "1 order waiting for your approval"), "Waiting for approval", 2600);
+            await ShowAsync(scene, scene.Page.GetByText(new Regex(@"^Order \S+ · \$")).First, "The order and its amount", 2600);
+            await ShowAsync(scene, Text(scene, "asked 12/"), "Who asked, and why", 3200);
+            await ShowAsync(scene, Text(scene, "Field Watch"), "The items", 2200);
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("approve-2", async () =>
         {
-            await scene.TypeAsync(scene.Page.Locator("input[name=note]"), "Approved: it is for the autumn restock.", delay: 45);
-            await scene.HighlightAsync(scene.Page.Locator("input[name=note]"), "A note for the buyer");
-            await scene.PauseAsync(1500);
+            var note = scene.Page.Locator("input[name=note]").First;
+            await scene.TypeAsync(note, "Approved for the spring launch", delay: 55);
+            await scene.HighlightAsync(note, "A note for the buyer");
+            await scene.PauseAsync(1600);
             await ClearAsync(scene);
-            await scene.HighlightAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Reject" }), "Reject cancels the order");
-            await scene.PauseAsync(2500);
-            await ClearAsync(scene);
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Approve" }));
+            await ShowAsync(scene, ButtonNamed(scene, "Reject"), "Reject cancels the order", 2800);
+            await scene.ClickAndWaitForNavigationAsync(ButtonNamed(scene, "Approve"));
+            await ShowAsync(scene, Text(scene, "You approved order"), "Approved", 2800);
         });
 
         await scene.StepAsync("approve-3", async () =>
         {
-            await scene.HighlightAsync(scene.Page.GetByText("Monthly budget"), "The budget, and what is spent");
-            await scene.PauseAsync(3000);
-            await ClearAsync(scene);
-            await scene.HighlightAsync(scene.Page.GetByText("The company's orders"), "Every order, with its purchase order");
+            await ShowAsync(scene, Text(scene, "Monthly budget"), "Monthly budget", 2800);
+            await ShowAsync(scene, Text(scene, "Payment terms"), "Payment terms", 2800);
+            await ShowAsync(scene, scene.Page.GetByText("The Account's Orders"), "Every order of the account", 3000);
+            await scene.ScrollAsync(0, 500);
+            await scene.PauseAsync(1500);
         });
     }
 
     private static async Task PayAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
-        await using var scene = await NewSceneAsync(browser, directory, durations, State("morgan"));
+        var state = await BuyerStateAsync(browser, "morgan");
+        await using var scene = await NewSceneAsync(browser, directory, durations, state);
 
         await scene.OpenAsync("/account/orders");
         await scene.StartCaptureAsync();
@@ -215,46 +170,36 @@ public static partial class Scenes
         await scene.StepAsync("pay-1", async () =>
         {
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href*='/account/orders/']").First);
-            await scene.HighlightAsync(scene.Page.GetByText("approved this order"), "Approved: pay it to place it");
-            await scene.PauseAsync(2500);
-            await ClearAsync(scene);
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByRole(AriaRole.Link, new() { Name = "Pay now" }));
+            await ShowAsync(scene, Text(scene, "approved this order. Pay it to place it."), "Approved: pay it to place it", 2600);
+            await ShowAsync(scene, Text(scene, "Approved for the spring launch"), "Riley's note", 2000);
+            await scene.ClickAndWaitForNavigationAsync(LinkNamed(scene, "Pay Now"));
+            await scene.TypeAsync(Field(scene, "CheckoutFlow_PurchaseOrderNumber"), "PO-4471", delay: 90);
+            await scene.ClickAndWaitForNavigationAsync(Field(scene, "checkout-submit"));
         });
 
         await scene.StepAsync("pay-2", async () =>
         {
-            await scene.TypeAsync(Field(scene, "CheckoutFlow_PurchaseOrderNumber"), "PO-2026-0412", delay: 70);
-            await scene.ClickAndWaitForNavigationAsync(Field(scene, "checkout-submit"));
+            await ShowAsync(scene, Text(scene, "Pay a 20% deposit now"), "Pay on account", 4200);
+            await scene.ClickAndWaitForNavigationAsync(ButtonNamed(scene, "Pay on Account"));
+            await ShowAsync(scene, Text(scene, "Invoiced, due in 30 days."), "On account, due in 30 days", 3000);
         });
 
         await scene.StepAsync("pay-3", async () =>
         {
-            await scene.HighlightAsync(scene.Page.GetByText("Pay on account").First, "Pay on account");
-            await scene.PauseAsync(4500);
-            await ClearAsync(scene);
-            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Pay on account" }), pauseAfter: 2500);
-            await scene.HighlightAsync(scene.Page.GetByText("On account, net 30"), "On account, net 30");
-            await scene.PauseAsync(3000);
-            await ClearAsync(scene);
-            await scene.HighlightAsync(scene.Page.GetByText("Due now").First, "Due now: the deposit");
+            await ShowAsync(scene, Text(scene, "On account, net 30"), "The rest, on account", 2600);
+            await ShowAsync(scene, Text(scene, "Due now"), "Due now: the deposit", 2600);
+            await scene.ClickAsync(scene.Page.Locator("label[for=payment-method-test]"), pauseAfter: 1200);
+            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Pay Now", Exact = true }).Last, pauseAfter: 300);
+            await scene.Page.WaitForURLAsync(url => url.Contains("/Confirmation/", StringComparison.OrdinalIgnoreCase), new() { Timeout = 90_000 });
+            await scene.PauseAsync(3200);
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("pay-4", async () =>
         {
-            await scene.ClickAsync(scene.Page.GetByText("Bank transfer", new() { Exact = true }).First, pauseAfter: 1200);
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Pay now" }));
-            await scene.PauseAsync(2500);
-        });
-
-        await scene.StepAsync("pay-5", async () =>
-        {
-            await scene.NavigateAsync("/account/company");
-            await scene.HighlightAsync(scene.Page.GetByText("Owed on account"), "Owed on account");
-            await scene.PauseAsync(3000);
-            await ClearAsync(scene);
-            await scene.NavigateAsync("/my-transactions");
+            await scene.NavigateAsync("/account/business");
+            await ShowAsync(scene, Text(scene, "Owed on account"), "Owed on account", 3200);
+            await scene.ClickAndWaitForNavigationAsync(LinkNamed(scene, "Balances and invoices"));
+            await ShowAsync(scene, Text(scene, "on account (Northwind Traders)"), null, 4200);
         });
     }
 
@@ -265,72 +210,45 @@ public static partial class Scenes
         await scene.OpenAsync("/Admin/transactions");
         await scene.StartCaptureAsync();
 
+        var row = scene.Page.Locator("li.list-group-item").Filter(new() { HasTextString = "account-terms" }).First;
+
         await scene.StepAsync("owed-1", async () =>
         {
             await scene.HighlightAsync(Menu(scene, "/Admin/transactions"), "Commerce > Transactions");
-            await scene.PauseAsync(2500);
+            await scene.PauseAsync(2200);
             await ClearAsync(scene);
-            await scene.HighlightAsync(scene.Page.Locator("li.list-group-item").Filter(new() { HasTextString = "Bank transfer" }).First, "The deposit");
-            await scene.PauseAsync(4500);
-            await ClearAsync(scene);
-            await scene.HighlightAsync(scene.Page.Locator("li.list-group-item").Filter(new() { HasTextString = "company-terms" }).First, "The rest, on account");
+            await ShowAsync(scene, row, "The rest of the order, on account", 4200);
+            await ShowAsync(scene, row.GetByText("account-terms"), "Source: the account's terms", 2600);
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("owed-2", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("li.list-group-item").Filter(new() { HasTextString = "company-terms" }).First.GetByRole(AriaRole.Link, new() { Name = "Manage" }));
-            await scene.HighlightAsync(scene.Page.GetByText("Put on Northwind Traders's account"), "On the company's account");
-            await scene.PauseAsync(3000);
+            await scene.ClickAndWaitForNavigationAsync(row.GetByRole(AriaRole.Link, new() { Name = "Manage", Exact = true }));
+            var amount = Field(scene, "Amount");
+            await amount.ScrollIntoViewIfNeededAsync();
+            await amount.FillAsync(string.Empty);
+            await scene.TypeAsync(amount, "316", delay: 90);
+            await scene.TypeAsync(Field(scene, "Reference"), "TRANSFER-9912", delay: 60);
+            await scene.HighlightAsync(ButtonNamed(scene, "Record Payment"), "Record Payment");
+            await scene.PauseAsync(1800);
             await ClearAsync(scene);
-            await Field(scene, "Amount").FillAsync(string.Empty);
-            await scene.TypeAsync(Field(scene, "Amount"), "316", delay: 90);
-            await scene.TypeAsync(Field(scene, "Reference"), "Northwind payment", delay: 50);
-            await scene.HighlightAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Record payment" }), "Record payment");
+            await scene.ClickAsync(ButtonNamed(scene, "Record Payment"), pauseAfter: 2200);
+            await scene.ClickAndWaitForNavigationAsync(Field(scene, "modalOkButton"));
         });
-
-        await ClearAsync(scene);
 
         await scene.StepAsync("owed-3", async () =>
         {
-            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Record payment" }), pauseAfter: 2500);
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("#modalOkButton"));
-            await scene.PauseAsync(1000);
-            await scene.HighlightAsync(scene.Page.GetByText("Outstanding").First, "Paid, and what is outstanding");
-        });
-    }
-
-    private static async Task QuoteAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
-    {
-        await using var scene = await NewSceneAsync(browser, directory, durations, State("morgan"));
-
-        await scene.OpenAsync("/shop");
-        await scene.StartCaptureAsync();
-
-        await scene.StepAsync("quote-1", async () =>
-        {
-            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Add to cart" }).First, pauseAfter: 1500);
-            await scene.NavigateAsync("/cart");
-            await scene.Page.Locator("input[type=number]").First.FillAsync(string.Empty);
-            await scene.TypeAsync(scene.Page.Locator("input[type=number]").First, "20", delay: 90);
-            await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Update" }).First, pauseAfter: 2500);
-            await scene.HighlightAsync(scene.Page.GetByRole(AriaRole.Link, new() { Name = "Request a quote" }), "Request a quote");
-            await scene.PauseAsync(1500);
-            await ClearAsync(scene);
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByRole(AriaRole.Link, new() { Name = "Request a quote" }));
-        });
-
-        await scene.StepAsync("quote-2", async () =>
-        {
-            await scene.TypeAsync(Field(scene, "QuoteMessage"), "We need twenty of these by the end of November. Can you do better on the price?", delay: 30);
-            await scene.TypeAsync(Field(scene, "QuotePurchaseOrderNumber"), "PO-2026-0450", delay: 70);
-            await scene.HighlightAsync(Field(scene, "QuotePurchaseOrderNumber"), "Purchase order number");
-            await scene.PauseAsync(2000);
-            await ClearAsync(scene);
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Send the request" }));
-            await scene.NavigateAsync("/account/orders");
-            await scene.HighlightAsync(scene.Page.Locator("a[href*='/account/orders/']").First, "Asked for");
+            await scene.ScrollAsync(0, -3000);
+            await scene.PauseAsync(600);
+            await ShowAsync(scene, Text(scene, "Outstanding"), "Paid, and what is outstanding", 3600);
+            await scene.NavigateAsync("/Admin/Contents/ContentItems/Account");
+            var account = scene.Page.Locator("li.list-group-item").Filter(new() { HasTextString = "Northwind Traders" }).First;
+            await scene.ClickAndWaitForNavigationAsync(account.GetByRole(AriaRole.Link, new() { Name = "List Items", Exact = true }));
+            await scene.ClickAsync(scene.Page.Locator(".page-sections-nav button").Filter(new() { HasTextString = "Business buying" }).First, pauseAfter: 900);
+            var card = scene.Page.Locator("div.card").Filter(new() { Has = scene.Page.Locator("div.card-header", new() { HasTextString = "Business buying" }) }).Last;
+            await card.ScrollIntoViewIfNeededAsync();
+            await scene.HighlightAsync(card, "Business buying");
+            await scene.PauseAsync(4200);
         });
     }
 }
