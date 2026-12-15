@@ -1,0 +1,197 @@
+{
+  "title": "Contact Center AI Agents: Setup, Supervisor and Workspace",
+  "output": "ai-agents-contact-center",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Center AI Agents: Setup, Supervisor and Workspace",
+      "subtitle": "An agent for each job in the contact center",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The contact center comes with AI agents for the people who set it up, supervise it and work in it. This video gives an assistant the three contact center agents, and asks each one for something from its part of the job."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why contact center agents",
+      "subtitle": "Three kinds of questions, one place to ask",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A contact center has three kinds of questions. How is it set up? What is happening right now? And what is my own status?"
+            },
+            {
+              "id": "why-2",
+              "text": "Each has its own screens: the management pages, the live dashboard and the agent workspace. Nobody keeps them all open."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the contact center agents answers each kind of question in the chat, and makes the change the person is allowed to make."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three agents, each with the tools of its features",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Contact Center adds three agents: the Contact Center Setup Agent, the Contact Center Supervisor Agent and the Contact Center Workspace Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "Each tool joins its agent when its feature is on. Staffing questions go to the Workforce Planning Agent of Workforce for Contact Center, which has its own video."
+            },
+            {
+              "id": "how-3",
+              "text": "You tick agents on the Capabilities tab of an AI profile. A profile for agents on the phones gets the Workspace Agent only; a supervisor's profile gets the others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Tick the ones each role needs",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, edit the profile, and open the Capabilities tab. The Agents section lists the contact center agents with what each one does. Tick the ones this assistant needs, and click Save."
+            },
+            {
+              "id": "ag-2",
+              "text": "Each agent has its own permission on a role as well, such as Access AI agent - Contact Center Supervisor Agent, so a role only reaches the agents meant for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about the setup",
+      "subtitle": "Queues, opening hours and what an agent may work",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "04-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open the assistant on the Queues page, and ask it to create a queue called Billing. The Contact Center Setup Agent saves it, and the queue is in the list."
+            },
+            {
+              "id": "set-2",
+              "text": "Ask whether the Support hours calendar is open right now. The agent checks the calendar's hours and holidays in its time zone, and says open or closed."
+            },
+            {
+              "id": "set-3",
+              "text": "Ask which queues Priya Patel may work, then ask to add Billing. Changing what an agent may work asks you first. Click Allow, and her entitlement includes the queue."
+            },
+            {
+              "id": "set-4",
+              "text": "The same agent saves inbound entry points with their phone menus, greetings and hold audio, reason codes and dialer profiles, and checks or rebuilds the interval statistics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ask as a supervisor",
+      "subtitle": "Health, agent states, voicemails and recordings",
+      "short": "supervisor",
+      "clips": [
+        {
+          "id": "05-supervisor",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sup-1",
+              "text": "Ask how the contact center is doing. The Contact Center Supervisor Agent gives a health check: what is connected, what is waiting, and anything that needs attention."
+            },
+            {
+              "id": "sup-2",
+              "text": "Ask what state each agent is in. It lists who is available, on a call, on break or signed out, as the live dashboard does."
+            },
+            {
+              "id": "sup-3",
+              "text": "It also finds callback requests, works shared voicemails, and finds and shares call recordings. For an AI voice call in progress, it reads the transcript so far and sends the AI a private note."
+            },
+            {
+              "id": "sup-4",
+              "text": "When an agent is stuck on work that already ended, ask it to free that agent. It asks you first, because it changes someone else's state."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Ask about your own status",
+      "subtitle": "For the agent on the phones",
+      "short": "workspace",
+      "clips": [
+        {
+          "id": "06-workspace",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wsp-1",
+              "text": "An agent on the phones asks about their own status. Ask what your agent state is, and the Contact Center Workspace Agent gives your presence, your queues and campaigns, and any wrap-up still pending."
+            },
+            {
+              "id": "wsp-2",
+              "text": "Ask it to sign you in to Support and set you to Available. Open Interaction Center, My Workspace, and you are signed in. It also puts you on break, and dials a number from the soft phone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give each role the contact center agent that fits its job, and setup, supervision and your own status are each a question away. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
