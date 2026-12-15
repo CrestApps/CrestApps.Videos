@@ -17,7 +17,11 @@
           "steps": [
             {
               "id": "intro",
-              "text": "A dashboard puts everything about a question on one page: a scorecard per agent, a scorecard per queue, a trend by day, and the list of single calls. This video shows how the Report Builder makes one, with several queries, containers, and clicks that filter the rest of the page."
+              "text": "A dashboard puts everything about a question on one page: a scorecard per agent, a scorecard per queue, a trend by day, and the list of single calls."
+            },
+            {
+              "id": "intro-2",
+              "text": "This video shows how the Report Builder makes one, with several queries, containers, and clicks that filter the rest of the page."
             }
           ]
         }
@@ -50,12 +54,37 @@
     },
     {
       "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Queries, containers and links",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A dashboard is one report in the Report Builder. It holds several queries, and each visual shows one of them."
+            },
+            {
+              "id": "how-2",
+              "text": "Containers are frames with a title. A visual picks the container it sits in."
+            },
+            {
+              "id": "how-3",
+              "text": "A link belongs to the visual that is clicked: it says which value a click picks, and which other visuals it filters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
       "title": "Use a dashboard",
       "subtitle": "Click an agent, a queue or a day",
       "short": "use",
       "clips": [
         {
-          "id": "02-run",
+          "id": "03-run",
           "kind": "clip",
           "steps": [
             {
@@ -79,18 +108,18 @@
       ]
     },
     {
-      "id": "03",
+      "id": "04",
       "title": "Several queries",
       "subtitle": "Each visual can group the data its own way",
       "short": "queries",
       "clips": [
         {
-          "id": "03-queries",
+          "id": "04-queries",
           "kind": "clip",
           "steps": [
             {
               "id": "q-1",
-              "text": "Choose Edit design. Under the tabs, the Query list holds the report's queries: the main query, By queue, Calls and By day. Each has its own columns and filters."
+              "text": "Click Edit Design. Under the tabs, the Query list holds the report's queries: the main query, By queue, Calls and By day. Each has its own columns and filters."
             },
             {
               "id": "q-2",
@@ -105,13 +134,13 @@
       ]
     },
     {
-      "id": "04",
+      "id": "05",
       "title": "Containers",
       "subtitle": "Frame visuals with a title and a height",
       "short": "containers",
       "clips": [
         {
-          "id": "04-containers",
+          "id": "05-containers",
           "kind": "clip",
           "steps": [
             {
@@ -131,13 +160,13 @@
       ]
     },
     {
-      "id": "05",
+      "id": "06",
       "title": "When clicked",
       "subtitle": "Link a visual to the others",
       "short": "clicks",
       "clips": [
         {
-          "id": "05-clicks",
+          "id": "06-clicks",
           "kind": "clip",
           "steps": [
             {
@@ -157,13 +186,13 @@
       ]
     },
     {
-      "id": "06",
+      "id": "07",
       "title": "Export a dashboard",
       "subtitle": "The containers travel with it",
       "short": "export",
       "clips": [
         {
-          "id": "06-export",
+          "id": "07-export",
           "kind": "clip",
           "steps": [
             {
@@ -173,7 +202,7 @@
           ]
         },
         {
-          "id": "06b-files",
+          "id": "07-files",
           "kind": "slide",
           "steps": [
             {
@@ -189,12 +218,12 @@
       ]
     },
     {
-      "id": "07",
+      "id": "08",
       "title": "Where dashboards fit",
       "subtitle": "Use cases",
       "clips": [
         {
-          "id": "07-uses",
+          "id": "08-uses",
           "kind": "slide",
           "steps": [
             {
@@ -215,7 +244,7 @@
     },
     {
       "id": "99",
-      "title": "Report Builder dashboards",
+      "title": "Thanks for watching",
       "subtitle": "orchardcore.crestapps.com",
       "clips": [
         {

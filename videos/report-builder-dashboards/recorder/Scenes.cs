@@ -23,11 +23,11 @@ public static class Scenes
 
     private static readonly (string Name, Func<IBrowser, string, IReadOnlyDictionary<string, double>, Task> Record)[] s_clips =
     [
-        ("02-run", RunAsync),
-        ("03-queries", QueriesAsync),
-        ("04-containers", ContainersAsync),
-        ("05-clicks", ClicksAsync),
-        ("06-export", ExportAsync),
+        ("03-run", RunAsync),
+        ("04-queries", QueriesAsync),
+        ("05-containers", ContainersAsync),
+        ("06-clicks", ClicksAsync),
+        ("07-export", ExportAsync),
     ];
 
     public static async Task RecordAsync(IBrowser browser, string outputRoot, IReadOnlyDictionary<string, double> durations, string[] names)
@@ -89,7 +89,7 @@ public static class Scenes
 
     private static ILocator Row(Scene scene, string visual, string key) => Visual(scene, visual).Locator($"tr[data-report-key='{key}']");
 
-    private static ILocator EditDesign(Scene scene) => scene.Page.GetByRole(AriaRole.Link, new() { Name = "Edit design" }).First;
+    private static ILocator EditDesign(Scene scene) => scene.Page.GetByRole(AriaRole.Link, new() { Name = "Edit Design" }).First;
 
     private static async Task WaitForDesignerAsync(Scene scene)
     {
@@ -297,7 +297,7 @@ public static class Scenes
 
             foreach (var item in new[] { "Excel", "PDF" })
             {
-                await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Export" }).First, pauseAfter: 400);
+                await scene.ClickAsync(scene.Page.GetByRole(AriaRole.Button, new() { Name = "Export" }).First, pauseAfter: item == "Excel" ? 2600 : 900);
                 var menuItem = scene.Page.Locator(".dropdown-menu.show .dropdown-item, .dropdown-menu.show a").Filter(new() { HasTextString = item }).First;
                 await scene.MoveToAsync(menuItem);
                 var download = await scene.Page.RunAndWaitForDownloadAsync(() => scene.ClickAsync(menuItem, pauseAfter: 600));
