@@ -1,0 +1,72 @@
+1
+00:00:03,179 --> 00:00:07,012
+Open Learning, External Tools and click Add External Tool.
+
+2
+00:00:07,012 --> 00:00:11,145
+On the Tool card, Name is what course authors pick the tool by,
+
+3
+00:00:11,145 --> 00:00:14,799
+Notes are for your team, and Can be launched is ticked.
+
+4
+00:00:15,249 --> 00:00:19,437
+On the Client card, Client ID is the tool's id on your site.
+
+5
+00:00:19,437 --> 00:00:23,815
+The site keeps it as an OpenID application with the same id, so
+
+6
+00:00:23,815 --> 00:00:27,369
+it cannot be one another application already uses.
+
+7
+00:00:27,819 --> 00:00:33,065
+Redirect URIs are where the tool receives its launches, one per line.
+
+8
+00:00:33,065 --> 00:00:39,219
+A launch to any other address is refused, and every address must start with https.
+
+9
+00:00:39,670 --> 00:00:44,037
+The site checks the tool's messages with the tool's public keys.
+
+10
+00:00:44,037 --> 00:00:48,405
+Enter the Tool's JWKS URL, which is read when you save, or paste
+
+11
+00:00:48,405 --> 00:00:52,023
+the provider's public key set in the field below it.
+
+12
+00:00:52,023 --> 00:00:54,020
+Never paste a private key.
+
+13
+00:00:54,472 --> 00:01:00,333
+On the Launch card, Deployment ID is proposed for you and is sent with every launch.
+
+14
+00:01:00,333 --> 00:01:05,478
+Login initiation URL is where every launch starts, and Target link URI is
+
+15
+00:01:05,478 --> 00:01:08,082
+the tool's default launch address.
+
+16
+00:01:08,534 --> 00:01:13,229
+Deep Linking URL is where course staff pick content from the tool; leave
+
+17
+00:01:13,229 --> 00:01:16,179
+it empty when the tool does not offer that.
+
+18
+00:01:16,179 --> 00:01:20,994
+Custom parameters are sent with every launch, one name and value per line.
+

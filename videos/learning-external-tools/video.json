@@ -1,0 +1,92 @@
+{
+  "title": "External Tools: Register an LTI 1.3 Tool for Your Courses | CrestApps for Orchard Core",
+  "description": "Some learning activities are not yours to build: a simulator, a virtual lab, a publisher's exercises. Without a connection, learners need a second password and somebody types their scores into the course by hand. With External Tools of CrestApps Learning, your Orchard Core site is an LTI 1.3 platform: learners open the activity from the course, already signed in, the tool sends the score back, and the tool only ever knows a person by an id made for it.\n\nIn this video:\n• Why external tools, and how the feature, the list of tools and the two sets of details fit together\n• The sign-in server: the token endpoint and the client credentials flow, set once\n• Register a tool: the Tool, Client and Launch cards, field by field\n• Privacy and services: what the tool learns, the course roster and grades\n• Platform details: what you give the tool's provider\n• The list of tools: badges, turning a tool off, removing it, and the permission",
+  "hashtags": [
+    "OrchardCore",
+    "LTI",
+    "LMS",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "LTI",
+    "LTI 1.3",
+    "external tools",
+    "learning tools interoperability",
+    "learning management system",
+    "LMS",
+    "eLearning",
+    "OpenID Connect",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why external tools"
+    },
+    {
+      "time": "0:55",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:27",
+      "title": "The sign-in server"
+    },
+    {
+      "time": "1:55",
+      "title": "Register a tool"
+    },
+    {
+      "time": "3:17",
+      "title": "Privacy and services"
+    },
+    {
+      "time": "3:58",
+      "title": "Platform details"
+    },
+    {
+      "time": "4:33",
+      "title": "The list of tools"
+    },
+    {
+      "time": "5:25",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "External tools (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/external-tools"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-lti"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Lti"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/external-tools.md",
+    "src/CrestApps.Docs/docs/modules/learning-lti.md"
+  ],
+  "length": "5:35"
+}

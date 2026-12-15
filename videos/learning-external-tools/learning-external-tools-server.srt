@@ -1,0 +1,24 @@
+1
+00:00:03,204 --> 00:00:07,817
+A tool signs in on its own to read a roster or post a score.
+
+2
+00:00:07,817 --> 00:00:14,808
+Open Security, OpenID Connect, Settings, Authorization Server, turn on the token endpoint, and
+
+3
+00:00:14,808 --> 00:00:17,604
+allow the client credentials flow.
+
+4
+00:00:18,055 --> 00:00:22,757
+Then open Token Validation, under the same Settings, and choose this site as
+
+5
+00:00:22,757 --> 00:00:25,108
+the server whose tokens it accepts.
+
+6
+00:00:25,108 --> 00:00:27,345
+This is done once for every tool.
+

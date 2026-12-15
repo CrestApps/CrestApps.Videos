@@ -1,0 +1,242 @@
+{
+  "title": "External Tools: Register an LTI Tool",
+  "output": "learning-external-tools",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "LTI": "L.T.I.",
+    "OpenID": "Open I.D.",
+    "JWKS": "J.W.K.S.",
+    "URL": "U.R.L.",
+    "URI": "U.R.I.",
+    "URIs": "U.R.I.s",
+    "ID": "I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "External Tools: Register an LTI Tool",
+      "subtitle": "Connect a learning application on another site",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "An external tool is a learning application on another site that works with your courses through the LTI standard. This video shows how an administrator registers a tool, decides what it learns about people, and gives its provider the site's details."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why external tools",
+      "subtitle": "Activities you do not have to build",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Some activities are not yours to build: a simulator, a virtual lab, a publisher's exercises. They run on their provider's site, with their own sign-in and their own scores."
+            },
+            {
+              "id": "why-2",
+              "text": "Without a connection, learners get a second password, and somebody types the scores into the course by hand."
+            },
+            {
+              "id": "why-3",
+              "text": "With LTI, your site is the platform. A learner opens the activity from the course, already signed in, and the tool sends the score back. The tool never gets the person's user id."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The feature, the tools and two sets of details",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The feature is External Tools. It turns on the site's OpenID server and Secrets, where the key that signs every launch is kept and replaced on a schedule."
+            },
+            {
+              "id": "how-2",
+              "text": "Tools are registered under Learning, External Tools, by people with the permission Manage external tools."
+            },
+            {
+              "id": "how-3",
+              "text": "Registering is an exchange. The provider gives you the tool's addresses and keys, and you give the provider the platform details the site shows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The sign-in server",
+      "subtitle": "Set once, so tools can send scores back",
+      "short": "server",
+      "clips": [
+        {
+          "id": "03-server",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "srv-1",
+              "text": "A tool signs in on its own to read a roster or post a score. Open Security, OpenID Connect, Settings, Authorization Server, turn on the token endpoint, and allow the client credentials flow."
+            },
+            {
+              "id": "srv-2",
+              "text": "Then open Token Validation, under the same Settings, and choose this site as the server whose tokens it accepts. This is done once for every tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Register a tool",
+      "subtitle": "The Tool, Client and Launch cards",
+      "short": "register",
+      "clips": [
+        {
+          "id": "04-register",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "reg-1",
+              "text": "Open Learning, External Tools and click Add External Tool. On the Tool card, Name is what course authors pick the tool by, Notes are for your team, and Can be launched is ticked."
+            },
+            {
+              "id": "reg-2",
+              "text": "On the Client card, Client ID is the tool's id on your site. The site keeps it as an OpenID application with the same id, so it cannot be one another application already uses."
+            },
+            {
+              "id": "reg-3",
+              "text": "Redirect URIs are where the tool receives its launches, one per line. A launch to any other address is refused, and every address must start with https."
+            },
+            {
+              "id": "reg-4",
+              "text": "The site checks the tool's messages with the tool's public keys. Enter the Tool's JWKS URL, which is read when you save, or paste the provider's public key set in the field below it. Never paste a private key."
+            },
+            {
+              "id": "reg-5",
+              "text": "On the Launch card, Deployment ID is proposed for you and is sent with every launch. Login initiation URL is where every launch starts, and Target link URI is the tool's default launch address."
+            },
+            {
+              "id": "reg-6",
+              "text": "Deep Linking URL is where course staff pick content from the tool; leave it empty when the tool does not offer that. Custom parameters are sent with every launch, one name and value per line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Privacy and services",
+      "subtitle": "What the tool learns and what it may do",
+      "short": "privacy",
+      "clips": [
+        {
+          "id": "05-privacy",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prv-1",
+              "text": "On the Privacy and Services card, What the tool learns has three levels: an anonymous id only, the id and the person's name, or the id, the name and the e-mail address."
+            },
+            {
+              "id": "prv-2",
+              "text": "The tool always gets an id made for it, never the person's user id. The level applies to launches, to custom parameters and to the roster."
+            },
+            {
+              "id": "prv-3",
+              "text": "May read the course roster lets the tool list the learners and staff of the courses it is used in. May post grades lets it send scores, and a fully graded score counts in the learner's progress. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Platform details",
+      "subtitle": "What you give the tool's provider",
+      "short": "platform",
+      "clips": [
+        {
+          "id": "06-platform",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "plt-1",
+              "text": "The site confirms that the tool has been registered. Open the tool again and scroll to the Platform Details card, which is read only."
+            },
+            {
+              "id": "plt-2",
+              "text": "It lists the Issuer, which is your site's address, the Client ID and the Deployment ID, the Authorization endpoint, the Token endpoint, the Platform JWKS URL and the Deep Linking return URL."
+            },
+            {
+              "id": "plt-3",
+              "text": "Copy these values and send them to the provider. The tool cannot be launched until the provider has entered them on their side."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The list of tools",
+      "subtitle": "Badges, turning a tool off, and removing it",
+      "short": "list",
+      "clips": [
+        {
+          "id": "07-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lst-1",
+              "text": "In the list, each tool has badges under Services: its client id, Deep Linking, Roster and Grades when they are allowed, and the privacy level, Anonymous, Name, or Name and e-mail."
+            },
+            {
+              "id": "lst-2",
+              "text": "To stop a tool, edit it and untick Can be launched. Every launch stops and its service requests are refused, and the list shows the badge Disabled. Tick it again to bring the tool back."
+            },
+            {
+              "id": "lst-3",
+              "text": "Delete removes the tool for good: its course items stop launching, and its OpenID application is removed. The site asks you to confirm first."
+            },
+            {
+              "id": "lst-4",
+              "text": "Tools receive learners' data and post their grades, so Manage external tools is a permission of its own under Security, Roles. Only the Administrator role has it to begin with."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Register a tool once, choose what it learns about people, and hand its provider the platform details. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
