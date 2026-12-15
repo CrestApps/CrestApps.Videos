@@ -466,7 +466,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Workforce Reports, Workflows and AI Tools: Put Workforce Data to Work](videos/workforce-reports-and-automation) | 6:46 | [https://youtu.be/2f_vEIXQmsg](https://youtu.be/2f_vEIXQmsg) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Requests Agent: Time Off and Shift Trades from the Chat](videos/workforce-requests-agent) | 5:25 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Workforce Roles and Permissions: Managers, Payroll and Planners](videos/workforce-roles-and-permissions) | 5:08 | [https://youtu.be/qk1YtbCj0OQ](https://youtu.be/qk1YtbCj0OQ) | CrestApps/CrestApps.OrchardCore |
-| [Workforce Scheduling Agent: Plan and Publish Shifts from the Chat](videos/workforce-scheduling-agent) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Workforce Scheduling Agent: Plan and Publish Shifts from the Chat](videos/workforce-scheduling-agent) | 5:48 | [https://youtu.be/xUKsKctfyf0](https://youtu.be/xUKsKctfyf0) | CrestApps/CrestApps.OrchardCore |
 | [Shift Planning: Plan, Auto-Schedule and Publish a Team's Shifts](videos/workforce-shift-planning) | 6:35 | [https://youtu.be/l8DCIftz-00](https://youtu.be/l8DCIftz-00) | CrestApps/CrestApps.OrchardCore |
 | [Shift Templates, Rotations and Coverage: Building Blocks of a Schedule](videos/workforce-shift-templates-and-coverage) | 5:13 | [https://youtu.be/_fb2kSbonx0](https://youtu.be/_fb2kSbonx0) | CrestApps/CrestApps.OrchardCore |
 | [Skills and Certifications: Who Can Do What, and Until When](videos/workforce-skills-and-certifications) | 6:18 | [https://youtu.be/BLeuSLqD1eY](https://youtu.be/BLeuSLqD1eY) | CrestApps/CrestApps.OrchardCore |
