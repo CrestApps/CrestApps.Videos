@@ -1,6 +1,6 @@
 {
   "title": "AI Tools and Tool Instances: Let an Assistant Take Action | CrestApps for Orchard Core",
-  "description": "Out of the box, an AI assistant can only talk. Tools let it act: look up an order, search your documentation, list content. This video shows the built-in tools of CrestApps for Orchard Core, who is allowed to use them, and how you create your own tool instances, without code, from ready-made kinds.\n\nIn this video:\n• What a tool is: built-in tools, tool instances, permissions\n• Giving a profile its tools on the Capabilities tab\n• The two permissions: Access any AI tool, and Access AI tool for one tool\n• Creating an HTTP API Request tool instance\n• Using a tool instance in a profile\n• The kinds of tool instances, and sharing tools with other AI apps\n• Use cases",
+  "description": "On its own, an AI assistant can only talk. Tools let it act: look up an order, search your documentation, list content. This video shows the built-in tools of CrestApps for Orchard Core, who can use a tool depending on where it is ticked, and how you create your own tool instances, without code, from ready-made kinds.\n\nIn this video:\n• What a tool is: built-in tools, tool instances, permissions\n• Giving a profile its tools on the Capabilities tab\n• Who can use a tool: on a profile, and in a chat interaction\n• The permissions Access any AI tool, and Access AI tool for one tool\n• Creating an HTTP API Request tool instance\n• Using a tool instance in a profile\n• The kinds of tool instances, and sharing tools with other AI apps\n• Use cases",
   "hashtags": [
     "OrchardCore",
     "AI",
@@ -14,6 +14,7 @@
     "tool instances",
     "AI agent",
     "function calling",
+    "tool permissions",
     "ASP.NET Core",
     ".NET",
     "CMS"
@@ -30,39 +31,35 @@
       "title": "Introduction"
     },
     {
-      "time": "0:20",
+      "time": "0:19",
       "title": "What a tool is"
     },
     {
-      "time": "0:59",
+      "time": "1:00",
       "title": "Give a profile its tools"
     },
     {
-      "time": "1:47",
+      "time": "2:00",
       "title": "Who can use a tool"
     },
     {
-      "time": "2:23",
+      "time": "2:51",
       "title": "Grant the permissions"
     },
     {
-      "time": "2:50",
+      "time": "3:20",
       "title": "Create a tool instance"
     },
     {
-      "time": "4:09",
+      "time": "4:50",
       "title": "Use a tool instance"
     },
     {
-      "time": "4:25",
+      "time": "5:07",
       "title": "The kinds of tool instances"
     },
     {
-      "time": "5:26",
-      "title": "Use cases"
-    },
-    {
-      "time": "5:56",
+      "time": "6:08",
       "title": "Wrap-up"
     }
   ],
@@ -80,11 +77,6 @@
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {
-    "id": "nJI61orbkyM",
-    "url": "https://youtu.be/nJI61orbkyM",
-    "version": "v1"
-  },
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.AI.ToolInstances"
@@ -92,5 +84,11 @@
   "embeddedIn": [
     "src/CrestApps.Docs/docs/user-manual/ai/tools-and-agents.md"
   ],
-  "length": "6:10"
+  "length": "6:20",
+  "produced": "2026-12-15",
+  "youtube": {
+    "id": "nJI61orbkyM",
+    "url": "https://youtu.be/nJI61orbkyM",
+    "version": "v1"
+  }
 }
