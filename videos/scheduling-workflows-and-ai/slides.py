@@ -1,31 +1,41 @@
 """The slides of the Scheduling: workflows, AI and moving it video."""
 from brand import bullets, slide_base
 
+WHY = [
+    ("1", "Customers expect a word", "A confirmation, a reminder, a freed-up time"),
+    ("2", "Chat and a second site", "Bookings at any hour, and the same setup elsewhere"),
+    ("check", "Three connections", "Workflows, the AI assistant and deployment plans"),
+]
+
 RULES = [
-    ("1", "Only what customers can book", "Appointment types with Customers can book it themselves"),
-    ("2", "Find and book", "List appointment types, find open times, and book one"),
-    ("3", "Move or cancel with proof", "The code from the manage link, or the email or phone number booked with"),
-    ("check", "Staff keep the controls", "Staff who can manage appointments may use every appointment type"),
+    ("1", "Only what customers can book", "Types with Customers can book it themselves"),
+    ("2", "Find and book", "Lists the types, finds open times, books one"),
+    ("3", "Move or cancel with proof", "The manage code, or the email or phone booked with"),
+    ("check", "Staff tools ask permission", "They work only for a signed-in person allowed to"),
 ]
 
 CHECKS = [
-    ("1", "No times are offered", "The type needs resources that take appointments, hours that cover the day, and room within the limits"),
-    ("2", "Something is busy", "A blocked time or event on the resource's calendar, or on the staff member's own"),
-    ("3", "Check the type and resource", "Can be booked, Takes appointments, and the minimum notice"),
+    ("1", "The type and its resources", "Resources that take appointments"),
+    ("2", "Hours and limits", "Hours cover the day, within notice and Book up to"),
+    ("3", "Something is busy", "A blocked time or an event on a calendar"),
 ]
 
 PAGE = [
-    ("1", "The booking page isn't found", "Can be booked, Customers can book it themselves, and a Booking page address"),
-    ("2", "The feature is on", "Scheduling Self-Service must be enabled in Features"),
+    ("1", "On the appointment type", "Can be booked, self-service, a Booking page address"),
+    ("2", "The feature is on", "Scheduling Self-Service under Tools, Features"),
 ]
 
 SHIFTS = [
-    ("1", "A staff member with shifts is never offered", "Choose their Shift calendar"),
-    ("2", "The shifts name them", "Each Shift event on that calendar must list the staff member as an attendee"),
+    ("1", "Choose the calendars", "The staff member's Shift calendars"),
+    ("2", "The shifts name them", "Each Shift event lists them as an attendee"),
 ]
 
 
 def slide(step_id, chapter_title, label):
+    if step_id.startswith("why-"):
+        image = slide_base(chapter_title, label, "Appointments rarely stand alone")
+        bullets(image, WHY, active=set(range(int(step_id[-1]))))
+        return image
     if step_id == "ai-3":
         image = slide_base(chapter_title, label, "What the assistant can do")
         bullets(image, RULES)

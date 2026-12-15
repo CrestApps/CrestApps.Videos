@@ -2,8 +2,7 @@
   "title": "Scheduling: workflows, AI and moving it",
   "output": "scheduling-workflows-and-ai",
   "spoken": {
-    "AI": "A.I.",
-    "AI Services": "A.I. Services"
+    "AI": "A.I."
   },
   "chapters": [
     {
@@ -25,29 +24,58 @@
     },
     {
       "id": "01",
+      "title": "Why connect scheduling",
+      "subtitle": "Appointments rarely stand alone",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "An appointment rarely stands alone. The customer expects a confirmation, a reminder before the visit, and a word when a time frees up."
+            },
+            {
+              "id": "why-2",
+              "text": "Customers also ask for a time in a chat, at any hour, and a second site may need the same appointment types and people."
+            },
+            {
+              "id": "why-3",
+              "text": "Scheduling answers each of these with a part of the site you already have: workflows, the A.I. assistant, and deployment plans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
       "title": "Workflows",
       "subtitle": "Events and tasks for appointments",
       "short": "workflows",
       "clips": [
         {
-          "id": "01-workflows",
+          "id": "02-workflows",
           "kind": "clip",
           "steps": [
             {
               "id": "wf-1",
-              "text": "With the Workflows feature on, open Workflows and choose Create Workflow. Give it a name, such as Confirmed appointments, and save it."
+              "text": "With the Workflows feature on, open Design, Workflows and click Create Workflow. Give it a name, such as Confirmed appointments, and save it."
             },
             {
               "id": "wf-2",
               "text": "The editor lists its activities by category. Open the Scheduling category. Its events are Appointment Requested, Confirmed, Rescheduled, Cancelled, Completed and Marked No-Show, Reservation Hold Expired, and Waitlist Slot Available."
             },
             {
+              "id": "wf-soon",
+              "text": "With the Calendar Reminders feature on, there is one more: Appointment Starting Soon. Set Minutes before the start, and the workflow runs that long before each appointment."
+            },
+            {
               "id": "wf-3",
-              "text": "Click Appointment Confirmed to start the workflow with it. In its settings, you can limit it to some appointment types, and left empty it applies to all of them."
+              "text": "Click Appointment Confirmed to start the workflow with it. Under Appointment types, you can limit it to some types, and left empty it applies to all of them."
             },
             {
               "id": "wf-4",
-              "text": "The same category has the tasks: find open times, book, confirm, reschedule and cancel an appointment, get one, and add a customer to the waitlist."
+              "text": "The same category has the tasks: Find Appointment Slots, Book, Confirm, Reschedule and Cancel Appointment, Get Appointment, and Add to Waitlist."
             },
             {
               "id": "wf-5",
@@ -58,27 +86,31 @@
       ]
     },
     {
-      "id": "02",
+      "id": "03",
       "title": "The AI assistant",
       "subtitle": "Let customers book through chat",
       "short": "ai",
       "clips": [
         {
-          "id": "02-ai",
+          "id": "03-ai",
           "kind": "clip",
           "steps": [
             {
               "id": "ai-1",
-              "text": "With Scheduling and AI Services both on, an AI assistant can book appointments. Open Artificial Intelligence, Profiles, choose Add Profile, and start a profile."
+              "text": "With Scheduling and the Orchard Core A.I. Agent feature both on, an assistant can book appointments. Open Artificial Intelligence, Profiles, click Add Profile, and start a profile."
             },
             {
               "id": "ai-2",
-              "text": "On the Capabilities tab, the Tools list has a Scheduling group: List appointment types, Find appointment slots, Book appointment and Change appointment. Tick the ones this assistant may use."
+              "text": "On the Capabilities tab, the Tools list has a Scheduling group. For customers, tick List appointment types, Find appointment slots, Book appointment and Change appointment."
+            },
+            {
+              "id": "ai-4",
+              "text": "The other tools of the group are for your staff: they list appointments, set an appointment's status, edit appointment types and manage the waitlist, and each works only for a signed-in person with the permission of the matching page."
             }
           ]
         },
         {
-          "id": "02b-ai-rules",
+          "id": "03-ai-rules",
           "kind": "slide",
           "steps": [
             {
@@ -86,17 +118,31 @@
               "text": "The assistant lists only the appointment types that customers can book themselves, finds open times, and books one. To move or cancel an appointment, the customer gives the code from their manage link, or the email or phone number they booked with."
             }
           ]
+        },
+        {
+          "id": "03-ai-chat",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chat-1",
+              "text": "Here is an assistant with those four tools. Ask it what you can book, and it lists the appointment types. Ask for a morning next week, and it finds the open times."
+            },
+            {
+              "id": "chat-2",
+              "text": "Choose a time and give a name and an email address, and the assistant books it. The appointment is under Calendars, Appointments, like one a staff member booked."
+            }
+          ]
         }
       ]
     },
     {
-      "id": "03",
+      "id": "04",
       "title": "Copy scheduling to another site",
       "subtitle": "A deployment plan",
       "short": "deployment",
       "clips": [
         {
-          "id": "03-deploy",
+          "id": "04-deploy",
           "kind": "clip",
           "steps": [
             {
@@ -109,20 +155,20 @@
             },
             {
               "id": "dep-3",
-              "text": "Importing creates what is missing and updates what is there, matched by id. Customers' links to move or cancel are not exported: an imported appointment keeps the link it already had."
+              "text": "Importing creates what is missing and updates what is there, matched by id. Customers' links to move or cancel are not exported: an imported appointment keeps the link it already had on that site, or gets its own."
             }
           ]
         }
       ]
     },
     {
-      "id": "04",
+      "id": "05",
       "title": "When something doesn't work",
       "subtitle": "Troubleshooting",
       "short": "troubleshooting",
       "clips": [
         {
-          "id": "04-trouble",
+          "id": "05-trouble",
           "kind": "slide",
           "steps": [
             {
@@ -135,7 +181,7 @@
             },
             {
               "id": "trouble-3",
-              "text": "A staff member with shifts is never offered? Their Shift calendar must be chosen, and the Shift events there must name them as an attendee."
+              "text": "A staff member with shifts is never offered? Their Shift calendars must be chosen, and the Shift events there must name them as an attendee."
             }
           ]
         }
@@ -143,7 +189,7 @@
     },
     {
       "id": "99",
-      "title": "Scheduling",
+      "title": "Thanks for watching",
       "subtitle": "orchardcore.crestapps.com",
       "clips": [
         {
@@ -152,7 +198,7 @@
           "steps": [
             {
               "id": "outro",
-              "text": "Workflows tell your customers, the AI assistant books for them, and a deployment plan moves it all to another site. Thanks for watching."
+              "text": "Workflows tell your customers, the A.I. assistant books for them, and a deployment plan moves it all to another site. Thanks for watching."
             }
           ]
         }
