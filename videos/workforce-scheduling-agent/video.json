@@ -1,0 +1,102 @@
+{
+  "title": "Workforce Scheduling Agent: Plan and Publish Shifts from the Chat | CrestApps for Orchard Core",
+  "description": "Planning a week of shifts takes many small steps, and a sick call on Monday morning needs an answer in minutes. CrestApps Workforce adds the Workforce Scheduling Agent: an assistant that drafts, fills and publishes team schedules in the admin chat, finds cover, and posts and fills open shifts, within the teams and permissions of the person who is chatting, and asks before it publishes or notifies anyone.\n\nIn this video:\n• Why a scheduling agent, and how the agent, its tools and permissions fit together\n• Give an assistant the agent on the Capabilities tab of an AI profile\n• Draft a schedule: start it, add shifts, fill the rest with the auto-scheduler\n• Check the draft for labor rule problems and publish it, with an approval\n• Find cover for a shift and hand it to a colleague\n• Post an open shift and give it to a worker\n• Who may use the agent: its permission and the person's own rights",
+  "hashtags": [
+    "OrchardCore",
+    "Workforce",
+    "AI",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI agent",
+    "AI assistant",
+    "shift planning",
+    "shift scheduling",
+    "rostering",
+    "open shifts",
+    "shift cover",
+    "workforce management",
+    "admin chat",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Calendars, Scheduling and Workforce",
+    "Artificial Intelligence"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why a scheduling agent"
+    },
+    {
+      "time": "0:49",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:26",
+      "title": "Give an assistant the agent"
+    },
+    {
+      "time": "1:57",
+      "title": "Draft a schedule"
+    },
+    {
+      "time": "2:54",
+      "title": "Check and publish"
+    },
+    {
+      "time": "3:35",
+      "title": "Find cover"
+    },
+    {
+      "time": "4:28",
+      "title": "Post and fill an open shift"
+    },
+    {
+      "time": "5:05",
+      "title": "Who may use the agent"
+    },
+    {
+      "time": "5:36",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Shift Planning (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/workforce/shift-planning"
+    },
+    {
+      "label": "Workforce reports, workflows and the AI assistant (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/workforce/reports-and-automation"
+    },
+    {
+      "label": "AI tools (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/ai/tools"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Workforce.ShiftPlanning"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/workforce/shift-planning.md",
+    "src/CrestApps.Docs/docs/user-manual/workforce/reports-and-automation.md"
+  ],
+  "length": "5:48"
+}

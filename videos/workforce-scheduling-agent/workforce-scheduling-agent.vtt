@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.614
+Workforce comes with an AI agent for shift planning.
+
+00:00:04.614 --> 00:00:09.786
+This video gives an assistant the Workforce Scheduling Agent, then asks it to
+
+00:00:09.786 --> 00:00:14.272
+draft and publish a schedule, find cover for a shift, and post and
+
+00:00:14.272 --> 00:00:15.830
+fill an open shift.
+
+00:00:20.430 --> 00:00:23.872
+Planning a week of shifts takes many small steps.
+
+00:00:23.872 --> 00:00:29.190
+Start the schedule, add each shift, check the coverage, publish it, then handle
+
+00:00:29.190 --> 00:00:31.130
+the changes that come in.
+
+00:00:31.880 --> 00:00:35.305
+Each step is a page and a form, and a sick call on
+
+00:00:35.305 --> 00:00:38.240
+Monday morning needs an answer in minutes.
+
+00:00:38.990 --> 00:00:43.875
+An assistant with the Workforce Scheduling Agent takes those steps in the chat,
+
+00:00:43.875 --> 00:00:48.760
+on the same schedules, and asks before it publishes or tells a worker anything.
+
+00:00:52.960 --> 00:00:59.132
+With the Orchard Core AI Agent feature on, Workforce adds the Workforce Scheduling Agent.
+
+00:00:59.132 --> 00:01:04.460
+Its schedule, cover and open shift tools come with Workforce Shift Planning.
+
+00:01:05.210 --> 00:01:09.071
+You tick the agent on the Capabilities tab of an AI profile, and
+
+00:01:09.071 --> 00:01:11.387
+chat with that profile in the admin.
+
+00:01:11.387 --> 00:01:14.310
+AI profiles and the chat have their own videos.
+
+00:01:15.060 --> 00:01:18.022
+The agent works for the person who is chatting.
+
+00:01:18.022 --> 00:01:22.270
+It sees only the teams they manage, and its tools need the permissions
+
+00:01:22.270 --> 00:01:25.120
+of the Shift Schedules and Open Shifts pages.
+
+00:01:29.322 --> 00:01:34.828
+Open Artificial Intelligence, Profiles, and edit the profile your managers chat with.
+
+00:01:34.828 --> 00:01:39.971
+On the Capabilities tab, find Workforce Scheduling Agent in the Agents section.
+
+00:01:39.971 --> 00:01:42.452
+Its description lists what it does.
+
+00:01:44.237 --> 00:01:45.006
+Tick it.
+
+00:01:45.006 --> 00:01:49.073
+Under Tools, the Workforce group has the same tools one by one, such
+
+00:01:49.073 --> 00:01:53.414
+as List shift schedules and Publish shift schedule, and a note counts the
+
+00:01:53.414 --> 00:01:55.283
+tools the agent already has.
+
+00:01:55.283 --> 00:01:56.217
+Click Save.
+
+00:02:00.419 --> 00:02:05.156
+Open the assistant on the Shift Schedules page, and ask what shift templates
+
+00:02:05.156 --> 00:02:09.546
+and coverage requirements exist, and which schedules Service Desk has.
+
+00:02:09.546 --> 00:02:15.439
+The answers give the Day and Late templates, the Phones requirement, and the published schedule.
+
+00:02:20.517 --> 00:02:24.789
+Ask it to start a one-week schedule three weeks out, with a Day
+
+00:02:24.789 --> 00:02:27.328
+shift for Jamie Chen every weekday.
+
+00:02:27.328 --> 00:02:30.547
+It creates the draft and adds the five shifts.
+
+00:02:33.035 --> 00:02:35.855
+Ask it to fill the rest against the coverage.
+
+00:02:35.855 --> 00:02:40.280
+The auto-scheduler adds shifts where too few people are on, and the answer
+
+00:02:40.280 --> 00:02:43.765
+says how many it added and where coverage is still short.
+
+00:02:44.216 --> 00:02:46.790
+Open the draft's board behind the chat.
+
+00:02:46.790 --> 00:02:49.878
+The shifts are there, and the badge reads Draft:
+
+00:02:49.878 --> 00:02:53.196
+workers see nothing until the schedule is published.
+
+00:02:57.390 --> 00:03:00.140
+Ask whether the draft breaks any rules.
+
+00:03:00.140 --> 00:03:05.639
+Explain schedule problems lists each labor rule problem with the worker and the day.
+
+00:03:05.639 --> 00:03:08.877
+This team has no labor rules, so it finds none.
+
+00:03:08.877 --> 00:03:11.260
+Labor rules have their own video.
+
+00:03:11.712 --> 00:03:13.240
+Ask it to publish.
+
+00:03:13.240 --> 00:03:17.888
+Publishing notifies the workers, so a card asks, Allow this action?
+
+00:03:17.888 --> 00:03:19.034
+Click Allow.
+
+00:03:19.034 --> 00:03:21.772
+Deny would leave the draft as it was.
+
+00:03:24.448 --> 00:03:25.812
+Reload the board.
+
+00:03:25.812 --> 00:03:31.624
+Its badge reads Published, with the version number, and the shifts are on the team calendar.
+
+00:03:31.624 --> 00:03:34.648
+Shifts nobody has are offered as open shifts.
+
+00:03:38.849 --> 00:03:40.170
+A call comes in:
+
+00:03:40.170 --> 00:03:42.572
+Jamie Chen can't work next Monday.
+
+00:03:42.572 --> 00:03:44.613
+Ask who can cover his shift.
+
+00:03:44.613 --> 00:03:49.237
+Find cover lists the colleagues who can, and says why the others can't,
+
+00:03:49.237 --> 00:03:52.359
+such as Daniel Okafor, who already works then.
+
+00:03:52.809 --> 00:03:57.308
+Ask it to give the shift to Sofia Reyes, at Jamie's request.
+
+00:03:57.308 --> 00:04:03.509
+Change published shift asks first, then hands the shift over and notifies the worker.
+
+00:04:04.058 --> 00:04:08.993
+In the schedule's Change Log, the row reads Reassigned, with your reason.
+
+00:04:08.993 --> 00:04:14.428
+The same tool also moves a published shift's hours, or takes it off the schedule.
+
+00:04:16.820 --> 00:04:19.473
+Ask who is working next Monday at one.
+
+00:04:19.473 --> 00:04:24.658
+Who is working lists each person on shift then, with their team and shift times:
+
+00:04:24.658 --> 00:04:27.070
+Sofia Reyes now, instead of Jamie.
+
+00:04:31.255 --> 00:04:36.576
+Ask it to post an open shift for Service Desk on Saturday, from ten to two.
+
+00:04:36.576 --> 00:04:40.451
+Posting tells the eligible workers, so it asks first.
+
+00:04:40.451 --> 00:04:44.130
+In Open Shifts, the shift follows the team's rule:
+
+00:04:44.130 --> 00:04:46.035
+here, Manager approves.
+
+00:04:53.725 --> 00:04:56.408
+Ask it to give it to Daniel Okafor.
+
+00:04:56.408 --> 00:05:00.662
+Once you allow it, the shift reads Filled, given to Daniel.
+
+00:05:00.662 --> 00:05:04.785
+It also declines a claim with a note, or cancels a shift.
+
+00:05:08.986 --> 00:05:12.382
+Open Access Control, Roles, and edit a role.
+
+00:05:12.382 --> 00:05:18.088
+The permission Access AI agent - Workforce Scheduling Agent lets the people in
+
+00:05:18.088 --> 00:05:20.126
+that role use the agent.
+
+00:05:20.658 --> 00:05:22.976
+Its tools still check the person.
+
+00:05:22.976 --> 00:05:28.622
+Drafts need Plan team schedules, publishing needs Publish team schedules, and open shifts
+
+00:05:28.622 --> 00:05:30.404
+need Manage open shifts.
+
+00:05:30.404 --> 00:05:35.278
+Without Publish team schedules, the agent drafts, and publishing is refused.
+
+00:05:37.278 --> 00:05:42.074
+Tick the Workforce Scheduling Agent on an assistant, and a manager can draft,
+
+00:05:42.074 --> 00:05:45.425
+publish and patch the week's schedule from the chat.
+
+00:05:45.425 --> 00:05:46.928
+Thanks for watching.
+
