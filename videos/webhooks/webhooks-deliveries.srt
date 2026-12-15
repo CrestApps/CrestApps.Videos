@@ -1,96 +1,100 @@
 1
-00:00:03,202 --> 00:00:06,267
+00:00:03,199 --> 00:00:06,112
 To see a delivery, something has to happen.
 
 2
-00:00:06,267 --> 00:00:08,268
+00:00:06,112 --> 00:00:08,014
 Here an order is canceled:
 
 3
-00:00:08,268 --> 00:00:12,272
-on the order's page, a reason under Why, and Cancel order.
+00:00:08,014 --> 00:00:11,819
+on the order's page, a reason under Why, and Cancel Order.
 
 4
-00:00:13,424 --> 00:00:17,571
-Under the webhook, Deliveries lists every message, newest first:
+00:00:15,732 --> 00:00:20,088
+Back under Settings, Webhooks, click Deliveries on the webhook.
 
 5
-00:00:17,571 --> 00:00:22,310
-the event, whether it is Pending, Delivered or Failed, when it was raised,
+00:00:20,088 --> 00:00:22,802
+It lists every message, newest first:
 
 6
-00:00:22,310 --> 00:00:25,982
-how many attempts, when it is tried next, and the error.
+00:00:22,802 --> 00:00:27,853
+the event, whether it is Pending, Delivered or Failed, when it was raised,
 
 7
-00:00:25,982 --> 00:00:31,254
-Here the receiver's address does not exist, so the message waits to be tried again.
+00:00:27,853 --> 00:00:31,072
+how many attempts, and when it is tried next.
 
 8
-00:00:31,706 --> 00:00:35,127
-Send a test event checks that the receiver is set up.
+00:00:31,524 --> 00:00:35,521
+A message the receiver did not take shows the error under it.
 
 9
-00:00:35,127 --> 00:00:39,185
-It sends a ping to this webhook only, signed like any other, and
+00:00:35,521 --> 00:00:41,010
+Here the receiver's address cannot be reached, so the message waits to be tried again.
 
 10
-00:00:39,185 --> 00:00:42,026
-the log shows whether the receiver took it.
+00:00:41,010 --> 00:00:43,814
+The list in the header filters by status.
 
 11
-00:00:42,477 --> 00:00:47,363
-Send again sends a message now, for example once you have fixed the receiver.
+00:00:44,683 --> 00:00:48,090
+Send a Test Event checks that the receiver is set up.
 
 12
-00:00:47,363 --> 00:00:48,599
-It starts over:
+00:00:48,090 --> 00:00:52,074
+It sends a ping to this webhook only, and the page says whether
 
 13
-00:00:48,599 --> 00:00:52,367
-if it fails again, it is tried again on the same schedule.
+00:00:52,074 --> 00:00:53,633
+the receiver took it.
 
 14
-00:00:53,967 --> 00:00:58,146
-A message is sent right after the change that raised it, so a
+00:00:54,084 --> 00:00:59,637
+Send Again sends a message at once, for example after you have fixed the receiver.
 
 15
-00:00:58,146 --> 00:01:00,890
-slow receiver never slows your buyers.
+00:00:59,637 --> 00:01:03,424
+If it fails again, it is retried on the same schedule.
 
 16
-00:01:00,890 --> 00:01:05,631
-The receiver has fifteen seconds to answer with a success such as 200.
+00:01:05,024 --> 00:01:09,013
+A message is sent right after the change that raised it.
 
 17
-00:01:05,631 --> 00:01:07,627
-A redirect does not count.
+00:01:09,013 --> 00:01:13,904
+The receiver has fifteen seconds to answer with a success such as 200.
 
 18
-00:01:08,377 --> 00:01:13,743
-Otherwise it is tried again after one minute, five minutes, thirty minutes, two
+00:01:13,904 --> 00:01:15,964
+A redirect does not count.
 
 19
-00:01:13,743 --> 00:01:17,468
-hours, six hours, twelve hours and twenty-four hours:
+00:01:16,714 --> 00:01:21,916
+Otherwise it is tried again after one minute, five minutes, thirty minutes, two
 
 20
-00:01:17,468 --> 00:01:19,046
-eight tries in all.
+00:01:21,916 --> 00:01:25,527
+hours, six hours, twelve hours and twenty-four hours:
 
 21
-00:01:19,046 --> 00:01:23,150
-If the last one fails, it is Failed, and is not tried again
+00:01:25,527 --> 00:01:27,058
+eight tries in all.
 
 22
-00:01:23,150 --> 00:01:25,107
-unless you send it again.
+00:01:27,058 --> 00:01:31,036
+If the last one fails, it is Failed, and is not tried again
 
 23
-00:01:25,857 --> 00:01:30,485
-So the receiver should answer quickly, drop repeats by their id, and not
+00:01:31,036 --> 00:01:32,934
+unless you send it again.
 
 24
-00:01:30,485 --> 00:01:33,037
-depend on messages arriving in order.
+00:01:33,684 --> 00:01:38,135
+So the receiver should answer quickly, drop repeats by their id, and not
+
+25
+00:01:38,135 --> 00:01:39,734
+depend on their order.
 

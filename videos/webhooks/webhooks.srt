@@ -1,360 +1,384 @@
 1
-00:00:01,000 --> 00:00:05,591
-When something happens in your store, another system often needs to know:
+00:00:01,000 --> 00:00:05,820
+When something happens on your site, another system often needs to know.
 
 2
-00:00:05,591 --> 00:00:09,368
-the warehouse, your accounting software, your mailing list.
-
-3
-00:00:09,368 --> 00:00:12,158
+00:00:05,820 --> 00:00:08,787
 A webhook tells it, the moment it happens.
 
-4
-00:00:12,158 --> 00:00:15,993
+3
+00:00:08,787 --> 00:00:12,866
 This video shows how to add one, the events it can send, how
 
-5
-00:00:15,993 --> 00:00:20,700
-messages are signed and retried, and how to read the log of every delivery.
+4
+00:00:12,866 --> 00:00:17,130
+messages are signed and retried, and the log of every delivery.
 
-6
-00:00:25,300 --> 00:00:31,110
+5
+00:00:21,730 --> 00:00:27,300
 A warehouse should hear about a paid order at once, not by asking every few minutes.
 
-7
-00:00:31,860 --> 00:00:34,676
+6
+00:00:28,050 --> 00:00:30,935
 Accounting needs orders and refunds.
 
-8
-00:00:34,676 --> 00:00:37,291
+7
+00:00:30,935 --> 00:00:33,614
 A marketplace needs stock counts.
 
-9
-00:00:37,291 --> 00:00:40,040
-A mailing list needs new customers.
+8
+00:00:33,614 --> 00:00:36,430
+A mailing list needs each customer.
 
-10
-00:00:40,790 --> 00:00:44,750
+9
+00:00:37,180 --> 00:00:41,172
 A webhook sends each of these as a short message to an address
 
-11
-00:00:44,750 --> 00:00:47,080
+10
+00:00:41,172 --> 00:00:43,520
 you choose, the moment it happens.
 
+11
+00:00:47,720 --> 00:00:50,503
+Webhooks are under Settings, Webhooks.
+
 12
-00:00:51,280 --> 00:00:56,660
-You add a webhook with a name, the receiver's address, and the events it should send.
+00:00:50,503 --> 00:00:55,880
+You add one with a name, the receiver's address, and the events it should send.
 
 13
-00:00:57,410 --> 00:01:01,711
+00:00:56,630 --> 00:01:01,099
 Each message is signed with the webhook's secret, so the receiver can tell
 
 14
-00:01:01,711 --> 00:01:03,700
-it really came from your store.
+00:01:01,099 --> 00:01:03,110
+it really came from your site.
 
 15
-00:01:04,450 --> 00:01:09,026
+00:01:03,860 --> 00:01:08,466
 If the receiver does not answer with a success, the message is tried
 
 16
-00:01:09,026 --> 00:01:12,180
+00:01:08,466 --> 00:01:11,640
 again, up to eight times over about two days.
 
 17
-00:01:12,930 --> 00:01:14,924
+00:01:12,390 --> 00:01:14,384
 A log shows every message:
 
 18
-00:01:14,924 --> 00:01:19,163
+00:01:14,384 --> 00:01:18,623
 whether it was delivered, how many tries, and what went wrong.
 
 19
-00:01:19,163 --> 00:01:20,970
+00:01:18,623 --> 00:01:20,430
 You can send one again.
 
 20
-00:01:25,163 --> 00:01:27,245
-Open Commerce, Webhooks.
+00:01:24,619 --> 00:01:26,608
+Open Settings, Webhooks.
 
 21
-00:01:27,245 --> 00:01:31,827
-It lists your webhooks, and says how many events each sends.
+00:01:26,608 --> 00:01:31,316
+The list shows each webhook with its address, whether it is On or
 
 22
-00:01:31,827 --> 00:01:33,493
-Click Add webhook.
+00:01:31,316 --> 00:01:33,968
+Off, and how many events it sends.
 
 23
-00:01:33,944 --> 00:01:37,036
-Give it a Name, such as the system it feeds:
+00:01:33,968 --> 00:01:35,559
+Click Add Webhook.
 
 24
-00:01:37,036 --> 00:01:38,025
-Warehouse.
+00:01:36,010 --> 00:01:40,650
+In the General card, give it a Name, such as the system it feeds:
 
 25
-00:01:38,025 --> 00:01:42,045
-Enter the URL of the receiver, which must start with https.
+00:01:40,650 --> 00:01:41,695
+Warehouse.
 
 26
-00:01:42,045 --> 00:01:46,064
-The On switch stops it sending, without losing the webhook.
+00:01:41,695 --> 00:01:45,943
+Enter the URL of the receiver, which must start with https.
 
 27
-00:01:46,518 --> 00:01:48,117
-Choose the events.
+00:01:45,943 --> 00:01:50,190
+The On switch stops it sending, without losing the webhook.
 
 28
-00:01:48,117 --> 00:01:51,916
-Every event, those added later too, sends them all.
+00:01:50,642 --> 00:01:55,638
+In the Events card, Every event, those added later too, sends them all.
 
 29
-00:01:51,916 --> 00:01:53,849
-Or choose at least one:
+00:01:55,638 --> 00:01:57,391
+Or tick at least one:
 
 30
-00:01:53,849 --> 00:01:57,848
+00:01:57,391 --> 00:02:01,284
 here, Order paid, Order canceled and Shipment shipped.
 
 31
-00:01:57,848 --> 00:02:01,448
-Stock, customer and refund events are there too.
+00:02:01,284 --> 00:02:05,762
+Events are grouped, and each shows the name the receiver reads.
 
 32
-00:02:01,899 --> 00:02:03,000
+00:02:06,212 --> 00:02:07,288
 Click Save.
 
 33
-00:02:03,000 --> 00:02:07,666
-The webhook is added, and its page opens, with its signing secret.
+00:02:07,288 --> 00:02:12,796
+The webhook is added, and its page opens again with a third card, Signing Secret.
 
 34
-00:02:07,666 --> 00:02:11,879
+00:02:12,796 --> 00:02:16,912
 Copy the secret into the system that receives the messages.
 
 35
-00:02:16,079 --> 00:02:17,325
+00:02:21,112 --> 00:02:22,506
 Order events:
 
 36
-00:02:17,325 --> 00:02:24,211
+00:02:22,506 --> 00:02:30,212
 Order placed, Order paid, Order canceled with its reason, and Order refunded, once for each refund.
 
 37
-00:02:24,211 --> 00:02:30,049
-An order placed to pay offline is sent when it is placed, before the money arrives.
-
-38
-00:02:30,799 --> 00:02:32,156
-Shipment events:
-
-39
-00:02:32,156 --> 00:02:36,969
+00:02:30,962 --> 00:02:36,078
 Shipment shipped, with its carrier and tracking, and Shipment delivered.
 
-40
-00:02:37,719 --> 00:02:38,969
-Stock events:
+38
+00:02:36,078 --> 00:02:39,882
+Stock changed, Stock running low and Stock sold out.
 
-41
-00:02:38,969 --> 00:02:42,854
-Stock changed, Stock running low, and Stock sold out.
-
-42
-00:02:42,854 --> 00:02:46,739
+39
+00:02:39,882 --> 00:02:43,752
 And Customer created, when a customer record is made.
 
-43
-00:02:50,939 --> 00:02:57,079
+40
+00:02:44,502 --> 00:02:50,481
+Other features add groups of their own, such as invoices, tickets, surveys and AI conversations.
+
+41
+00:02:50,481 --> 00:02:55,112
+The Events card lists only the events of the features that are turned on.
+
+42
+00:02:59,312 --> 00:03:05,552
 Every message carries the event's id and name, when this try was signed, and a signature.
 
-44
-00:02:57,829 --> 00:03:02,041
+43
+00:03:06,302 --> 00:03:10,532
 The signature is a keyed hash of the timestamp and the message, made
 
-45
-00:03:02,041 --> 00:03:03,749
+44
+00:03:10,532 --> 00:03:12,247
 with the signing secret.
 
-46
-00:03:03,749 --> 00:03:08,019
+45
+00:03:12,247 --> 00:03:16,534
 The receiver works out the same hash, and refuses a message that does
 
-47
-00:03:08,019 --> 00:03:10,069
+46
+00:03:16,534 --> 00:03:18,592
 not match, or that is too old.
 
-48
-00:03:10,819 --> 00:03:15,071
+47
+00:03:19,342 --> 00:03:23,569
 The secret belongs in the receiver's settings, never in a web page.
 
-49
-00:03:15,071 --> 00:03:19,149
+48
+00:03:23,569 --> 00:03:27,622
 The Technical Manual shows the check written out for developers.
 
-50
-00:03:23,350 --> 00:03:26,415
+49
+00:03:31,821 --> 00:03:34,734
 To see a delivery, something has to happen.
 
-51
-00:03:26,415 --> 00:03:28,417
+50
+00:03:34,734 --> 00:03:36,636
 Here an order is canceled:
 
+51
+00:03:36,636 --> 00:03:40,441
+on the order's page, a reason under Why, and Cancel Order.
+
 52
-00:03:28,417 --> 00:03:32,420
-on the order's page, a reason under Why, and Cancel order.
+00:03:44,354 --> 00:03:48,710
+Back under Settings, Webhooks, click Deliveries on the webhook.
 
 53
-00:03:33,573 --> 00:03:37,719
-Under the webhook, Deliveries lists every message, newest first:
+00:03:48,710 --> 00:03:51,424
+It lists every message, newest first:
 
 54
-00:03:37,719 --> 00:03:42,458
+00:03:51,424 --> 00:03:56,474
 the event, whether it is Pending, Delivered or Failed, when it was raised,
 
 55
-00:03:42,458 --> 00:03:46,131
-how many attempts, when it is tried next, and the error.
+00:03:56,474 --> 00:03:59,694
+how many attempts, and when it is tried next.
 
 56
-00:03:46,131 --> 00:03:51,403
-Here the receiver's address does not exist, so the message waits to be tried again.
+00:04:00,145 --> 00:04:04,143
+A message the receiver did not take shows the error under it.
 
 57
-00:03:51,855 --> 00:03:55,275
-Send a test event checks that the receiver is set up.
+00:04:04,143 --> 00:04:09,631
+Here the receiver's address cannot be reached, so the message waits to be tried again.
 
 58
-00:03:55,275 --> 00:03:59,334
-It sends a ping to this webhook only, signed like any other, and
+00:04:09,631 --> 00:04:12,435
+The list in the header filters by status.
 
 59
-00:03:59,334 --> 00:04:02,175
-the log shows whether the receiver took it.
+00:04:13,305 --> 00:04:16,712
+Send a Test Event checks that the receiver is set up.
 
 60
-00:04:02,625 --> 00:04:07,511
-Send again sends a message now, for example once you have fixed the receiver.
+00:04:16,712 --> 00:04:20,696
+It sends a ping to this webhook only, and the page says whether
 
 61
-00:04:07,511 --> 00:04:08,748
-It starts over:
+00:04:20,696 --> 00:04:22,255
+the receiver took it.
 
 62
-00:04:08,748 --> 00:04:12,515
-if it fails again, it is tried again on the same schedule.
+00:04:22,705 --> 00:04:28,259
+Send Again sends a message at once, for example after you have fixed the receiver.
 
 63
-00:04:14,115 --> 00:04:18,294
-A message is sent right after the change that raised it, so a
+00:04:28,259 --> 00:04:32,045
+If it fails again, it is retried on the same schedule.
 
 64
-00:04:18,294 --> 00:04:21,039
-slow receiver never slows your buyers.
+00:04:33,645 --> 00:04:37,635
+A message is sent right after the change that raised it.
 
 65
-00:04:21,039 --> 00:04:25,779
+00:04:37,635 --> 00:04:42,526
 The receiver has fifteen seconds to answer with a success such as 200.
 
 66
-00:04:25,779 --> 00:04:27,775
+00:04:42,526 --> 00:04:44,585
 A redirect does not count.
 
 67
-00:04:28,525 --> 00:04:33,892
+00:04:45,335 --> 00:04:50,538
 Otherwise it is tried again after one minute, five minutes, thirty minutes, two
 
 68
-00:04:33,892 --> 00:04:37,616
+00:04:50,538 --> 00:04:54,149
 hours, six hours, twelve hours and twenty-four hours:
 
 69
-00:04:37,616 --> 00:04:39,195
+00:04:54,149 --> 00:04:55,679
 eight tries in all.
 
 70
-00:04:39,195 --> 00:04:43,298
+00:04:55,679 --> 00:04:59,658
 If the last one fails, it is Failed, and is not tried again
 
 71
-00:04:43,298 --> 00:04:45,255
+00:04:59,658 --> 00:05:01,555
 unless you send it again.
 
 72
-00:04:46,005 --> 00:04:50,634
+00:05:02,305 --> 00:05:06,757
 So the receiver should answer quickly, drop repeats by their id, and not
 
 73
-00:04:50,634 --> 00:04:53,185
-depend on messages arriving in order.
+00:05:06,757 --> 00:05:08,355
+depend on their order.
 
 74
-00:04:57,386 --> 00:05:01,941
-If the secret may have leaked, click New secret next to the signing secret.
+00:05:12,557 --> 00:05:16,790
+If the secret may have leaked, open the webhook and click New Secret.
 
 75
-00:05:01,941 --> 00:05:06,608
-Deliveries are signed with the new secret from then on, including retries, so
+00:05:16,790 --> 00:05:21,135
+Deliveries are signed with it from then on, retries included, so put it
 
 76
-00:05:06,608 --> 00:05:09,026
-put it in the receiver straight away.
+00:05:21,135 --> 00:05:23,167
+in the receiver straight away.
 
 77
-00:05:09,477 --> 00:05:13,786
-Delete, on the webhook's page, removes the webhook and its log:
+00:05:27,967 --> 00:05:31,505
+To pause a webhook, turn its On switch off and save.
 
 78
-00:05:13,786 --> 00:05:15,847
-nothing more is sent to it.
+00:05:31,505 --> 00:05:34,068
+Messages still waiting are not sent:
 
 79
-00:05:15,847 --> 00:05:19,657
-Delivered and failed messages are kept for thirty days.
+00:05:34,068 --> 00:05:35,837
+they are marked Failed.
 
 80
-00:05:23,857 --> 00:05:25,096
-A warehouse:
+00:05:39,048 --> 00:05:44,272
+Delete, at the bottom of the webhook's page, removes the webhook and its log:
 
 81
-00:05:25,096 --> 00:05:28,057
-send every paid order, and shipments.
+00:05:44,272 --> 00:05:46,349
+nothing more is sent to it.
 
 82
-00:05:28,807 --> 00:05:29,896
-Accounting:
+00:05:46,349 --> 00:05:50,188
+Delivered and failed messages are kept for thirty days.
 
 83
-00:05:29,896 --> 00:05:32,907
-record orders and refunds as they happen.
+00:05:54,392 --> 00:05:59,619
+Under Tools, Features, Webhooks adds the page, the signing and the log.
 
 84
-00:05:33,657 --> 00:05:35,003
-A marketplace:
+00:05:59,619 --> 00:06:05,932
+Commerce Webhooks turns it on, and adds the order, shipment, stock and customer events.
 
 85
-00:05:35,003 --> 00:05:37,157
-keep stock counts in step.
+00:06:09,590 --> 00:06:12,947
+The permission Manage webhooks opens the page.
 
 86
-00:05:37,907 --> 00:05:39,390
-A mailing list:
+00:06:12,947 --> 00:06:16,240
+Whoever has it can read every signing secret.
 
 87
-00:05:39,390 --> 00:05:41,367
-add each new customer.
+00:06:22,950 --> 00:06:28,959
+To copy your webhooks to another site, add the Webhook subscriptions step to a deployment plan.
 
 88
-00:05:43,367 --> 00:05:48,527
-With webhooks, the right system hears about the right moment, signed, and tried
+00:06:28,959 --> 00:06:31,041
+Signing secrets are left out:
 
 89
-00:05:48,527 --> 00:05:50,288
-again until it answers.
+00:06:31,041 --> 00:06:34,730
+each webhook gets a secret of its own on the other site.
 
 90
-00:05:50,288 --> 00:05:51,867
+00:06:38,930 --> 00:06:42,711
+A warehouse receives every paid order and shipment.
+
+91
+00:06:42,711 --> 00:06:45,630
+Accounting records orders and refunds.
+
+92
+00:06:46,380 --> 00:06:49,444
+A marketplace keeps its stock counts in step.
+
+93
+00:06:49,444 --> 00:06:53,770
+A mailing list adds each customer the moment their record is made.
+
+94
+00:06:55,770 --> 00:07:00,985
+With webhooks, the right system hears about the right moment, signed, and tried
+
+95
+00:07:00,985 --> 00:07:02,765
+again until it answers.
+
+96
+00:07:02,765 --> 00:07:04,360
 Thanks for watching.
 

@@ -4,11 +4,11 @@ from brand import bullets, slide_base
 WHY = [
     ("1", "A paid order, at once", "Not by asking every few minutes"),
     ("2", "Many systems need to know", "Accounting, stock, mailing lists"),
-    ("check", "A short message, the moment it happens", "To an address you choose"),
+    ("check", "A message, as it happens", "To an address you choose"),
 ]
 
 HOW = [
-    ("1", "A webhook", "A name, an address, and the events"),
+    ("1", "Settings, Webhooks", "A name, an address, and the events"),
     ("2", "A signature", "So the receiver knows it is you"),
     ("3", "Retries", "Up to eight tries over about two days"),
     ("4", "A log", "Every message, tries and errors"),
@@ -16,8 +16,8 @@ HOW = [
 
 EVENTS = [
     ("1", "Orders", "Placed, paid, canceled, refunded"),
-    ("2", "Shipments", "Shipped, delivered"),
-    ("3", "Stock and customers", "Changed, low, sold out, customer created"),
+    ("2", "Shipments, stock, customers", "Shipped, delivered, low, sold out, created"),
+    ("3", "Other features", "Invoices, tickets, surveys, AI conversations"),
 ]
 
 SIGN = [
@@ -33,10 +33,8 @@ RETRIES = [
 ]
 
 USES = [
-    ("1", "A warehouse", "Paid orders and shipments"),
-    ("2", "Accounting", "Orders and refunds"),
-    ("3", "A marketplace", "Stock counts in step"),
-    ("4", "A mailing list", "Each new customer"),
+    ("1", "A warehouse, and accounting", "Paid orders, shipments, refunds"),
+    ("2", "Marketplaces, mailing lists", "Stock counts in step; each customer"),
 ]
 
 
