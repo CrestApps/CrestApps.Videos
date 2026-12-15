@@ -5,7 +5,9 @@
     "CSV": "C.S.V.",
     "IFS": "I.F.S.",
     "COUNT": "count",
-    "COALESCE": "co-ale-ess"
+    "COALESCE": "co-ale-ess",
+    "SUM": "sum",
+    "DATEDIFF": "date diff"
   },
   "chapters": [
     {
@@ -52,12 +54,37 @@
     },
     {
       "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The Data pane and the formula window",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Calculated fields belong to a report. They are listed in the Data pane of the builder, under Calculated fields."
+            },
+            {
+              "id": "how-2",
+              "text": "One window writes a formula: its label and name on the left, the fields and the functions to click on the right."
+            },
+            {
+              "id": "how-3",
+              "text": "Check tells you the type of the result, or what is wrong, before the field is applied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
       "title": "Add a calculated field",
       "subtitle": "Label, name, formula, check and apply",
       "short": "add",
       "clips": [
         {
-          "id": "02-add",
+          "id": "03-add",
           "kind": "clip",
           "steps": [
             {
@@ -85,13 +112,13 @@
       ]
     },
     {
-      "id": "03",
+      "id": "04",
       "title": "Labels, text and dates",
       "subtitle": "IF, COALESCE and DATEDIFF",
       "short": "labels",
       "clips": [
         {
-          "id": "03-labels",
+          "id": "04-labels",
           "kind": "clip",
           "steps": [
             {
@@ -104,20 +131,24 @@
             },
             {
               "id": "lab-3",
-              "text": "And a formula can work with dates. DATEDIFF counts the days from the call to today. The Functions list explains every function, and a click writes it into the formula."
+              "text": "And a formula can work with dates. DATEDIFF counts the days from the call to today. The Functions list explains every function, Search functions finds one, and a click writes it into the formula."
+            },
+            {
+              "id": "lab-4",
+              "text": "The small button next to a field offers the common formulas for it, such as its sum or its average, and writes the one you pick."
             }
           ]
         }
       ]
     },
     {
-      "id": "04",
+      "id": "05",
       "title": "Once per group",
       "subtitle": "Rates and shares",
       "short": "groups",
       "clips": [
         {
-          "id": "04-groups",
+          "id": "05-groups",
           "kind": "clip",
           "steps": [
             {
@@ -137,12 +168,12 @@
       ]
     },
     {
-      "id": "05",
+      "id": "06",
       "title": "Where formulas fit",
       "subtitle": "Use cases",
       "clips": [
         {
-          "id": "05-uses",
+          "id": "06-uses",
           "kind": "slide",
           "steps": [
             {
@@ -163,7 +194,7 @@
     },
     {
       "id": "99",
-      "title": "Report Builder formulas",
+      "title": "Thanks for watching",
       "subtitle": "orchardcore.crestapps.com",
       "clips": [
         {

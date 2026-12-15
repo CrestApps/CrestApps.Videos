@@ -21,9 +21,9 @@ public static class Scenes
 
     private static readonly (string Name, Func<IBrowser, string, IReadOnlyDictionary<string, double>, Task> Record)[] s_clips =
     [
-        ("02-add", AddAsync),
-        ("03-labels", LabelsAsync),
-        ("04-groups", GroupsAsync),
+        ("03-add", AddAsync),
+        ("04-labels", LabelsAsync),
+        ("05-groups", GroupsAsync),
     ];
 
     public static async Task RecordAsync(IBrowser browser, string outputRoot, IReadOnlyDictionary<string, double> durations, string[] names)
@@ -127,6 +127,11 @@ public static class Scenes
         await scene.PauseAsync(1200);
     }
 
+    private static ILocator FunctionSearch(Scene scene) => Modal(scene).Locator("input[placeholder='Search functions']");
+
+    private static ILocator FunctionItem(Scene scene, string name)
+        => Modal(scene).Locator("button.list-group-item-action").Filter(new() { HasTextString = name }).First;
+
     private static ILocator FormulaBox(Scene scene) => Modal(scene).Locator("textarea");
 
     private static async Task InsertFieldAsync(Scene scene, string title)
@@ -197,30 +202,54 @@ public static class Scenes
         await scene.StepAsync("lab-1", async () =>
         {
             await OpenNewCalculatedFieldAsync(scene, "Call length", "CallLength");
-            await scene.TypeAsync(FormulaBox(scene), "IF([I.TalkSeconds] >= 600, 'Long', 'Short')", delay: 10);
+            await scene.TypeAsync(FormulaBox(scene), "IF([I.TalkSeconds] >= 600, \"Long\", \"Short\")", delay: 30);
             await ApplyAsync(scene);
             await DragToColumnsAsync(scene, "Call length");
         });
 
         await scene.StepAsync("lab-2", async () =>
         {
-            await OpenNewCalculatedFieldAsync(scene, "Queue or campaigns", "QueueName");
-            await scene.TypeAsync(FormulaBox(scene), "COALESCE([Q.Name], 'Outbound campaigns')", delay: 10);
+            await OpenNewCalculatedFieldAsync(scene, "Queue or campaign", "QueueOrCampaign");
+            await scene.TypeAsync(FunctionSearch(scene), "coal", delay: 90);
+            await scene.PauseAsync(600);
+            await scene.ClickAsync(FunctionItem(scene, "COALESCE"), pauseAfter: 500);
+            await scene.ClickAsync(Modal(scene).Locator(".report-designer-formula-list button[title='Q.Name']").First, pauseAfter: 400);
+            await scene.TypeAsync(FormulaBox(scene), ", \"Outbound campaigns\")", delay: 50);
             await ApplyAsync(scene);
-            await DragToColumnsAsync(scene, "Queue or campaigns");
+            await DragToColumnsAsync(scene, "Queue or campaign");
         });
 
         await scene.StepAsync("lab-3", async () =>
         {
             await OpenNewCalculatedFieldAsync(scene, "Age in days", "AgeDays");
-            await scene.TypeAsync(FormulaBox(scene), "DATEDIFF('day', [I.CreatedUtc], TODAY())", delay: 10);
-            await scene.ScrollAsync(0, 0);
-            await scene.HighlightAsync(Modal(scene).GetByText("Functions", new() { Exact = true }).First.Locator("xpath=following::div[1]"));
+            await scene.TypeAsync(FunctionSearch(scene), "date", delay: 120);
             await scene.PauseAsync(1200);
+            var datediff = FunctionItem(scene, "DATEDIFF");
+            await scene.MoveToAsync(datediff);
+            await scene.HighlightAsync(datediff);
+            await scene.PauseAsync(2200);
             await scene.ClearHighlightsAsync();
+            await scene.ClickAsync(datediff, pauseAfter: 500);
+            await scene.TypeAsync(FormulaBox(scene), "'day', ", delay: 60);
+            await scene.ClickAsync(Modal(scene).Locator(".report-designer-formula-list button[title='I.CreatedUtc']").First, pauseAfter: 400);
+            await scene.TypeAsync(FormulaBox(scene), ", TODAY())", delay: 60);
             await ApplyAsync(scene);
             await DragToColumnsAsync(scene, "Age in days");
             await NoAggregateAsync(scene);
+        });
+
+        await scene.StepAsync("lab-4", async () =>
+        {
+            await scene.ClickAsync(CalcCard(scene).Locator(".card-header button").Filter(new() { HasTextString = "New" }).First);
+            await scene.PauseAsync(700);
+            var field = Modal(scene).Locator(".list-group-item").Filter(new() { Has = scene.Page.Locator("button[title='I.TalkSeconds']") }).First;
+            await field.ScrollIntoViewIfNeededAsync();
+            await scene.HighlightAsync(field.Locator("button.rd-quick-formula"));
+            await scene.PauseAsync(1500);
+            await scene.ClearHighlightsAsync();
+            await scene.ClickAsync(field.Locator("button.rd-quick-formula"), pauseAfter: 2200);
+            await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.rd-menu.show .dropdown-item").Filter(new() { HasTextString = "Average" }).First, pauseAfter: 2500);
+            await scene.ClickAsync(Modal(scene).Locator(".btn-close").First, pauseAfter: 600);
         });
 
         await scene.HoldAsync(2);
@@ -250,7 +279,11 @@ public static class Scenes
             await scene.PauseAsync(2000);
             await scene.ClearHighlightsAsync();
             await FormulaBox(scene).FillAsync(string.Empty);
-            await scene.TypeAsync(FormulaBox(scene), "SUM(IF(ISNULL([I.AnsweredUtc]), 0, 1)) / COUNT()", delay: 10);
+            await scene.TypeAsync(FormulaBox(scene), "SUM(IF(ISNULL([I.AnsweredUtc]), 0, 1)) / COUNT()", delay: 30);
+            await scene.ClickAsync(Modal(scene).GetByRole(AriaRole.Button, new() { Name = "Check" }));
+            await scene.HighlightAsync(Modal(scene).Locator(".modal-body").First);
+            await scene.PauseAsync(2200);
+            await scene.ClearHighlightsAsync();
         });
 
         await scene.StepAsync("grp-3", async () =>
@@ -260,6 +293,8 @@ public static class Scenes
             await scene.TypeAsync(scene.Page.Locator("input[placeholder^='N2, C2']").First, "P0", delay: 80);
             await scene.Page.Keyboard.PressAsync("Tab");
             await scene.PauseAsync(800);
+            await scene.Page.Locator(".rd-preview-panel table").First.ScrollIntoViewIfNeededAsync();
+            await scene.PauseAsync(2500);
         });
 
         await scene.HoldAsync(2);
