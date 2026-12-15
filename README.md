@@ -266,7 +266,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Messaging Inbox Filters: One Person, One Queue, One Campaign](videos/messaging-inbox-filters) | 4:09 | [https://youtu.be/FGw3hu5w6M0](https://youtu.be/FGw3hu5w6M0) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing Rules: Give Unowned Conversations to an Agent](videos/messaging-routing-rules) | 5:30 | [https://youtu.be/BV_IAOvmhVA](https://youtu.be/BV_IAOvmhVA) | CrestApps/CrestApps.OrchardCore |
-| [Messaging Routing Rules: Who Gets the Conversation](videos/messaging-routing-rules-agents-and-picking) | 5:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Messaging Routing Rules: Who Gets the Conversation](videos/messaging-routing-rules-agents-and-picking) | 5:24 | [https://youtu.be/P9yOSZZGVek](https://youtu.be/P9yOSZZGVek) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Setup: Connect SMS and Start Receiving Texts](videos/messaging-setup) | 5:59 | [https://youtu.be/qglLcS_dp8s](https://youtu.be/qglLcS_dp8s) | CrestApps/CrestApps.OrchardCore |
 | [Text Messages with Telnyx: Set Up the Telnyx SMS Provider](videos/messaging-telnyx-sms) | 5:16 | [https://youtu.be/_HpAJWPXqOM](https://youtu.be/_HpAJWPXqOM) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Templates and Broadcasts: Canned Replies and Group Texts](videos/messaging-templates-broadcasts) | 5:32 | [https://youtu.be/nBWsEwCUFsQ](https://youtu.be/nBWsEwCUFsQ) | CrestApps/CrestApps.OrchardCore |
