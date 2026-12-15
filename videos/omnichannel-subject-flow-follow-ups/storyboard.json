@@ -1,0 +1,223 @@
+{
+  "title": "Subject Flows: Who Works the Follow-Up",
+  "output": "omnichannel-subject-flow-follow-ups",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Subject Flows: Who Works the Follow-Up",
+      "subtitle": "Campaign, Dial with and Assign to",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "When an activity ends with a disposition, a subject flow can create the next one. This video shows the follow-up settings of the Try Again and New Activity actions: its campaign, whether the dialer or an agent works it, and who owns it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why route the follow-up",
+      "subtitle": "The next step, in the right hands",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A follow-up is only useful when it reaches the right hands. A call back that a customer asked for should go to a person, not back into the dialer."
+            },
+            {
+              "id": "why-2",
+              "text": "And work that an agent started by hand is sometimes better finished by the dialer, at volume."
+            },
+            {
+              "id": "why-3",
+              "text": "The follow-up settings of a subject flow action decide this once, for every activity that ends with that disposition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Three settings on two actions",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Subject flows are under Interaction Center, Management, Subject Flows. Each disposition of a subject has one or more actions."
+            },
+            {
+              "id": "how-2",
+              "text": "Try Again and New Activity each create a follow-up activity. Below their own fields, three settings route it: Campaign, Dial with and Assign to."
+            },
+            {
+              "id": "how-3",
+              "text": "Dial with decides whether the dialer or an agent works the follow-up. Assign to decides which agent, when an agent does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Open the follow-up settings",
+      "subtitle": "On the Action card of Try Again",
+      "clips": [
+        {
+          "id": "03-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Open Interaction Center, Management, Subject Flows, and click Manage Flow next to a subject. Click Add Action, and select Try Again."
+            },
+            {
+              "id": "open-2",
+              "text": "Pick the Disposition, here Call Back. Maximum attempts, Urgency level and Default schedule hours are the action's own fields. The follow-up settings come after them, on the same Action card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Campaign and Dial with",
+      "subtitle": "The dialer, or an agent",
+      "short": "Campaign and Dial with",
+      "clips": [
+        {
+          "id": "04-dial",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dial-1",
+              "text": "Campaign is the campaign the follow-up belongs to. Keep its campaign leaves it as it is. A dialer queues the follow-up on this campaign's dialer queue."
+            },
+            {
+              "id": "dial-2",
+              "text": "Dial with starts on Same as before: a dialer activity goes back to the dialer under the same profile, and other work stays manual."
+            },
+            {
+              "id": "dial-3",
+              "text": "Manual: an agent works it means an agent completes the follow-up by hand, and the dialer never calls it, even when the activity it follows was a dialer call."
+            },
+            {
+              "id": "dial-4",
+              "text": "Under Dialer profiles, pick a profile by name to have the dialer call the follow-up, and offer it to whichever agent signed in to the campaign is free. Assign to is then hidden, because the dialer chooses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Assign to",
+      "subtitle": "Who owns the follow-up",
+      "short": "Assign to",
+      "clips": [
+        {
+          "id": "05-assign",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "as-1",
+              "text": "Assign to starts on The user who completed the activity, such as the agent who chose the disposition."
+            },
+            {
+              "id": "as-2",
+              "text": "The agent the dialer called for gives the follow-up to the agent a dialer call was placed or connected for, even when nobody answered and the system applied the disposition."
+            },
+            {
+              "id": "as-3",
+              "text": "A specific user shows a User picker. Click Browse users, search, and select the person who should own every follow-up of this kind."
+            },
+            {
+              "id": "as-4",
+              "text": "A pool of agents spreads the follow-ups. Pool chooses Members of a team, Users in roles or Specific users, and Pick chooses Round robin or Fewest open activities. It is offered when the Teams feature is on."
+            },
+            {
+              "id": "as-5",
+              "text": "When nobody is found, for example with an empty pool, any agent can take the follow-up. Choose the Sales team, keep Round robin, and click Create."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "See the follow-up",
+      "subtitle": "Created with its owner",
+      "short": "See the follow-up",
+      "clips": [
+        {
+          "id": "06-result",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "see-1",
+              "text": "Complete an activity with the Call Back disposition. The flow creates the next attempt, and with a pool it belongs to the team member whose turn it is, here Priya Patel."
+            },
+            {
+              "id": "see-2",
+              "text": "The same three settings are on the New Activity action, so a follow-up for another subject is routed the same way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Use cases",
+      "subtitle": "Three ways to route a follow-up",
+      "clips": [
+        {
+          "id": "07-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "An agent calls back a contact the dialer reached: Try Again, set to Manual, and assigned to the agent the dialer called for."
+            },
+            {
+              "id": "use-2",
+              "text": "Call backs spread across a team: Manual, with a pool of agents and round robin."
+            },
+            {
+              "id": "use-3",
+              "text": "Manual work handed to the dialer: pick a dialer profile in Dial with, and the dialer offers it to a free agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose the campaign, the dialer or an agent, and the owner, and every follow-up lands in the right hands. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

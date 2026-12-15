@@ -1,0 +1,244 @@
+1
+00:00:01,000 --> 00:00:06,227
+When an activity ends with a disposition, a subject flow can create the next one.
+
+2
+00:00:06,227 --> 00:00:11,514
+This video shows the follow-up settings of the Try Again and New Activity actions:
+
+3
+00:00:11,514 --> 00:00:16,140
+its campaign, whether the dialer or an agent works it, and who owns it.
+
+4
+00:00:20,740 --> 00:00:24,688
+A follow-up is only useful when it reaches the right hands.
+
+5
+00:00:24,688 --> 00:00:28,697
+A call back that a customer asked for should go to a person,
+
+6
+00:00:28,697 --> 00:00:30,580
+not back into the dialer.
+
+7
+00:00:31,330 --> 00:00:35,503
+And work that an agent started by hand is sometimes better finished by
+
+8
+00:00:35,503 --> 00:00:37,040
+the dialer, at volume.
+
+9
+00:00:37,790 --> 00:00:42,466
+The follow-up settings of a subject flow action decide this once, for every
+
+10
+00:00:42,466 --> 00:00:45,180
+activity that ends with that disposition.
+
+11
+00:00:49,380 --> 00:00:54,516
+Subject flows are under Interaction Center, Management, Subject Flows.
+
+12
+00:00:54,516 --> 00:00:58,570
+Each disposition of a subject has one or more actions.
+
+13
+00:00:59,320 --> 00:01:03,626
+Try Again and New Activity each create a follow-up activity.
+
+14
+00:01:03,626 --> 00:01:07,150
+Below their own fields, three settings route it:
+
+15
+00:01:07,150 --> 00:01:09,760
+Campaign, Dial with and Assign to.
+
+16
+00:01:10,510 --> 00:01:15,113
+Dial with decides whether the dialer or an agent works the follow-up.
+
+17
+00:01:15,113 --> 00:01:18,550
+Assign to decides which agent, when an agent does.
+
+18
+00:01:22,743 --> 00:01:29,322
+Open Interaction Center, Management, Subject Flows, and click Manage Flow next to a subject.
+
+19
+00:01:29,322 --> 00:01:32,343
+Click Add Action, and select Try Again.
+
+20
+00:01:37,827 --> 00:01:40,543
+Pick the Disposition, here Call Back.
+
+21
+00:01:40,543 --> 00:01:46,416
+Maximum attempts, Urgency level and Default schedule hours are the action's own fields.
+
+22
+00:01:46,416 --> 00:01:50,837
+The follow-up settings come after them, on the same Action card.
+
+23
+00:01:55,037 --> 00:01:58,532
+Campaign is the campaign the follow-up belongs to.
+
+24
+00:01:58,532 --> 00:02:01,215
+Keep its campaign leaves it as it is.
+
+25
+00:02:01,215 --> 00:02:05,457
+A dialer queues the follow-up on this campaign's dialer queue.
+
+26
+00:02:05,908 --> 00:02:08,354
+Dial with starts on Same as before:
+
+27
+00:02:08,354 --> 00:02:12,828
+a dialer activity goes back to the dialer under the same profile, and
+
+28
+00:02:12,828 --> 00:02:14,618
+other work stays manual.
+
+29
+00:02:15,070 --> 00:02:15,823
+Manual:
+
+30
+00:02:15,823 --> 00:02:20,172
+an agent works it means an agent completes the follow-up by hand, and
+
+31
+00:02:20,172 --> 00:02:25,100
+the dialer never calls it, even when the activity it follows was a dialer call.
+
+32
+00:02:25,550 --> 00:02:29,785
+Under Dialer profiles, pick a profile by name to have the dialer call
+
+33
+00:02:29,785 --> 00:02:34,698
+the follow-up, and offer it to whichever agent signed in to the campaign is free.
+
+34
+00:02:34,698 --> 00:02:38,030
+Assign to is then hidden, because the dialer chooses.
+
+35
+00:02:42,232 --> 00:02:46,514
+Assign to starts on The user who completed the activity, such as the
+
+36
+00:02:46,514 --> 00:02:48,712
+agent who chose the disposition.
+
+37
+00:02:49,163 --> 00:02:53,094
+The agent the dialer called for gives the follow-up to the agent a
+
+38
+00:02:53,094 --> 00:02:57,462
+dialer call was placed or connected for, even when nobody answered and the
+
+39
+00:02:57,462 --> 00:02:59,483
+system applied the disposition.
+
+40
+00:02:59,933 --> 00:03:02,589
+A specific user shows a User picker.
+
+41
+00:03:02,589 --> 00:03:08,913
+Click Browse users, search, and select the person who should own every follow-up of this kind.
+
+42
+00:03:09,363 --> 00:03:12,281
+A pool of agents spreads the follow-ups.
+
+43
+00:03:12,281 --> 00:03:17,039
+Pool chooses Members of a team, Users in roles or Specific users, and
+
+44
+00:03:17,039 --> 00:03:20,655
+Pick chooses Round robin or Fewest open activities.
+
+45
+00:03:20,655 --> 00:03:23,763
+It is offered when the Teams feature is on.
+
+46
+00:03:24,215 --> 00:03:30,073
+When nobody is found, for example with an empty pool, any agent can take the follow-up.
+
+47
+00:03:30,073 --> 00:03:34,105
+Choose the Sales team, keep Round robin, and click Create.
+
+48
+00:03:38,312 --> 00:03:41,645
+Complete an activity with the Call Back disposition.
+
+49
+00:03:41,645 --> 00:03:45,667
+The flow creates the next attempt, and with a pool it belongs to
+
+50
+00:03:45,667 --> 00:03:48,942
+the team member whose turn it is, here Priya Patel.
+
+51
+00:04:06,257 --> 00:04:10,561
+The same three settings are on the New Activity action, so a follow-up
+
+52
+00:04:10,561 --> 00:04:13,337
+for another subject is routed the same way.
+
+53
+00:04:17,537 --> 00:04:21,085
+An agent calls back a contact the dialer reached:
+
+54
+00:04:21,085 --> 00:04:26,247
+Try Again, set to Manual, and assigned to the agent the dialer called for.
+
+55
+00:04:26,997 --> 00:04:29,589
+Call backs spread across a team:
+
+56
+00:04:29,589 --> 00:04:33,137
+Manual, with a pool of agents and round robin.
+
+57
+00:04:33,887 --> 00:04:36,304
+Manual work handed to the dialer:
+
+58
+00:04:36,304 --> 00:04:41,447
+pick a dialer profile in Dial with, and the dialer offers it to a free agent.
+
+59
+00:04:43,447 --> 00:04:47,630
+Choose the campaign, the dialer or an agent, and the owner, and every
+
+60
+00:04:47,630 --> 00:04:49,917
+follow-up lands in the right hands.
+
+61
+00:04:49,917 --> 00:04:51,367
+Thanks for watching.
+
