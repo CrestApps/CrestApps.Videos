@@ -1,27 +1,42 @@
 # Omnichannel Accounts and Opportunities
 
-**Feature:** `CrestApps.OrchardCore.Omnichannel.Crm` · **Length:** see `video.json`
+**Feature:** `CrestApps.OrchardCore.Omnichannel.Crm` (Omnichannel CRM)
 
-Why accounts and opportunities exist, the account page, joining contacts and deals to an account, finding opportunities, adding one, deleting an account, and the CRM reports. The video shows the admin and the site only: no code or configuration files. The title, description,
-tags and chapters YouTube shows are in `video.json`.
+Why accounts and opportunities exist, the account's page with its sections (**Overview**, **Contacts**,
+**Opportunities**, **Leads**, **Activities**), joining contacts and deals to an account with the **Account** field,
+finding opportunities with search terms, adding one, deleting an account, and the three CRM reports. This is the next
+version of the published video of this slug: chapter 02 is recorded again on the account's page as it is today
+(sections down the left instead of one list of contacts and opportunities), and the other chapters have their labels
+corrected. Members, locations and the store's sections of the account's page are in `accounts`. The video shows the
+admin only: no code or configuration files.
 
 ## Recording it again
 
-The video was recorded on a **fresh site** with fake data only (invented people with `example.com` addresses and 555
-numbers), so it needs no mask script. Nothing reaches a provider: the site runs with `HTTP_PROXY`/`HTTPS_PROXY` set to
-`http://127.0.0.1:9`.
+Setup recipe **Online store** (`newsite <name> OnlineStore`), site name **Contoso**, behind the dead proxy. Enable
+**Omnichannel CRM** (`CrestApps.OrchardCore.Omnichannel.Crm`) and run its starter recipe (the types Contact, Lead and
+Sales Opportunity, stages, lead sources).
 
-1. Build CrestApps.OrchardCore's `src/Startup/CrestApps.OrchardCore.Cms.Web` and run it with `ORCHARD_APP_DATA`
-   pointing at an empty folder outside both repositories.
-2. Set the site up with the **Blog** recipe, site name **Contoso**, SQLite, user `admin`.
-3. Sign the recorder in and seed the site:
+Seed data (exact values in `shots.md`): four accounts, eight contacts, five opportunities, one converted lead and a
+few activities; `make-data.py` of the published video on `public/main` builds the import files.
 
-   ```bash
-   cd .agents/skills/crestapps-video-producer/scripts/recorder
-   dotnet build -c Release -p:VideoScenes=<repo>/videos/omnichannel-accounts-opportunities/recorder
-   export VIDEO_ROOT=<repo>/videos/omnichannel-accounts-opportunities VIDEO_BASE_URL=http://localhost:5376 VIDEO_USER_NAME=admin VIDEO_PASSWORD=<password>
-   <bin>/Recorder setup
-   <bin>/Recorder prepare
-   ```
+Clips, in order: `02-accounts`, `03-join`, `04-find`, `05-opportunity`, `06-delete` (deletes an account: restore the
+snapshot before another take). Chapters 01, 07 and 08 are slides.
 
-4. Copy the site's `App_Data` aside, narrate (`scripts/narrate.py videos/omnichannel-accounts-opportunities`) and record the clips in order. `prepare` runs the Omnichannel CRM starter recipe, lets the Account list hold contacts and opportunities, and loads four accounts, eight contacts and five opportunities from `make-data.py`'s files (set `VIDEO_DATA` to its folder).
+`published-youtube.json` holds the `youtube` block of the published `video.json` on `public/main`: the recording
+session puts it back into `video.json` (the release then becomes v2 and unlists v1).
+
+## What the recording session did
+
+- Built an Online store site named Contoso and ran the **Omnichannel CRM starter** recipe (it turns on the CRM, adds
+  the Contact, Lead and Sales Opportunity types and lets an account list contacts and opportunities).
+- Seeded with `make-data.py` (Tomas Novak is imported without an account) through **Content > Import**: four accounts,
+  eight contacts and five opportunities. Then by hand: **Summit towel service** moved to **Closed Won**, the lead
+  Dana Whitfield converted into a contact of Summit Fitness Group without an opportunity, and three activities (a
+  scheduled sales call and a completed inquiry for Priya Patel, a completed inquiry for Aisha Khan), using the
+  disposition, campaign and subject recipes of the `omnichannel-activities` seed.
+- Clip `06-delete` removes Pinecrest Realty, so restore the seeded copy before another take.
+- The `account:` search term compares the account's content item id, not its name (typing the name finds nothing), so
+  `04-find` shows `stage:`, `closed:` and `won:` on screen and the narration's "Account finds the deals of one account"
+  is not demonstrated.
+- The account's page of this site has no Members or Locations cards (Account Members and Locations are off), so
+  `accounts-4` highlights **Edit Account** and then the **Notes** and **All records** sections.
