@@ -1,0 +1,216 @@
+{
+  "title": "The Workforce Requests AI Agent",
+  "output": "workforce-requests-agent",
+  "spoken": {
+    "AI": "A.I.",
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The Workforce Requests AI Agent",
+      "subtitle": "Time off, balances and shift trades from the admin chat",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Workforce comes with an AI agent for time off and shift trades. This video gives an assistant the Workforce Requests Agent, then asks it to decide requests, change a balance and a policy, and settle a trade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a requests agent",
+      "subtitle": "Every request needs three pages",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A manager's day fills with requests. Can Jamie have Thursday and Friday off? How much vacation does Sofia have left? Can Jamie give his Monday shift away?"
+            },
+            {
+              "id": "why-2",
+              "text": "Each answer means opening the request, the person's balance and the team's schedule, then coming back to decide."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the Workforce Requests Agent reads the same requests and balances in the chat, and asks before it decides anything or changes a balance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An agent, its tools, and the person who asks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Workforce adds the Workforce Requests Agent. Its time-off tools come with Workforce Time Off, and its trade tools with Workforce Shift Planning."
+            },
+            {
+              "id": "how-2",
+              "text": "You tick it on the Capabilities tab of an AI profile, and chat with that profile in the admin. AI profiles and the chat have their own videos."
+            },
+            {
+              "id": "how-3",
+              "text": "It works for the person who is chatting: only the teams they manage, and only with the permissions of the time-off and shift trade pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agent",
+      "subtitle": "Tick it on the Capabilities tab",
+      "short": "agent",
+      "clips": [
+        {
+          "id": "03-agent",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tools-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your managers chat with. On the Capabilities tab, find Workforce Requests Agent in the Agents section. Its description lists what it does."
+            },
+            {
+              "id": "tools-2",
+              "text": "Tick it. Under Tools, the Workforce group has the same tools one by one, such as List time-off requests and Adjust time-off balance, and a note counts the tools the agent already has. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Decide time-off requests",
+      "subtitle": "What is waiting, the balance, and the decision",
+      "short": "requests",
+      "clips": [
+        {
+          "id": "04-requests",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "req-1",
+              "text": "Open the assistant on the Time-Off Requests page, and ask what is waiting for you. The answer lists each request with the worker, the type, the days and the hours."
+            },
+            {
+              "id": "req-2",
+              "text": "Ask how much vacation Jamie Chen has. Get worker time off gives each of his policies with its balance: earned, booked, waiting for a decision, and still available."
+            },
+            {
+              "id": "req-3",
+              "text": "Ask it to approve Jamie's request and to decline Daniel Okafor's with a note. The worker is notified, so a card asks, Allow this action? Click Allow, and the list shows Approved and Declined."
+            },
+            {
+              "id": "req-4",
+              "text": "Approving handles Jamie's shifts by the team's rule. Here they stay, flagged for cover. Ask who can cover his Thursday, and the answer lists who can, and why the others can't."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Balances and policies",
+      "subtitle": "The ledger, a correction, and a policy of their own",
+      "short": "balances",
+      "clips": [
+        {
+          "id": "05-balances",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bal-1",
+              "text": "Ask for Sofia Reyes's balances. The answer gives the policies that apply to her, each balance, and the latest ledger entries, such as her opening balance."
+            },
+            {
+              "id": "bal-2",
+              "text": "Ask it to add eight hours with a note. A ledger entry can't be edited, only offset by another one, so it asks first. Her Time Off page shows the entry as Adjusted, and the higher balance."
+            },
+            {
+              "id": "bal-3",
+              "text": "Ask which policies there are, and to give Sofia the Floating holiday policy from today. It assigns that one to her alone, and her page shows it under Policies of their own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Shift trades",
+      "subtitle": "Offer a shift for a worker, accept and approve",
+      "short": "trades",
+      "clips": [
+        {
+          "id": "06-trades",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "trade-1",
+              "text": "Jamie calls: he wants to give his Monday shift to Sofia. Ask the assistant to offer it for him. Sofia is asked to accept, so it asks first, and in Shift Trades the trade reads Offered."
+            },
+            {
+              "id": "trade-2",
+              "text": "Sofia agrees. Ask it to accept the trade for her, then approve it. After you allow each step, the shift changes hands on the published schedule, and the trade reads Approved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who may use the agent",
+      "subtitle": "A permission for the agent, and the person's own rights",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "07-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. The permission Access AI agent - Workforce Requests Agent lets the people in that role use the agent."
+            },
+            {
+              "id": "perm-2",
+              "text": "Its tools still check the person: Approve time off to decide requests, Adjust time-off balances for the ledger, Manage time-off policies to assign one, and Approve shift trades for trades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the Workforce Requests Agent on an assistant, and a manager can clear the time-off queue, fix a balance and settle a trade from the chat. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
