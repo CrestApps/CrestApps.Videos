@@ -1,7 +1,11 @@
 {
   "title": "Point of sale: a day at the till",
   "output": "point-of-sale-till",
-  "spoken": {},
+  "spoken": {
+    "API": "A.P.I.",
+    "AI": "A.I.",
+    "SKU": "S.K.U."
+  },
   "chapters": [
     {
       "id": "00",
@@ -14,7 +18,7 @@
           "steps": [
             {
               "id": "intro",
-              "text": "A till app is what your staff use at the counter. This video follows one day at the till, step by step, and shows what each step leaves for the manager in the admin: the shift, the sales, the cash drawer and the returns."
+              "text": "This video follows one day at the till, step by step, and shows what each step leaves for the manager in the admin: the register, the shift, the cash drawer, the tips, and the sales and returns."
             }
           ]
         }
@@ -22,8 +26,8 @@
     },
     {
       "id": "01",
-      "title": "The till app",
-      "subtitle": "What the site gives you",
+      "title": "Two ways to sell at the counter",
+      "subtitle": "The web register, or a till app",
       "clips": [
         {
           "id": "01-app",
@@ -31,15 +35,15 @@
           "steps": [
             {
               "id": "app-1",
-              "text": "The till is an app that signs staff in and sells through the commerce API. The same products, prices, coupons, gift cards and stock as your online store."
+              "text": "Staff sell at the counter in one of two ways. The web register is a page of the admin that rings up sales in the browser. It has its own video."
             },
             {
               "id": "app-2",
-              "text": "No till app ships in this solution. Your developers, or a partner, build one, or adapt one, using the API. What the site gives is the registers, the shifts, and the rules."
+              "text": "A till app runs on a phone, a tablet or a till computer. Your developers, or a partner, build it on the commerce API. It can also name a customer, take discount codes and gift cards, use Stripe readers, and take returns."
             },
             {
               "id": "app-3",
-              "text": "Every shift, sale and cash movement says who made it, because staff sign in with their own accounts."
+              "text": "Both use the same registers, shifts and rules, and the same products, prices and stock as your online store. Staff sign in with their own accounts, so every shift, sale and cash movement says who made it."
             }
           ]
         }
@@ -56,23 +60,19 @@
           "steps": [
             {
               "id": "day-1",
-              "text": "One. Staff pick a register and open a shift, counting the opening float: the cash that starts in the drawer."
+              "text": "One. Staff pick a register and open a shift, counting the opening float: the cash that starts in the drawer. A register has one open shift at a time."
             },
             {
               "id": "day-2",
-              "text": "Two. They ring up a sale: scan or search for products, change quantities, add a discount code or a gift card, and choose the customer, if they want one."
+              "text": "Two. They ring up a sale and take the payment: cash, with change given, a card on the counter terminal, or a mix. A till app also takes a card on a Stripe reader, or a gift card."
             },
             {
               "id": "day-3",
-              "text": "Three. They take the payment: cash, with change given, a card on the counter terminal with its approval code, a card on a Stripe reader, a gift card or a balance, or a mix of these."
+              "text": "Three. The receipt is printed, and a till app can email it. Cash put in the drawer or taken out outside a sale, such as banking at noon, is recorded with a reason."
             },
             {
               "id": "day-4",
-              "text": "Four. The receipt is printed, or emailed to the customer. Five. Cash is put in or taken out: change, banking at noon, and a reason for each."
-            },
-            {
-              "id": "day-5",
-              "text": "Six. Returns are taken at the till: choose the sale, the items, and how the money goes back. Seven. At closing, staff count the drawer, and close the shift."
+              "text": "Four. A till app takes returns: the sale, the items, and how the money goes back. At closing, staff count the drawer, add a note if it is off, and close the shift."
             }
           ]
         }
@@ -82,6 +82,7 @@
       "id": "03",
       "title": "The register and the open shift",
       "subtitle": "What the manager sees during the day",
+      "short": "open",
       "clips": [
         {
           "id": "03-open",
@@ -89,21 +90,29 @@
           "steps": [
             {
               "id": "open-1",
-              "text": "In the admin, Commerce, Registers lists your registers: each with its store address, whether it is on, and its shifts."
+              "text": "In the admin, open Commerce, Point of Sale, Registers. Each register shows its store address, whether it is On or Off, the roles that may sell there, and buttons for its Shifts and to Edit it."
             },
             {
               "id": "open-2",
-              "text": "Under Shifts, the shift open at the till right now is listed. Open it: it shows the sales so far, the opening float the shift started with, and the cash that should be in the drawer."
+              "text": "Click Shifts. The list shows this register's shifts, each Open or Closed, with when it opened and who opened it. The list in the header filters by register."
+            },
+            {
+              "id": "open-3",
+              "text": "Click View on the open shift. The Sales card shows how many sales so far, their Total, the Cash kept, what was paid by Card and by Gift cards and balances, what was Refunded, and the Tax collected."
+            },
+            {
+              "id": "open-4",
+              "text": "The Cash drawer card shows the Opening float, the cash Put in, less taken out, and Expected: the cash that should be in the drawer right now."
             }
           ]
         }
-      ],
-      "short": "open"
+      ]
     },
     {
       "id": "04",
       "title": "Closing the shift",
       "subtitle": "Counted against expected",
+      "short": "closed",
       "clips": [
         {
           "id": "04-closed",
@@ -111,59 +120,92 @@
           "steps": [
             {
               "id": "closed-1",
-              "text": "A closed shift shows its sales: how many, the total, the cash kept, what was paid by card, by gift card or balance, and what was refunded."
+              "text": "Back in the list, a closed shift whose count was off shows the difference beside Closed. Open it. Its cash drawer adds Counted, what staff counted at the close, and Difference. A drawer that is short shows in red."
             },
             {
               "id": "closed-2",
-              "text": "And its cash drawer. The opening float, plus the cash put in, less what was taken out, gives the cash that should be there, Expected. What staff counted is next to it, and the Difference. Each cash movement is listed with who made it, and why, and the shift's closing note."
+              "text": "Departments lists what each department rang up in the shift: how many, and the amount before tax. Departments have their own video."
+            },
+            {
+              "id": "closed-3",
+              "text": "At the bottom, the page says who opened the shift and who closed it, and when. Each cash movement is listed with its reason, who made it, and its amount. The closing note comes last."
             }
           ]
         }
-      ],
-      "short": "closed"
+      ]
     },
     {
       "id": "05",
-      "title": "The sales and the returns",
-      "subtitle": "Orders from the till",
+      "title": "Tips",
+      "subtitle": "What the cashier declared",
+      "short": "tips",
       "clips": [
         {
-          "id": "05-sales",
+          "id": "05-tips",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tips-1",
+              "text": "A closed shift also has a Tips card, for the tips its cashier declared. Added on card is what customers added to card payments. Cash tips kept is what the cashier kept in cash."
+            },
+            {
+              "id": "tips-2",
+              "text": "A till app sends them when it closes the shift. To enter or correct them here, type the two amounts and click Save Tips."
+            },
+            {
+              "id": "tips-3",
+              "text": "With Payroll and Staff turned on, card tips are paid to the cashier on their next pay run, and cash tips are reported for tax. Once payroll has taken them, the card says so, and they cannot change here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The sales and the returns",
+      "subtitle": "Orders from the till",
+      "short": "sales",
+      "clips": [
+        {
+          "id": "06-sales",
           "kind": "clip",
           "steps": [
             {
               "id": "sales-1",
-              "text": "Every register sale is a paid order, marked with its register. It appears in Commerce, Orders like any other order, with its lines, tax and payments, and the customer if there was one."
+              "text": "Every register sale is a paid order. Open Commerce, Orders: it is listed like any other order, with a badge that names its register. In the channel list, choose Point of sale to see register sales only."
             },
             {
               "id": "sales-2",
-              "text": "A return at the till shows as a refund on the order, in the same shift, so the drawer and the books agree. Under Orders, a sale that was returned is marked Refunded, and its page shows the refund."
+              "text": "Open a sale. It has its lines, its tax and its payments, and the customer if a till app named one. Nothing is shipped, and it was taxed by the register's store address."
+            },
+            {
+              "id": "sales-3",
+              "text": "A return taken at a till is a refund on the order, and the order is marked Refunded. The cash handed back is recorded as cash taken out of the open shift, so the drawer and the books agree."
             }
           ]
         }
-      ],
-      "short": "sales"
+      ]
     },
     {
-      "id": "06",
+      "id": "07",
       "title": "Use cases",
       "subtitle": "How shops put it to work",
       "clips": [
         {
-          "id": "06-use",
+          "id": "07-uses",
           "kind": "slide",
           "steps": [
             {
               "id": "use-1",
-              "text": "A shop with a counter: online and in-store sales, one stock count."
+              "text": "A shop with a counter sells online and in the store, from one catalog and one stock count."
             },
             {
               "id": "use-2",
-              "text": "A market stall: a tablet, cash and a card reader."
+              "text": "A market stall needs only a tablet, cash and a card reader. Several stores have a register each, and one set of reports."
             },
             {
               "id": "use-3",
-              "text": "Several stores: a register for each, and one set of reports."
+              "text": "An AI assistant that is given the Point of Sale tools can list shifts, explain a cash difference, and declare a shift's tips."
             }
           ]
         }

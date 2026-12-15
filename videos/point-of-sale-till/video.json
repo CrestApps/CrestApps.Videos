@@ -1,6 +1,6 @@
 {
-  "title": "Point of Sale: A Day at the Till, Step by Step, and What the Manager Sees | CrestApps for Orchard Core",
-  "description": "A till app is what your staff use at the counter. The CrestApps Point of Sale feature gives your Orchard Core site the registers, shifts, cash drawer and rules behind it, and the till talks to the commerce API. This video follows a day at the till step by step (opening a shift, ringing up a sale, taking the payment, the receipt, cash in and out, returns, closing), and shows what each step leaves for the manager in the admin: the register, the open shift, the cash drawer's expected, counted and difference, and the sales and returns as orders.\n\nIn this video:\n• The till app, and what the site gives you\n• A day at the till: open, sell, take payment, receipt, cash in and out, returns, close\n• The register and the open shift\n• Closing the shift: expected, counted and the difference\n• The sales and the returns as orders\n• Use cases",
+  "title": "Point of Sale: A Day at the Till, Step by Step, and What Managers See | CrestApps for Orchard Core",
+  "description": "Staff sell at the counter in the web register or in a till app, and both use the registers, shifts, cash drawer and rules of the CrestApps Point of Sale feature. This video follows a day at the till step by step (opening a shift, ringing up a sale, taking the payment, the receipt, cash in and out, returns, closing), and shows what each step leaves for the manager in the admin: the register, the open shift, the cash drawer's expected, counted and difference, the tips the cashier declared, and the sales and returns as orders.\n\nIn this video:\n• Two ways to sell at the counter: the web register, or a till app\n• A day at the till: open, sell, take payment, receipt, cash in and out, returns, close\n• The register and the open shift\n• Closing the shift: expected, counted and the difference\n• Tips: Added on card, Cash tips kept, and payroll\n• The sales and the returns as orders\n• Use cases",
   "hashtags": [
     "OrchardCore",
     "PointOfSale",
@@ -16,6 +16,7 @@
     "shift",
     "cash drawer",
     "till",
+    "tips",
     "retail",
     "ecommerce",
     "ASP.NET Core",
@@ -34,31 +35,35 @@
       "title": "Introduction"
     },
     {
-      "time": "0:16",
-      "title": "The till app"
+      "time": "0:15",
+      "title": "Two ways to sell at the counter"
     },
     {
-      "time": "0:51",
+      "time": "0:59",
       "title": "A day at the till"
     },
     {
-      "time": "1:52",
+      "time": "1:53",
       "title": "The register and the open shift"
     },
     {
-      "time": "2:18",
+      "time": "2:45",
       "title": "Closing the shift"
     },
     {
-      "time": "2:50",
+      "time": "3:25",
+      "title": "Tips"
+    },
+    {
+      "time": "4:05",
       "title": "The sales and the returns"
     },
     {
-      "time": "3:19",
+      "time": "4:48",
       "title": "Use cases"
     },
     {
-      "time": "3:40",
+      "time": "5:16",
       "title": "Wrap-up"
     }
   ],
@@ -76,11 +81,6 @@
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {
-    "id": "HNvneGREEaE",
-    "url": "https://youtu.be/HNvneGREEaE",
-    "version": "v1"
-  },
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.PointOfSale"
@@ -89,5 +89,11 @@
     "src/CrestApps.Docs/docs/user-manual/commerce/point-of-sale.md",
     "src/CrestApps.Docs/docs/modules/point-of-sale.md"
   ],
-  "length": "3:48"
+  "length": "5:25",
+  "produced": "2026-12-14",
+  "youtube": {
+    "id": "HNvneGREEaE",
+    "url": "https://youtu.be/HNvneGREEaE",
+    "version": "v1"
+  }
 }
