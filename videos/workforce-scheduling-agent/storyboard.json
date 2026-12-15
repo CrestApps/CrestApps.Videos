@@ -1,0 +1,246 @@
+{
+  "title": "The Workforce Scheduling AI Agent",
+  "output": "workforce-scheduling-agent",
+  "spoken": {
+    "AI": "A.I.",
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The Workforce Scheduling AI Agent",
+      "subtitle": "Plan, publish and patch shifts from the admin chat",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Workforce comes with an AI agent for shift planning. This video gives an assistant the Workforce Scheduling Agent, then asks it to draft and publish a schedule, find cover for a shift, and post and fill an open shift."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a scheduling agent",
+      "subtitle": "A schedule is many small steps",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Planning a week of shifts takes many small steps. Start the schedule, add each shift, check the coverage, publish it, then handle the changes that come in."
+            },
+            {
+              "id": "why-2",
+              "text": "Each step is a page and a form, and a sick call on Monday morning needs an answer in minutes."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the Workforce Scheduling Agent takes those steps in the chat, on the same schedules, and asks before it publishes or tells a worker anything."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An agent, its tools, and the person who asks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Workforce adds the Workforce Scheduling Agent. Its schedule, cover and open shift tools come with Workforce Shift Planning."
+            },
+            {
+              "id": "how-2",
+              "text": "You tick the agent on the Capabilities tab of an AI profile, and chat with that profile in the admin. AI profiles and the chat have their own videos."
+            },
+            {
+              "id": "how-3",
+              "text": "The agent works for the person who is chatting. It sees only the teams they manage, and its tools need the permissions of the Shift Schedules and Open Shifts pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agent",
+      "subtitle": "Tick it on the Capabilities tab",
+      "short": "agent",
+      "clips": [
+        {
+          "id": "03-agent",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tools-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your managers chat with. On the Capabilities tab, find Workforce Scheduling Agent in the Agents section. Its description lists what it does."
+            },
+            {
+              "id": "tools-2",
+              "text": "Tick it. Under Tools, the Workforce group has the same tools one by one, such as List shift schedules and Publish shift schedule, and a note counts the tools the agent already has. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Draft a schedule",
+      "subtitle": "Start it, add shifts, fill the rest",
+      "short": "draft",
+      "clips": [
+        {
+          "id": "04-draft",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "draft-1",
+              "text": "Open the assistant on the Shift Schedules page, and ask what shift templates and coverage requirements exist, and which schedules Service Desk has. The answers give the Day and Late templates, the Phones requirement, and the published schedule."
+            },
+            {
+              "id": "draft-2",
+              "text": "Ask it to start a one-week schedule three weeks out, with a Day shift for Jamie Chen every weekday. It creates the draft and adds the five shifts."
+            },
+            {
+              "id": "draft-3",
+              "text": "Ask it to fill the rest against the coverage. The auto-scheduler adds shifts where too few people are on, and the answer says how many it added and where coverage is still short."
+            },
+            {
+              "id": "draft-4",
+              "text": "Open the draft's board behind the chat. The shifts are there, and the badge reads Draft: workers see nothing until the schedule is published."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Check and publish",
+      "subtitle": "Rule problems first, then an approval",
+      "short": "publish",
+      "clips": [
+        {
+          "id": "05-publish",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "Ask whether the draft breaks any rules. Explain schedule problems lists each labor rule problem with the worker and the day. This team has no labor rules, so it finds none. Labor rules have their own video."
+            },
+            {
+              "id": "pub-2",
+              "text": "Ask it to publish. Publishing notifies the workers, so a card asks, Allow this action? Click Allow. Deny would leave the draft as it was."
+            },
+            {
+              "id": "pub-3",
+              "text": "Reload the board. Its badge reads Published, with the version number, and the shifts are on the team calendar. Shifts nobody has are offered as open shifts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Find cover",
+      "subtitle": "Who can take a shift, and handing it over",
+      "short": "cover",
+      "clips": [
+        {
+          "id": "06-cover",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cover-1",
+              "text": "A call comes in: Jamie Chen can't work next Monday. Ask who can cover his shift. Find cover lists the colleagues who can, and says why the others can't, such as Daniel Okafor, who already works then."
+            },
+            {
+              "id": "cover-2",
+              "text": "Ask it to give the shift to Sofia Reyes, at Jamie's request. Change published shift asks first, then hands the shift over and notifies the worker."
+            },
+            {
+              "id": "cover-3",
+              "text": "In the schedule's Change Log, the row reads Reassigned, with your reason. The same tool also moves a published shift's hours, or takes it off the schedule."
+            },
+            {
+              "id": "cover-4",
+              "text": "Ask who is working next Monday at one. Who is working lists each person on shift then, with their team and shift times: Sofia Reyes now, instead of Jamie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Post and fill an open shift",
+      "subtitle": "Offer a shift, then give it to someone",
+      "short": "open-shifts",
+      "clips": [
+        {
+          "id": "07-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Ask it to post an open shift for Service Desk on Saturday, from ten to two. Posting tells the eligible workers, so it asks first. In Open Shifts, the shift follows the team's rule: here, Manager approves."
+            },
+            {
+              "id": "open-2",
+              "text": "Ask it to give it to Daniel Okafor. Once you allow it, the shift reads Filled, given to Daniel. It also declines a claim with a note, or cancels a shift."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may use the agent",
+      "subtitle": "A permission for the agent, and the person's own rights",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. The permission Access AI agent - Workforce Scheduling Agent lets the people in that role use the agent."
+            },
+            {
+              "id": "perm-2",
+              "text": "Its tools still check the person. Drafts need Plan team schedules, publishing needs Publish team schedules, and open shifts need Manage open shifts. Without Publish team schedules, the agent drafts, and publishing is refused."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the Workforce Scheduling Agent on an assistant, and a manager can draft, publish and patch the week's schedule from the chat. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
