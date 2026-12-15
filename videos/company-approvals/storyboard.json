@@ -1,12 +1,14 @@
 {
-  "title": "Company approvals and pay on account",
+  "title": "Order approvals and pay on account",
   "output": "company-approvals",
-  "spoken": {},
+  "spoken": {
+    "VAT": "VAT"
+  },
   "chapters": [
     {
       "id": "00",
-      "title": "Company approvals and pay on account",
-      "subtitle": "Sell to businesses the way they buy",
+      "title": "Order approvals and pay on account",
+      "subtitle": "One order of a business account, from request to invoice",
       "clips": [
         {
           "id": "00-intro",
@@ -14,7 +16,7 @@
           "steps": [
             {
               "id": "intro",
-              "text": "Businesses buy on account, quote a purchase order number, and want a manager to approve the bigger orders. This video shows how a company buys from your store, how an admin approves an order, and how the company pays."
+              "text": "A business often wants a manager to approve its bigger orders, and to pay on an invoice. This video follows one such order: a buyer asks for approval, an admin approves it, the buyer pays a deposit, and the rest goes on account."
             }
           ]
         }
@@ -22,8 +24,8 @@
     },
     {
       "id": "01",
-      "title": "Why companies buy differently",
-      "subtitle": "Accounts, approvals and invoices",
+      "title": "Why businesses buy differently",
+      "subtitle": "Approvals, purchase orders and invoices",
       "clips": [
         {
           "id": "01-why",
@@ -31,19 +33,15 @@
           "steps": [
             {
               "id": "why-1",
-              "text": "A business buyer spends the company's money, so the company wants a say in what is bought."
+              "text": "A buyer for a business spends the company's money, so the company wants a say in the bigger orders."
             },
             {
               "id": "why-2",
-              "text": "It wants the order tied to its purchase order number, so accounting can match the invoice."
+              "text": "It wants each order tied to its purchase order number, so its accounting can match the invoice."
             },
             {
               "id": "why-3",
-              "text": "And it wants to pay later: a small deposit now, and the rest on an invoice."
-            },
-            {
-              "id": "why-4",
-              "text": "Companies do all of that, and the buyer shops and checks out as usual."
+              "text": "And it wants to pay later: a deposit at checkout, and the rest on an invoice. A business account does all three, and the buyer shops as usual."
             }
           ]
         }
@@ -60,19 +58,15 @@
           "steps": [
             {
               "id": "how-1",
-              "text": "A company has buyers and admins, who sign in as themselves."
+              "text": "A business you sell to is an account. Its members are its buyers and its admins, and each of them signs in as themselves."
             },
             {
               "id": "how-2",
-              "text": "Its terms say how it pays: net days, a deposit, a credit limit, and a purchase order."
+              "text": "The Business tab of the account's editor holds each buyer's order limit, and the payment terms: net days, a deposit, a credit limit and a monthly budget."
             },
             {
               "id": "how-3",
-              "text": "An order limit, or a monthly budget, sends bigger orders to an admin to approve."
-            },
-            {
-              "id": "how-4",
-              "text": "Once approved, the buyer pays the deposit, and the rest goes on account."
+              "text": "An order over the limit or the budget waits on the Business account page of the account's admins. Once it is approved, the buyer pays the deposit, and the rest is invoiced."
             }
           ]
         }
@@ -80,8 +74,9 @@
     },
     {
       "id": "03",
-      "title": "Set the terms",
-      "subtitle": "Order limit, deposit, credit limit and budget",
+      "title": "The limit and the terms",
+      "subtitle": "What this account agreed with the store",
+      "short": "terms",
       "clips": [
         {
           "id": "03-terms",
@@ -89,33 +84,25 @@
           "steps": [
             {
               "id": "terms-1",
-              "text": "Open Commerce, Companies, and open the company. Northwind Traders already has an admin, Riley, and a buyer, Morgan."
+              "text": "Open Accounts, edit Northwind Traders, and click the Business tab. This account buys as a business is on. Riley is its admin, and Morgan is a buyer."
             },
             {
               "id": "terms-2",
-              "text": "Give a buyer an Order limit. Morgan may place orders up to three hundred dollars; a bigger order waits for a company admin to approve it."
+              "text": "In the Buyers card, Morgan has an Order limit of three hundred dollars. A bigger order waits for an admin of the account."
             },
             {
               "id": "terms-3",
-              "text": "Under Payment terms, Net days is how long the company has to pay its invoice. Deposit is the part paid at checkout, here twenty percent. Credit limit is the most the company may owe at once: an order goes on account only as far as the limit allows, and the rest is paid at checkout."
-            },
-            {
-              "id": "terms-4",
-              "text": "Monthly budget sends any order that would take the month past it to an admin too. And Buyers give a purchase order number makes the number required."
-            },
-            {
-              "id": "terms-5",
-              "text": "Click Save. The company is saved, and its row shows its terms."
+              "text": "Under Payment terms, Net days is thirty and Deposit is twenty percent. Monthly budget sends the orders beyond it to an admin too, and Buyers give a purchase order number makes the number required."
             }
           ]
         }
-      ],
-      "short": "terms"
+      ]
     },
     {
       "id": "04",
-      "title": "The buyer's checkout",
-      "subtitle": "A company order that needs approval",
+      "title": "The buyer asks for approval",
+      "subtitle": "The Business account step of the checkout",
+      "short": "buyer",
       "clips": [
         {
           "id": "04-buyer",
@@ -123,33 +110,29 @@
           "steps": [
             {
               "id": "buyer-1",
-              "text": "Now Morgan, the buyer, signs in, and adds a watch to the cart. Morgan changes the quantity to three, so the order comes to three hundred eighty-seven dollars. That is over Morgan's order limit of three hundred."
+              "text": "Morgan signs in, adds three watches to the cart, and starts the checkout. The order comes to more than Morgan's limit."
             },
             {
               "id": "buyer-2",
-              "text": "Checkout starts as usual, with the Contact step and the Shipping step. Morgan fills in the contact details, then the address where the order goes, and chooses a shipping rate. A company buyer does nothing different here: the extra step comes after shipping, and it is the one that matters."
+              "text": "The Contact and Shipping steps are the same as for any shopper. After them comes a Business account step. It says Morgan is ordering for Northwind Traders, and that an account admin has to approve this order first, because it is over the order limit."
             },
             {
               "id": "buyer-3",
-              "text": "Then comes a Company step. It says Morgan is ordering for Northwind Traders, and that a company admin has to approve this order first, because it is over the order limit. The company requires a purchase order number, so Morgan types it in."
+              "text": "Morgan types the Purchase order number, ticks Ask for approval, and clicks Continue. The account's admins are emailed, and the step says the order was sent for approval."
             },
             {
               "id": "buyer-4",
-              "text": "Morgan ticks Ask for approval, and continues. The company's admins are emailed, and the page says the order is waiting for their approval."
-            },
-            {
-              "id": "buyer-5",
-              "text": "Under Morgan's orders, the order says it is waiting for approval, and why. It cannot be paid until an admin approves it."
+              "text": "Under Orders in Morgan's account, the order is listed. Open it, and it says it is waiting for approval, and why. It cannot be paid yet."
             }
           ]
         }
-      ],
-      "short": "buyer"
+      ]
     },
     {
       "id": "05",
       "title": "The admin approves",
-      "subtitle": "From the company page",
+      "subtitle": "From the Business account page",
+      "short": "approve",
       "clips": [
         {
           "id": "05-approve",
@@ -157,25 +140,25 @@
           "steps": [
             {
               "id": "approve-1",
-              "text": "Riley is a company admin. Riley's Company page, under Your account, lists the orders waiting for approval: who asked, why, and what is in the order."
+              "text": "Riley is an admin of the account. In Riley's own account, the Business account page starts with the orders waiting for approval: the order and its amount, who asked, why, and the items."
             },
             {
               "id": "approve-2",
-              "text": "Riley can add a note for the buyer, such as why it was approved, and then click Approve. Reject would cancel the order instead, so the buyer would have to start again. The buyer is emailed either way, with the note."
+              "text": "Riley can write a note to the buyer, then clicks Approve. Reject cancels the order instead. The buyer is emailed either way."
             },
             {
               "id": "approve-3",
-              "text": "The page also shows the company's monthly budget and what has been spent, and every order of the company, with its purchase order number."
+              "text": "Below, the page shows the monthly budget and what is spent this month, the payment terms, and every order of the account with its buyer and purchase order number."
             }
           ]
         }
-      ],
-      "short": "approve"
+      ]
     },
     {
       "id": "06",
       "title": "Pay on account",
-      "subtitle": "A deposit now, the rest on an invoice",
+      "subtitle": "A deposit at checkout, the rest on an invoice",
+      "short": "pay",
       "clips": [
         {
           "id": "06-pay",
@@ -183,33 +166,29 @@
           "steps": [
             {
               "id": "pay-1",
-              "text": "Morgan is emailed that the order is approved. Under Morgan's orders, the order now says Riley approved it: pay it to place it. Morgan clicks Pay now."
+              "text": "Morgan's order says that Riley approved it, with the note, and offers Pay Now. It opens the checkout at the Business account step, where Morgan enters the purchase order number again and continues."
             },
             {
               "id": "pay-2",
-              "text": "Checkout opens at the Company step again. Morgan enters the purchase order number, and continues to the payment step."
+              "text": "The payment step has a Pay on account box. It says Morgan pays a twenty percent deposit, and how much goes on Northwind Traders's account, due in thirty days. Morgan clicks Pay on Account."
             },
             {
               "id": "pay-3",
-              "text": "Beside the payment methods is a Pay on account box. It says Morgan pays a twenty percent deposit now, and the rest, three hundred sixteen dollars, goes on Northwind Traders's account, due in thirty days. Morgan clicks Pay on account, and the order shows what is on account, and that only the seventy-nine dollar deposit is due now."
+              "text": "The summary shows the amount on account, and Due now is the deposit alone. Morgan picks a payment method for it and clicks Pay Now. The order is placed."
             },
             {
               "id": "pay-4",
-              "text": "Morgan picks a payment method for the deposit, here a bank transfer, whose instructions appear below. Then Morgan clicks Pay now, and the order is placed, with the deposit due and the rest on account."
-            },
-            {
-              "id": "pay-5",
-              "text": "The company's page now shows what Northwind owes on account. Under Balances and invoices, Morgan finds the invoice, which is due in thirty days."
+              "text": "Morgan's Business account page shows what is owed on account, and Balances and invoices holds the invoice."
             }
           ]
         }
-      ],
-      "short": "pay"
+      ]
     },
     {
       "id": "07",
-      "title": "What the company owes",
-      "subtitle": "Transactions, on account",
+      "title": "What the account owes",
+      "subtitle": "The invoice, and recording its payment",
+      "short": "owed",
       "clips": [
         {
           "id": "07-owed",
@@ -217,88 +196,40 @@
           "steps": [
             {
               "id": "owed-1",
-              "text": "Staff see it under Commerce, Transactions. The order made two transactions: the twenty percent deposit, to be paid by bank transfer, and the rest, from the source company-terms, put on Northwind Traders's account with its purchase order number, due in thirty days."
+              "text": "In the admin, open Commerce, Transactions. The deposit was paid at checkout. The rest of the order is a transaction of its own, put on the account's terms, with its purchase order number, due in thirty days."
             },
             {
               "id": "owed-2",
-              "text": "Open the one on account. Its timeline says it was put on Northwind's account, due in thirty days. When the company pays, enter the amount and a reference under Record an offline payment."
+              "text": "Open the one on account. When Northwind pays, enter the Amount and a Reference under Record an offline payment, click Record Payment, and confirm."
             },
             {
               "id": "owed-3",
-              "text": "Click Record payment, and confirm that it counts as received. The transaction shows what is paid, and what is still outstanding, so you always know what the company owes."
-            }
-          ]
-        }
-      ],
-      "short": "owed"
-    },
-    {
-      "id": "08",
-      "title": "Quotes with a purchase order",
-      "subtitle": "Ask for a price first",
-      "clips": [
-        {
-          "id": "08-quote",
-          "kind": "clip",
-          "steps": [
-            {
-              "id": "quote-1",
-              "text": "A buyer who wants a price first can ask for a quote. When quote requests are turned on, under Settings, Commerce, Orders, a signed-in buyer sees Request a quote on the cart. Morgan wants twenty of these watches."
-            },
-            {
-              "id": "quote-2",
-              "text": "Morgan writes a message, such as how many are needed and by when, and gives the purchase order number. The cart is emptied, and the request shows under Morgan's orders. Staff then price it and send the quote, and the company pays it like any order."
-            }
-          ]
-        }
-      ],
-      "short": "quote"
-    },
-    {
-      "id": "09",
-      "title": "Punchout",
-      "subtitle": "Ordering from the company's own system",
-      "clips": [
-        {
-          "id": "09-punch",
-          "kind": "slide",
-          "steps": [
-            {
-              "id": "punch-1",
-              "text": "A company's procurement system, such as SAP, can open your store by punchout, and the buyer fills a cart at the company's prices."
-            },
-            {
-              "id": "punch-2",
-              "text": "On the cart, Transfer to your procurement system sends the items, quantities, prices and SKUs back, to be approved and ordered there. You turn punchout on in the company, as the Customers and Companies video shows."
+              "text": "The transaction shows what is paid and what is outstanding. On the account's page, Business buying shows what the account owes on its terms."
             }
           ]
         }
       ]
     },
     {
-      "id": "10",
+      "id": "08",
       "title": "Use cases",
       "subtitle": "How stores put it to work",
       "clips": [
         {
-          "id": "10-use",
+          "id": "08-use",
           "kind": "slide",
           "steps": [
             {
               "id": "use-1",
-              "text": "A trade supplier: a purchase order, a small deposit, and an invoice due in thirty days."
+              "text": "A buying team: each buyer orders up to a limit, and a manager approves the rest."
             },
             {
               "id": "use-2",
-              "text": "A multi-site business: buyers order up to a limit, and a manager approves the rest."
+              "text": "A monthly budget: orders that would take the month past it wait for an admin."
             },
             {
               "id": "use-3",
-              "text": "A monthly budget: orders that would pass it wait for an admin."
-            },
-            {
-              "id": "use-4",
-              "text": "A large order: a quote with a purchase order, paid at the price you send."
+              "text": "A trade customer: a purchase order, a small deposit, and an invoice due in thirty days."
             }
           ]
         }
@@ -315,7 +246,7 @@
           "steps": [
             {
               "id": "outro",
-              "text": "With companies, your business customers buy the way their business works: on account, with approvals, against a purchase order. Thanks for watching."
+              "text": "A business account's bigger orders wait for its admin, are paid with a deposit, and the rest is invoiced against its purchase order. Thanks for watching."
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
-  "title": "Company Approvals and Pay on Account: Sell to Businesses | CrestApps for Orchard Core",
-  "description": "Businesses rarely pay at the till: they buy on account, quote a purchase order number, and want a manager to approve the bigger orders. The CrestApps Companies feature handles all of it in your Orchard Core store: an order limit for each buyer, a monthly budget, a required purchase order number, a deposit with the rest invoiced in net days, a credit limit, approval by a company admin, quotes, and punchout from the company's procurement system.\n\nIn this video:\n• Why companies buy differently\n• Setting the terms: order limit, deposit, net days, credit limit, budget, purchase order\n• The buyer's checkout, and asking for approval\n• The company admin approves or rejects\n• Paying a deposit now and the rest on account\n• What the company owes, and recording its payment\n• Quotes with a purchase order, and punchout\n• Use cases",
+  "title": "Order Approvals and Pay on Account: A B2B Order, Request to Invoice | CrestApps for Orchard Core",
+  "description": "A business that buys from your store wants a manager to approve its bigger orders, a purchase order number on every order, and to pay on an invoice. With Accounts B2B in CrestApps for Orchard Core, an account that buys as a business has buyers with order limits, a monthly budget and payment terms. This video follows one order: the buyer asks for approval at checkout, an admin of the account approves it from their own account, the buyer pays a deposit and puts the rest on account, and your staff record the payment of the invoice.\n\nIn this video:\n• Why businesses buy differently\n• How it is organized: buyers, admins and terms\n• The limit and the terms of the account\n• The buyer asks for approval at checkout\n• The admin approves from the Business account page\n• Pay on account: a deposit at checkout, the rest on an invoice\n• What the account owes, and recording its payment\n• Use cases",
   "hashtags": [
     "OrchardCore",
     "B2B",
@@ -10,12 +10,12 @@
   "tags": [
     "Orchard Core",
     "CrestApps",
-    "companies",
-    "B2B ecommerce",
-    "purchase order",
-    "pay on account",
-    "net 30",
+    "B2B",
+    "business accounts",
     "order approval",
+    "pay on account",
+    "purchase order",
+    "net terms",
     "credit limit",
     "ecommerce",
     "ASP.NET Core",
@@ -26,7 +26,8 @@
   "privacyStatus": "public",
   "playlists": [
     "CrestApps for Orchard Core",
-    "CRM and Omnichannel"
+    "Commerce and Store",
+    "Payments, Orders and Fulfillment"
   ],
   "chapters": [
     {
@@ -34,76 +35,69 @@
       "title": "Introduction"
     },
     {
-      "time": "0:15",
-      "title": "Why companies buy differently"
+      "time": "0:18",
+      "title": "Why businesses buy differently"
     },
     {
-      "time": "0:44",
+      "time": "0:46",
       "title": "How it is organized"
     },
     {
-      "time": "1:12",
-      "title": "Set the terms"
+      "time": "1:21",
+      "title": "The limit and the terms"
     },
     {
-      "time": "2:09",
-      "title": "The buyer's checkout"
+      "time": "2:00",
+      "title": "The buyer asks for approval"
     },
     {
-      "time": "3:20",
+      "time": "2:52",
       "title": "The admin approves"
     },
     {
-      "time": "3:56",
+      "time": "3:30",
       "title": "Pay on account"
     },
     {
-      "time": "5:04",
-      "title": "What the company owes"
+      "time": "4:19",
+      "title": "What the account owes"
     },
     {
-      "time": "5:49",
-      "title": "Quotes with a purchase order"
-    },
-    {
-      "time": "6:22",
-      "title": "Punchout"
-    },
-    {
-      "time": "6:50",
+      "time": "4:59",
       "title": "Use cases"
     },
     {
-      "time": "7:20",
+      "time": "5:23",
       "title": "Wrap-up"
     }
   ],
   "links": [
     {
-      "label": "User manual",
-      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/companies"
+      "label": "B2B accounts (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/commerce/b2b-accounts"
     },
     {
       "label": "Technical guide",
-      "url": "https://orchardcore.crestapps.com/docs/modules/companies"
+      "url": "https://orchardcore.crestapps.com/docs/modules/accounts-b2b"
     },
     {
       "label": "CrestApps for Orchard Core",
       "url": "https://orchardcore.crestapps.com"
     }
   ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Accounts.B2B"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/commerce/b2b-accounts.md",
+    "src/CrestApps.Docs/docs/modules/accounts-b2b.md"
+  ],
+  "length": "5:35",
+  "produced": "2026-12-14",
   "youtube": {
     "id": "xUzr3LvXWG0",
     "url": "https://youtu.be/xUzr3LvXWG0",
     "version": "v1"
-  },
-  "source": {
-    "repository": "CrestApps/CrestApps.OrchardCore",
-    "feature": "CrestApps.OrchardCore.Companies"
-  },
-  "embeddedIn": [
-    "src/CrestApps.Docs/docs/user-manual/commerce/companies.md",
-    "src/CrestApps.Docs/docs/modules/companies.md"
-  ],
-  "length": "7:31"
+  }
 }
