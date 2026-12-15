@@ -272,7 +272,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Messaging Templates and Broadcasts: Canned Replies and Group Texts](videos/messaging-templates-broadcasts) | 5:32 | [https://youtu.be/nBWsEwCUFsQ](https://youtu.be/nBWsEwCUFsQ) | CrestApps/CrestApps.OrchardCore |
 | [NLWeb: Let People and AI Agents Ask Your Site Questions](videos/nlweb) | 6:53 | [https://youtu.be/I_1vV8Tr-1w](https://youtu.be/I_1vV8Tr-1w) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Management 2.0 Walkthroughs](videos/omnichannel-2-walkthroughs) | 6:43 | [https://youtu.be/YPLb7Wf9f-4](https://youtu.be/YPLb7Wf9f-4) | CrestApps/CrestApps.OrchardCore |
-| [Omnichannel Accounts and Opportunities: Companies, Deals and CRM Reports](videos/omnichannel-accounts-opportunities) | 4:28 | [https://youtu.be/_lmSYRe75h4](https://youtu.be/_lmSYRe75h4) | CrestApps/CrestApps.OrchardCore |
+| [Omnichannel Accounts and Opportunities: Accounts, Deals and CRM Reports](videos/omnichannel-accounts-opportunities) | 5:05 | [https://youtu.be/8wShqXyFRRk](https://youtu.be/8wShqXyFRRk) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Activities: Work, Complete and Log Calls and Texts](videos/omnichannel-activities) | 5:19 | [https://youtu.be/o8cWTXlrHPs](https://youtu.be/o8cWTXlrHPs) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Addresses: The Numbers Your Business Owns](videos/omnichannel-addresses) | 3:42 | [https://youtu.be/y75n24Q5Txg](https://youtu.be/y75n24Q5Txg) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel AI Handoff: Pass an AI Conversation to a Live Agent](videos/omnichannel-ai-handoff) | 4:28 | [https://youtu.be/xdfR2l9_4s4](https://youtu.be/xdfR2l9_4s4) | CrestApps/CrestApps.OrchardCore |
@@ -463,6 +463,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Reports, Workflows and AI Tools: Put Workforce Data to Work](videos/workforce-reports-and-automation) | 6:46 | [https://youtu.be/2f_vEIXQmsg](https://youtu.be/2f_vEIXQmsg) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Roles and Permissions: Managers, Payroll and Planners](videos/workforce-roles-and-permissions) | 5:08 | [https://youtu.be/qk1YtbCj0OQ](https://youtu.be/qk1YtbCj0OQ) | CrestApps/CrestApps.OrchardCore |
+| [Workforce Scheduling Agent: Plan and Publish Shifts from the Chat](videos/workforce-scheduling-agent) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Shift Planning: Plan, Auto-Schedule and Publish a Team's Shifts](videos/workforce-shift-planning) | 6:35 | [https://youtu.be/l8DCIftz-00](https://youtu.be/l8DCIftz-00) | CrestApps/CrestApps.OrchardCore |
 | [Shift Templates, Rotations and Coverage: Building Blocks of a Schedule](videos/workforce-shift-templates-and-coverage) | 5:13 | [https://youtu.be/_fb2kSbonx0](https://youtu.be/_fb2kSbonx0) | CrestApps/CrestApps.OrchardCore |
 | [Skills and Certifications: Who Can Do What, and Until When](videos/workforce-skills-and-certifications) | 6:18 | [https://youtu.be/BLeuSLqD1eY](https://youtu.be/BLeuSLqD1eY) | CrestApps/CrestApps.OrchardCore |
