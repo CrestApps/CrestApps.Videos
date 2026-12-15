@@ -1,0 +1,93 @@
+{
+  "title": "External Tools: LTI Activities in a Course, Launches and Grades | CrestApps for Orchard Core",
+  "description": "Sometimes the best practice for a course is in a simulator or a lab that another company runs. Sent there by a plain link, learners leave the course and what they did never reaches their progress or their grade. With External Tools of CrestApps Learning, an LTI 1.3 activity is an item of the course outline on your Orchard Core site: learners launch it from the course player, already signed in, and the score the tool sends back counts in the course grade.\n\nIn this video:\n• Why activities from a tool, and how the item, the picker and the services fit together\n• Add an activity: the External tool course item, field by field, and its completion and grade\n• Pick activities in the tool with Deep Linking from the course editor\n• What learners see: the panel, Launch, the score, and a tool that is turned off\n• Rosters, grades and personal data: what passes between the site and the tool\n• The External Score Received workflow event and the External tools deployment step",
+  "hashtags": [
+    "OrchardCore",
+    "LTI",
+    "LMS",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "LTI",
+    "LTI 1.3",
+    "Deep Linking",
+    "external tools",
+    "learning tools interoperability",
+    "learning management system",
+    "LMS",
+    "eLearning",
+    "gradebook",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why activities from a tool"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:18",
+      "title": "Add an activity"
+    },
+    {
+      "time": "2:23",
+      "title": "Pick activities in the tool"
+    },
+    {
+      "time": "3:09",
+      "title": "What learners see"
+    },
+    {
+      "time": "3:48",
+      "title": "Rosters, grades and personal data"
+    },
+    {
+      "time": "4:39",
+      "title": "Workflows and moving a site"
+    },
+    {
+      "time": "5:08",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "External tools (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/learning/external-tools"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/learning-lti"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Learning.Lti"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/learning/external-tools.md",
+    "src/CrestApps.Docs/docs/modules/learning-lti.md"
+  ],
+  "length": "5:19"
+}

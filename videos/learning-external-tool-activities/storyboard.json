@@ -1,0 +1,243 @@
+{
+  "title": "External Tools: Activities in a Course",
+  "output": "learning-external-tool-activities",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "LTI": "L.T.I.",
+    "URI": "U.R.I.",
+    "OpenID": "Open I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "External Tools: Activities in a Course",
+      "subtitle": "Add a tool's activity, launch it, get the score back",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Once an external tool is registered, its activities become items of your courses. This video shows how to add an External tool item, pick activities inside the tool, what learners see, and how scores come back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why activities from a tool",
+      "subtitle": "One course, one grade, many sources",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A course is more than pages and videos. Sometimes the best practice is in a simulator or a lab that another company runs."
+            },
+            {
+              "id": "why-2",
+              "text": "Sent there by a plain link, learners leave the course, and what they did never reaches their progress or their grade."
+            },
+            {
+              "id": "why-3",
+              "text": "An External tool item keeps the activity in the outline. It is launched from the player, completes like any other item, and its score counts in the course grade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "The item, the picker and the services",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "An External tool item is a course item that names a registered tool and, if you like, one address inside it."
+            },
+            {
+              "id": "how-2",
+              "text": "When a tool offers Deep Linking, the course editor has a card, Content from external tools, where course staff pick activities in the tool itself."
+            },
+            {
+              "id": "how-3",
+              "text": "A tool that is allowed to can read the course roster and post grades. Both follow the privacy level set when the tool was registered."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add an activity",
+      "subtitle": "The External tool course item",
+      "short": "item",
+      "clips": [
+        {
+          "id": "03-item",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "act-1",
+              "text": "Open the course under Learning, Courses, and in its list of items create an External tool. Give it a Title, and an Introduction that tells learners what they do in the tool."
+            },
+            {
+              "id": "act-2",
+              "text": "On the External tool card, choose the Tool from those registered under Learning, External Tools. Target link URI is the address in the tool this item opens; leave it empty to use the tool's default."
+            },
+            {
+              "id": "act-3",
+              "text": "Custom parameters are sent with this item's launches, one name and value per line. They are added to the tool's own parameters and win over them."
+            },
+            {
+              "id": "act-4",
+              "text": "Maximum score is used when the tool may post grades: the item gets a grade column in the tool with this maximum. Line item label is the name of that column; empty uses the item's title."
+            },
+            {
+              "id": "act-5",
+              "text": "On the Course item card, Completed is set to When the work is graded. Tick Counts toward the course grade, and set a Weight and a Pass mark. Then publish the item and place it in the outline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Pick activities in the tool",
+      "subtitle": "Deep Linking from the course editor",
+      "short": "pick",
+      "clips": [
+        {
+          "id": "04-pick",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dl-1",
+              "text": "Edit the course and find the card Content from external tools. It has a button for every registered tool that offers Deep Linking, here Pick From Virtual Warehouse Lab."
+            },
+            {
+              "id": "dl-2",
+              "text": "Save your changes to the course first, because the button takes you away from this page, to the tool, signed in as a member of the course staff."
+            }
+          ]
+        },
+        {
+          "id": "04-return",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "dl-3",
+              "text": "In the tool, you choose the activities and confirm. The tool sends you back with your choice, and the site lists what was added."
+            },
+            {
+              "id": "dl-4",
+              "text": "Each activity becomes an External tool item at the end of the course's last section, with the title, address and maximum score the tool gave. Publish the course to show them to learners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "What learners see",
+      "subtitle": "Launch from the course player",
+      "short": "learner",
+      "clips": [
+        {
+          "id": "05-learner",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ln-1",
+              "text": "An enrolled learner opens the item in the course player. The panel names the tool, says the activity opens in the tool in its own window, and has one button, Launch."
+            },
+            {
+              "id": "ln-2",
+              "text": "Launch opens the tool already signed in. Once the tool has sent a score, the panel shows it with a badge, such as Graded or Grading pending, and when the last score arrived."
+            },
+            {
+              "id": "ln-3",
+              "text": "When an administrator turns the tool off, the panel reads This activity is not available right now, and a launch that was already open ends on a page with the same message and a link back to My Learning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Rosters, grades and personal data",
+      "subtitle": "What happens between the site and the tool",
+      "clips": [
+        {
+          "id": "06-services",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "svc-1",
+              "text": "Every launch is signed with the site's own key, and carries the course, the item, the person's role and the id made for that tool. The name and e-mail address go along only if the privacy level allows them."
+            },
+            {
+              "id": "svc-2",
+              "text": "A tool that may read the roster gets the learners and staff of the courses it is used in, and nothing about any other course."
+            },
+            {
+              "id": "svc-3",
+              "text": "A tool that may post grades sends scores to the item's grade column. A fully graded score becomes the item's score as a percentage, so the gradebook and the course's completion use it."
+            },
+            {
+              "id": "svc-4",
+              "text": "A person's data export lists the scores tools sent for them and the id each tool knows them by. Erasing the person deletes those scores on your site; the tool's provider erases its own records."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Workflows and moving a site",
+      "subtitle": "React to a score, and export the tools",
+      "short": "automation",
+      "clips": [
+        {
+          "id": "07-automation",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wf-1",
+              "text": "In a workflow, the event External Score Received starts when a tool posts a score for a learner. Grading progress limits it to some states, one a line; leave it empty for every score."
+            },
+            {
+              "id": "dep-1",
+              "text": "In a deployment plan, the step External tools exports every tool with its settings, so the ids each tool knows people by stay the same on the importing site. Keep the exported file safe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "An External tool item puts another site's activity in your course outline, and brings its score into the course grade. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
