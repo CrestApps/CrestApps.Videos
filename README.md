@@ -34,6 +34,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [CRM AI Agents: Work Activities, Leads and Tickets by Chat](videos/ai-agents-crm-and-customer-service) | 4:45 | [https://youtu.be/DVasQJdrEA8](https://youtu.be/DVasQJdrEA8) | CrestApps/CrestApps.OrchardCore |
 | [Back Office AI Agents: Customers, Accounts and Invoices by Chat](videos/ai-agents-customers-accounts-and-billing) | 5:34 | [https://youtu.be/1zKFx75T5f4](https://youtu.be/1zKFx75T5f4) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Orders, Refunds, Shipments and Bookings by Chat](videos/ai-agents-orders-payments-and-fulfillment) | 5:01 | [https://youtu.be/g9MCOoqLa5M](https://youtu.be/g9MCOoqLa5M) | CrestApps/CrestApps.OrchardCore |
+| [Admin AI Agents: Users, Security, Settings, Tenants and Workflows](videos/ai-agents-users-security-and-settings) | 6:36 | [https://youtu.be/8V6BXnDMQXY](https://youtu.be/8V6BXnDMQXY) | CrestApps/CrestApps.OrchardCore |
 | [AI API Keys: Let Programs and Web Pages Use Your AI](videos/ai-api-keys) | 5:17 | [https://youtu.be/l4hJI6NkMLw](https://youtu.be/l4hJI6NkMLw) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat: Talk to Your Assistants in the Admin and on Your Website](videos/ai-chat) | 8:05 | [https://youtu.be/a2S4QqdEbLc](https://youtu.be/a2S4QqdEbLc) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat Analytics: Resolution, Ratings, Extracted Data and Conversion Goals](videos/ai-chat-analytics) | 4:34 | [https://youtu.be/9E3qt3gbGuQ](https://youtu.be/9E3qt3gbGuQ) | CrestApps/CrestApps.OrchardCore |
@@ -278,11 +279,12 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Omnichannel Manage Activities in Bulk: Filter, Reassign, Reprioritize and Purge](videos/omnichannel-bulk-activities) | 4:09 | [https://youtu.be/3sWxOIFLPwk](https://youtu.be/3sWxOIFLPwk) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Cadences: Automatic Follow-ups for Quiet Customers](videos/omnichannel-cadences) | 3:42 | [https://youtu.be/lOSM4zqwR7U](https://youtu.be/lOSM4zqwR7U) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Contacts: Tie Every Call and Text to a Person](videos/omnichannel-contacts) | 4:55 | [https://youtu.be/I1dAb4itTlA](https://youtu.be/I1dAb4itTlA) | CrestApps/CrestApps.OrchardCore |
-| [Omnichannel CRM Setup: Leads, Accounts and Opportunities in Minutes](videos/omnichannel-crm-setup) | 5:01 | [https://youtu.be/LuZ6Yjl9ikM](https://youtu.be/LuZ6Yjl9ikM) | CrestApps/CrestApps.OrchardCore |
+| [Omnichannel CRM Setup: Leads, Accounts and Opportunities in Minutes](videos/omnichannel-crm-setup) | 5:52 | [https://youtu.be/LuZ6Yjl9ikM](https://youtu.be/LuZ6Yjl9ikM) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel AI Email: Let an AI Profile Answer and Send Customer Email](videos/omnichannel-email-ai-automation) | 5:47 | [https://youtu.be/wa3zhQVa740](https://youtu.be/wa3zhQVa740) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Leads: Work Prospects and Convert the Ones That Qualify](videos/omnichannel-leads) | 5:33 | [https://youtu.be/QqCau1DKjUo](https://youtu.be/QqCau1DKjUo) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Load Activities: Turn a List of Contacts Into Work](videos/omnichannel-load-activities) | 4:49 | [https://youtu.be/BsTj_FAhpKI](https://youtu.be/BsTj_FAhpKI) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Reports: Which Report Answers Which Question](videos/omnichannel-reports) | 6:59 | [https://youtu.be/nHSbWKNsM5A](https://youtu.be/nHSbWKNsM5A) | CrestApps/CrestApps.OrchardCore |
+| [Subject Flows: Who Works the Follow-Up, the Dialer or an Agent](videos/omnichannel-subject-flow-follow-ups) | 4:52 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Subject Flows: What Happens After Each Disposition](videos/omnichannel-subject-flows) | 4:00 | [https://youtu.be/dY7qYWvuUpA](https://youtu.be/dY7qYWvuUpA) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Subjects: Outbound and Inbound, Manual and Automated](videos/omnichannel-subjects) | 4:07 | [https://youtu.be/4aoKdOZecFA](https://youtu.be/4aoKdOZecFA) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Workflows: Contact Center and CRM Automation](videos/omnichannel-workflows) | 7:02 | [https://youtu.be/VaRSjW6yL1A](https://youtu.be/VaRSjW6yL1A) | CrestApps/CrestApps.OrchardCore |
