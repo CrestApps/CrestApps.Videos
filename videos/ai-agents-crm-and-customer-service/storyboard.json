@@ -1,0 +1,202 @@
+{
+  "title": "CRM AI Agents: Activities, Leads, Setup and Customer Service",
+  "output": "ai-agents-crm-and-customer-service",
+  "spoken": {
+    "AI": "A.I.",
+    "CRM": "C.R.M."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "CRM AI Agents: Activities, Leads, Setup and Customer Service",
+      "subtitle": "Ask an assistant to work the day's list",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The omnichannel CRM and the messaging workspace come with AI agents. This video gives an assistant the CRM Agent, the Omnichannel Setup Agent and the Customer Service Agent, then asks it to work activities, convert a lead, add a disposition and open a ticket."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why CRM agents",
+      "subtitle": "Say what happened, and the record is updated",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A sales or service day is a list. Activities due today, a lead that is ready to become a contact, a ticket that is about to miss its deadline."
+            },
+            {
+              "id": "why-2",
+              "text": "Each item is a few clicks: find the record, open it, pick the outcome, save. The clicks add up, and the list keeps growing."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the CRM agents reads the list to you, and does the item when you say what happened."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Daily work, setup, and customer service",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Omnichannel Management adds the CRM Agent for daily work and the Omnichannel Setup Agent for configuration. The messaging workspace adds the Customer Service Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "The Customer Service Agent picks up ticket tools when Tickets is on, help article tools with the Knowledge Base, and deadline tools with Service Levels."
+            },
+            {
+              "id": "how-3",
+              "text": "You tick the agents on the Capabilities tab of an AI profile. No call or text leaves the site unless you allow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Tick them on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, edit the profile your team chats with, and open the Capabilities tab. Under Agents, tick CRM Agent, Omnichannel Setup Agent and Customer Service Agent, then click Save."
+            },
+            {
+              "id": "ag-2",
+              "text": "Give the setup agent only to the assistant of the people who configure the CRM. Each agent also has its own permission, so a role can use one and not another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Work the day's activities",
+      "subtitle": "Due today, done, converted, opted out",
+      "short": "crm",
+      "clips": [
+        {
+          "id": "04-crm",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "crm-1",
+              "text": "Open the assistant on Interaction Center, Activities, and ask which activities are due today. The CRM Agent lists them with their contact, subject and campaign."
+            },
+            {
+              "id": "crm-2",
+              "text": "Tell it the call to Jamie Chen is done: disposition Reached, with a note. It completes the activity as the form would, so the disposition's follow-up runs too."
+            },
+            {
+              "id": "crm-3",
+              "text": "Ask it to convert the lead Marcus Hill. Open Interaction Center, Contacts, and Marcus is a contact."
+            },
+            {
+              "id": "crm-4",
+              "text": "Tell it Priya Patel asked not to be called. It records the opt-out for calls, and from then on a consent check says no. It also marks numbers not in service, and loads batches of activities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Change the setup",
+      "subtitle": "Campaigns, dispositions, cadences and more",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "05-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Ask the assistant which campaigns and dispositions exist. The Omnichannel Setup Agent reads them, with campaign groups, lead statuses and opportunity stages."
+            },
+            {
+              "id": "set-2",
+              "text": "Ask it to add a disposition called Wrong Number. Open Interaction Center, Management, Dispositions, and it is in the list."
+            },
+            {
+              "id": "set-3",
+              "text": "The same agent saves cadences, the action a disposition triggers in a subject flow, and the business's own numbers and addresses, and it imports do-not-call lists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Tickets and the inbox",
+      "subtitle": "Open tickets, a ticket by chat, deadlines at risk",
+      "short": "service",
+      "clips": [
+        {
+          "id": "06-service",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "svc-1",
+              "text": "Ask it to show the tickets on the Support desk. The Customer Service Agent lists them with their number, status and priority."
+            },
+            {
+              "id": "svc-2",
+              "text": "Ask it to create a ticket for Jamie Chen: the invoice shows the wrong address, priority high. Open Service Desk, Tickets, and the ticket is there."
+            },
+            {
+              "id": "svc-3",
+              "text": "Ask how much time is left on the service level of those tickets, and it lists the timers of each one, with its warning and due times."
+            },
+            {
+              "id": "svc-4",
+              "text": "In the messaging inbox, it lists and reads conversations, claims, snoozes, closes and transfers them, and looks up a help article. A reply to a customer is sent only after you allow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the CRM agents on an assistant, and the day's list of activities, leads and tickets is worked by saying what happened. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
