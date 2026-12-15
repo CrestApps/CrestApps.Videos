@@ -1,6 +1,6 @@
 {
-  "title": "Other AI Providers: OpenAI-Compatible Endpoints, Ollama and Azure AI Inference | CrestApps for Orchard Core",
-  "description": "Azure OpenAI is one way to bring a model to your CrestApps site. This video shows the other providers: OpenAI and OpenAI-compatible services such as DeepSeek, Gemini and Together AI, Ollama for local models, and Azure AI Inference, as connections and deployments.\n\nIn this video:\n• The providers and what each is for\n• An OpenAI-compatible connection with its own endpoint\n• An Ollama connection\n• An Azure AI Inference connection and its authentication types\n• Adding a deployment, and read-only items from the configuration",
+  "title": "Other AI Providers: OpenAI-Compatible, Ollama, Azure AI Inference | CrestApps for Orchard Core",
+  "description": "Azure OpenAI is one way to bring a model to your CrestApps site, and one provider rarely fits every job. This video shows the other providers: OpenAI and OpenAI-compatible services such as DeepSeek, Gemini and Together AI, Ollama for models on your own machine, Azure AI Inference, and Custom LLM (WebSocket) for a model on your own server. Each is a feature you turn on, then a connection and a deployment in the same admin screens.\n\nIn this video:\n• Why other providers\n• The providers and what each is for\n• Turn on a provider under Tools, Features\n• An OpenAI-compatible connection with its own endpoint and key\n• Ollama and Custom LLM connections\n• An Azure AI Inference connection and its authentication types\n• Deployments: model name, connection, capabilities and pricing\n• Good to know: read-only items and defaults",
   "hashtags": [
     "OrchardCore",
     "AI",
@@ -12,6 +12,7 @@
     "OpenAI compatible",
     "Ollama",
     "Azure AI Inference",
+    "Custom LLM",
     "DeepSeek",
     "AI providers",
     "ASP.NET Core",
@@ -30,60 +31,70 @@
       "title": "Introduction"
     },
     {
-      "time": "0:22",
+      "time": "0:19",
+      "title": "Why other providers"
+    },
+    {
+      "time": "0:48",
       "title": "The providers"
     },
     {
-      "time": "1:00",
+      "time": "1:44",
+      "title": "Turn on a provider"
+    },
+    {
+      "time": "2:29",
       "title": "An OpenAI-compatible connection"
     },
     {
-      "time": "1:34",
-      "title": "An Ollama connection"
+      "time": "3:16",
+      "title": "Ollama and Custom LLM connections"
     },
     {
-      "time": "1:50",
+      "time": "3:48",
       "title": "An Azure AI Inference connection"
     },
     {
-      "time": "2:13",
+      "time": "4:25",
       "title": "Deployments"
     },
     {
-      "time": "2:47",
+      "time": "5:22",
       "title": "Good to know"
     },
     {
-      "time": "3:17",
+      "time": "5:55",
       "title": "Wrap-up"
     }
   ],
   "links": [
     {
-      "label": "Providers",
-      "url": "https://orchardcore.crestapps.com/docs/ai/providers"
-    },
-    {
       "label": "User manual: connections",
       "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/connections"
+    },
+    {
+      "label": "Providers",
+      "url": "https://orchardcore.crestapps.com/docs/ai/providers"
     },
     {
       "label": "CrestApps for Orchard Core",
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {
-    "id": "UWB_pxbz9CI",
-    "url": "https://youtu.be/UWB_pxbz9CI",
-    "version": "v1"
-  },
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.OpenAI"
   },
   "embeddedIn": [
     "src/CrestApps.Docs/docs/ai/providers/index.md",
-    "src/CrestApps.Docs/docs/user-manual/ai/connections.md"
+    "src/CrestApps.Docs/docs/user-manual/ai/connections.md",
+    "src/CrestApps.Docs/docs/ai/providers/custom-llm.md"
   ],
-  "length": "3:27"
+  "length": "6:05",
+  "produced": "2026-12-15",
+  "youtube": {
+    "id": "UWB_pxbz9CI",
+    "url": "https://youtu.be/UWB_pxbz9CI",
+    "version": "v1"
+  }
 }
