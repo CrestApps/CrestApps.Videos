@@ -119,7 +119,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [CrestApps Commerce: Payments, Subscriptions, Payment Plans and Invoices](videos/commerce) | 10:30 | [https://youtu.be/YQHVdIucYgI](https://youtu.be/YQHVdIucYgI) | CrestApps/CrestApps.OrchardCore |
 | [Commerce Automation: Emails and Actions When Orders, Stock and Shipments Change](videos/commerce-automation) | 5:33 | [https://youtu.be/m_rMaKKnGV8](https://youtu.be/m_rMaKKnGV8) | CrestApps/CrestApps.OrchardCore |
 | [Store Reports and Admin Dashboard Widgets: Sales, Stock and Tax](videos/commerce-reports-dashboard) | 6:07 | [https://youtu.be/WuvYNntjbs0](https://youtu.be/WuvYNntjbs0) | CrestApps/CrestApps.OrchardCore |
-| [Company Approvals and Pay on Account: Sell to Businesses](videos/company-approvals) | 7:31 | [https://youtu.be/xUzr3LvXWG0](https://youtu.be/xUzr3LvXWG0) | CrestApps/CrestApps.OrchardCore |
+| [Order Approvals and Pay on Account: A B2B Order, Request to Invoice](videos/company-approvals) | 5:35 | [https://youtu.be/aZY9UgBaT-I](https://youtu.be/aZY9UgBaT-I) | CrestApps/CrestApps.OrchardCore |
 | [Agent Offers, Calls and Wrap-Up in the Contact Center](videos/contact-center-agent-calls) | 4:52 | [https://youtu.be/9wSR9ldcpCs](https://youtu.be/9wSR9ldcpCs) | CrestApps/CrestApps.OrchardCore |
 | [Agent States: Reason Codes for Lunch, Meetings and Training](videos/contact-center-agent-states) | 3:48 | [https://youtu.be/Mc3LBWBQAbU](https://youtu.be/Mc3LBWBQAbU) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Agent Walkthroughs: Calls, Messages and Activities](videos/contact-center-agent-walkthroughs) | 13:57 | [https://youtu.be/B6T-s_80exw](https://youtu.be/B6T-s_80exw) | CrestApps/CrestApps.OrchardCore |
