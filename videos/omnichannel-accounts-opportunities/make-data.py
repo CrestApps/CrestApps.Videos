@@ -6,7 +6,7 @@ from pathlib import Path
 ACCOUNTS = ["Riverbend Dental", "Summit Fitness Group", "Harbor Cafe Co", "Pinecrest Realty"]
 CONTACTS = [
     ("Jamie", "Chen", "Office Manager", "jamie.chen@example.com", "415 555 0101", "America/Los_Angeles", "Riverbend Dental"),
-    ("Tomas", "Novak", "Accountant", "tomas.novak@example.com", "206 555 0105", "America/Los_Angeles", "Riverbend Dental"),
+    ("Tomas", "Novak", "Accountant", "tomas.novak@example.com", "206 555 0105", "America/Los_Angeles", ""),
     ("Priya", "Patel", "Buyer", "priya.patel@example.com", "212 555 0102", "America/New_York", "Summit Fitness Group"),
     ("Aisha", "Khan", "Operations Director", "aisha.khan@example.com", "617 555 0106", "America/New_York", "Summit Fitness Group"),
     ("Marcus", "Brooks", "Owner", "marcus.brooks@example.com", "312 555 0103", "America/Chicago", "Harbor Cafe Co"),

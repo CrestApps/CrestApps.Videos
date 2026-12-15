@@ -7,7 +7,7 @@ namespace Recorder;
 /// </summary>
 public static class Scenes
 {
-    public static string BaseUrl { get; } = Environment.GetEnvironmentVariable("VIDEO_BASE_URL") ?? "http://localhost:5330";
+    public static string BaseUrl { get; } = Environment.GetEnvironmentVariable("VIDEO_BASE_URL") ?? "http://localhost:5504";
 
     public static string UserName { get; } = Environment.GetEnvironmentVariable("VIDEO_USER_NAME") ?? "admin";
 
@@ -74,14 +74,11 @@ public static class Scenes
 
         
 
-        await RunRecipeAsync(page, "Omnichannel CRM starter");
-        // The starter recipe turns the CRM on and adds the contact and opportunity types in one run, so the account type's list
-        // does not know them yet: tick them, as an administrator does, so an account's page lists its contacts and deals.
-        await page.GotoAsync(BaseUrl + "/Admin/ContentTypes/Account/ContentParts/ListPart/Edit");
-        await page.Locator("label").Filter(new() { HasTextRegex = new System.Text.RegularExpressions.Regex(@"^\s*Contact\s*$") }).First.ClickAsync();
-        await page.Locator("label").Filter(new() { HasTextRegex = new System.Text.RegularExpressions.Regex(@"^\s*Sales Opportunity\s*$") }).First.ClickAsync();
-        await page.RunAndWaitForNavigationAsync(() => page.Locator("button[name='submit.Save']").ClickAsync());
-        Console.WriteLine("Configured the account list");
+        // The starter recipe turns the CRM on, adds the contact and opportunity types and lets an account list them.
+        if (Environment.GetEnvironmentVariable("VIDEO_SKIP_RECIPE") != "1")
+        {
+            await RunRecipeAsync(page, "Omnichannel CRM starter");
+        }
 
         await ImportCsvAsync(page, "Account", Path.Combine(DataFolder, "accounts.csv"));
         await Task.Delay(6000);
@@ -173,7 +170,7 @@ public static class Scenes
 
     private static ILocator Menu(Scene scene, string href) => scene.Page.Locator($"#left-nav a[href$='{href}']").First;
 
-    private static ILocator Block(ILocator field) => field.Locator("xpath=ancestor::div[contains(@class,'mb-3')][1]");
+    private static ILocator Block(ILocator field) => field.Locator("xpath=ancestor::div[contains(@class,'ocat-wrapper') or contains(@class,'mb-3')][1]");
 
     private static ILocator Section(ILocator field) => field.Locator("xpath=ancestor::*[contains(@class,'ocat-wrapper')][1]");
 
@@ -197,9 +194,34 @@ public static class Scenes
 
     // ----- Clips -----
 
+    private static Task ClearAsync(Scene scene) => scene.ClearHighlightsAsync();
+
+    private static async Task ShowAsync(Scene scene, ILocator locator, string caption, int pause = 2400)
+    {
+        await locator.ScrollIntoViewIfNeededAsync();
+        await scene.HighlightAsync(locator, caption);
+        await scene.PauseAsync(pause);
+        await ClearAsync(scene);
+    }
+
+    private static ILocator Section(Scene scene, string name) => scene.Page.Locator(".page-sections-nav button").Filter(new() { HasTextString = name }).First;
+
+    private static ILocator AccountField(Scene scene) => scene.Page.Locator("#AccountPicker_AccountContentItemId-selector").Locator("xpath=ancestor::div[contains(@class,'ocat-wrapper') or contains(@class,'mb-3')][1]");
+
+    // Picks an account of the Account field: opens it, searches, and clicks the account.
+    private static async Task PickAccountAsync(Scene scene, string search, string account)
+    {
+        await scene.ClickAsync(scene.Page.Locator("button[data-id='AccountPicker_AccountContentItemId-selector']"), pauseAfter: 900);
+        await scene.TypeAsync(scene.Page.Locator(".dropdown-menu.show .bs-searchbox input").First, search, delay: 110);
+        await scene.PauseAsync(1200);
+        await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.show .dropdown-item").Filter(new() { HasTextString = account }).First, pauseAfter: 900);
+    }
+
     private static async Task AccountsAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
+
+        var accountPath = string.Empty;
 
         await scene.OpenAsync("/Admin/Contents/ContentItems/Contact");
         await scene.StartCaptureAsync();
@@ -209,25 +231,45 @@ public static class Scenes
             await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/Contents/ContentItems/Account"));
             await scene.HighlightAsync(Row(scene, "Summit Fitness Group"), "An account");
             await scene.PauseAsync(2200);
-            await scene.ClearHighlightsAsync();
-            await scene.ClickAndWaitForNavigationAsync(Row(scene, "Summit Fitness Group").Locator("a.btn").Filter(new() { HasTextString = "List Items" }).First);
+            await ClearAsync(scene);
+            var listItems = Row(scene, "Summit Fitness Group").Locator("a.btn").Filter(new() { HasTextString = "List Items" }).First;
+            await scene.HighlightAsync(listItems, "List Items");
+            await scene.PauseAsync(1800);
+            await ClearAsync(scene);
+            await scene.ClickAndWaitForNavigationAsync(listItems);
         });
 
         await scene.StepAsync("accounts-2", async () =>
         {
-            await scene.HighlightAsync(scene.Page.Locator("a.btn").Filter(new() { HasTextString = "Edit Account" }).First, "Edit Account");
-            await scene.PauseAsync(2500);
-            await scene.ClearHighlightsAsync();
-            await scene.ScrollAsync(0, 300);
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { HasText = "Priya Patel" }).First, "A contact of the account");
-            await scene.PauseAsync(2000);
-            await scene.ClearHighlightsAsync();
+            await scene.HighlightAsync(scene.Page.Locator(".page-sections-nav").First, "The sections of the account");
+            await scene.PauseAsync(2600);
+            await ClearAsync(scene);
+            await scene.ClickAsync(Section(scene, "Contacts"), pauseAfter: 1200);
+            await ShowAsync(scene, scene.Page.GetByText("3 contacts").First, "Its people", 2600);
+            await scene.ClickAsync(Section(scene, "Opportunities"), pauseAfter: 1200);
+            await ShowAsync(scene, scene.Page.GetByText("Summit gym equipment").First, "Stage, amount and close date", 2800);
+            await ShowAsync(scene, scene.Page.GetByText("Won", new() { Exact = true }).First, "Won", 2600);
         });
 
         await scene.StepAsync("accounts-3", async () =>
         {
-            await scene.ScrollAsync(0, -400);
+            await scene.ClickAsync(Section(scene, "Leads"), pauseAfter: 1200);
+            await ShowAsync(scene, scene.Page.GetByText("1 converted lead").First, "Converted leads", 3000);
+            await scene.ClickAsync(Section(scene, "Activities"), pauseAfter: 1200);
+            await ShowAsync(scene, scene.Page.GetByText("Scheduled", new() { Exact = true }).First, "Scheduled", 2200);
+            await ShowAsync(scene, scene.Page.GetByText("Completed", new() { Exact = true }).First, "Completed", 2200);
+            accountPath = new Uri(scene.Page.Url).PathAndQuery;
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn").Filter(new() { HasTextString = "List Activities" }).First);
+            await scene.PauseAsync(2600);
+        });
+
+        await scene.StepAsync("accounts-4", async () =>
+        {
+            await scene.NavigateAsync(accountPath);
+            await scene.PauseAsync(1200);
+            await ShowAsync(scene, scene.Page.Locator("a.btn").Filter(new() { HasTextString = "Edit Account" }).First, "Edit Account", 2600);
+            await ShowAsync(scene, Section(scene, "Notes"), "Notes", 1800);
+            await ShowAsync(scene, Section(scene, "All records"), "All records", 2200);
         });
     }
 
@@ -240,21 +282,25 @@ public static class Scenes
 
         await scene.StepAsync("join-1", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(Row(scene, "Marcus Brooks").Locator("a.btn").Filter(new() { HasTextString = "Edit" }).First);
-            await scene.HighlightAsync(scene.Page.Locator("#AccountPicker_AccountContentItemId-selector").Locator("xpath=ancestor::div[contains(@class,'mb-3') or contains(@class,'ocat') or contains(@class,'field')][1]"), "Account");
-            await scene.PauseAsync(2500);
-            await scene.ClearHighlightsAsync();
-            await scene.ClickAsync(scene.Page.Locator(".ts-control, .choices, #AccountPicker_AccountContentItemId-selector").First, pauseAfter: 2500);
-            await scene.Page.Keyboard.PressAsync("Escape");
+            await scene.ClickAndWaitForNavigationAsync(Row(scene, "Tomas Novak").Locator("a.btn").Filter(new() { HasTextString = "Edit" }).First);
+            await ShowAsync(scene, AccountField(scene), "Account", 3200);
+            await PickAccountAsync(scene, "River", "Riverbend Dental");
+            await scene.HighlightAsync(AccountField(scene), "Riverbend Dental");
+            await scene.PauseAsync(2200);
+            await ClearAsync(scene);
+            await scene.ScrollAsync(0, 900);
+            await scene.WaitForNavigationAsync(() => scene.ClickAsync(scene.Page.Locator("button[name='submit.Publish']").First, pauseAfter: 100));
+            await scene.PauseAsync(1500);
         });
 
         await scene.StepAsync("join-2", async () =>
         {
             await scene.NavigateAsync("/Admin/Contents/ContentItems/SalesOpportunity?q=closed%3Afalse");
-            await scene.ClickAndWaitForNavigationAsync(Row(scene, "Harbor espresso machines").Locator("a.btn").Filter(new() { HasTextString = "Edit" }).First);
-            await scene.HighlightAsync(scene.Page.Locator("#AccountPicker_AccountContentItemId-selector").Locator("xpath=ancestor::div[contains(@class,'mb-3') or contains(@class,'ocat') or contains(@class,'field')][1]"), "The same picker");
-            await scene.PauseAsync(2500);
-            await scene.ClearHighlightsAsync();
+            await scene.ClickAndWaitForNavigationAsync(Row(scene, "Riverbend dental chairs").Locator("a.btn").Filter(new() { HasTextString = "Edit" }).First);
+            await ShowAsync(scene, AccountField(scene), "The same field", 3000);
+            await scene.NavigateAsync("/Admin/Contents/ContentItems/Lead");
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn").Filter(new() { HasTextString = "New Lead" }).First);
+            await scene.PauseAsync(3600);
         });
     }
 
@@ -269,20 +315,19 @@ public static class Scenes
         {
             await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/Contents/ContentItems/SalesOpportunity?q=closed%3Afalse"));
             await scene.HighlightAsync(Row(scene, "Summit gym equipment"), "Account, stage, amount, probability, close date");
+            await scene.PauseAsync(3600);
+            await ClearAsync(scene);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("find-2", async () =>
         {
-            await Search(scene).FillAsync(string.Empty);
-            await scene.TypeAsync(Search(scene), "account:\"Summit Fitness Group\"", delay: 55);
-            await scene.WaitForNavigationAsync(() => scene.Page.Keyboard.PressAsync("Enter"));
-            await scene.PauseAsync(2200);
-            await Search(scene).FillAsync(string.Empty);
-            await scene.TypeAsync(Search(scene), "closed:false stage:Prospecting", delay: 55);
-            await scene.WaitForNavigationAsync(() => scene.Page.Keyboard.PressAsync("Enter"));
-            await scene.PauseAsync(1500);
+            foreach (var term in new[] { "stage:Prospecting", "closed:true", "won:true", "closed:false" })
+            {
+                await Search(scene).FillAsync(string.Empty);
+                await scene.TypeAsync(Search(scene), term, delay: 60);
+                await scene.WaitForNavigationAsync(() => scene.Page.Keyboard.PressAsync("Enter"));
+                await scene.PauseAsync(1900);
+            }
         });
     }
 
@@ -296,33 +341,39 @@ public static class Scenes
         await scene.StepAsync("opportunity-1", async () =>
         {
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn").Filter(new() { HasTextString = "New Sales Opportunity" }).First);
-            await scene.ClickAsync(scene.Page.Locator("button[data-id='AccountPicker_AccountContentItemId-selector']"), pauseAfter: 900);
-            await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.show .dropdown-item").Filter(new() { HasTextString = "Harbor Cafe Co" }).First, pauseAfter: 700);
-            await scene.TypeAsync(scene.Page.Locator("#TitlePart_Title"), "Harbor catering ovens", delay: 40);
-            await scene.Page.Locator("#OpportunityPart_Amount_Value").FillAsync("7500");
-            await scene.Page.Locator("#OpportunityPart_CloseDate_Value").FillAsync("2027-01-15");
+            await PickAccountAsync(scene, "Harbor", "Harbor Cafe Co");
+            await scene.TypeAsync(scene.Page.Locator("#TitlePart_Title"), "Harbor loyalty app", delay: 45);
+            await scene.TypeAsync(scene.Page.Locator("#OpportunityPart_Amount_Value"), "12000", delay: 90);
+            await scene.Page.Locator("#OpportunityPart_CloseDate_Value").FillAsync("2027-03-15");
+            await scene.HighlightAsync(scene.Page.Locator("#OpportunityPart_CloseDate_Value"), "Close date");
+            await scene.PauseAsync(1800);
+            await ClearAsync(scene);
         });
 
         await scene.StepAsync("opportunity-2", async () =>
         {
             await scene.ScrollAsync(0, 300);
-            await scene.HighlightAsync(scene.Page.Locator("#OpportunityPart_PrimaryContact_ContentItemIds").Locator("xpath=ancestor::div[contains(@class,'mb-3') or contains(@class,'ocat') or contains(@class,'field')][1]"), "Primary contact");
-            await scene.PauseAsync(2500);
-            await scene.ClearHighlightsAsync();
-            await scene.SelectAsync(scene.Page.Locator("#OpportunityPart_StageId"), "Proposal (50%)", pauseAfter: 900);
-            await scene.HighlightAsync(scene.Page.Locator("#OpportunityPart_Probability"), "Starts at the stage's probability");
-            await scene.PauseAsync(2000);
-            await scene.ClearHighlightsAsync();
+            await scene.ClickAsync(scene.Page.Locator("div.bootstrap-select:has(#OpportunityPart_PrimaryContact_ContentItemIds_Search) > button").First, pauseAfter: 900);
+            await scene.TypeAsync(scene.Page.Locator(".dropdown-menu.show .bs-searchbox input").First, "Marcus", delay: 110);
+            await scene.PauseAsync(1500);
+            await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.show .dropdown-item").Filter(new() { HasTextString = "Marcus Brooks" }).First, pauseAfter: 900);
+            await scene.SelectAsync(scene.Page.Locator("#OpportunityPart_StageId"), "Qualification (20%)", pauseAfter: 900);
+            await ShowAsync(scene, scene.Page.Locator("#OpportunityPart_Probability").Locator("xpath=ancestor::div[contains(@class,'ocat-wrapper') or contains(@class,'mb-3')][1]"), "Probability (%)", 3600);
         });
 
         await scene.StepAsync("opportunity-3", async () =>
         {
+            await ShowAsync(scene, scene.Page.Locator("#OpportunityPart_Owner_UserIds_Search").Locator("xpath=ancestor::div[contains(@class,'ocat-wrapper') or contains(@class,'mb-3')][1]"), "Optional", 2000);
+            await ShowAsync(scene, scene.Page.Locator("#OpportunityPart_Source_ContentItemIds_Search").Locator("xpath=ancestor::div[contains(@class,'ocat-wrapper') or contains(@class,'mb-3')][1]"), "Optional", 1800);
+            await ShowAsync(scene, scene.Page.Locator("#OpportunityPart_CampaignId").Locator("xpath=ancestor::div[contains(@class,'ocat-wrapper') or contains(@class,'mb-3')][1]"), "Optional", 1800);
             await scene.ScrollAsync(0, 700);
             await scene.WaitForNavigationAsync(() => scene.ClickAsync(scene.Page.Locator("button[name='submit.Publish']").First, pauseAfter: 100));
-            await scene.HighlightAsync(Row(scene, "Harbor catering ovens"), "The new opportunity");
+            await ShowAsync(scene, Row(scene, "Harbor loyalty app"), "The new opportunity", 2400);
+            await scene.NavigateAsync("/Admin/Contents/ContentItems/Account");
+            await scene.ClickAndWaitForNavigationAsync(Row(scene, "Harbor Cafe Co").Locator("a.btn").Filter(new() { HasTextString = "List Items" }).First);
+            await scene.ClickAsync(Section(scene, "Opportunities"), pauseAfter: 1200);
+            await ShowAsync(scene, scene.Page.GetByText("Harbor loyalty app").First, "In the account too", 3000);
         });
-
-        await scene.ClearHighlightsAsync();
     }
 
     private static async Task DeleteAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
@@ -338,21 +389,19 @@ public static class Scenes
             await scene.ClickAsync(Row(scene, "Pinecrest Realty").Locator("button.dropdown-toggle").Filter(new() { HasTextString = "Actions" }).First, pauseAfter: 1000);
             await scene.HighlightAsync(scene.Page.Locator(".dropdown-menu.show a, .dropdown-menu.show button").Filter(new() { HasTextString = "Delete" }).First, "Delete");
             await scene.PauseAsync(1500);
-            await scene.ClearHighlightsAsync();
+            await ClearAsync(scene);
             await scene.ClickAsync(scene.Page.Locator(".dropdown-menu.show a, .dropdown-menu.show button").Filter(new() { HasTextString = "Delete" }).First, pauseAfter: 1200);
-            await scene.ClickAsync(scene.Page.Locator(".modal.show button, .modal.show a").Filter(new() { HasTextString = "Ok" }).First, pauseAfter: 1500);
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator(".modal.show button, .modal.show a").Filter(new() { HasTextString = "Ok" }).First);
+            await scene.PauseAsync(2400);
         });
 
         await scene.StepAsync("delete-2", async () =>
         {
             await scene.NavigateAsync("/Admin/Contents/ContentItems/Contact");
-            await scene.HighlightAsync(Row(scene, "Elena Rossi"), "Still a contact");
-            await scene.PauseAsync(2500);
-            await scene.ClearHighlightsAsync();
+            await ShowAsync(scene, Row(scene, "Elena Rossi"), "Still a contact", 2400);
+            await ShowAsync(scene, Row(scene, "Noah Fischer"), "Still a contact", 2000);
             await scene.NavigateAsync("/Admin/Contents/ContentItems/SalesOpportunity?q=closed%3Afalse");
-            await scene.HighlightAsync(Row(scene, "Pinecrest signage"), "Still an opportunity, without an account");
+            await ShowAsync(scene, Row(scene, "Pinecrest signage"), "Still an opportunity, without an account", 3200);
         });
-
-        await scene.ClearHighlightsAsync();
     }
 }

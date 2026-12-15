@@ -1,7 +1,9 @@
 {
   "title": "Omnichannel Accounts and Opportunities",
   "output": "omnichannel-accounts-opportunities",
-  "spoken": {},
+  "spoken": {
+    "CRM": "C.R.M."
+  },
   "chapters": [
     {
       "id": "00",
@@ -35,7 +37,7 @@
             },
             {
               "id": "why-2",
-              "text": "An account is the company or household. Its contacts and its opportunities hang under it, so you see everything in one place."
+              "text": "An account is the company or household. Its contacts and its opportunities belong to it, so you see everything in one place."
             },
             {
               "id": "why-3",
@@ -49,6 +51,7 @@
       "id": "02",
       "title": "Accounts",
       "subtitle": "Everything about a company in one page",
+      "short": "accounts",
       "clips": [
         {
           "id": "02-accounts",
@@ -60,21 +63,25 @@
             },
             {
               "id": "accounts-2",
-              "text": "The account's page lists its contacts and its opportunities, with the usual search and filters. Edit Account changes the account itself."
+              "text": "The account's sections are listed down the left, starting with Overview. Contacts lists its people. Opportunities lists its deals, with their stage, amount and close date, and a badge on the ones that are won or lost."
             },
             {
               "id": "accounts-3",
-              "text": "List Activities shows the activities of every contact in the account, so a supervisor sees the whole conversation with the company."
+              "text": "Leads shows the leads that became its contacts. Activities counts the scheduled and completed calls, messages and tasks, and List Activities shows them all, so a supervisor sees the whole conversation with the company."
+            },
+            {
+              "id": "accounts-4",
+              "text": "Edit Account, at the top, changes the account itself. Its members, its locations and the other sections are covered in the Accounts video."
             }
           ]
         }
-      ],
-      "short": "accounts"
+      ]
     },
     {
       "id": "03",
       "title": "Put people and deals in an account",
-      "subtitle": "The account picker",
+      "subtitle": "The Account field",
+      "short": "join",
       "clips": [
         {
           "id": "03-join",
@@ -82,21 +89,21 @@
           "steps": [
             {
               "id": "join-1",
-              "text": "A contact joins an account with the Account picker on its editor. Open a contact and choose the account from the list."
+              "text": "A contact joins an account on its own editor. Open a contact, click Select an account in the Account field, search for the account, and pick it."
             },
             {
               "id": "join-2",
-              "text": "Opportunities have the same picker. Every contact and opportunity type can join an account without extra setup. Leads never join an account: they get one when they are converted."
+              "text": "Opportunities have the same field. Every contact and opportunity type can join an account without extra setup. Leads never join an account: they get one when they are converted."
             }
           ]
         }
-      ],
-      "short": "join"
+      ]
     },
     {
       "id": "04",
       "title": "Find opportunities",
       "subtitle": "Search terms for stage, closed, won and account",
+      "short": "find",
       "clips": [
         {
           "id": "04-find",
@@ -104,21 +111,21 @@
           "steps": [
             {
               "id": "find-1",
-              "text": "Open Interaction Center, Opportunities. The list shows the open opportunities, with the account, the stage, the amount, the probability and the close date."
+              "text": "Open Interaction Center, Opportunities. Each row shows the opportunity with its account, its stage, its amount, its probability and its close date."
             },
             {
               "id": "find-2",
-              "text": "Search with terms. Stage finds a stage by name, Closed finds closed or open opportunities, Won finds the ones that were won, and Account finds the deals of an account."
+              "text": "Search with terms. Stage finds a stage by name, Closed finds closed or open opportunities, Won finds the ones that were won, and Account finds the deals of one account."
             }
           ]
         }
-      ],
-      "short": "find"
+      ]
     },
     {
       "id": "05",
       "title": "Add an opportunity",
       "subtitle": "Stage, amount and primary contact",
+      "short": "opportunity",
       "clips": [
         {
           "id": "05-opportunity",
@@ -130,21 +137,21 @@
             },
             {
               "id": "opportunity-2",
-              "text": "The Primary contact picker lists your contact types. The Stage decides whether the opportunity is open, won or lost, and a new opportunity starts with the probability of its stage."
+              "text": "Primary contact picks one of your contacts. Stage is where the deal is in the pipeline, and it decides whether the opportunity is open, won or lost. Probability starts from the stage's probability and follows the stage when it changes."
             },
             {
               "id": "opportunity-3",
-              "text": "The Opportunity owner, the Lead source and the Campaign are optional. Publish the opportunity, and it is on the list and in the account."
+              "text": "Opportunity owner, Lead source and Campaign are optional. Click Publish, and the opportunity is on the list and in the account."
             }
           ]
         }
-      ],
-      "short": "opportunity"
+      ]
     },
     {
       "id": "06",
       "title": "Delete an account",
       "subtitle": "Contacts and deals stay",
+      "short": "delete",
       "clips": [
         {
           "id": "06-delete",
@@ -152,16 +159,15 @@
           "steps": [
             {
               "id": "delete-1",
-              "text": "Use Actions, Delete on an account row to remove it. Deleting an account leaves its contacts and opportunities in place, outside any account."
+              "text": "Use Actions, Delete on an account's row to remove it. Deleting an account leaves its contacts and opportunities in place, outside any account."
             },
             {
               "id": "delete-2",
-              "text": "The contacts are still on the Contacts list, and the opportunity is still on the Opportunities list, now without an account."
+              "text": "The contacts are still on the Contacts list, and the opportunity is still on the Opportunities list, without an account."
             }
           ]
         }
-      ],
-      "short": "delete"
+      ]
     },
     {
       "id": "07",
@@ -174,7 +180,7 @@
           "steps": [
             {
               "id": "reports-1",
-              "text": "Three reports appear under Reports, CRM and Campaigns, and need the View Omnichannel reports permission. Each is filtered by date range."
+              "text": "Three reports appear under Reports, in the CRM and Campaigns group, and need the View Omnichannel reports permission. Each is filtered by date range."
             },
             {
               "id": "reports-2",
@@ -228,7 +234,7 @@
           "steps": [
             {
               "id": "outro",
-              "text": "Group the contacts and the deals of a company under one account, follow every deal through its stages, and read the pipeline and the lead sources in the reports, so you always know what is closing next. The user manual and the technical guide are linked in the description. Thanks for watching."
+              "text": "Group the contacts and the deals of a company under one account, follow every deal through its stages, and read the pipeline and the lead sources in the reports. Thanks for watching."
             }
           ]
         }
