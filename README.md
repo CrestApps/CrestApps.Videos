@@ -329,6 +329,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Recipes: Run, Check and Export a Site Setup](videos/recipes) | 3:05 | [https://youtu.be/zrum7KMVe0Q](https://youtu.be/zrum7KMVe0Q) | CrestApps/CrestApps.OrchardCore |
 | [Report Builder: Drag-and-Drop Reports Over Your Site's Data](videos/report-builder) | 8:14 | [https://youtu.be/AgLZfBnVKNE](https://youtu.be/AgLZfBnVKNE) | [CrestApps/CrestApps.OrchardCore#814](https://github.com/CrestApps/CrestApps.OrchardCore/pull/814) |
 | [Report Builder Administration: Permissions, Moving Reports and Large Data](videos/report-builder-administration) | 4:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Report AI Tools: Run, Query, Build and Share Reports in a Chat](videos/report-builder-ai-tools) | 6:34 | [https://youtu.be/1cbwvTQlKjU](https://youtu.be/1cbwvTQlKjU) | CrestApps/CrestApps.OrchardCore |
 | [Report Builder Columns: Aggregates, Transforms, Formats and Sorting](videos/report-builder-columns-and-sorting) | 4:36 | [https://youtu.be/xsk6XYsAvS0](https://youtu.be/xsk6XYsAvS0) | [CrestApps/CrestApps.OrchardCore#814](https://github.com/CrestApps/CrestApps.OrchardCore/pull/814) |
 | [Report Builder Cross-Tabs and Colors: Rows Shelf, Menus and Color Rules](videos/report-builder-cross-tabs-and-colors) | 5:20 | [https://youtu.be/Fzhm_6nbBcA](https://youtu.be/Fzhm_6nbBcA) | [CrestApps/CrestApps.OrchardCore#1257](https://github.com/CrestApps/CrestApps.OrchardCore/pull/1257) |
 | [Report Builder Dashboards: Queries, Containers and Click to Filter](videos/report-builder-dashboards) | 4:37 | not uploaded | CrestApps/CrestApps.OrchardCore |
@@ -457,6 +458,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | [https://youtu.be/YgqF2cEDcXQ](https://youtu.be/YgqF2cEDcXQ) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | [https://youtu.be/BhabsQM1ptA](https://youtu.be/BhabsQM1ptA) | CrestApps/CrestApps.OrchardCore |
 | [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | [https://youtu.be/yStiZf0Gh6E](https://youtu.be/yStiZf0Gh6E) | CrestApps/CrestApps.OrchardCore |
+| [Open Shifts and Trades: First to Claim, Seniority and Swaps](videos/workforce-open-shift-rules-and-swaps) | 5:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Open Shifts and Shift Trades: Fill Gaps and Swap Shifts](videos/workforce-open-shifts-and-trades) | 5:30 | [https://youtu.be/dr_u8mtM4II](https://youtu.be/dr_u8mtM4II) | CrestApps/CrestApps.OrchardCore |
 | [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Reports, Workflows and AI Tools: Put Workforce Data to Work](videos/workforce-reports-and-automation) | 6:46 | [https://youtu.be/2f_vEIXQmsg](https://youtu.be/2f_vEIXQmsg) | CrestApps/CrestApps.OrchardCore |
@@ -468,6 +470,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Workforce Time Clock: Punches, Timesheets and Approvals](videos/workforce-time-clock) | 6:41 | [https://youtu.be/XWjXC_PCiAc](https://youtu.be/XWjXC_PCiAc) | CrestApps/CrestApps.OrchardCore |
 | [Time Clock Kiosks: Clock In With a Badge Number and a PIN](videos/workforce-time-clock-kiosks) | 4:23 | [https://youtu.be/d6yKyQe7GJw](https://youtu.be/d6yKyQe7GJw) | CrestApps/CrestApps.OrchardCore |
 | [Time Off: Types, Accrual Policies and Balances](videos/workforce-time-off) | 6:02 | [https://youtu.be/FQpqOiP4Kg8](https://youtu.be/FQpqOiP4Kg8) | CrestApps/CrestApps.OrchardCore |
+| [Time Off: Refused Requests, the Waitlist and Removed Shifts](videos/workforce-time-off-outcomes) | 5:59 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Time-Off Requests: Approvals, Allotments and Blackout Dates](videos/workforce-time-off-requests) | 6:35 | [https://youtu.be/kYEs2s_0vAk](https://youtu.be/kYEs2s_0vAk) | CrestApps/CrestApps.OrchardCore |
 | [Workforce: Workers, Teams, Activity Codes and the Team Calendar](videos/workforce-workers) | 5:28 | [https://youtu.be/j-sWgj6Cabg](https://youtu.be/j-sWgj6Cabg) | CrestApps/CrestApps.OrchardCore |
 <!-- videos:end -->
