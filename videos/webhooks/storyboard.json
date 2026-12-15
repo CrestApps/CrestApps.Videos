@@ -1,7 +1,12 @@
 {
   "title": "Webhooks",
   "output": "webhooks",
-  "spoken": {},
+  "spoken": {
+    "URL": "U.R.L.",
+    "https": "H.T.T.P.S.",
+    "AI": "A.I.",
+    "200": "two hundred"
+  },
   "chapters": [
     {
       "id": "00",
@@ -14,7 +19,7 @@
           "steps": [
             {
               "id": "intro",
-              "text": "When something happens in your store, another system often needs to know: the warehouse, your accounting software, your mailing list. A webhook tells it, the moment it happens. This video shows how to add one, the events it can send, how messages are signed and retried, and how to read the log of every delivery."
+              "text": "When something happens on your site, another system often needs to know. A webhook tells it, the moment it happens. This video shows how to add one, the events it can send, how messages are signed and retried, and the log of every delivery."
             }
           ]
         }
@@ -35,7 +40,7 @@
             },
             {
               "id": "why-2",
-              "text": "Accounting needs orders and refunds. A marketplace needs stock counts. A mailing list needs new customers."
+              "text": "Accounting needs orders and refunds. A marketplace needs stock counts. A mailing list needs each customer."
             },
             {
               "id": "why-3",
@@ -56,11 +61,11 @@
           "steps": [
             {
               "id": "how-1",
-              "text": "You add a webhook with a name, the receiver's address, and the events it should send."
+              "text": "Webhooks are under Settings, Webhooks. You add one with a name, the receiver's address, and the events it should send."
             },
             {
               "id": "how-2",
-              "text": "Each message is signed with the webhook's secret, so the receiver can tell it really came from your store."
+              "text": "Each message is signed with the webhook's secret, so the receiver can tell it really came from your site."
             },
             {
               "id": "how-3",
@@ -78,6 +83,7 @@
       "id": "03",
       "title": "Add a webhook",
       "subtitle": "Name, address and events",
+      "short": "add",
       "clips": [
         {
           "id": "03-add",
@@ -85,24 +91,23 @@
           "steps": [
             {
               "id": "add-1",
-              "text": "Open Commerce, Webhooks. It lists your webhooks, and says how many events each sends. Click Add webhook."
+              "text": "Open Settings, Webhooks. The list shows each webhook with its address, whether it is On or Off, and how many events it sends. Click Add Webhook."
             },
             {
               "id": "add-2",
-              "text": "Give it a Name, such as the system it feeds: Warehouse. Enter the URL of the receiver, which must start with https. The On switch stops it sending, without losing the webhook."
+              "text": "In the General card, give it a Name, such as the system it feeds: Warehouse. Enter the URL of the receiver, which must start with https. The On switch stops it sending, without losing the webhook."
             },
             {
               "id": "add-3",
-              "text": "Choose the events. Every event, those added later too, sends them all. Or choose at least one: here, Order paid, Order canceled and Shipment shipped. Stock, customer and refund events are there too."
+              "text": "In the Events card, Every event, those added later too, sends them all. Or tick at least one: here, Order paid, Order canceled and Shipment shipped. Events are grouped, and each shows the name the receiver reads."
             },
             {
               "id": "add-4",
-              "text": "Click Save. The webhook is added, and its page opens, with its signing secret. Copy the secret into the system that receives the messages."
+              "text": "Click Save. The webhook is added, and its page opens again with a third card, Signing Secret. Copy the secret into the system that receives the messages."
             }
           ]
         }
-      ],
-      "short": "add"
+      ]
     },
     {
       "id": "04",
@@ -115,15 +120,15 @@
           "steps": [
             {
               "id": "ev-1",
-              "text": "Order events: Order placed, Order paid, Order canceled with its reason, and Order refunded, once for each refund. An order placed to pay offline is sent when it is placed, before the money arrives."
+              "text": "Order events: Order placed, Order paid, Order canceled with its reason, and Order refunded, once for each refund."
             },
             {
               "id": "ev-2",
-              "text": "Shipment events: Shipment shipped, with its carrier and tracking, and Shipment delivered."
+              "text": "Shipment shipped, with its carrier and tracking, and Shipment delivered. Stock changed, Stock running low and Stock sold out. And Customer created, when a customer record is made."
             },
             {
               "id": "ev-3",
-              "text": "Stock events: Stock changed, Stock running low, and Stock sold out. And Customer created, when a customer record is made."
+              "text": "Other features add groups of their own, such as invoices, tickets, surveys and AI conversations. The Events card lists only the events of the features that are turned on."
             }
           ]
         }
@@ -158,6 +163,7 @@
       "id": "06",
       "title": "Deliveries and retries",
       "subtitle": "See every message",
+      "short": "deliveries",
       "clips": [
         {
           "id": "06-deliveries",
@@ -165,29 +171,33 @@
           "steps": [
             {
               "id": "del-1",
-              "text": "To see a delivery, something has to happen. Here an order is canceled: on the order's page, a reason under Why, and Cancel order."
+              "text": "To see a delivery, something has to happen. Here an order is canceled: on the order's page, a reason under Why, and Cancel Order."
             },
             {
               "id": "del-2",
-              "text": "Under the webhook, Deliveries lists every message, newest first: the event, whether it is Pending, Delivered or Failed, when it was raised, how many attempts, when it is tried next, and the error. Here the receiver's address does not exist, so the message waits to be tried again."
+              "text": "Back under Settings, Webhooks, click Deliveries on the webhook. It lists every message, newest first: the event, whether it is Pending, Delivered or Failed, when it was raised, how many attempts, and when it is tried next."
             },
             {
               "id": "del-3",
-              "text": "Send a test event checks that the receiver is set up. It sends a ping to this webhook only, signed like any other, and the log shows whether the receiver took it."
+              "text": "A message the receiver did not take shows the error under it. Here the receiver's address cannot be reached, so the message waits to be tried again. The list in the header filters by status."
             },
             {
               "id": "del-4",
-              "text": "Send again sends a message now, for example once you have fixed the receiver. It starts over: if it fails again, it is tried again on the same schedule."
+              "text": "Send a Test Event checks that the receiver is set up. It sends a ping to this webhook only, and the page says whether the receiver took it."
+            },
+            {
+              "id": "del-5",
+              "text": "Send Again sends a message at once, for example after you have fixed the receiver. If it fails again, it is retried on the same schedule."
             }
           ]
         },
         {
-          "id": "07-retries",
+          "id": "06-retries",
           "kind": "slide",
           "steps": [
             {
               "id": "ret-1",
-              "text": "A message is sent right after the change that raised it, so a slow receiver never slows your buyers. The receiver has fifteen seconds to answer with a success such as 200. A redirect does not count."
+              "text": "A message is sent right after the change that raised it. The receiver has fifteen seconds to answer with a success such as 200. A redirect does not count."
             },
             {
               "id": "ret-2",
@@ -195,59 +205,80 @@
             },
             {
               "id": "ret-3",
-              "text": "So the receiver should answer quickly, drop repeats by their id, and not depend on messages arriving in order."
+              "text": "So the receiver should answer quickly, drop repeats by their id, and not depend on their order."
             }
           ]
         }
-      ],
-      "short": "deliveries"
+      ]
     },
     {
       "id": "07",
-      "title": "The secret, and removing a webhook",
-      "subtitle": "New secret and Delete",
+      "title": "The secret, pausing and removing",
+      "subtitle": "New Secret, the On switch and Delete",
+      "short": "secret",
       "clips": [
         {
-          "id": "08-secret",
+          "id": "07-secret",
           "kind": "clip",
           "steps": [
             {
               "id": "sec-1",
-              "text": "If the secret may have leaked, click New secret next to the signing secret. Deliveries are signed with the new secret from then on, including retries, so put it in the receiver straight away."
+              "text": "If the secret may have leaked, open the webhook and click New Secret. Deliveries are signed with it from then on, retries included, so put it in the receiver straight away."
             },
             {
               "id": "sec-2",
-              "text": "Delete, on the webhook's page, removes the webhook and its log: nothing more is sent to it. Delivered and failed messages are kept for thirty days."
+              "text": "To pause a webhook, turn its On switch off and save. Messages still waiting are not sent: they are marked Failed."
+            },
+            {
+              "id": "sec-3",
+              "text": "Delete, at the bottom of the webhook's page, removes the webhook and its log: nothing more is sent to it. Delivered and failed messages are kept for thirty days."
             }
           ]
         }
-      ],
-      "short": "secret"
+      ]
     },
     {
       "id": "08",
-      "title": "Use cases",
-      "subtitle": "How stores put it to work",
+      "title": "Features, permission and deployment",
+      "subtitle": "Who may manage webhooks",
+      "short": "access",
       "clips": [
         {
-          "id": "09-use",
+          "id": "08-access",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Under Tools, Features, Webhooks adds the page, the signing and the log. Commerce Webhooks turns it on, and adds the order, shipment, stock and customer events."
+            },
+            {
+              "id": "acc-2",
+              "text": "The permission Manage webhooks opens the page. Whoever has it can read every signing secret."
+            },
+            {
+              "id": "acc-3",
+              "text": "To copy your webhooks to another site, add the Webhook subscriptions step to a deployment plan. Signing secrets are left out: each webhook gets a secret of its own on the other site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Use cases",
+      "subtitle": "How sites put it to work",
+      "clips": [
+        {
+          "id": "09-uses",
           "kind": "slide",
           "steps": [
             {
               "id": "use-1",
-              "text": "A warehouse: send every paid order, and shipments."
+              "text": "A warehouse receives every paid order and shipment. Accounting records orders and refunds."
             },
             {
               "id": "use-2",
-              "text": "Accounting: record orders and refunds as they happen."
-            },
-            {
-              "id": "use-3",
-              "text": "A marketplace: keep stock counts in step."
-            },
-            {
-              "id": "use-4",
-              "text": "A mailing list: add each new customer."
+              "text": "A marketplace keeps its stock counts in step. A mailing list adds each customer the moment their record is made."
             }
           ]
         }

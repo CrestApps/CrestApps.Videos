@@ -1,0 +1,28 @@
+1
+00:00:03,204 --> 00:00:08,430
+Under Tools, Features, Webhooks adds the page, the signing and the log.
+
+2
+00:00:08,430 --> 00:00:14,744
+Commerce Webhooks turns it on, and adds the order, shipment, stock and customer events.
+
+3
+00:00:18,402 --> 00:00:21,759
+The permission Manage webhooks opens the page.
+
+4
+00:00:21,759 --> 00:00:25,052
+Whoever has it can read every signing secret.
+
+5
+00:00:31,762 --> 00:00:37,771
+To copy your webhooks to another site, add the Webhook subscriptions step to a deployment plan.
+
+6
+00:00:37,771 --> 00:00:39,853
+Signing secrets are left out:
+
+7
+00:00:39,853 --> 00:00:43,542
+each webhook gets a secret of its own on the other site.
+
