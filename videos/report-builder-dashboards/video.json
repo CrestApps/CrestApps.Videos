@@ -1,6 +1,6 @@
 {
   "title": "Report Builder Dashboards: Queries, Containers and Click to Filter | CrestApps for Orchard Core",
-  "description": "A dashboard puts a scorecard per agent, a scorecard per queue, a trend by day and the list of single calls on one page. This video shows how the CrestApps Report Builder makes one: several queries in one report, containers that frame and scroll visuals, and clicks that filter the rest of the page, with an Excel and PDF export that keeps the containers.\n\nIn this video:\n• Why a dashboard needs more than one query\n• Using a dashboard: click an agent, a queue or a day; Ctrl-click; Clear selection\n• Several queries and Add query\n• Containers: title, width and height\n• When clicked: which column a click picks and which visuals it filters\n• Exporting a dashboard to Excel and PDF",
+  "description": "A dashboard puts a scorecard per agent, a scorecard per queue, a trend by day and the list of single calls on one page. This video shows how the CrestApps Report Builder makes one: several queries in one report, containers that frame and scroll visuals, and clicks that filter the rest of the page, with an Excel and PDF export that keeps the containers.\n\nIn this video:\n• Why a dashboard needs more than one query, and how it is organized\n• Using a dashboard: click an agent, a queue or a day; Ctrl-click; Clear selection\n• Several queries and Add query\n• Containers: title, width and height\n• When clicked: which column a click picks and which visuals it filters\n• Exporting a dashboard to Excel and PDF",
   "hashtags": [
     "OrchardCore",
     "Reports",
@@ -31,35 +31,39 @@
       "title": "Introduction"
     },
     {
-      "time": "0:21",
+      "time": "0:13",
       "title": "Why dashboards"
     },
     {
-      "time": "0:54",
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:12",
       "title": "Use a dashboard"
     },
     {
-      "time": "1:38",
+      "time": "1:57",
       "title": "Several queries"
     },
     {
-      "time": "2:16",
+      "time": "2:34",
       "title": "Containers"
     },
     {
-      "time": "2:47",
+      "time": "3:05",
       "title": "When clicked"
     },
     {
-      "time": "3:22",
+      "time": "3:39",
       "title": "Export a dashboard"
     },
     {
-      "time": "3:59",
+      "time": "4:16",
       "title": "Where dashboards fit"
     },
     {
-      "time": "4:23",
+      "time": "4:40",
       "title": "Wrap-up"
     }
   ],
@@ -73,7 +77,6 @@
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {},
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.Reports.Builder"
@@ -82,5 +85,7 @@
     "src/CrestApps.Docs/docs/user-manual/report-builder/dashboards.md",
     "src/CrestApps.Docs/docs/modules/report-builder/interactive-dashboards.md"
   ],
-  "length": "4:37"
+  "length": "4:54",
+  "produced": "2026-12-15",
+  "youtube": {}
 }

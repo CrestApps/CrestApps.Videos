@@ -3,20 +3,26 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from brand import BORDER, CODE_BACKGROUND, MARGIN, MUTED, PANEL, TEXT, W, bullets, font, mono, slide_base
+from brand import BORDER, CODE_BACKGROUND, MARGIN, MUTED, PANEL, TEXT, W, bullets, font, slide_base
 
 DOWNLOADS = Path(__file__).resolve().parent / "shots" / "downloads"
 
 WHY = [
-    ("1", "One query, one grouping", "Totals per agent and a trend per day need two groupings"),
-    ("2", "Queries, containers, links", "Each visual has its query, a frame, and what a click filters"),
-    ("3", "The next question is a click", "Which agent, which queue, which day, and then which calls"),
+    ("1", "One query, one grouping", "Totals per agent and a trend per day need two"),
+    ("2", "A query for each visual", "Framed in containers, and linked to each other"),
+    ("check", "The next question is a click", "Which agent, which queue, which day, which calls"),
 ]
 
-USES = [
-    ("1", "A service review", "Scorecards per agent and per queue, the calls one click away"),
-    ("2", "A quality check", "A trend by day: click a bad day to list its calls"),
-    ("3", "A hand-off to a manager", "Export to Excel: one worksheet for each container"),
+HOW = [
+    ("1", "Several queries", "One report; each visual shows one query"),
+    ("2", "Containers", "Frames with a title that visuals sit in"),
+    ("check", "Links", "A click picks a value and filters other visuals"),
+]
+
+USE = [
+    ("1", "A service review", "Scorecards, with the calls one click away"),
+    ("2", "A quality check", "Click a bad day to list its calls"),
+    ("3", "A hand-off to a manager", "Excel, one worksheet for each container"),
 ]
 
 
@@ -83,8 +89,12 @@ def _pdf_slide(image):
 
 def slide(step_id, chapter_title, label):
     if step_id.startswith("why-"):
-        image = slide_base(chapter_title, label, "A page that answers the next question")
+        image = slide_base(chapter_title, label, "One question, several groupings")
         bullets(image, WHY, active={int(step_id[-1]) - 1})
+        return image
+    if step_id.startswith("how-"):
+        image = slide_base(chapter_title, label, "Three parts")
+        bullets(image, HOW, active={int(step_id[-1]) - 1})
         return image
     if step_id == "file-1":
         image = slide_base(chapter_title, label, "The Excel workbook")
@@ -95,7 +105,7 @@ def slide(step_id, chapter_title, label):
         _pdf_slide(image)
         return image
     if step_id.startswith("use-"):
-        image = slide_base(chapter_title, label, "Where dashboards fit")
-        bullets(image, USES, active={int(step_id[-1]) - 1})
+        image = slide_base(chapter_title, label, "Three ways to use one")
+        bullets(image, USE, active={int(step_id[-1]) - 1})
         return image
     raise SystemExit(f"No slide for {step_id}")
