@@ -34,6 +34,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [CRM AI Agents: Work Activities, Leads and Tickets by Chat](videos/ai-agents-crm-and-customer-service) | 4:45 | [https://youtu.be/DVasQJdrEA8](https://youtu.be/DVasQJdrEA8) | CrestApps/CrestApps.OrchardCore |
 | [Back Office AI Agents: Customers, Accounts and Invoices by Chat](videos/ai-agents-customers-accounts-and-billing) | 5:34 | [https://youtu.be/1zKFx75T5f4](https://youtu.be/1zKFx75T5f4) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Orders, Refunds, Shipments and Bookings by Chat](videos/ai-agents-orders-payments-and-fulfillment) | 5:01 | [https://youtu.be/g9MCOoqLa5M](https://youtu.be/g9MCOoqLa5M) | CrestApps/CrestApps.OrchardCore |
+| [Platform AI Agents: Data Connectors, Webhooks, Tenants, Admin Inbox](videos/ai-agents-platform-and-data) | 5:48 | [https://youtu.be/GGEZTum1uWE](https://youtu.be/GGEZTum1uWE) | CrestApps/CrestApps.OrchardCore |
 | [Admin AI Agents: Users, Security, Settings, Tenants and Workflows](videos/ai-agents-users-security-and-settings) | 6:36 | [https://youtu.be/8V6BXnDMQXY](https://youtu.be/8V6BXnDMQXY) | CrestApps/CrestApps.OrchardCore |
 | [AI API Keys: Let Programs and Web Pages Use Your AI](videos/ai-api-keys) | 5:17 | [https://youtu.be/l4hJI6NkMLw](https://youtu.be/l4hJI6NkMLw) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat: Talk to Your Assistants in the Admin and on Your Website](videos/ai-chat) | 8:05 | [https://youtu.be/a2S4QqdEbLc](https://youtu.be/a2S4QqdEbLc) | CrestApps/CrestApps.OrchardCore |
