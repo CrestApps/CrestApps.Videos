@@ -1,0 +1,195 @@
+{
+  "title": "Contact Center Forecasting: Managing Forecasts, Events and Plans",
+  "output": "workforce-contact-center-managing-forecasts",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Center Forecasting: Managing Forecasts, Events and Plans",
+      "subtitle": "Read the lists, go back to a forecast, delete safely",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Forecasts, planning groups, forecast events and capacity plans pile up as the weeks go by. This video shows how to read their lists, bring back an earlier forecast, change an event, and what stays behind when you delete each of them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why manage them",
+      "subtitle": "Know what depends on a record before you remove it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Every week adds a forecast, every season adds events, and plans are redone when the numbers change. After a few months the lists are long."
+            },
+            {
+              "id": "why-2",
+              "text": "Before you remove anything, you need to know what depends on it. The team's coverage comes from a forecast, and a capacity plan belongs to a planning group."
+            },
+            {
+              "id": "why-3",
+              "text": "Each list shows at a glance what a record is and whether it is in use, and each delete tells you what it leaves in place."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Four lists under Workforce, Forecasting",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The four lists are under Workforce, Forecasting: Forecasts, Planning Groups, Capacity Plans and Forecast Events, for people with the Manage forecasts permission."
+            },
+            {
+              "id": "how-2",
+              "text": "A planning group has many forecasts, and one of them is active. Events change the forecasts made after they are saved. A capacity plan reads its planning group."
+            },
+            {
+              "id": "how-3",
+              "text": "Here, the Support voice group has several weeks of forecasts, two events and a capacity plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The forecasts list",
+      "subtitle": "Draft, Active, Superseded, and going back",
+      "short": "forecasts",
+      "clips": [
+        {
+          "id": "03-forecasts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Workforce, Forecasting, Forecasts. Each row is a forecast: its planning group and dates, then badges for its status, its model, and the contacts it expects. The Planning group list above narrows it to one group."
+            },
+            {
+              "id": "list-2",
+              "text": "A forecast is a Draft until you use it, Active while it is the team's coverage, and Superseded once another forecast of the group took its place."
+            },
+            {
+              "id": "list-3",
+              "text": "Open a superseded forecast. Make It the Team's Coverage is there too, so you can go back to an earlier forecast when a later one turns out worse. It becomes Active again."
+            },
+            {
+              "id": "del-1",
+              "text": "Back on the list, click Delete on an old draft. The question says that if the forecast is active, the team's coverage stays until another forecast is activated. Confirm, and the row is gone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Planning groups",
+      "subtitle": "What the badges say, and what a delete leaves",
+      "short": "planning-groups",
+      "clips": [
+        {
+          "id": "04-groups",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "grp-1",
+              "text": "Open Planning Groups. The badges sum each group up: how many queues, the service goal, such as 80% in 20 s, the shrinkage, and the team. A group that shows No team can't become a team's coverage."
+            },
+            {
+              "id": "grp-2",
+              "text": "Forecast starts a forecast for that group, and Edit opens it. Delete asks first: the group's forecasts stay, and its team's forecast coverage stays until you change it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Forecast events",
+      "subtitle": "Change one, and which forecasts follow",
+      "short": "events",
+      "clips": [
+        {
+          "id": "05-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "evt-1",
+              "text": "Open Forecast Events. Each event shows its dates and its effect: No work, or a percentage of more or less work, and Every year for an event that repeats."
+            },
+            {
+              "id": "evt-2",
+              "text": "Click an event's name to change it. Beside Holiday, Closure and Promotion, Kind has Outage, and Other for anything else. Click Save, and forecasts made after that use the event as it is."
+            },
+            {
+              "id": "evt-3",
+              "text": "Forecasts already made keep the event as it was. The same goes for Delete: forecasts made before keep it. To apply a change to weeks you already forecast, make that forecast again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Capacity plans",
+      "subtitle": "The list, the plan's warnings, and a removed group",
+      "short": "capacity-plans",
+      "clips": [
+        {
+          "id": "06-plans",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "plan-1",
+              "text": "Open Capacity Plans. A row shows the plan's first week, how many weeks it covers, and its hiring classes. Click the name, or View, to open the plan."
+            },
+            {
+              "id": "plan-2",
+              "text": "On the plan, Edit opens its numbers, and All Plans goes back to the list. When the plan has no handle hours and its group has no work in the last four weeks, the page asks you to enter the handle hours of a week."
+            },
+            {
+              "id": "plan-3",
+              "text": "A plan whose planning group was deleted shows Planning group removed: edit it and choose another group. Delete removes only the plan, so you can keep one plan for each scenario and drop the ones you ruled out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Read the badges, go back to an earlier forecast when you need to, and delete what is old knowing what stays in place. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
