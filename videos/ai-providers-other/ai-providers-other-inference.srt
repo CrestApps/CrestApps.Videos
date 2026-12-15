@@ -1,16 +1,20 @@
 1
-00:00:03,177 --> 00:00:08,717
-An Azure AI Inference connection asks for the Endpoint of the inference service.
+00:00:03,192 --> 00:00:08,232
+An Azure AI Inference connection asks for the Endpoint of the inference service,
 
 2
-00:00:09,441 --> 00:00:16,498
-Authentication type is Default authentication, API key, or Managed identity, with an optional
+00:00:08,232 --> 00:00:09,932
+on its Connection card.
 
 3
-00:00:16,498 --> 00:00:18,850
-Managed identity client ID.
+00:00:20,461 --> 00:00:28,410
+On the Authentication card, Authentication type is Default authentication, Managed identity or API Key.
 
 4
-00:00:18,850 --> 00:00:21,701
-Choose API key, and enter the key.
+00:00:28,410 --> 00:00:30,890
+With API Key, enter the key.
+
+5
+00:00:30,890 --> 00:00:35,631
+With Managed identity, you can enter an Identity client ID.
 

@@ -1,12 +1,24 @@
 1
-00:00:03,226 --> 00:00:06,956
+00:00:03,203 --> 00:00:07,277
 An Ollama connection needs only a Title and a Technical name.
 
 2
-00:00:06,956 --> 00:00:11,131
+00:00:07,277 --> 00:00:11,838
 The address of the Ollama server, and the models it serves, come from
 
 3
-00:00:11,131 --> 00:00:14,916
+00:00:11,838 --> 00:00:15,973
 the configuration of the site, which your technical team sets.
+
+4
+00:00:20,520 --> 00:00:24,620
+A Custom LLM, WebSocket, connection has the same two fields.
+
+5
+00:00:24,620 --> 00:00:29,154
+The address of your own server, and the key that server checks, are
+
+6
+00:00:29,154 --> 00:00:31,700
+set by your technical team as well.
 
