@@ -1,0 +1,272 @@
+{
+  "title": "Content AI Agents: Pages, Types, Menus, Media, SEO and Search in the Admin Chat",
+  "output": "ai-agents-content-and-media",
+  "spoken": {
+    "AI": "A.I.",
+    "SEO": "S.E.O."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Content AI Agents: Pages, Types, Menus, Media, SEO and Search",
+      "subtitle": "Ask an assistant to change the site's content",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The site comes with AI agents that look after its content. This video gives an assistant six of them, then asks it to write and publish pages, add fields, fill a menu, tidy the media library, add a redirect and build a search index."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why content agents",
+      "subtitle": "Small changes, many screens",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Running a site is full of small jobs. Post the holiday hours, add a field to a type, put a page in the menu, rename an image, redirect an old address."
+            },
+            {
+              "id": "why-2",
+              "text": "Each one lives on its own admin screen, and each screen has its own way of working. Doing them all takes longer than knowing what you want."
+            },
+            {
+              "id": "why-3",
+              "text": "With the content agents, you say what you want in the admin chat. The assistant does it on the same screens' rules, and you check the result on the page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Each agent comes with its features",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, each part of the site adds its agent: Contents adds the Content Agent, Content Types the Content Type Agent, Media the Media Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "Menus, taxonomies and the home page belong to the Site Structure Agent. Sitemaps, robots.txt, URL rewriting and structured data belong to the SEO Agent, and search indexes and queries to the Search Agent."
+            },
+            {
+              "id": "how-3",
+              "text": "An agent only gets the tools whose features are on. You tick agents on the Capabilities tab of an AI profile, which the AI agents video explains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Six agents on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit Admin Assistant, the profile of the admin chat. On the Capabilities tab, type agent in Search agents, and the agents of this site are listed with what each one does."
+            },
+            {
+              "id": "ag-2",
+              "text": "Tick Content Agent, Content Type Agent, Site Structure Agent, Media Agent, SEO Agent and Search Agent. Their tools leave the Tools list below, because the agents bring them. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Write and publish pages",
+      "subtitle": "The Content Agent",
+      "short": "content",
+      "clips": [
+        {
+          "id": "04-content",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ct-1",
+              "text": "On Content, Content Items, open the assistant with the round button, and ask which articles are still drafts. A card shows the hand-off to the Content Agent, and the answer names the draft."
+            },
+            {
+              "id": "ct-2",
+              "text": "Ask it to write an article called Holiday hours, with the closing times, and to publish it. It answers with a link, and the list behind the chat shows the article as published."
+            },
+            {
+              "id": "ct-3",
+              "text": "Ask it to add the Sunday hours to Opening hours, and publish. Open the article: the body has the extra line, and the rest is as it was."
+            },
+            {
+              "id": "ct-4",
+              "text": "The same agent clones, unpublishes and schedules items, lists, compares and restores their versions, and works with widgets. Deleting an item or a draft waits for you to allow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Add fields to a content type",
+      "subtitle": "The Content Type Agent",
+      "short": "content-types",
+      "clips": [
+        {
+          "id": "05-types",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "typ-1",
+              "text": "Ask the assistant to add a Location text field and a Starts date and time field to the Event type. The Content Type Agent reads the type first, then adds both fields."
+            },
+            {
+              "id": "typ-2",
+              "text": "Open Content, Content Definition, Content Types, and edit Event. The two fields are on its part. Removing a field, a part or a whole type asks: Allow this action?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Menus and the home page",
+      "subtitle": "The Site Structure Agent",
+      "short": "site-structure",
+      "clips": [
+        {
+          "id": "06-structure",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "nav-1",
+              "text": "Ask it to put Opening hours, Holiday hours and Returns policy in the Main Menu. The Site Structure Agent finds each page and adds a menu item that links to it. Open the menu: the three items are there, and you click Publish."
+            },
+            {
+              "id": "nav-2",
+              "text": "Ask it to make Spring Open House the home page. The card asks Allow this action? Click Allow, and open the site: the event is the home page, under the three menu items."
+            },
+            {
+              "id": "nav-3",
+              "text": "It reads and changes taxonomy terms the same way, and the custom admin menus. Deleting a menu item or a term also deletes everything under it, so it asks first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Tidy the media library",
+      "subtitle": "The Media Agent",
+      "short": "media",
+      "clips": [
+        {
+          "id": "07-media",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "med-1",
+              "text": "Ask what is in the banners folder. The Media Agent lists the files with their size and type."
+            },
+            {
+              "id": "med-2",
+              "text": "Ask it to rename spring-banner to open-house-banner. Open Content, Media Library: the file has its name. A move does not change content that uses the old path, and the agent says so."
+            },
+            {
+              "id": "med-3",
+              "text": "Ask it to delete logo-old. Files deleted here are gone for good, so the card asks first. Allow it, and the file leaves the library."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Redirects and search",
+      "subtitle": "The SEO Agent and the Search Agent",
+      "short": "seo-and-search",
+      "clips": [
+        {
+          "id": "08-seo-search",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "seo-1",
+              "text": "Ask the assistant to redirect the address hours to Opening hours, permanently. A redirect changes live requests at once, so the SEO Agent asks first. Allow it."
+            },
+            {
+              "id": "seo-2",
+              "text": "Open Configuration, URL Rewriting: the rule is listed. Type hours after the site's address, and the browser lands on Opening hours. The same agent manages sitemaps and structured data."
+            },
+            {
+              "id": "src-1",
+              "text": "Ask the Search Agent to create a Lucene index named SiteSearch for articles and events. Open Search, Indexes, and the index is there."
+            },
+            {
+              "id": "src-2",
+              "text": "Ask it to search SiteSearch for returns. It runs the search the way visitors do, and answers with the pages it found, Returns policy first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "09-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit Editor. Each agent has its own permission, such as Access AI agent - Content Agent. Tick only the agents the role needs."
+            },
+            {
+              "id": "perm-2",
+              "text": "The tools inside an agent still check the person's own rights, as the admin page would. Someone who may not manage URL rewriting asks for a redirect and gets a refusal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the content agents on your admin assistant, say what the site needs, and check the result on the page. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
