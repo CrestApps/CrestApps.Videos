@@ -1,0 +1,223 @@
+{
+  "title": "Calendar AI Agents: Meetings, Appointments and Visitor Booking",
+  "output": "ai-agents-calendars-and-appointments",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Calendar AI Agents: Meetings, Appointments and Visitor Booking",
+      "subtitle": "Ask an assistant to find a time and book it",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Calendars and Scheduling come with AI agents. This video gives a staff assistant the Calendar Agent and the Calendar Setup Agent, and a website assistant the Visitor Help Agent, then books a meeting, sets up an appointment type and takes a booking from a visitor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why calendar agents",
+      "subtitle": "Finding a time is the slow part",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Finding a time is slow work. You open two calendars, look for a gap, create the event, and invite the other person."
+            },
+            {
+              "id": "why-2",
+              "text": "Visitors have the same problem from the outside. They want an appointment, and the booking page is one more thing to find."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the calendar agents finds the time and books it, for your staff in the admin, and for visitors on the website."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two agents for staff, one for visitors",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Calendars adds the Calendar Agent for events and appointments, and the Calendar Setup Agent for calendars, sharing, categories and appointment types."
+            },
+            {
+              "id": "how-2",
+              "text": "Scheduling adds the Visitor Help Agent. It is made for people who are not signed in: it finds open times, and books, moves and cancels an appointment. With the Knowledge Base on, it also answers from your help articles."
+            },
+            {
+              "id": "how-3",
+              "text": "You tick agents on the Capabilities tab of an AI profile: the two calendar agents on the staff assistant, and the Visitor Help Agent on the assistant of your website."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give the assistants their agents",
+      "subtitle": "Staff get two, visitors get one",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the staff assistant. On the Capabilities tab, under Agents, tick Calendar Agent and Calendar Setup Agent, and click Save."
+            },
+            {
+              "id": "ag-2",
+              "text": "Then edit the website assistant, and tick Visitor Help Agent only. A visitor's assistant gets no agent that reads your staff's calendars."
+            },
+            {
+              "id": "ag-3",
+              "text": "Visitors who are not signed in use the agents of the Anonymous role. Under Access Control, Roles, edit Anonymous and tick Access AI agent - Visitor Help Agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Find a time and book it",
+      "subtitle": "Your day, a gap for two, a meeting",
+      "short": "meetings",
+      "clips": [
+        {
+          "id": "04-meetings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cal-1",
+              "text": "Open the assistant on Calendars, Calendar, and ask what is on your calendar tomorrow. The Calendar Agent lists the events with their times, in your time zone."
+            },
+            {
+              "id": "cal-2",
+              "text": "Ask when you and Priya Patel are both free tomorrow afternoon for thirty minutes. It reads both calendars and proposes the gaps."
+            },
+            {
+              "id": "cal-3",
+              "text": "Ask it to book the two o'clock gap as Quarterly review, with Priya. The event appears on the calendar, and Priya is invited."
+            },
+            {
+              "id": "cal-4",
+              "text": "Ask it to move the meeting to three. The event moves. The agent also cancels events, and answers an invitation for you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Work with appointments",
+      "subtitle": "Booked, confirmed, completed",
+      "short": "appointments",
+      "clips": [
+        {
+          "id": "05-appointments",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "apt-1",
+              "text": "Ask which appointments are booked this week. The Calendar Agent lists them with their type, customer and status."
+            },
+            {
+              "id": "apt-1b",
+              "text": "Tell it Jamie Chen confirmed. Changing an appointment's status asks you first: click Allow, and her appointment shows as Confirmed under Calendars, Appointments."
+            },
+            {
+              "id": "apt-2",
+              "text": "It marks an appointment completed or no-show the same way, finds open times for an appointment type, and adds a person to the waitlist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Set up calendars and types",
+      "subtitle": "A shared calendar and an appointment type",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "06-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Ask for a calendar called Showroom, shared with the Editor role. Saving and sharing a calendar changes who can see it, so the assistant asks first. Click Allow, and Showroom is under Calendars, Manage Calendars."
+            },
+            {
+              "id": "set-2",
+              "text": "Ask for an appointment type called Product demo, forty-five minutes long. Open Calendars, Appointment Types, and it is there, ready for its hours and resources."
+            },
+            {
+              "id": "set-3",
+              "text": "The same agent manages event categories, the staff, rooms and equipment that take appointments, and resets a calendar's private feed address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Let visitors book",
+      "subtitle": "The Visitor Help Agent on the website assistant",
+      "short": "visitors",
+      "clips": [
+        {
+          "id": "07-visitors",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "vis-1",
+              "text": "Under Artificial Intelligence, open the website assistant's chat, and ask as a visitor would: I would like a consultation on Thursday afternoon. The Visitor Help Agent lists open times."
+            },
+            {
+              "id": "vis-2",
+              "text": "Pick a time, and give a name and an email address. It books the appointment and gives the visitor a code to change or cancel it later. The booking is under Calendars, Appointments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the calendar agents on your assistants, and a meeting, an appointment type or a visitor's booking takes one sentence. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

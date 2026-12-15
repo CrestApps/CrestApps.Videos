@@ -1,0 +1,173 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:03.974
+Calendars and Scheduling come with AI agents.
+
+00:00:03.974 --> 00:00:08.755
+This video gives a staff assistant the Calendar Agent and the Calendar Setup
+
+00:00:08.755 --> 00:00:13.537
+Agent, and a website assistant the Visitor Help Agent, then books a meeting,
+
+00:00:13.537 --> 00:00:17.560
+sets up an appointment type and takes a booking from a visitor.
+
+00:00:22.160 --> 00:00:24.408
+Finding a time is slow work.
+
+00:00:24.408 --> 00:00:30.490
+You open two calendars, look for a gap, create the event, and invite the other person.
+
+00:00:31.240 --> 00:00:34.301
+Visitors have the same problem from the outside.
+
+00:00:34.301 --> 00:00:38.780
+They want an appointment, and the booking page is one more thing to find.
+
+00:00:39.530 --> 00:00:43.521
+An assistant with the calendar agents finds the time and books it, for
+
+00:00:43.521 --> 00:00:46.830
+your staff in the admin, and for visitors on the website.
+
+00:00:51.030 --> 00:00:56.023
+With the Orchard Core AI Agent feature on, Calendars adds the Calendar Agent
+
+00:00:56.023 --> 00:01:03.390
+for events and appointments, and the Calendar Setup Agent for calendars, sharing, categories and appointment types.
+
+00:01:04.140 --> 00:01:06.686
+Scheduling adds the Visitor Help Agent.
+
+00:01:06.686 --> 00:01:09.515
+It is made for people who are not signed in:
+
+00:01:09.515 --> 00:01:13.533
+it finds open times, and books, moves and cancels an appointment.
+
+00:01:13.533 --> 00:01:17.720
+With the Knowledge Base on, it also answers from your help articles.
+
+00:01:18.470 --> 00:01:21.876
+You tick agents on the Capabilities tab of an AI profile:
+
+00:01:21.876 --> 00:01:26.201
+the two calendar agents on the staff assistant, and the Visitor Help Agent
+
+00:01:26.201 --> 00:01:28.310
+on the assistant of your website.
+
+00:01:32.459 --> 00:01:37.410
+Open Artificial Intelligence, Profiles, and edit the staff assistant.
+
+00:01:37.410 --> 00:01:44.409
+On the Capabilities tab, under Agents, tick Calendar Agent and Calendar Setup Agent, and click Save.
+
+00:01:50.527 --> 00:01:55.071
+Then edit the website assistant, and tick Visitor Help Agent only.
+
+00:01:55.071 --> 00:01:59.867
+A visitor's assistant gets no agent that reads your staff's calendars.
+
+00:02:01.990 --> 00:02:07.035
+Visitors who are not signed in use the agents of the Anonymous role.
+
+00:02:07.035 --> 00:02:13.580
+Under Access Control, Roles, edit Anonymous and tick Access AI agent - Visitor Help Agent.
+
+00:02:17.760 --> 00:02:22.918
+Open the assistant on Calendars, Calendar, and ask what is on your calendar tomorrow.
+
+00:02:22.918 --> 00:02:27.340
+The Calendar Agent lists the events with their times, in your time zone.
+
+00:02:35.139 --> 00:02:40.785
+Ask when you and Priya Patel are both free tomorrow afternoon for thirty minutes.
+
+00:02:40.785 --> 00:02:44.159
+It reads both calendars and proposes the gaps.
+
+00:02:44.610 --> 00:02:49.190
+Ask it to book the two o'clock gap as Quarterly review, with Priya.
+
+00:02:49.190 --> 00:02:53.080
+The event appears on the calendar, and Priya is invited.
+
+00:02:58.601 --> 00:03:01.171
+Ask it to move the meeting to three.
+
+00:03:01.171 --> 00:03:02.517
+The event moves.
+
+00:03:02.517 --> 00:03:06.861
+The agent also cancels events, and answers an invitation for you.
+
+00:03:11.062 --> 00:03:14.045
+Ask which appointments are booked this week.
+
+00:03:14.045 --> 00:03:18.402
+The Calendar Agent lists them with their type, customer and status.
+
+00:03:27.952 --> 00:03:29.989
+Tell it Jamie Chen confirmed.
+
+00:03:29.989 --> 00:03:33.132
+Changing an appointment's status asks you first:
+
+00:03:33.132 --> 00:03:38.252
+click Allow, and her appointment shows as Confirmed under Calendars, Appointments.
+
+00:03:42.398 --> 00:03:47.136
+It marks an appointment completed or no-show the same way, finds open times
+
+00:03:47.136 --> 00:03:50.938
+for an appointment type, and adds a person to the waitlist.
+
+00:03:55.131 --> 00:03:59.587
+Ask for a calendar called Showroom, shared with the Editor role.
+
+00:03:59.587 --> 00:04:05.189
+Saving and sharing a calendar changes who can see it, so the assistant asks first.
+
+00:04:05.189 --> 00:04:09.581
+Click Allow, and Showroom is under Calendars, Manage Calendars.
+
+00:04:19.788 --> 00:04:24.879
+Ask for an appointment type called Product demo, forty-five minutes long.
+
+00:04:24.879 --> 00:04:30.808
+Open Calendars, Appointment Types, and it is there, ready for its hours and resources.
+
+00:04:31.958 --> 00:04:37.384
+The same agent manages event categories, the staff, rooms and equipment that take
+
+00:04:37.384 --> 00:04:41.438
+appointments, and resets a calendar's private feed address.
+
+00:04:45.639 --> 00:04:51.717
+Under Artificial Intelligence, open the website assistant's chat, and ask as a visitor would:
+
+00:04:51.717 --> 00:04:55.155
+I would like a consultation on Thursday afternoon.
+
+00:04:55.155 --> 00:04:57.979
+The Visitor Help Agent lists open times.
+
+00:04:58.430 --> 00:05:01.750
+Pick a time, and give a name and an email address.
+
+00:05:01.750 --> 00:05:07.026
+It books the appointment and gives the visitor a code to change or cancel it later.
+
+00:05:07.026 --> 00:05:10.050
+The booking is under Calendars, Appointments.
+
+00:05:12.050 --> 00:05:16.696
+Tick the calendar agents on your assistants, and a meeting, an appointment type
+
+00:05:16.696 --> 00:05:19.319
+or a visitor's booking takes one sentence.
+
+00:05:19.319 --> 00:05:20.740
+Thanks for watching.
+
