@@ -317,7 +317,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Phone Number Verification: Know Which Numbers Are Real](videos/phone-number-verification) | 7:01 | [https://youtu.be/QOQuK-uZCqE](https://youtu.be/QOQuK-uZCqE) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale: Sell at the Counter with the Same Store](videos/point-of-sale) | 7:07 | [https://youtu.be/LpA6cG-NbIo](https://youtu.be/LpA6cG-NbIo) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale Departments: Sell by Amount With Department Keys](videos/point-of-sale-departments) | 6:10 | [https://youtu.be/BBZ-etWnnNs](https://youtu.be/BBZ-etWnnNs) | CrestApps/CrestApps.OrchardCore |
-| [Point of Sale: A Day at the Till, Step by Step, and What the Manager Sees](videos/point-of-sale-till) | 3:48 | [https://youtu.be/HNvneGREEaE](https://youtu.be/HNvneGREEaE) | CrestApps/CrestApps.OrchardCore |
+| [Point of Sale: A Day at the Till, Step by Step, and What Managers See](videos/point-of-sale-till) | 5:25 | [https://youtu.be/CPF2JkX-iNQ](https://youtu.be/CPF2JkX-iNQ) | CrestApps/CrestApps.OrchardCore |
 | [Point of Sale Web Register: Ring Up Sales in the Browser](videos/point-of-sale-web-register) | 6:03 | [https://youtu.be/sDO2f7dTRNs](https://youtu.be/sDO2f7dTRNs) | CrestApps/CrestApps.OrchardCore |
 | [Product Bundles, Grouped Products, Upsells and Compare](videos/product-bundles-and-recommendations) | 5:15 | [https://youtu.be/_1Ai16kiVbs](https://youtu.be/_1Ai16kiVbs) | CrestApps/CrestApps.OrchardCore |
 | [Product Import, Export and Feeds: CSV, Shopify and Google Shopping](videos/product-import-and-feeds) | 4:40 | [https://youtu.be/uiXMfW_OLXQ](https://youtu.be/uiXMfW_OLXQ) | CrestApps/CrestApps.OrchardCore |
@@ -455,6 +455,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Contact Center Adherence: Do Agents Follow Their Schedule?](videos/workforce-contact-center-adherence) | 6:48 | [https://youtu.be/HUH7QuFiSZY](https://youtu.be/HUH7QuFiSZY) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Forecasting: Staff Every 15 Minutes to Your Service Goal](videos/workforce-contact-center-forecasting) | 6:34 | [https://youtu.be/1HLP2nHaPWo](https://youtu.be/1HLP2nHaPWo) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Intraday: Watch the Day, Offer Hours, Plan Headcount](videos/workforce-contact-center-intraday) | 5:42 | [https://youtu.be/KR7k9rV_4Do](https://youtu.be/KR7k9rV_4Do) | CrestApps/CrestApps.OrchardCore |
+| [Contact Center Forecasting: Manage Forecasts, Events and Capacity Plans](videos/workforce-contact-center-managing-forecasts) | 4:33 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | [https://youtu.be/YgqF2cEDcXQ](https://youtu.be/YgqF2cEDcXQ) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | [https://youtu.be/BhabsQM1ptA](https://youtu.be/BhabsQM1ptA) | CrestApps/CrestApps.OrchardCore |
 | [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | [https://youtu.be/yStiZf0Gh6E](https://youtu.be/yStiZf0Gh6E) | CrestApps/CrestApps.OrchardCore |
@@ -462,6 +463,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Open Shifts and Shift Trades: Fill Gaps and Swap Shifts](videos/workforce-open-shifts-and-trades) | 5:30 | [https://youtu.be/dr_u8mtM4II](https://youtu.be/dr_u8mtM4II) | CrestApps/CrestApps.OrchardCore |
 | [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Reports, Workflows and AI Tools: Put Workforce Data to Work](videos/workforce-reports-and-automation) | 6:46 | [https://youtu.be/2f_vEIXQmsg](https://youtu.be/2f_vEIXQmsg) | CrestApps/CrestApps.OrchardCore |
+| [Workforce Requests Agent: Time Off and Shift Trades from the Chat](videos/workforce-requests-agent) | 5:25 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Workforce Roles and Permissions: Managers, Payroll and Planners](videos/workforce-roles-and-permissions) | 5:08 | [https://youtu.be/qk1YtbCj0OQ](https://youtu.be/qk1YtbCj0OQ) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Scheduling Agent: Plan and Publish Shifts from the Chat](videos/workforce-scheduling-agent) | 5:48 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Shift Planning: Plan, Auto-Schedule and Publish a Team's Shifts](videos/workforce-shift-planning) | 6:35 | [https://youtu.be/l8DCIftz-00](https://youtu.be/l8DCIftz-00) | CrestApps/CrestApps.OrchardCore |
