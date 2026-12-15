@@ -258,7 +258,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Marketplace and Classifieds: Let Other People Sell on Your Site](videos/marketplace-classifieds) | 8:16 | [https://youtu.be/jopsy233MWw](https://youtu.be/jopsy233MWw) | CrestApps/CrestApps.OrchardCore |
 | [Markets: Sell Abroad in the Shopper's Currency](videos/markets) | 5:20 | [https://youtu.be/PlR1IpEAn8E](https://youtu.be/PlR1IpEAn8E) | CrestApps/CrestApps.OrchardCore |
 | [Memberships: Sell Access and Open Content to Members](videos/memberships) | 4:03 | [https://youtu.be/46pt22gW-pI](https://youtu.be/46pt22gW-pI) | CrestApps/CrestApps.OrchardCore |
-| [Messaging: Route Text Replies by Campaign](videos/messaging-campaign-routing) | 4:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Messaging: Route Text Replies by Campaign](videos/messaging-campaign-routing) | 4:04 | [https://youtu.be/nlElmqKJmfY](https://youtu.be/nlElmqKJmfY) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Read and Answer Customer Email in the Shared Inbox](videos/messaging-email-inbox) | 4:51 | [https://youtu.be/19xhbRno66o](https://youtu.be/19xhbRno66o) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Email Sending Limits, Warm-Up and the Suppression List](videos/messaging-email-sending-limits-and-suppressions) | 6:38 | [https://youtu.be/cdiHRQfBaTw](https://youtu.be/cdiHRQfBaTw) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Set Up the Email Channel, Addresses and Entry Points](videos/messaging-email-setup) | 6:57 | [https://youtu.be/vj8AhTR15f0](https://youtu.be/vj8AhTR15f0) | CrestApps/CrestApps.OrchardCore |
