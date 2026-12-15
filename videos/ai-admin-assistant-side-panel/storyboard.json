@@ -1,0 +1,209 @@
+{
+  "title": "The Admin Assistant as a Side Panel",
+  "output": "ai-admin-assistant-side-panel",
+  "spoken": {
+    "AI": "A.I.",
+    "offcanvas": "off-canvas"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The Admin Assistant as a Side Panel",
+      "subtitle": "A full-height chat beside the page you are working on",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The admin assistant can open as a side panel instead of a floating window. This video turns the side panel on, sizes it, and works with the assistant beside the page you are editing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a side panel",
+      "subtitle": "Room for the conversation, and for the page",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A floating window is handy for a quick question. For a longer conversation, with lists, step cards and answers to read, it soon feels small."
+            },
+            {
+              "id": "why-2",
+              "text": "On an edit page, the window also floats over the form, so you move it aside before you can reach a field or the Publish button."
+            },
+            {
+              "id": "why-3",
+              "text": "As a side panel, the assistant takes the full height of the screen at its edge, and the page moves over to make room, so both stay usable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One setting, the same chat",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The side panel is one setting of the admin widget, Display style, under Settings, Artificial Intelligence. It applies to everyone who uses the widget."
+            },
+            {
+              "id": "how-2",
+              "text": "The chat inside is the same in both styles: the profile with its agents and tools, the step cards and the approvals, which have their own videos."
+            },
+            {
+              "id": "how-3",
+              "text": "Each person's browser remembers whether the panel is open, how wide it is, and the current chat, from one admin page to the next."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Choose the side panel",
+      "subtitle": "Display style in the Admin Widget settings",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "03-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Artificial Intelligence, and find the Admin Widget card. Its options appear once a Chat profile is chosen; here it is Contoso admin assistant, which has the Content Agent ticked."
+            },
+            {
+              "id": "set-2",
+              "text": "Display style offers Floating window, the default, and Side panel (offcanvas). The hint below says the side panel docks to the edge of the screen at full height, and can be widened from its inner edge."
+            },
+            {
+              "id": "set-3",
+              "text": "Choose Side panel (offcanvas), and click Save. The other options, the history, the color and the page context, work the same in both styles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Open and size the panel",
+      "subtitle": "Full height, as wide as you need",
+      "short": "panel",
+      "clips": [
+        {
+          "id": "04-panel",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pan-1",
+              "text": "Open a page to edit, here the page Spring sale, and click the round button, Open AI Assistant. The panel slides in at the right edge, full height, and the round button hides while it is open."
+            },
+            {
+              "id": "pan-2",
+              "text": "The page moves over to make room. The editor, the top bar and the bottom bar with Publish stay visible beside the panel, so you can keep working on the form."
+            },
+            {
+              "id": "pan-3",
+              "text": "To make the panel wider, drag its inner edge toward the page. You can also click that edge and press the left and right arrow keys."
+            },
+            {
+              "id": "pan-4",
+              "text": "Once the panel is wider, Restore Size appears in its header. Click it, and the panel goes back to its normal width."
+            },
+            {
+              "id": "pan-5",
+              "text": "Open another admin page. The panel is already there, open, at the same width and with the same chat. To close it, click Close in its header."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Work beside the page",
+      "subtitle": "Ask about the item you are editing",
+      "short": "work",
+      "clips": [
+        {
+          "id": "05-work",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "wrk-1",
+              "text": "Back in the editor of Spring sale, open the panel and ask what this page is about. The widget tells the assistant which item you are editing, so you never name it."
+            },
+            {
+              "id": "wrk-2",
+              "text": "The assistant reads the page you are on, and the answer says which item it is and what kind of page, without you naming it."
+            },
+            {
+              "id": "wrk-3",
+              "text": "Ask for a shorter title, and it suggests a few. Type the one you like into Title yourself, and click Publish, with the panel still open beside the form."
+            },
+            {
+              "id": "wrk-4",
+              "text": "New Chat, in the header, starts a fresh conversation. Chat History lists your recent chats; click one to read it again or to carry on where you left off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Good to know",
+      "subtitle": "Phones, two layouts, and right-to-left pages",
+      "clips": [
+        {
+          "id": "06-know",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "know-1",
+              "text": "On a phone, the side panel takes the whole screen. A width you dragged out on a larger screen does not apply there."
+            },
+            {
+              "id": "know-2",
+              "text": "The side panel remembers its width apart from the floating window's size and place, so switching the style brings back the layout each one had."
+            },
+            {
+              "id": "know-3",
+              "text": "On a page in a right-to-left language, the panel opens at the left edge, and you widen it toward the right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "One setting turns the admin assistant into a side panel: full height, as wide as you need, beside the page you are working on. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
