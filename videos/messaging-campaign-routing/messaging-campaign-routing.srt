@@ -1,0 +1,196 @@
+1
+00:00:01,000 --> 00:00:04,897
+A text sent for a campaign should bring its reply to the people
+
+2
+00:00:04,897 --> 00:00:06,534
+who work that campaign.
+
+3
+00:00:06,534 --> 00:00:11,165
+This video shows how a conversation gets its campaign, how a workflow's text
+
+4
+00:00:11,165 --> 00:00:14,610
+names one, and how a routing rule and the inbox use it.
+
+5
+00:00:19,210 --> 00:00:23,365
+After a dialer call, a workflow often texts the contact:
+
+6
+00:00:23,365 --> 00:00:27,990
+a link, a confirmation, or a note that you tried to reach them.
+
+7
+00:00:28,740 --> 00:00:32,746
+The reply to that text belongs to nobody, and nothing about a phone
+
+8
+00:00:32,746 --> 00:00:35,270
+number says which campaign it came from.
+
+9
+00:00:36,020 --> 00:00:40,706
+When the conversation records its campaign, a routing rule can send the reply
+
+10
+00:00:40,706 --> 00:00:42,400
+to that campaign's team.
+
+11
+00:00:46,600 --> 00:00:50,358
+A conversation gets its campaign in one of three ways.
+
+12
+00:00:50,358 --> 00:00:54,681
+A conversation that an AI agent hands off to a person keeps the
+
+13
+00:00:54,681 --> 00:00:56,560
+campaign it was working.
+
+14
+00:00:57,310 --> 00:01:01,331
+A text sent by a workflow takes the campaign named on its Send
+
+15
+00:01:01,331 --> 00:01:06,240
+Text Message task, or the campaign of the activity that started the workflow.
+
+16
+00:01:06,990 --> 00:01:12,511
+When a routing rule names campaigns, any other conversation takes the campaign of
+
+17
+00:01:12,511 --> 00:01:15,366
+the contact's latest campaign activity:
+
+18
+00:01:15,366 --> 00:01:18,920
+the one worked last, or else the one created last.
+
+19
+00:01:19,670 --> 00:01:25,190
+Routing rules then match on Campaigns, and the inbox can be narrowed to one campaign.
+
+20
+00:01:29,393 --> 00:01:33,954
+Open Design, Workflows, and edit a workflow that texts a contact.
+
+21
+00:01:33,954 --> 00:01:36,395
+Open its Send Text Message task.
+
+22
+00:01:36,395 --> 00:01:40,699
+From, To and Message say what is sent, and Agent can name the
+
+23
+00:01:40,699 --> 00:01:43,333
+person the conversation belongs to.
+
+24
+00:01:53,814 --> 00:01:55,426
+Campaign is optional.
+
+25
+00:01:55,426 --> 00:02:00,143
+It takes an expression that gives the identifier of the campaign the text
+
+26
+00:02:00,143 --> 00:02:04,084
+is sent for, and the conversation is moved to that campaign.
+
+27
+00:02:04,535 --> 00:02:09,177
+Leave Campaign empty to use the campaign of the activity that started the
+
+28
+00:02:09,177 --> 00:02:13,526
+workflow, such as the dialer call that a disposition was applied to.
+
+29
+00:02:13,526 --> 00:02:16,465
+For most campaign workflows, empty is right.
+
+30
+00:02:20,656 --> 00:02:26,078
+Open Messaging, Routing Rules, and add a rule named Spring Tune-Up replies.
+
+31
+00:02:26,078 --> 00:02:32,036
+On the Conversations the Rule Takes card, open Campaigns and choose Spring Tune-Up.
+
+32
+00:02:34,557 --> 00:02:37,739
+The list offers the campaigns of the site.
+
+33
+00:02:37,739 --> 00:02:43,176
+Left empty, it shows Any campaign, or none, and the rule takes conversations
+
+34
+00:02:43,176 --> 00:02:46,027
+of every campaign and of no campaign.
+
+35
+00:02:46,477 --> 00:02:51,146
+Under Who Gets the Conversation, choose Members of teams and the team that
+
+36
+00:02:51,146 --> 00:02:53,597
+works the campaign, then click Save.
+
+37
+00:02:53,597 --> 00:02:57,157
+A reply to a text of that campaign goes to one of them.
+
+38
+00:03:01,359 --> 00:03:05,525
+In Messaging, Inbox, a contact of the campaign has written.
+
+39
+00:03:05,525 --> 00:03:10,139
+The thread says which rule assigned the conversation, and to whom.
+
+40
+00:03:10,591 --> 00:03:15,890
+Click the filter button, then More Filters, and choose the campaign under Campaign.
+
+41
+00:03:15,890 --> 00:03:19,521
+The list keeps only the conversations of that campaign.
+
+42
+00:03:20,575 --> 00:03:24,153
+Click the chip to see every conversation again.
+
+43
+00:03:24,153 --> 00:03:29,555
+A conversation that recorded no campaign is not listed under any campaign.
+
+44
+00:03:33,755 --> 00:03:38,532
+A service campaign texts a reminder after a missed call, and the replies
+
+45
+00:03:38,532 --> 00:03:40,615
+go to the service desk team.
+
+46
+00:03:41,365 --> 00:03:47,025
+Two sales campaigns share one number, and each campaign's replies reach its own team.
+
+47
+00:03:47,775 --> 00:03:53,895
+A supervisor narrows the inbox to one campaign, to see how its replies are being handled.
+
+48
+00:03:55,895 --> 00:04:01,160
+Let the conversation carry its campaign, and replies reach the team that works it.
+
+49
+00:04:01,160 --> 00:04:02,715
+Thanks for watching.
+

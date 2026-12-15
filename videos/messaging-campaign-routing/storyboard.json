@@ -1,0 +1,198 @@
+{
+  "title": "Messaging: Route Texts by Campaign",
+  "output": "messaging-campaign-routing",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Messaging: Route Texts by Campaign",
+      "subtitle": "Replies reach the team that works the campaign",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A text sent for a campaign should bring its reply to the people who work that campaign. This video shows how a conversation gets its campaign, how a workflow's text names one, and how a routing rule and the inbox use it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why route by campaign",
+      "subtitle": "A phone number does not say why someone writes",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "After a dialer call, a workflow often texts the contact: a link, a confirmation, or a note that you tried to reach them."
+            },
+            {
+              "id": "why-2",
+              "text": "The reply to that text belongs to nobody, and nothing about a phone number says which campaign it came from."
+            },
+            {
+              "id": "why-3",
+              "text": "When the conversation records its campaign, a routing rule can send the reply to that campaign's team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How a conversation gets its campaign",
+      "subtitle": "Three ways, then rules and filters use it",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "A conversation gets its campaign in one of three ways. A conversation that an AI agent hands off to a person keeps the campaign it was working."
+            },
+            {
+              "id": "how-2",
+              "text": "A text sent by a workflow takes the campaign named on its Send Text Message task, or the campaign of the activity that started the workflow."
+            },
+            {
+              "id": "how-3",
+              "text": "When a routing rule names campaigns, any other conversation takes the campaign of the contact's latest campaign activity: the one worked last, or else the one created last."
+            },
+            {
+              "id": "how-4",
+              "text": "Routing rules then match on Campaigns, and the inbox can be narrowed to one campaign."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Name the campaign on a workflow's text",
+      "subtitle": "The Campaign field of Send Text Message",
+      "short": "Name the campaign on a workflow's text",
+      "clips": [
+        {
+          "id": "03-task",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "Open Design, Workflows, and edit a workflow that texts a contact. Open its Send Text Message task. From, To and Message say what is sent, and Agent can name the person the conversation belongs to."
+            },
+            {
+              "id": "task-2",
+              "text": "Campaign is optional. It takes an expression that gives the identifier of the campaign the text is sent for, and the conversation is moved to that campaign."
+            },
+            {
+              "id": "task-3",
+              "text": "Leave Campaign empty to use the campaign of the activity that started the workflow, such as the dialer call that a disposition was applied to. For most campaign workflows, empty is right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Route by campaign",
+      "subtitle": "The Campaigns list of a routing rule",
+      "short": "Route by campaign",
+      "clips": [
+        {
+          "id": "04-rule",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rule-1",
+              "text": "Open Messaging, Routing Rules, and add a rule named Spring Tune-Up replies. On the Conversations the Rule Takes card, open Campaigns and choose Spring Tune-Up."
+            },
+            {
+              "id": "rule-2",
+              "text": "The list offers the campaigns of the site. Left empty, it shows Any campaign, or none, and the rule takes conversations of every campaign and of no campaign."
+            },
+            {
+              "id": "rule-3",
+              "text": "Under Who Gets the Conversation, choose Members of teams and the team that works the campaign, then click Save. A reply to a text of that campaign goes to one of them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "See it in the inbox",
+      "subtitle": "The rule's line, and the Campaign filter",
+      "short": "See it in the inbox",
+      "clips": [
+        {
+          "id": "05-inbox",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "inbox-1",
+              "text": "In Messaging, Inbox, a contact of the campaign has written. The thread says which rule assigned the conversation, and to whom."
+            },
+            {
+              "id": "inbox-2",
+              "text": "Click the filter button, then More Filters, and choose the campaign under Campaign. The list keeps only the conversations of that campaign."
+            },
+            {
+              "id": "inbox-3",
+              "text": "Click the chip to see every conversation again. A conversation that recorded no campaign is not listed under any campaign."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Use cases",
+      "subtitle": "Three ways to use campaign routing",
+      "clips": [
+        {
+          "id": "06-use",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "use-1",
+              "text": "A service campaign texts a reminder after a missed call, and the replies go to the service desk team."
+            },
+            {
+              "id": "use-2",
+              "text": "Two sales campaigns share one number, and each campaign's replies reach its own team."
+            },
+            {
+              "id": "use-3",
+              "text": "A supervisor narrows the inbox to one campaign, to see how its replies are being handled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Let the conversation carry its campaign, and replies reach the team that works it. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

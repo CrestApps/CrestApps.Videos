@@ -1,0 +1,92 @@
+{
+  "title": "Messaging: Route Text Replies by Campaign | CrestApps for Orchard Core",
+  "description": "A text sent for a campaign, such as a workflow's message after a dialer call, should bring its reply to the people who work that campaign. In CrestApps for Orchard Core a messaging conversation records its campaign: from an AI handoff, from the Campaign field of a workflow's Send Text Message task, or from the contact's latest campaign activity. Routing rules match on it, and the inbox can be narrowed to it.\n\nIn this video:\n• Why route by campaign\n• The three ways a conversation gets its campaign\n• The Campaign field of the Send Text Message workflow task\n• A routing rule that takes one campaign's conversations\n• The rule's line in the thread, and the Campaign filter of the inbox\n• Use cases",
+  "hashtags": [
+    "OrchardCore",
+    "SMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "campaign routing",
+    "messaging routing rules",
+    "SMS",
+    "workflows",
+    "Send Text Message",
+    "dialer campaigns",
+    "contact center",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Messaging and SMS",
+    "Contact Center"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why route by campaign"
+    },
+    {
+      "time": "0:43",
+      "title": "How a conversation gets its campaign"
+    },
+    {
+      "time": "1:26",
+      "title": "Name the campaign on a workflow's text"
+    },
+    {
+      "time": "2:17",
+      "title": "Route by campaign"
+    },
+    {
+      "time": "2:58",
+      "title": "See it in the inbox"
+    },
+    {
+      "time": "3:30",
+      "title": "Use cases"
+    },
+    {
+      "time": "3:54",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: Messaging routing rules",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/messaging-routing-rules"
+    },
+    {
+      "label": "User manual: Workflows",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/workflows"
+    },
+    {
+      "label": "Technical guide: Messaging workspace",
+      "url": "https://orchardcore.crestapps.com/docs/omnichannel/messaging-workspace"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Omnichannel.Messaging"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/messaging-routing-rules.md",
+    "src/CrestApps.Docs/docs/user-manual/workflows.md"
+  ],
+  "length": "4:04"
+}
