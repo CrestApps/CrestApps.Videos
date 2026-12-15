@@ -27,6 +27,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
 | [Calendar AI Agents: Book Meetings and Appointments by Chat](videos/ai-agents-calendars-and-appointments) | 5:22 | [https://youtu.be/POwN9YRanXc](https://youtu.be/POwN9YRanXc) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Prices, Stock, Coupons and Shopper Help by Chat](videos/ai-agents-catalog-inventory-and-marketing) | 5:41 | [https://youtu.be/718W4KzL6XI](https://youtu.be/718W4KzL6XI) | CrestApps/CrestApps.OrchardCore |
+| [Contact Center AI Agents: Setup, Supervision and Your Status by Chat](videos/ai-agents-contact-center) | 4:43 | [https://youtu.be/NUoPsg0GUZU](https://youtu.be/NUoPsg0GUZU) | CrestApps/CrestApps.OrchardCore |
 | [CRM AI Agents: Work Activities, Leads and Tickets by Chat](videos/ai-agents-crm-and-customer-service) | 4:45 | [https://youtu.be/DVasQJdrEA8](https://youtu.be/DVasQJdrEA8) | CrestApps/CrestApps.OrchardCore |
 | [Back Office AI Agents: Customers, Accounts and Invoices by Chat](videos/ai-agents-customers-accounts-and-billing) | 5:34 | [https://youtu.be/1zKFx75T5f4](https://youtu.be/1zKFx75T5f4) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Orders, Refunds, Shipments and Bookings by Chat](videos/ai-agents-orders-payments-and-fulfillment) | 5:01 | [https://youtu.be/g9MCOoqLa5M](https://youtu.be/g9MCOoqLa5M) | CrestApps/CrestApps.OrchardCore |
