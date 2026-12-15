@@ -1,0 +1,352 @@
+1
+00:00:01,000 --> 00:00:06,337
+The Workforce Planning Agent lets an AI assistant work with contact center forecasts,
+
+2
+00:00:06,337 --> 00:00:08,858
+the day as it happens, and adherence.
+
+3
+00:00:08,858 --> 00:00:13,374
+This video gives an assistant the agent, then asks it about a forecast,
+
+4
+00:00:13,374 --> 00:00:17,420
+runs the day from the chat, and records an adherence exception.
+
+5
+00:00:22,020 --> 00:00:25,112
+A planner's questions are spread over many pages:
+
+6
+00:00:25,112 --> 00:00:29,834
+the forecast for tomorrow, the intervals that are short this afternoon, who is
+
+7
+00:00:29,834 --> 00:00:33,320
+out of adherence, and when the capacity plan runs short.
+
+8
+00:00:34,070 --> 00:00:38,691
+Each answer means leaving what you were doing, choosing a planning group and
+
+9
+00:00:38,691 --> 00:00:40,550
+a day, and reading a table.
+
+10
+00:00:41,300 --> 00:00:46,365
+An assistant with the Workforce Planning Agent answers in the chat from the same records.
+
+11
+00:00:46,365 --> 00:00:50,950
+It makes the change when you ask for it, with the same permissions as the pages.
+
+12
+00:00:55,150 --> 00:01:00,518
+With the Orchard Core AI Agent feature on, Workforce for Contact Center adds
+
+13
+00:01:00,518 --> 00:01:03,529
+one agent, the Workforce Planning Agent:
+
+14
+00:01:03,529 --> 00:01:07,130
+a specialist with its own instructions and tools.
+
+15
+00:01:07,880 --> 00:01:10,584
+Its tools follow the features you use.
+
+16
+00:01:10,584 --> 00:01:15,932
+Forecasting adds the forecast and capacity plan tools, Intraday the tools for the
+
+17
+00:01:15,932 --> 00:01:20,480
+day and for offers, and Adherence the tools for days and exceptions.
+
+18
+00:01:21,230 --> 00:01:25,460
+You tick the agent on the Capabilities tab of an AI profile, and
+
+19
+00:01:25,460 --> 00:01:27,636
+people chat with that profile.
+
+20
+00:01:27,636 --> 00:01:31,020
+AI profiles and the chat have videos of their own.
+
+21
+00:01:35,226 --> 00:01:40,705
+Open Artificial Intelligence, Profiles, and edit the profile your planners chat with.
+
+22
+00:01:40,705 --> 00:01:46,726
+On the Capabilities tab, the Agents section lists Workforce Planning Agent, with what it does.
+
+23
+00:01:49,436 --> 00:01:54,083
+Under Tools, the Workforce category lists the agent's tools one by one, such
+
+24
+00:01:54,083 --> 00:01:58,446
+as Get forecast and Get intraday status, for a profile that should have
+
+25
+00:01:58,446 --> 00:01:59,806
+only some of them.
+
+26
+00:02:00,257 --> 00:02:02,726
+Here, tick Workforce Planning Agent.
+
+27
+00:02:02,726 --> 00:02:06,959
+A note under Tools says how many tools are hidden because an agent
+
+28
+00:02:06,959 --> 00:02:08,958
+you ticked already has them.
+
+29
+00:02:08,958 --> 00:02:09,957
+Click Save.
+
+30
+00:02:14,151 --> 00:02:18,540
+Open the assistant on any admin page, and ask what the forecast is
+
+31
+00:02:18,540 --> 00:02:20,552
+for Support voice tomorrow.
+
+32
+00:02:20,552 --> 00:02:26,221
+It answers with the contacts expected, the handle time and the busiest part of the day.
+
+33
+00:02:31,667 --> 00:02:34,120
+Ask which forecasts the group has.
+
+34
+00:02:34,120 --> 00:02:38,168
+It lists each one with its dates, its model, whether it is a
+
+35
+00:02:38,168 --> 00:02:41,419
+draft or active, and its error against history.
+
+36
+00:02:41,419 --> 00:02:45,897
+Ask for one day, and it gives the intervals with the agents needed.
+
+37
+00:02:46,347 --> 00:02:49,084
+Ask when the capacity plan runs short.
+
+38
+00:02:49,084 --> 00:02:51,386
+It reads the plan week by week:
+
+39
+00:02:51,386 --> 00:02:56,362
+the work, the agents needed and expected, those in training, and the first
+
+40
+00:02:56,362 --> 00:02:57,917
+week that is short.
+
+41
+00:02:58,368 --> 00:03:04,181
+It also reads planning groups, forecast events, capacity plans and adherence rule sets,
+
+42
+00:03:04,181 --> 00:03:07,181
+such as the service goal of Support voice.
+
+43
+00:03:07,181 --> 00:03:10,118
+It can't change them, or make a forecast:
+
+44
+00:03:10,118 --> 00:03:12,118
+those stay on their pages.
+
+45
+00:03:16,312 --> 00:03:18,884
+Ask how today is going for Support voice.
+
+46
+00:03:18,884 --> 00:03:23,099
+It compares the contacts so far with the forecast, and lists the coming
+
+47
+00:03:23,099 --> 00:03:27,642
+intervals where fewer agents are scheduled than needed, with the open offers.
+
+48
+00:03:29,231 --> 00:03:33,347
+When the day runs busy, ask it to reforecast the rest of the day.
+
+49
+00:03:33,347 --> 00:03:37,985
+It scales the remaining intervals as the button on the Intraday page does,
+
+50
+00:03:37,985 --> 00:03:39,841
+and tells you by how much.
+
+51
+00:03:40,291 --> 00:03:45,553
+Ask it to offer extra hours from five to seven for two people, with a note.
+
+52
+00:03:45,553 --> 00:03:49,971
+Before it posts an offer, a card asks you to allow the action.
+
+53
+00:03:49,971 --> 00:03:51,141
+Click Allow.
+
+54
+00:03:57,371 --> 00:04:01,465
+The offer shows on the Intraday page, and under Offers in My Work
+
+55
+00:04:01,465 --> 00:04:03,137
+for the team's workers.
+
+56
+00:04:03,137 --> 00:04:07,115
+Ask the assistant to close it, and no more workers can take it.
+
+57
+00:04:07,115 --> 00:04:08,961
+Places already taken stay.
+
+58
+00:04:13,151 --> 00:04:15,101
+Ask who is out of adherence.
+
+59
+00:04:15,101 --> 00:04:19,515
+The answer names each agent in the teams you manage, with the scheduled
+
+60
+00:04:19,515 --> 00:04:22,151
+activity, the state and the minutes out.
+
+61
+00:04:26,737 --> 00:04:29,038
+Ask how Priya Patel did yesterday.
+
+62
+00:04:29,038 --> 00:04:33,871
+It gives her adherence and conformance, and each stretch out of adherence with
+
+63
+00:04:33,871 --> 00:04:36,747
+the scheduled activity and her actual state.
+
+64
+00:04:37,198 --> 00:04:41,333
+Ask it to record a coaching exception for Priya from two to half
+
+65
+00:04:41,333 --> 00:04:44,582
+past two yesterday, and to compute the day again.
+
+66
+00:04:44,582 --> 00:04:49,248
+The stretch stops counting against her, as with Add Exception on her day.
+
+67
+00:04:50,270 --> 00:04:54,698
+Ask which exceptions the team has this week, and it lists each with
+
+68
+00:04:54,698 --> 00:04:57,549
+its reason, its note and who recorded it.
+
+69
+00:04:57,549 --> 00:05:01,310
+It deletes one when you ask, and that time counts again.
+
+70
+00:05:05,505 --> 00:05:10,516
+With Contact Center Time Tracker on, ask which Time Tracker stage each agent
+
+71
+00:05:10,516 --> 00:05:11,922
+state is kept in.
+
+72
+00:05:11,922 --> 00:05:15,345
+The answer matches the Contact Center Stages page.
+
+73
+00:05:18,097 --> 00:05:22,616
+Ask it to keep Wrap-up in another stage, by the stage's name, and
+
+74
+00:05:22,616 --> 00:05:24,652
+the page is saved for you.
+
+75
+00:05:24,652 --> 00:05:27,197
+It accepts only stages that exist.
+
+76
+00:05:27,648 --> 00:05:32,284
+After turning Workforce on for a contact center that already has agents, ask
+
+77
+00:05:32,284 --> 00:05:36,864
+it to create workers for the agents without one, in the Customer Care team.
+
+78
+00:05:36,864 --> 00:05:39,238
+It answers with how many it created.
+
+79
+00:05:43,440 --> 00:05:46,751
+Open Access Control, Roles, and edit a role.
+
+80
+00:05:46,751 --> 00:05:52,183
+The permission Access AI agent - Workforce Planning Agent lets the people in
+
+81
+00:05:52,183 --> 00:05:54,170
+that role use the agent.
+
+82
+00:05:55,574 --> 00:05:58,248
+Each tool still checks the person.
+
+83
+00:05:58,248 --> 00:06:02,126
+Forecasts, the day and offers need Manage forecasts.
+
+84
+00:06:02,126 --> 00:06:09,014
+Adherence answers need View adherence, and exceptions need Manage adherence rules and exceptions.
+
+85
+00:06:11,014 --> 00:06:15,913
+Tick the Workforce Planning Agent on an assistant, and planners and supervisors ask
+
+86
+00:06:15,913 --> 00:06:19,766
+for the forecast, the day or the adherence they need, and act on
+
+87
+00:06:19,766 --> 00:06:21,032
+it from the chat.
+
+88
+00:06:21,032 --> 00:06:22,464
+Thanks for watching.
+

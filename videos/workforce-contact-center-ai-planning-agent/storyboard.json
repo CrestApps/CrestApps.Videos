@@ -1,0 +1,257 @@
+{
+  "title": "Contact Center Workforce AI Agent: Forecasts, Intraday and Adherence in a Chat",
+  "output": "workforce-contact-center-ai-planning-agent",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Contact Center Workforce AI Agent: Forecasts, Intraday and Adherence in a Chat",
+      "subtitle": "Ask an assistant about the forecast, the day and adherence",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Workforce Planning Agent lets an AI assistant work with contact center forecasts, the day as it happens, and adherence. This video gives an assistant the agent, then asks it about a forecast, runs the day from the chat, and records an adherence exception."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a planning agent",
+      "subtitle": "The answer is one question away",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A planner's questions are spread over many pages: the forecast for tomorrow, the intervals that are short this afternoon, who is out of adherence, and when the capacity plan runs short."
+            },
+            {
+              "id": "why-2",
+              "text": "Each answer means leaving what you were doing, choosing a planning group and a day, and reading a table."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the Workforce Planning Agent answers in the chat from the same records. It makes the change when you ask for it, with the same permissions as the pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One agent, tools by feature, ticked on an AI profile",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Workforce for Contact Center adds one agent, the Workforce Planning Agent: a specialist with its own instructions and tools."
+            },
+            {
+              "id": "how-2",
+              "text": "Its tools follow the features you use. Forecasting adds the forecast and capacity plan tools, Intraday the tools for the day and for offers, and Adherence the tools for days and exceptions."
+            },
+            {
+              "id": "how-3",
+              "text": "You tick the agent on the Capabilities tab of an AI profile, and people chat with that profile. AI profiles and the chat have videos of their own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agent",
+      "subtitle": "Tick it on the Capabilities tab",
+      "short": "agent",
+      "clips": [
+        {
+          "id": "03-agent",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "agent-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your planners chat with. On the Capabilities tab, the Agents section lists Workforce Planning Agent, with what it does."
+            },
+            {
+              "id": "agent-2",
+              "text": "Under Tools, the Workforce category lists the agent's tools one by one, such as Get forecast and Get intraday status, for a profile that should have only some of them."
+            },
+            {
+              "id": "agent-3",
+              "text": "Here, tick Workforce Planning Agent. A note under Tools says how many tools are hidden because an agent you ticked already has them. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about forecasts and capacity",
+      "subtitle": "Forecasts, a day's intervals and the capacity plan",
+      "short": "forecasts",
+      "clips": [
+        {
+          "id": "04-forecasts",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fc-1",
+              "text": "Open the assistant on any admin page, and ask what the forecast is for Support voice tomorrow. It answers with the contacts expected, the handle time and the busiest part of the day."
+            },
+            {
+              "id": "fc-2",
+              "text": "Ask which forecasts the group has. It lists each one with its dates, its model, whether it is a draft or active, and its error against history. Ask for one day, and it gives the intervals with the agents needed."
+            },
+            {
+              "id": "fc-3",
+              "text": "Ask when the capacity plan runs short. It reads the plan week by week: the work, the agents needed and expected, those in training, and the first week that is short."
+            },
+            {
+              "id": "fc-4",
+              "text": "It also reads planning groups, forecast events, capacity plans and adherence rule sets, such as the service goal of Support voice. It can't change them, or make a forecast: those stay on their pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Run the day from the chat",
+      "subtitle": "Status, a reforecast and an offer",
+      "short": "intraday",
+      "clips": [
+        {
+          "id": "05-day",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "day-1",
+              "text": "Ask how today is going for Support voice. It compares the contacts so far with the forecast, and lists the coming intervals where fewer agents are scheduled than needed, with the open offers."
+            },
+            {
+              "id": "day-2",
+              "text": "When the day runs busy, ask it to reforecast the rest of the day. It scales the remaining intervals as the button on the Intraday page does, and tells you by how much."
+            },
+            {
+              "id": "day-3",
+              "text": "Ask it to offer extra hours from five to seven for two people, with a note. Before it posts an offer, a card asks you to allow the action. Click Allow."
+            },
+            {
+              "id": "day-4",
+              "text": "The offer shows on the Intraday page, and under Offers in My Work for the team's workers. Ask the assistant to close it, and no more workers can take it. Places already taken stay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Adherence and exceptions",
+      "subtitle": "Who is out, a worker's day, and time that should not count",
+      "short": "adherence",
+      "clips": [
+        {
+          "id": "06-adherence",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "adh-1",
+              "text": "Ask who is out of adherence. The answer names each agent in the teams you manage, with the scheduled activity, the state and the minutes out."
+            },
+            {
+              "id": "adh-2",
+              "text": "Ask how Priya Patel did yesterday. It gives her adherence and conformance, and each stretch out of adherence with the scheduled activity and her actual state."
+            },
+            {
+              "id": "adh-3",
+              "text": "Ask it to record a coaching exception for Priya from two to half past two yesterday, and to compute the day again. The stretch stops counting against her, as with Add Exception on her day."
+            },
+            {
+              "id": "adh-4",
+              "text": "Ask which exceptions the team has this week, and it lists each with its reason, its note and who recorded it. It deletes one when you ask, and that time counts again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Setup jobs",
+      "subtitle": "Time Tracker stages and workers for agents",
+      "short": "setup",
+      "clips": [
+        {
+          "id": "07-setup",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "stage-1",
+              "text": "With Contact Center Time Tracker on, ask which Time Tracker stage each agent state is kept in. The answer matches the Contact Center Stages page."
+            },
+            {
+              "id": "stage-2",
+              "text": "Ask it to keep Wrap-up in another stage, by the stage's name, and the page is saved for you. It accepts only stages that exist."
+            },
+            {
+              "id": "stage-3",
+              "text": "After turning Workforce on for a contact center that already has agents, ask it to create workers for the agents without one, in the Customer Care team. It answers with how many it created."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may use the agent",
+      "subtitle": "A permission for the agent, and the person's own rights",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. The permission Access AI agent - Workforce Planning Agent lets the people in that role use the agent."
+            },
+            {
+              "id": "perm-2",
+              "text": "Each tool still checks the person. Forecasts, the day and offers need Manage forecasts. Adherence answers need View adherence, and exceptions need Manage adherence rules and exceptions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the Workforce Planning Agent on an assistant, and planners and supervisors ask for the forecast, the day or the adherence they need, and act on it from the chat. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
