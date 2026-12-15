@@ -30,6 +30,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Calendar AI Agents: Book Meetings and Appointments by Chat](videos/ai-agents-calendars-and-appointments) | 5:22 | [https://youtu.be/POwN9YRanXc](https://youtu.be/POwN9YRanXc) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Prices, Stock, Coupons and Shopper Help by Chat](videos/ai-agents-catalog-inventory-and-marketing) | 5:41 | [https://youtu.be/718W4KzL6XI](https://youtu.be/718W4KzL6XI) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center AI Agents: Setup, Supervision and Your Status by Chat](videos/ai-agents-contact-center) | 4:43 | [https://youtu.be/NUoPsg0GUZU](https://youtu.be/NUoPsg0GUZU) | CrestApps/CrestApps.OrchardCore |
+| [Content AI Agents: Pages, Fields, Menus, Media and Redirects by Chat](videos/ai-agents-content-and-media) | 6:38 | [https://youtu.be/DIndzdHXc7k](https://youtu.be/DIndzdHXc7k) | CrestApps/CrestApps.OrchardCore |
 | [CRM AI Agents: Work Activities, Leads and Tickets by Chat](videos/ai-agents-crm-and-customer-service) | 4:45 | [https://youtu.be/DVasQJdrEA8](https://youtu.be/DVasQJdrEA8) | CrestApps/CrestApps.OrchardCore |
 | [Back Office AI Agents: Customers, Accounts and Invoices by Chat](videos/ai-agents-customers-accounts-and-billing) | 5:34 | [https://youtu.be/1zKFx75T5f4](https://youtu.be/1zKFx75T5f4) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Orders, Refunds, Shipments and Bookings by Chat](videos/ai-agents-orders-payments-and-fulfillment) | 5:01 | [https://youtu.be/g9MCOoqLa5M](https://youtu.be/g9MCOoqLa5M) | CrestApps/CrestApps.OrchardCore |
@@ -255,6 +256,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Marketplace and Classifieds: Let Other People Sell on Your Site](videos/marketplace-classifieds) | 8:16 | [https://youtu.be/jopsy233MWw](https://youtu.be/jopsy233MWw) | CrestApps/CrestApps.OrchardCore |
 | [Markets: Sell Abroad in the Shopper's Currency](videos/markets) | 5:20 | [https://youtu.be/PlR1IpEAn8E](https://youtu.be/PlR1IpEAn8E) | CrestApps/CrestApps.OrchardCore |
 | [Memberships: Sell Access and Open Content to Members](videos/memberships) | 4:03 | [https://youtu.be/46pt22gW-pI](https://youtu.be/46pt22gW-pI) | CrestApps/CrestApps.OrchardCore |
+| [Messaging: Route Text Replies by Campaign](videos/messaging-campaign-routing) | 4:04 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Read and Answer Customer Email in the Shared Inbox](videos/messaging-email-inbox) | 4:51 | [https://youtu.be/19xhbRno66o](https://youtu.be/19xhbRno66o) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Email Sending Limits, Warm-Up and the Suppression List](videos/messaging-email-sending-limits-and-suppressions) | 6:38 | [https://youtu.be/cdiHRQfBaTw](https://youtu.be/cdiHRQfBaTw) | CrestApps/CrestApps.OrchardCore |
 | [Messaging: Set Up the Email Channel, Addresses and Entry Points](videos/messaging-email-setup) | 6:57 | [https://youtu.be/vj8AhTR15f0](https://youtu.be/vj8AhTR15f0) | CrestApps/CrestApps.OrchardCore |
