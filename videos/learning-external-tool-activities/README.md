@@ -42,11 +42,10 @@ The recording session completes this section with what it actually did.
 - `04-pick`: the button **Pick From Virtual Warehouse Lab** is pointed at and never clicked (the tool does not exist);
   the return from Deep Linking is a slide.
 - `05-learner`: as `jamie.chen`. **Launch** is pointed at, not clicked while the tool is on. For `ln-3` an
-  administrator session off camera unticks **Enabled** on the tool while the learner's page stays open; the click on
+  administrator session off camera unticks **Can be launched** on the tool while the learner's page stays open; the click on
   **Launch** then lands on the site's own warning page (the recorder follows the link in the same tab) with
   "This activity is not available right now." and **Back to my learning**; the item then shows the same sentence and no
-  button. The tool is turned on again off camera after the clip. The tick is called **Enabled** on the tool's form in
-  this build; the shot list says "Can be launched".
+  button. The tool is turned on again off camera after the clip.
 - `07-automation`: the External Score Received event shows only part of its hint, because the editor panel is short; the
   deployment step's hint is fully on screen. Only one External tools card showed.
 - Length 5.3 minutes.
