@@ -280,7 +280,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Omnichannel Manage Activities in Bulk: Filter, Reassign, Reprioritize and Purge](videos/omnichannel-bulk-activities) | 4:09 | [https://youtu.be/3sWxOIFLPwk](https://youtu.be/3sWxOIFLPwk) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Cadences: Automatic Follow-ups for Quiet Customers](videos/omnichannel-cadences) | 3:42 | [https://youtu.be/lOSM4zqwR7U](https://youtu.be/lOSM4zqwR7U) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Contacts: Tie Every Call and Text to a Person](videos/omnichannel-contacts) | 4:55 | [https://youtu.be/I1dAb4itTlA](https://youtu.be/I1dAb4itTlA) | CrestApps/CrestApps.OrchardCore |
-| [Omnichannel CRM Setup: Leads, Accounts and Opportunities in Minutes](videos/omnichannel-crm-setup) | 5:52 | [https://youtu.be/LuZ6Yjl9ikM](https://youtu.be/LuZ6Yjl9ikM) | CrestApps/CrestApps.OrchardCore |
+| [Omnichannel CRM Setup: Leads, Accounts and Opportunities in Minutes](videos/omnichannel-crm-setup) | 5:52 | [https://youtu.be/h4dPE9riO9w](https://youtu.be/h4dPE9riO9w) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel AI Email: Let an AI Profile Answer and Send Customer Email](videos/omnichannel-email-ai-automation) | 5:47 | [https://youtu.be/wa3zhQVa740](https://youtu.be/wa3zhQVa740) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Leads: Work Prospects and Convert the Ones That Qualify](videos/omnichannel-leads) | 5:33 | [https://youtu.be/QqCau1DKjUo](https://youtu.be/QqCau1DKjUo) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Load Activities: Turn a List of Contacts Into Work](videos/omnichannel-load-activities) | 4:49 | [https://youtu.be/BsTj_FAhpKI](https://youtu.be/BsTj_FAhpKI) | CrestApps/CrestApps.OrchardCore |
