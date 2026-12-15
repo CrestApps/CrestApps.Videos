@@ -1,0 +1,105 @@
+{
+  "title": "Platform AI Agents: Data Connectors, Webhooks, Tenants, Admin Inbox | CrestApps for Orchard Core",
+  "description": "Some admin jobs are plumbing: connect a spreadsheet for reports, tell another system when something happens, find out why it hears nothing. Others are lookups: where is a setting, who changed a page, remind me on Monday. The site comes with AI agents that do these jobs from the admin chat and point to the page that shows the result.\n\nIn this video:\n• Why platform agents, and where each one comes from\n• Give an assistant the Data Connectors, Webhooks, Parent Tenants and Admin Inbox agents\n• Create a media files connection and a data set, and preview it\n• Create a webhook, ping it, and find out why deliveries fail\n• See the tenant hierarchy, and what the Tenant Hierarchy Agent does inside a parent tenant\n• Find an admin page, read the audit trail and send yourself a notification\n• Who may use the agents: a permission per agent",
+  "hashtags": [
+    "OrchardCore",
+    "AI",
+    "AIAgents",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "AI agent",
+    "AI assistant",
+    "admin chat",
+    "data connectors",
+    "data sets",
+    "webhooks",
+    "tenant hierarchy",
+    "multi-tenancy",
+    "audit trail",
+    "notifications",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Artificial Intelligence",
+    "Site Administration and Setup",
+    "Reports and Data"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why platform agents"
+    },
+    {
+      "time": "0:48",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:25",
+      "title": "Give an assistant the agents"
+    },
+    {
+      "time": "2:01",
+      "title": "Connect outside data"
+    },
+    {
+      "time": "2:56",
+      "title": "Webhooks"
+    },
+    {
+      "time": "3:43",
+      "title": "Parent and child tenants"
+    },
+    {
+      "time": "4:25",
+      "title": "The admin's inbox"
+    },
+    {
+      "time": "5:18",
+      "title": "Who may use the agents"
+    },
+    {
+      "time": "5:35",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "Tools, Agents and Connections (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/ai/tools-and-agents"
+    },
+    {
+      "label": "AI tools (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/ai/tools"
+    },
+    {
+      "label": "Tenant Hierarchy (technical guide)",
+      "url": "https://orchardcore.crestapps.com/docs/modules/tenant-hierarchy"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.AI.Agent"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/ai/tools-and-agents.md",
+    "src/CrestApps.Docs/docs/ai/tools.md"
+  ],
+  "length": "5:48",
+  "produced": "2026-12-14"
+}

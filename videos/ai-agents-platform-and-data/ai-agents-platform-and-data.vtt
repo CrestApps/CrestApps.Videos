@@ -1,0 +1,227 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.764
+Some of the site's AI agents work with its data and its neighbors:
+
+00:00:05.764 --> 00:00:11.322
+outside data, webhooks, parent and child tenants, and the admin's daily inbox.
+
+00:00:11.322 --> 00:00:16.020
+This video gives an assistant five of them and puts each to work.
+
+00:00:20.620 --> 00:00:22.573
+Some admin jobs are plumbing.
+
+00:00:22.573 --> 00:00:27.371
+Connect a spreadsheet so reports can read it, tell another system when something
+
+00:00:27.371 --> 00:00:30.440
+happens, find out why it is not hearing anything.
+
+00:00:31.190 --> 00:00:32.657
+Others are lookups:
+
+00:00:32.657 --> 00:00:36.882
+where is this setting, who changed that page, remind me on Monday.
+
+00:00:36.882 --> 00:00:39.640
+Each takes a few screens you rarely open.
+
+00:00:40.390 --> 00:00:44.402
+With the platform agents, you ask in the admin chat, and the assistant
+
+00:00:44.402 --> 00:00:47.570
+does the job and points you to the page that shows it.
+
+00:00:51.770 --> 00:00:56.860
+With the Orchard Core AI Agent feature on, Data Connectors adds the Data
+
+00:00:56.860 --> 00:01:00.840
+Connectors Agent, and Webhooks adds the Webhooks Agent.
+
+00:01:01.590 --> 00:01:03.476
+Tenant Hierarchy adds two:
+
+00:01:03.476 --> 00:01:08.428
+the Parent Tenants Agent on the Default tenant, and the Tenant Hierarchy Agent
+
+00:01:08.428 --> 00:01:11.670
+inside each parent tenant, for its child tenants.
+
+00:01:12.420 --> 00:01:19.897
+The Admin Inbox Agent covers admin pages, the audit trail, notifications, messages, timelines and approvals.
+
+00:01:19.897 --> 00:01:24.160
+The Reports and Report Builder agents have their own video.
+
+00:01:28.361 --> 00:01:35.148
+Open Artificial Intelligence, Profiles, edit Admin Assistant, and open the Capabilities tab.
+
+00:01:35.148 --> 00:01:41.658
+Under Agents, tick Data Connectors Agent, Webhooks Agent, Parent Tenants Agent and Admin
+
+00:01:41.658 --> 00:01:44.081
+Inbox Agent, then click Save.
+
+00:01:53.116 --> 00:01:56.567
+The Tenant Hierarchy Agent is not in this list.
+
+00:01:56.567 --> 00:02:00.866
+It appears on a parent tenant, where the child tenants live.
+
+00:02:05.067 --> 00:02:10.756
+Ask for a media files connection named Demo files, reading the demo data folder.
+
+00:02:10.756 --> 00:02:13.203
+Saving a connection asks first.
+
+00:02:13.203 --> 00:02:16.577
+Allow it, then ask it to test the connection:
+
+00:02:16.577 --> 00:02:18.627
+it finds a readable file.
+
+00:02:29.345 --> 00:02:34.120
+Ask for a data set named Customers from that file, and a preview.
+
+00:02:34.120 --> 00:02:36.676
+The answer shows the first rows.
+
+00:02:36.676 --> 00:02:41.250
+Open Tools, Data Connectors, Data Sets, and preview Customers:
+
+00:02:41.250 --> 00:02:42.595
+the same rows.
+
+00:02:43.046 --> 00:02:46.969
+It also saves HTTP API and Elasticsearch connections.
+
+00:02:46.969 --> 00:02:49.495
+No tool takes a password or key:
+
+00:02:49.495 --> 00:02:53.418
+it gives you the link to the page where you enter it.
+
+00:02:53.418 --> 00:02:55.146
+Deleting asks first.
+
+00:02:59.352 --> 00:03:05.700
+Ask for a webhook named Quality tool that sends AI conversation ended to an example address.
+
+00:03:05.700 --> 00:03:10.299
+It asks first, saves it, and tells you to copy the signing secret
+
+00:03:10.299 --> 00:03:12.242
+from the webhook's page.
+
+00:03:16.596 --> 00:03:18.548
+Open Settings, Webhooks:
+
+00:03:18.548 --> 00:03:20.435
+Quality tool is listed.
+
+00:03:20.435 --> 00:03:24.143
+Ask the agent to send it a test ping, and allow it.
+
+00:03:24.143 --> 00:03:28.696
+The receiver can't be reached from this site, so the ping fails.
+
+00:03:30.417 --> 00:03:33.382
+Ask why the receiver is not getting events.
+
+00:03:33.382 --> 00:03:39.312
+It lists the deliveries with their error, which is what the webhook's Deliveries page shows.
+
+00:03:39.312 --> 00:03:42.277
+Rotating the secret and deleting ask first.
+
+00:03:46.478 --> 00:03:48.554
+Ask for the tenant hierarchy.
+
+00:03:48.554 --> 00:03:54.188
+The Parent Tenants Agent lists the parent tenants with their children, orphaned children,
+
+00:03:54.188 --> 00:03:57.035
+and the tenants that could become parents.
+
+00:03:57.035 --> 00:04:00.178
+Multi-Tenancy, Tenant Hierarchy shows the same.
+
+00:04:00.629 --> 00:04:04.993
+It makes a tenant a parent, suspends or resumes a parent with its
+
+00:04:04.993 --> 00:04:07.820
+children, and moves or detaches a child.
+
+00:04:07.820 --> 00:04:11.569
+Removing a parent asks first, and needs its exact name.
+
+00:04:12.019 --> 00:04:17.778
+Inside a parent tenant, the Tenant Hierarchy Agent creates child tenants, turns their
+
+00:04:17.778 --> 00:04:21.385
+features on or off, and decides who may enter them.
+
+00:04:21.385 --> 00:04:24.739
+The Tenant Hierarchy videos show those screens.
+
+00:04:28.928 --> 00:04:31.264
+Ask where webhooks are set up.
+
+00:04:31.264 --> 00:04:37.038
+The Admin Inbox Agent searches the admin menu and answers with the path and a link.
+
+00:04:40.133 --> 00:04:42.464
+Ask who changed content today.
+
+00:04:42.464 --> 00:04:44.471
+It reads the audit trail:
+
+00:04:44.471 --> 00:04:46.866
+Jamie published Shipping times.
+
+00:04:46.866 --> 00:04:50.233
+Open Audit Trail, and the event is at the top.
+
+00:04:50.685 --> 00:04:53.251
+Ask for the details of that event.
+
+00:04:53.251 --> 00:04:55.560
+The agent reads the one event:
+
+00:04:55.560 --> 00:04:59.280
+the article, its version, who published it and when.
+
+00:04:59.280 --> 00:05:03.065
+On the Audit Trail page, View Details shows the same.
+
+00:05:03.517 --> 00:05:07.867
+It also sends a notification, an email or a text message after you
+
+00:05:07.867 --> 00:05:10.223
+allow it, to the person you name.
+
+00:05:10.223 --> 00:05:14.936
+With Timeline and Approvals on, it adds notes to a record's timeline and
+
+00:05:14.936 --> 00:05:17.897
+decides approval requests, only as you say.
+
+00:05:22.092 --> 00:05:25.283
+Open Access Control, Roles, and edit a role.
+
+00:05:25.283 --> 00:05:30.070
+Access AI agent - Webhooks Agent and the other agents each have their
+
+00:05:30.070 --> 00:05:34.792
+own permission, and their tools still check the person's own rights.
+
+00:05:36.792 --> 00:05:42.497
+Give the platform agents to your administrators' assistant, and connect data, check webhooks,
+
+00:05:42.497 --> 00:05:45.494
+see the tenants and clear the inbox by asking.
+
+00:05:45.494 --> 00:05:46.992
+Thanks for watching.
+
