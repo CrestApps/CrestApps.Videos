@@ -1,32 +1,32 @@
 WEBVTT
 
-00:00:03.203 --> 00:00:07.649
+00:00:03.210 --> 00:00:07.768
 A formula that uses an aggregate function, such as SUM or COUNT, is
 
-00:00:07.649 --> 00:00:09.902
+00:00:07.768 --> 00:00:10.078
 worked out once for each group.
 
-00:00:09.902 --> 00:00:12.703
+00:00:10.078 --> 00:00:12.950
 This report counts calls for each queue.
 
-00:00:13.933 --> 00:00:17.827
+00:00:13.400 --> 00:00:17.303
 The answer rate adds one for each call that has an answer time,
 
-00:00:17.827 --> 00:00:20.141
+00:00:17.303 --> 00:00:19.622
 and divides by the number of calls.
 
-00:00:20.141 --> 00:00:24.769
+00:00:19.622 --> 00:00:24.261
 Inside such a formula, every field must be inside an aggregate function, and
 
-00:00:24.769 --> 00:00:26.913
+00:00:24.261 --> 00:00:26.410
 Check tells you when one is not.
 
-00:00:27.367 --> 00:00:31.662
+00:00:26.861 --> 00:00:31.251
 Apply it, drag it onto Columns, and give it the format P zero,
 
-00:00:31.662 --> 00:00:33.809
+00:00:31.251 --> 00:00:33.446
 so it shows as a percentage.
 
-00:00:33.809 --> 00:00:35.957
+00:00:33.446 --> 00:00:35.641
 Each queue now has its rate.
 
