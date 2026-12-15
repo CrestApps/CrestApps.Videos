@@ -1,0 +1,119 @@
+{
+  "name": "AdminAssistantSidePanelSeed",
+  "displayName": "Admin assistant side panel and AI agents seed",
+  "description": "Seed for the videos ai-admin-assistant-side-panel and ai-agents-ai-setup: features, the Page type, two pages and the role AI managers. The AI profile and the deployment Contoso chat are made in prepare (see shots.md).",
+  "author": "CrestApps",
+  "website": "https://orchardcore.crestapps.com",
+  "version": "1.0.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "feature",
+      "enable": [
+        "OrchardCore.Contents",
+        "OrchardCore.ContentTypes",
+        "OrchardCore.Title",
+        "OrchardCore.Autoroute",
+        "OrchardCore.Html",
+        "OrchardCore.Roles",
+        "OrchardCore.Indexing",
+        "CrestApps.OrchardCore.AI",
+        "CrestApps.OrchardCore.OpenAI.Azure",
+        "CrestApps.OrchardCore.AI.Chat",
+        "CrestApps.OrchardCore.AI.Agent",
+        "CrestApps.OrchardCore.AI.Chat.AdminWidget",
+        "CrestApps.OrchardCore.Reports",
+        "CrestApps.OrchardCore.AI.Chat.Analytics",
+        "CrestApps.OrchardCore.AI.Mcp",
+        "CrestApps.OrchardCore.AI.DataSources"
+      ],
+      "disable": []
+    },
+    {
+      "name": "ContentDefinition",
+      "ContentTypes": [
+        {
+          "Name": "Page",
+          "DisplayName": "Page",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": true,
+              "Versionable": true,
+              "Securable": true
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": { "ContentTypePartSettings": { "Position": "0" } }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": { "Position": "1" },
+                "AutoroutePartSettings": { "Pattern": "{{ ContentItem | display_text | slugify }}", "AllowCustomPath": true }
+              }
+            },
+            {
+              "PartName": "HtmlBodyPart",
+              "Name": "HtmlBodyPart",
+              "Settings": { "ContentTypePartSettings": { "Position": "2" } }
+            }
+          ]
+        }
+      ],
+      "ContentParts": []
+    },
+    {
+      "name": "content",
+      "data": [
+        {
+          "ContentItemId": "4sidepanelspringsale000000",
+          "ContentItemVersionId": "4sidepanelspringsale00000v1",
+          "ContentType": "Page",
+          "DisplayText": "Spring sale: twenty percent off every garden tool from the first to the fifteenth of April",
+          "Latest": true,
+          "Published": true,
+          "Owner": "",
+          "Author": "admin",
+          "TitlePart": { "Title": "Spring sale: twenty percent off every garden tool from the first to the fifteenth of April" },
+          "AutoroutePart": { "Path": "spring-sale", "SetHomepage": false },
+          "HtmlBodyPart": {
+            "Html": "<p>From 1 to 15 April, every garden tool in the Contoso store is 20 percent off: spades, rakes, pruning shears and hoses.</p><p>Orders over 50 dollars ship free during the sale. Store pickup is free as always.</p><p>Questions? Call the Contoso store at 555-0100 or write to sales@example.com.</p>"
+          }
+        },
+        {
+          "ContentItemId": "4sidepanelaboutcontoso0000",
+          "ContentItemVersionId": "4sidepanelaboutcontoso000v1",
+          "ContentType": "Page",
+          "DisplayText": "About Contoso",
+          "Latest": true,
+          "Published": true,
+          "Owner": "",
+          "Author": "admin",
+          "TitlePart": { "Title": "About Contoso" },
+          "AutoroutePart": { "Path": "about", "SetHomepage": false },
+          "HtmlBodyPart": {
+            "Html": "<p>Contoso sells garden tools and outdoor furniture from its store in Springfield, open Monday to Saturday, 9:00 to 18:00.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Roles",
+      "Roles": [
+        {
+          "Name": "AI managers",
+          "Description": "Staff who look after the site's AI assistants.",
+          "Permissions": []
+        }
+      ]
+    }
+  ]
+}
