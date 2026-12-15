@@ -1,0 +1,249 @@
+{
+  "title": "Messaging: Routing Rules",
+  "output": "messaging-routing-rules",
+  "spoken": {},
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Messaging: Routing Rules",
+      "subtitle": "Give unowned conversations to an agent",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A conversation nobody owns waits until someone claims it. This video shows how routing rules give those conversations to an agent automatically: how to add a rule, when it applies, which conversations it takes, and how to read the list of rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why routing rules",
+      "subtitle": "No reply waits unnoticed",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A text that a workflow or a broadcast sends has no agent behind it. When the contact replies, the reply lands in a conversation that belongs to nobody."
+            },
+            {
+              "id": "why-2",
+              "text": "It waits in the inbox until someone notices it and claims it, and a lead can go cold in the meantime."
+            },
+            {
+              "id": "why-3",
+              "text": "A routing rule gives that conversation to an agent the moment it needs one, and tells the agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Rules, tried in order",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Rules are on the Routing Rules page of the Messaging menu, for people with the Manage messaging routing rules permission."
+            },
+            {
+              "id": "how-2",
+              "text": "Each rule says when it applies, which conversations it takes, and who gets them. A rule has four cards for this."
+            },
+            {
+              "id": "how-3",
+              "text": "Rules are tried from the lowest order up. The first rule that applies and finds an agent assigns the conversation, and the rest are skipped."
+            },
+            {
+              "id": "how-4",
+              "text": "When no rule assigns a conversation, it stays where it was. A conversation that already has an agent is never touched."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add a rule",
+      "subtitle": "Name, order and enabled",
+      "short": "Add a rule",
+      "clips": [
+        {
+          "id": "03-general",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "gen-1",
+              "text": "Open Messaging, Routing Rules. The page lists the rules in the order they are tried. Click Add Routing Rule."
+            },
+            {
+              "id": "gen-2",
+              "text": "On the General card, enter a Name. Agents see it on the conversation, so choose one that makes sense to them, here Lead replies to sales. The Description is a note for administrators."
+            },
+            {
+              "id": "gen-3",
+              "text": "Order is the rule's place among the rules, and the lowest number is tried first. Leave gaps, such as ten, twenty and thirty, so a rule fits between two others later."
+            },
+            {
+              "id": "gen-4",
+              "text": "Enabled is ticked for a rule you add. A disabled rule is never tried, so clear the box to rest a rule while you test another, instead of deleting it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "When the rule applies",
+      "subtitle": "Four moments",
+      "short": "When the rule applies",
+      "clips": [
+        {
+          "id": "04-when",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "when-1",
+              "text": "The When the Rule Applies card lists four moments, and a rule is tried only at the ones you tick. A contact replies to a conversation nobody owns covers replies to texts that a workflow or a broadcast sent."
+            },
+            {
+              "id": "when-2",
+              "text": "A contact starts a new conversation covers a first message to a number whose entry point sends it to a queue or to nobody. A number that belongs to one agent keeps sending its texts to that agent."
+            },
+            {
+              "id": "when-3",
+              "text": "A workflow or broadcast starts a conversation without an agent assigns the conversation as soon as the message goes out. Leave it off to assign only the conversations that contacts answer."
+            },
+            {
+              "id": "when-4",
+              "text": "A contact's message is still waiting for a person tries the rule again every minute, once the message has waited for the Wait in minutes below it. Keep it on, so a conversation that found nobody goes to the first agent who arrives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Conversations the rule takes",
+      "subtitle": "Channels, numbers, queues and campaigns",
+      "short": "Conversations the rule takes",
+      "clips": [
+        {
+          "id": "05-scope",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "scope-1",
+              "text": "The Conversations the Rule Takes card limits a rule. A list left empty takes every value, so a rule with every list empty takes every conversation."
+            },
+            {
+              "id": "scope-2",
+              "text": "Channels chooses the channels, such as SMS. Business numbers and addresses chooses the numbers your customers wrote to, which gives each of your numbers its own team. Choose the Sales line."
+            },
+            {
+              "id": "scope-3",
+              "text": "Queues chooses the queue that owns the conversation. Campaigns chooses the campaign it came from, and appears when the site has campaigns. To empty a list, open it and click Deselect All."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Who gets it, and save",
+      "subtitle": "A team, in turn",
+      "clips": [
+        {
+          "id": "06-who",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "On the Who Gets the Conversation card, Agents chooses where the eligible agents come from, and Pick chooses how one of them is picked. Another video covers every choice."
+            },
+            {
+              "id": "who-2",
+              "text": "Here, choose Members of teams, pick the Sales team, and keep Round robin. Click Save, and the rule joins the list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "See the rule work",
+      "subtitle": "Assigned, and said so in the thread",
+      "short": "See the rule work",
+      "clips": [
+        {
+          "id": "07-result",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "res-1",
+              "text": "A customer texts the Sales line. The rule gives the conversation to Priya Patel, who is told as with any conversation assigned to her."
+            },
+            {
+              "id": "res-2",
+              "text": "The thread says Assigned to Priya Patel by the routing rule Lead replies to sales, with the time, so everyone who opens the conversation knows how it got there."
+            },
+            {
+              "id": "res-3",
+              "text": "A conversation that belongs to a queue stays the queue's, so supervisors still find it under the department. One that belongs to no queue becomes the agent's own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Read the list of rules",
+      "subtitle": "Badges, search, edit and delete",
+      "clips": [
+        {
+          "id": "08-list",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Back on the Routing Rules page, each rule shows who can get its conversations, how an agent is picked, and its order. A rule that assigns at send shows At send, and a rule that is off shows Disabled."
+            },
+            {
+              "id": "list-2",
+              "text": "Search finds a rule by name, Edit opens it, and Delete removes it after you confirm. To move rules to another site, a deployment plan has a Messaging routing rules step."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Add a rule, say when it applies and which conversations it takes, and no reply waits unnoticed. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

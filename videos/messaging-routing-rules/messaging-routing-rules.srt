@@ -1,0 +1,304 @@
+1
+00:00:01,000 --> 00:00:04,609
+A conversation nobody owns waits until someone claims it.
+
+2
+00:00:04,609 --> 00:00:09,880
+This video shows how routing rules give those conversations to an agent automatically:
+
+3
+00:00:09,880 --> 00:00:14,177
+how to add a rule, when it applies, which conversations it takes, and
+
+4
+00:00:14,177 --> 00:00:16,240
+how to read the list of rules.
+
+5
+00:00:20,840 --> 00:00:25,468
+A text that a workflow or a broadcast sends has no agent behind it.
+
+6
+00:00:25,468 --> 00:00:31,110
+When the contact replies, the reply lands in a conversation that belongs to nobody.
+
+7
+00:00:31,860 --> 00:00:35,828
+It waits in the inbox until someone notices it and claims it, and
+
+8
+00:00:35,828 --> 00:00:38,120
+a lead can go cold in the meantime.
+
+9
+00:00:38,870 --> 00:00:43,302
+A routing rule gives that conversation to an agent the moment it needs
+
+10
+00:00:43,302 --> 00:00:45,110
+one, and tells the agent.
+
+11
+00:00:49,310 --> 00:00:53,265
+Rules are on the Routing Rules page of the Messaging menu, for people
+
+12
+00:00:53,265 --> 00:00:56,270
+with the Manage messaging routing rules permission.
+
+13
+00:00:57,020 --> 00:01:02,222
+Each rule says when it applies, which conversations it takes, and who gets them.
+
+14
+00:01:02,222 --> 00:01:04,460
+A rule has four cards for this.
+
+15
+00:01:05,210 --> 00:01:07,916
+Rules are tried from the lowest order up.
+
+16
+00:01:07,916 --> 00:01:12,636
+The first rule that applies and finds an agent assigns the conversation, and
+
+17
+00:01:12,636 --> 00:01:14,190
+the rest are skipped.
+
+18
+00:01:14,940 --> 00:01:19,062
+When no rule assigns a conversation, it stays where it was.
+
+19
+00:01:19,062 --> 00:01:23,120
+A conversation that already has an agent is never touched.
+
+20
+00:01:27,300 --> 00:01:29,480
+Open Messaging, Routing Rules.
+
+21
+00:01:29,480 --> 00:01:33,054
+The page lists the rules in the order they are tried.
+
+22
+00:01:33,054 --> 00:01:34,810
+Click Add Routing Rule.
+
+23
+00:01:37,355 --> 00:01:39,745
+On the General card, enter a Name.
+
+24
+00:01:39,745 --> 00:01:44,167
+Agents see it on the conversation, so choose one that makes sense to
+
+25
+00:01:44,167 --> 00:01:46,497
+them, here Lead replies to sales.
+
+26
+00:01:46,497 --> 00:01:49,545
+The Description is a note for administrators.
+
+27
+00:01:49,998 --> 00:01:55,676
+Order is the rule's place among the rules, and the lowest number is tried first.
+
+28
+00:01:55,676 --> 00:02:01,618
+Leave gaps, such as ten, twenty and thirty, so a rule fits between two others later.
+
+29
+00:02:02,069 --> 00:02:04,544
+Enabled is ticked for a rule you add.
+
+30
+00:02:04,544 --> 00:02:08,229
+A disabled rule is never tried, so clear the box to rest a
+
+31
+00:02:08,229 --> 00:02:11,569
+rule while you test another, instead of deleting it.
+
+32
+00:02:15,742 --> 00:02:19,760
+The When the Rule Applies card lists four moments, and a rule is
+
+33
+00:02:19,760 --> 00:02:21,942
+tried only at the ones you tick.
+
+34
+00:02:21,942 --> 00:02:26,648
+A contact replies to a conversation nobody owns covers replies to texts that
+
+35
+00:02:26,648 --> 00:02:28,772
+a workflow or a broadcast sent.
+
+36
+00:02:29,223 --> 00:02:33,715
+A contact starts a new conversation covers a first message to a number
+
+37
+00:02:33,715 --> 00:02:37,084
+whose entry point sends it to a queue or to nobody.
+
+38
+00:02:37,084 --> 00:02:41,753
+A number that belongs to one agent keeps sending its texts to that agent.
+
+39
+00:02:42,205 --> 00:02:47,653
+A workflow or broadcast starts a conversation without an agent assigns the conversation
+
+40
+00:02:47,653 --> 00:02:49,879
+as soon as the message goes out.
+
+41
+00:02:49,879 --> 00:02:54,155
+Leave it off to assign only the conversations that contacts answer.
+
+42
+00:02:54,605 --> 00:02:59,095
+A contact's message is still waiting for a person tries the rule again
+
+43
+00:02:59,095 --> 00:03:03,879
+every minute, once the message has waited for the Wait in minutes below it.
+
+44
+00:03:03,879 --> 00:03:09,195
+Keep it on, so a conversation that found nobody goes to the first agent who arrives.
+
+45
+00:03:13,402 --> 00:03:17,099
+The Conversations the Rule Takes card limits a rule.
+
+46
+00:03:17,099 --> 00:03:21,434
+A list left empty takes every value, so a rule with every list
+
+47
+00:03:21,434 --> 00:03:23,792
+empty takes every conversation.
+
+48
+00:03:24,250 --> 00:03:27,066
+Channels chooses the channels, such as SMS.
+
+49
+00:03:27,066 --> 00:03:32,412
+Business numbers and addresses chooses the numbers your customers wrote to, which gives
+
+50
+00:03:32,412 --> 00:03:34,711
+each of your numbers its own team.
+
+51
+00:03:34,711 --> 00:03:36,320
+Choose the Sales line.
+
+52
+00:03:36,772 --> 00:03:40,441
+Queues chooses the queue that owns the conversation.
+
+53
+00:03:40,441 --> 00:03:46,196
+Campaigns chooses the campaign it came from, and appears when the site has campaigns.
+
+54
+00:03:46,196 --> 00:03:49,612
+To empty a list, open it and click Deselect All.
+
+55
+00:03:53,738 --> 00:03:58,875
+On the Who Gets the Conversation card, Agents chooses where the eligible agents
+
+56
+00:03:58,875 --> 00:04:02,501
+come from, and Pick chooses how one of them is picked.
+
+57
+00:04:02,501 --> 00:04:04,918
+Another video covers every choice.
+
+58
+00:04:05,391 --> 00:04:10,548
+Here, choose Members of teams, pick the Sales team, and keep Round robin.
+
+59
+00:04:10,548 --> 00:04:13,551
+Click Save, and the rule joins the list.
+
+60
+00:04:17,782 --> 00:04:20,001
+A customer texts the Sales line.
+
+61
+00:04:20,001 --> 00:04:24,264
+The rule gives the conversation to Priya Patel, who is told as with
+
+62
+00:04:24,264 --> 00:04:26,542
+any conversation assigned to her.
+
+63
+00:04:30,311 --> 00:04:34,790
+The thread says Assigned to Priya Patel by the routing rule Lead replies
+
+64
+00:04:34,790 --> 00:04:40,131
+to sales, with the time, so everyone who opens the conversation knows how it got there.
+
+65
+00:04:40,594 --> 00:04:45,568
+A conversation that belongs to a queue stays the queue's, so supervisors still
+
+66
+00:04:45,568 --> 00:04:47,640
+find it under the department.
+
+67
+00:04:47,640 --> 00:04:51,134
+One that belongs to no queue becomes the agent's own.
+
+68
+00:04:55,296 --> 00:04:59,301
+Back on the Routing Rules page, each rule shows who can get its
+
+69
+00:04:59,301 --> 00:05:02,725
+conversations, how an agent is picked, and its order.
+
+70
+00:05:02,725 --> 00:05:06,440
+A rule that assigns at send shows At send, and a rule that
+
+71
+00:05:06,440 --> 00:05:08,066
+is off shows Disabled.
+
+72
+00:05:08,523 --> 00:05:13,993
+Search finds a rule by name, Edit opens it, and Delete removes it after you confirm.
+
+73
+00:05:13,993 --> 00:05:19,463
+To move rules to another site, a deployment plan has a Messaging routing rules step.
+
+74
+00:05:21,463 --> 00:05:25,934
+Add a rule, say when it applies and which conversations it takes, and
+
+75
+00:05:25,934 --> 00:05:27,782
+no reply waits unnoticed.
+
+76
+00:05:27,782 --> 00:05:29,333
+Thanks for watching.
+

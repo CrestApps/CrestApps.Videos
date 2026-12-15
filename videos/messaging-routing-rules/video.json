@@ -1,0 +1,98 @@
+{
+  "title": "Messaging Routing Rules: Give Unowned Conversations to an Agent | CrestApps for Orchard Core",
+  "description": "A conversation nobody owns waits in the inbox until someone claims it: the reply to a workflow's text, the answer to a broadcast, a text to a department number. Messaging routing rules in CrestApps for Orchard Core give those conversations to an agent automatically. Each rule says when it applies, which conversations it takes and who gets them; rules are tried from the lowest order up, and the thread says which rule assigned the conversation.\n\nIn this video:\n• Why routing rules, and how rules are tried in order\n• Adding a rule: name, description, order and enabled\n• When the rule applies: the four moments and the wait\n• Conversations the rule takes: channels, business numbers, queues and campaigns\n• Who gets the conversation, and saving the rule\n• Seeing a rule assign a conversation, and what the thread says\n• Reading the list of rules: badges, search, edit and delete",
+  "hashtags": [
+    "OrchardCore",
+    "SMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "messaging routing rules",
+    "conversation routing",
+    "SMS",
+    "shared inbox",
+    "round robin",
+    "contact center",
+    "workflow texts",
+    "broadcasts",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Messaging and SMS",
+    "Contact Center"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why routing rules"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:24",
+      "title": "Add a rule"
+    },
+    {
+      "time": "2:12",
+      "title": "When the rule applies"
+    },
+    {
+      "time": "3:10",
+      "title": "Conversations the rule takes"
+    },
+    {
+      "time": "3:50",
+      "title": "Who gets it, and save"
+    },
+    {
+      "time": "4:14",
+      "title": "See the rule work"
+    },
+    {
+      "time": "4:52",
+      "title": "Read the list of rules"
+    },
+    {
+      "time": "5:20",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: Messaging routing rules",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/messaging-routing-rules"
+    },
+    {
+      "label": "Technical guide: Messaging workspace",
+      "url": "https://orchardcore.crestapps.com/docs/omnichannel/messaging-workspace"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Omnichannel.Messaging"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/messaging-routing-rules.md",
+    "src/CrestApps.Docs/docs/user-manual/messaging.md",
+    "src/CrestApps.Docs/docs/omnichannel/messaging-workspace.md"
+  ],
+  "length": "5:30"
+}
