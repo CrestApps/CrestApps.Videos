@@ -1,44 +1,48 @@
 1
-00:00:03,179 --> 00:00:06,123
-To bring reports onto a site, import them.
+00:00:03,203 --> 00:00:08,033
+To take reports from a site, open Tools, Deployments, and add the step
 
 2
-00:00:06,123 --> 00:00:11,521
-Under Tools, Deployments, JSON Import takes a recipe with the Report Designs step,
+00:00:08,033 --> 00:00:10,766
+Designed Reports and Views to a plan.
 
 3
-00:00:11,521 --> 00:00:15,079
-and Package Import takes the same in a package file.
+00:00:10,766 --> 00:00:14,834
+Include all reports and views, or pick the ones to export.
 
 4
-00:00:15,531 --> 00:00:16,650
-Click Import.
+00:00:14,834 --> 00:00:17,313
+The views they read go with them.
 
 5
-00:00:16,650 --> 00:00:19,890
-The import matches each report by its identifier:
+00:00:29,840 --> 00:00:34,630
+On the other site, Tools, Deployments has JSON Import and Package Import.
 
 6
-00:00:19,890 --> 00:00:24,190
-a report that exists is replaced, and one that does not is created,
+00:00:34,630 --> 00:00:35,782
+Click Import.
 
 7
-00:00:24,190 --> 00:00:26,841
-so the same file can be imported again.
+00:00:35,782 --> 00:00:40,026
+A report that exists there is replaced, and one that does not is
 
 8
-00:00:26,841 --> 00:00:29,021
-Share links are never imported.
+00:00:40,026 --> 00:00:43,300
+created, so the same file can be imported again.
 
 9
-00:00:29,473 --> 00:00:33,195
-The reports and their groups are now in the Report Builder.
+00:00:43,753 --> 00:00:47,304
+The reports and their groups are in the Report Builder.
 
 10
-00:00:33,195 --> 00:00:36,974
+00:00:47,304 --> 00:00:51,147
 Each one keeps its owner when a user with the same user name
 
 11
-00:00:36,974 --> 00:00:41,613
+00:00:51,147 --> 00:00:55,863
 exists on the site, and belongs to the person who ran the import otherwise.
+
+12
+00:00:55,863 --> 00:00:57,843
+Share links are never moved.
 

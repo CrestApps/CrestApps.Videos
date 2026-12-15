@@ -1,170 +1,218 @@
 WEBVTT
 
-00:00:01.000 --> 00:00:04.793
+00:00:01.000 --> 00:00:04.778
 This video is for the person who looks after the Report Builder:
 
-00:00:04.793 --> 00:00:08.749
+00:00:04.778 --> 00:00:08.718
 who may build and see reports, how to move reports to another site,
 
-00:00:08.749 --> 00:00:13.410
+00:00:08.718 --> 00:00:13.360
 what the limits mean on large data, and what to do when something does not work.
 
-00:00:17.983 --> 00:00:21.189
+00:00:17.960 --> 00:00:21.389
+A report reads the data of the site with the access of its
+
+00:00:21.389 --> 00:00:24.390
+owner, and shows it to everyone it is shared with.
+
+00:00:25.140 --> 00:00:29.292
+So who may build, who may see everything, and who may share with
+
+00:00:29.292 --> 00:00:32.080
+the public are three different decisions.
+
+00:00:32.830 --> 00:00:35.164
+Reports are also work worth keeping:
+
+00:00:35.164 --> 00:00:38.665
+they move from a test site to the live one, and they must
+
+00:00:38.665 --> 00:00:40.610
+stay quick as the data grows.
+
+00:00:44.810 --> 00:00:48.942
+Permissions are given to roles, under Access Control, Roles.
+
+00:00:48.942 --> 00:00:51.070
+The Report Builder has five.
+
+00:00:51.820 --> 00:00:56.918
+Reports travel in a deployment plan, with the step Designed Reports and Views,
+
+00:00:56.918 --> 00:01:00.560
+and arrive through an import under Tools, Deployments.
+
+00:01:01.310 --> 00:01:03.596
+Limits on rows protect the site.
+
+00:01:03.596 --> 00:01:08.770
+They are set in the site's configuration, and a report says when it reaches one.
+
+00:01:12.971 --> 00:01:16.218
 Open Access Control, Roles, and edit a role.
 
-00:00:21.189 --> 00:00:24.267
+00:01:16.218 --> 00:01:19.335
 Search its permissions for custom reports.
 
-00:00:24.267 --> 00:00:29.397
+00:01:19.335 --> 00:01:24.530
 Build reports and manage own custom reports and views lets a person design
 
-00:00:29.397 --> 00:00:33.053
+00:01:24.530 --> 00:01:28.231
 reports and views, and change and delete their own.
 
-00:00:33.505 --> 00:00:38.417
+00:01:28.682 --> 00:01:33.595
 View all custom reports lets a person run every report, whoever owns it.
 
-00:00:38.417 --> 00:00:43.582
+00:01:33.595 --> 00:01:38.759
 Manage all custom reports and views lets them change and delete every report
 
-00:00:43.582 --> 00:00:47.235
+00:01:38.759 --> 00:01:42.412
 and view, and it includes the two permissions above.
 
-00:00:47.686 --> 00:00:52.374
+00:01:42.863 --> 00:01:47.577
 Share custom reports publicly and through share links is the one that lets
 
-00:00:52.374 --> 00:00:56.946
+00:01:47.577 --> 00:01:52.173
 a person share a report with the Anonymous role, and create share links.
 
-00:00:57.405 --> 00:00:59.361
+00:01:52.624 --> 00:01:54.600
 Search for report groups.
 
-00:00:59.361 --> 00:01:05.859
+00:01:54.600 --> 00:02:01.163
 Manage report groups lets a person create, change and delete the groups reports are listed under.
 
-00:01:05.859 --> 00:01:09.265
+00:02:01.163 --> 00:02:04.604
 Manage all custom reports and views includes it.
 
-00:01:13.460 --> 00:01:18.295
+00:02:08.797 --> 00:02:13.799
 This is the Reports menu of a person whose role has none of these permissions.
 
-00:01:18.295 --> 00:01:22.440
+00:02:13.799 --> 00:02:18.087
 It lists the reports they may run, but there is no Report Builder.
 
-00:01:24.126 --> 00:01:30.056
-In the role, tick Build reports and manage own custom reports and views, and save.
+00:02:19.691 --> 00:02:25.521
+In the role, check Build reports and manage own custom reports and views, and save.
 
-00:01:31.616 --> 00:01:37.052
-Now the same person has Report Builder under Reports, and builds reports of their own.
+00:02:27.123 --> 00:02:31.655
+After signing in again, the same person has Report Builder under Reports, and
 
-00:01:37.052 --> 00:01:41.956
+00:02:31.655 --> 00:02:33.511
+builds reports of their own.
+
+00:02:33.511 --> 00:02:38.043
 They see their own reports, and the ones shared with them, and no one else's.
 
-00:01:46.135 --> 00:01:49.079
-To bring reports onto a site, import them.
+00:02:42.246 --> 00:02:47.076
+To take reports from a site, open Tools, Deployments, and add the step
 
-00:01:49.079 --> 00:01:54.477
-Under Tools, Deployments, JSON Import takes a recipe with the Report Designs step,
+00:02:47.076 --> 00:02:49.809
+Designed Reports and Views to a plan.
 
-00:01:54.477 --> 00:01:58.035
-and Package Import takes the same in a package file.
+00:02:49.809 --> 00:02:53.877
+Include all reports and views, or pick the ones to export.
 
-00:01:58.487 --> 00:01:59.606
+00:02:53.877 --> 00:02:56.356
+The views they read go with them.
+
+00:03:08.883 --> 00:03:13.673
+On the other site, Tools, Deployments has JSON Import and Package Import.
+
+00:03:13.673 --> 00:03:14.825
 Click Import.
 
-00:01:59.606 --> 00:02:02.846
-The import matches each report by its identifier:
+00:03:14.825 --> 00:03:19.069
+A report that exists there is replaced, and one that does not is
 
-00:02:02.846 --> 00:02:07.146
-a report that exists is replaced, and one that does not is created,
+00:03:19.069 --> 00:03:22.343
+created, so the same file can be imported again.
 
-00:02:07.146 --> 00:02:09.797
-so the same file can be imported again.
+00:03:22.795 --> 00:03:26.347
+The reports and their groups are in the Report Builder.
 
-00:02:09.797 --> 00:02:11.977
-Share links are never imported.
-
-00:02:12.429 --> 00:02:16.151
-The reports and their groups are now in the Report Builder.
-
-00:02:16.151 --> 00:02:19.931
+00:03:26.347 --> 00:03:30.190
 Each one keeps its owner when a user with the same user name
 
-00:02:19.931 --> 00:02:24.569
+00:03:30.190 --> 00:03:34.906
 exists on the site, and belongs to the person who ran the import otherwise.
 
-00:02:28.769 --> 00:02:33.039
+00:03:34.906 --> 00:03:36.885
+Share links are never moved.
+
+00:03:41.085 --> 00:03:45.356
 The builder reads each data set in batches and never holds a whole
 
-00:02:33.039 --> 00:02:34.522
+00:03:45.356 --> 00:03:46.839
 data set in memory.
 
-00:02:34.522 --> 00:02:39.979
+00:03:46.839 --> 00:03:52.295
 Big joins and totals use temporary files on the server, so they are slower, not wrong.
 
-00:02:40.729 --> 00:02:44.492
+00:03:53.045 --> 00:03:56.735
 A report that reads more rows than the limit says so with a
 
-00:02:44.492 --> 00:02:47.908
+00:03:56.735 --> 00:04:00.084
 warning, and the numbers cover only the rows it read.
 
-00:02:47.908 --> 00:02:51.961
+00:04:00.084 --> 00:04:04.058
 Add a shorter period or another filter, or ask for the limits to
 
-00:02:51.961 --> 00:02:54.509
+00:04:04.058 --> 00:04:06.555
 be raised in the site's configuration.
 
-00:02:55.259 --> 00:02:59.331
-A new report starts with the last 30 days of its main date.
+00:04:07.305 --> 00:04:11.043
+A report starts with the last 30 days of its main date.
 
-00:02:59.331 --> 00:03:03.403
-For big data, keep a date filter on every report, and use a
+00:04:11.043 --> 00:04:15.394
+For big data, keep a date filter on every report, use a scheduled
 
-00:03:03.403 --> 00:03:06.849
-scheduled view for data that is heavy to prepare.
+00:04:15.394 --> 00:04:19.499
+view for data that is heavy to prepare, and let a slow report
 
-00:03:11.049 --> 00:03:13.269
+00:04:19.499 --> 00:04:21.705
+wait until its viewer runs it.
+
+00:04:25.905 --> 00:04:28.136
 No Report Builder under Reports:
 
-00:03:13.269 --> 00:03:17.417
+00:04:28.136 --> 00:04:32.304
 the feature may be off, or the person lacks the build permission.
 
-00:03:17.417 --> 00:03:21.389
+00:04:32.304 --> 00:04:36.295
 People who only run shared reports see Shared Reports instead.
 
-00:03:22.139 --> 00:03:24.308
+00:04:37.045 --> 00:04:39.226
 Fewer records than expected:
 
-00:03:24.308 --> 00:03:28.007
-the date filter of a new report is the last 30 days.
+00:04:39.226 --> 00:04:43.139
+the date filter of a report starts on the last 30 days.
 
-00:03:28.007 --> 00:03:30.559
+00:04:43.139 --> 00:04:45.705
 Pick a longer period, or All time.
 
-00:03:31.309 --> 00:03:33.649
+00:04:46.455 --> 00:04:48.806
 Totals too high after a join:
 
-00:03:33.649 --> 00:03:36.457
+00:04:48.806 --> 00:04:51.627
 a join repeats a row for each match.
 
-00:03:36.457 --> 00:03:41.939
+00:04:51.627 --> 00:04:57.135
 Count distinct values, or sum from the data set that has one row per record.
 
-00:03:42.689 --> 00:03:46.266
+00:04:57.885 --> 00:05:01.446
 A shared report shows data its viewer cannot open:
 
-00:03:46.266 --> 00:03:50.610
+00:05:01.446 --> 00:05:05.769
 that is expected, since it reads data with its owner's access.
 
-00:03:50.610 --> 00:03:53.229
+00:05:05.769 --> 00:05:08.375
 Share only what viewers should see.
 
-00:03:55.229 --> 00:03:59.699
+00:05:10.375 --> 00:05:14.806
 Give the five permissions with care, move reports with a deployment plan, and
 
-00:03:59.699 --> 00:04:01.799
+00:05:14.806 --> 00:05:16.888
 keep a date filter on large data.
 
-00:04:01.799 --> 00:04:03.199
+00:05:16.888 --> 00:05:18.275
 Thanks for watching.
 

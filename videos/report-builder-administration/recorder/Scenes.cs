@@ -25,11 +25,11 @@ public static class Scenes
 
     private static readonly (string Name, Func<IBrowser, string, IReadOnlyDictionary<string, double>, Task> Record)[] s_clips =
     [
-        ("01-roles", RolesAsync),
-        ("02-before", BeforeAsync),
-        ("02b-grant", GrantAsync),
-        ("02c-after", AfterAsync),
-        ("03-deploy", DeployAsync),
+        ("03-roles", RolesAsync),
+        ("04-before", BeforeAsync),
+        ("04-grant", GrantAsync),
+        ("04-after", AfterAsync),
+        ("05-deploy", DeployAsync),
     ];
 
     public static async Task RecordAsync(IBrowser browser, string outputRoot, IReadOnlyDictionary<string, double> durations, string[] names)
@@ -224,28 +224,59 @@ public static class Scenes
         var package = Path.Combine(DownloadsPath, "report-designs.json");
         File.Copy(Path.Combine(Root, "seed-reports.json"), package, overwrite: true);
 
-        await scene.OpenAsync("/Admin/DeploymentPlan/Import/Json");
+        ILocator MenuLink(string text) => scene.Page.Locator("#left-nav a:visible").Filter(new() { HasTextRegex = new Regex("^\\s*" + Regex.Escape(text) + "\\s*$") }).First;
+
+        await scene.OpenAsync("/Admin/DeploymentPlan/Index");
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("dep-1", async () =>
         {
-            await scene.PauseAsync(1500);
-            await scene.HighlightAsync(scene.Page.Locator("#left-nav a:visible").Filter(new() { HasTextRegex = new Regex("^\\s*JSON Import\\s*$") }).First);
-            await scene.PauseAsync(3500);
+            await scene.PauseAsync(1200);
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a:visible").Filter(new() { HasTextString = "Add Deployment Plan" }).First);
+            await scene.TypeAsync(scene.Page.Locator("form input[type=text]").First, "Reports to live", delay: 70);
+            await scene.PauseAsync(600);
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("form button[type=submit]").Last);
+            await scene.PauseAsync(800);
+            await scene.ClickAsync(scene.Page.Locator("button:visible").Filter(new() { HasTextString = "Add Step" }).First, pauseAfter: 900);
+            await scene.TypeAsync(scene.Page.Locator("#search-box"), "report", delay: 90);
+            await scene.PauseAsync(900);
+            var card = scene.Page.Locator(".modal.show .card, .modal.show .list-group-item, .modal.show [class*=col]").Filter(new() { HasTextString = "Designed Reports and Views" }).Last;
+            await scene.ClickAndWaitForNavigationAsync(card.GetByRole(AriaRole.Link, new() { Name = "Add" }).First);
+            var all = scene.Page.Locator("#ReportDesignsDeploymentStep_IncludeAll");
+            await scene.HighlightAsync(all);
+            await scene.PauseAsync(1800);
             await scene.ClearHighlightsAsync();
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("#left-nav a:visible").Filter(new() { HasTextRegex = new Regex("^\\s*Package Import\\s*$") }).First);
+            await scene.ClickAsync(all, pauseAfter: 900);
+            await scene.HighlightAsync(scene.Page.GetByText("Call dashboard").First);
+            await scene.PauseAsync(1800);
+            await scene.HighlightAsync(scene.Page.GetByText("The views the picked reports and views read").First);
+            await scene.PauseAsync(2200);
+            await scene.ClearHighlightsAsync();
+            await scene.ClickAsync(all, pauseAfter: 900);
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("form button[type=submit]").Last);
+            await scene.PauseAsync(1800);
         });
 
         await scene.StepAsync("dep-2", async () =>
         {
+            await scene.ClickAsync(MenuLink("JSON Import"), pauseAfter: 600);
+            await scene.PauseAsync(1200);
+            await scene.HighlightAsync(MenuLink("Package Import"));
+            await scene.PauseAsync(1800);
+            await scene.ClearHighlightsAsync();
+            await scene.ClickAndWaitForNavigationAsync(MenuLink("Package Import"));
             await scene.Page.Locator("input[name=importedPackage]").SetInputFilesAsync(package);
             await scene.PauseAsync(1500);
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("form button[type=submit]").Filter(new() { HasTextString = "Import" }).Last);
+            await scene.PauseAsync(1500);
         });
 
         await scene.StepAsync("dep-3", async () =>
         {
             await scene.NavigateAsync("/Admin/reports/designs");
+            await scene.PauseAsync(2500);
+            await scene.ClickAsync(scene.Page.Locator("#left-nav button:visible").Filter(new() { HasTextRegex = new Regex("^\\s*Reports\\s*$") }).First, pauseAfter: 700);
+            await scene.ClickAndWaitForNavigationAsync(MenuLink("Report Groups"));
             await scene.PauseAsync(1500);
         });
 

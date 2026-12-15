@@ -2,8 +2,7 @@
   "title": "Report Builder administration",
   "output": "report-builder-administration",
   "spoken": {
-    "CSV": "C.S.V.",
-    "JSON": "Jason"
+    "CSV": "C.S.V."
   },
   "chapters": [
     {
@@ -25,12 +24,62 @@
     },
     {
       "id": "01",
+      "title": "Why it needs looking after",
+      "subtitle": "Reports read real data",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A report reads the data of the site with the access of its owner, and shows it to everyone it is shared with."
+            },
+            {
+              "id": "why-2",
+              "text": "So who may build, who may see everything, and who may share with the public are three different decisions."
+            },
+            {
+              "id": "why-3",
+              "text": "Reports are also work worth keeping: they move from a test site to the live one, and they must stay quick as the data grows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Roles, deployment plans and limits",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Permissions are given to roles, under Access Control, Roles. The Report Builder has five."
+            },
+            {
+              "id": "how-2",
+              "text": "Reports travel in a deployment plan, with the step Designed Reports and Views, and arrive through an import under Tools, Deployments."
+            },
+            {
+              "id": "how-3",
+              "text": "Limits on rows protect the site. They are set in the site's configuration, and a report says when it reaches one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
       "title": "Five permissions",
       "subtitle": "Who may do what",
       "short": "permissions",
       "clips": [
         {
-          "id": "01-roles",
+          "id": "03-roles",
           "kind": "clip",
           "steps": [
             {
@@ -54,13 +103,13 @@
       ]
     },
     {
-      "id": "02",
+      "id": "04",
       "title": "See it work",
       "subtitle": "A role with no permission, then with one",
       "short": "try-it",
       "clips": [
         {
-          "id": "02-before",
+          "id": "04-before",
           "kind": "clip",
           "steps": [
             {
@@ -70,60 +119,60 @@
           ]
         },
         {
-          "id": "02b-grant",
+          "id": "04-grant",
           "kind": "clip",
           "steps": [
             {
               "id": "try-2",
-              "text": "In the role, tick Build reports and manage own custom reports and views, and save."
+              "text": "In the role, check Build reports and manage own custom reports and views, and save."
             }
           ]
         },
         {
-          "id": "02c-after",
+          "id": "04-after",
           "kind": "clip",
           "steps": [
             {
               "id": "try-3",
-              "text": "Now the same person has Report Builder under Reports, and builds reports of their own. They see their own reports, and the ones shared with them, and no one else's."
+              "text": "After signing in again, the same person has Report Builder under Reports, and builds reports of their own. They see their own reports, and the ones shared with them, and no one else's."
             }
           ]
         }
       ]
     },
     {
-      "id": "03",
-      "title": "Bring reports to another site",
-      "subtitle": "Import with the Report Designs step",
+      "id": "05",
+      "title": "Move reports to another site",
+      "subtitle": "Export with a plan, then import",
       "short": "deploy",
       "clips": [
         {
-          "id": "03-deploy",
+          "id": "05-deploy",
           "kind": "clip",
           "steps": [
             {
               "id": "dep-1",
-              "text": "To bring reports onto a site, import them. Under Tools, Deployments, JSON Import takes a recipe with the Report Designs step, and Package Import takes the same in a package file."
+              "text": "To take reports from a site, open Tools, Deployments, and add the step Designed Reports and Views to a plan. Include all reports and views, or pick the ones to export. The views they read go with them."
             },
             {
               "id": "dep-2",
-              "text": "Click Import. The import matches each report by its identifier: a report that exists is replaced, and one that does not is created, so the same file can be imported again. Share links are never imported."
+              "text": "On the other site, Tools, Deployments has JSON Import and Package Import. Click Import. A report that exists there is replaced, and one that does not is created, so the same file can be imported again."
             },
             {
               "id": "dep-3",
-              "text": "The reports and their groups are now in the Report Builder. Each one keeps its owner when a user with the same user name exists on the site, and belongs to the person who ran the import otherwise."
+              "text": "The reports and their groups are in the Report Builder. Each one keeps its owner when a user with the same user name exists on the site, and belongs to the person who ran the import otherwise. Share links are never moved."
             }
           ]
         }
       ]
     },
     {
-      "id": "04",
+      "id": "06",
       "title": "Large data and limits",
       "subtitle": "What to tell the people who build reports",
       "clips": [
         {
-          "id": "04-limits",
+          "id": "06-limits",
           "kind": "slide",
           "steps": [
             {
@@ -136,19 +185,19 @@
             },
             {
               "id": "lim-3",
-              "text": "A new report starts with the last 30 days of its main date. For big data, keep a date filter on every report, and use a scheduled view for data that is heavy to prepare."
+              "text": "A report starts with the last 30 days of its main date. For big data, keep a date filter on every report, use a scheduled view for data that is heavy to prepare, and let a slow report wait until its viewer runs it."
             }
           ]
         }
       ]
     },
     {
-      "id": "05",
+      "id": "07",
       "title": "When something does not work",
       "subtitle": "The common problems",
       "clips": [
         {
-          "id": "05-trouble",
+          "id": "07-trouble",
           "kind": "slide",
           "steps": [
             {
@@ -157,7 +206,7 @@
             },
             {
               "id": "fix-2",
-              "text": "Fewer records than expected: the date filter of a new report is the last 30 days. Pick a longer period, or All time."
+              "text": "Fewer records than expected: the date filter of a report starts on the last 30 days. Pick a longer period, or All time."
             },
             {
               "id": "fix-3",
@@ -173,7 +222,7 @@
     },
     {
       "id": "99",
-      "title": "Report Builder administration",
+      "title": "Thanks for watching",
       "subtitle": "orchardcore.crestapps.com",
       "clips": [
         {
