@@ -1,0 +1,215 @@
+{
+  "title": "Open Shift Rules and Shift Swaps",
+  "output": "workforce-open-shift-rules-and-swaps",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Open Shift Rules and Shift Swaps",
+      "subtitle": "First to claim, seniority, and trades with no manager",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Each team decides how open shifts are given out and whether trades need a manager. This video shows a shift given to the first claimant, one awarded by seniority, a swap that applies on acceptance, and trades turned down or taken back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why teams set their own rules",
+      "subtitle": "First to claim, seniority, and trades with no manager",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A manager who approves every claim and every trade becomes the bottleneck. A gap on Saturday stays open until someone finds time to decide."
+            },
+            {
+              "id": "why-2",
+              "text": "Not every team works the same way. One fills gaps as fast as it can, and another gives extra shifts to its longest-serving people first."
+            },
+            {
+              "id": "why-3",
+              "text": "So each team has its own rule for open shifts and for trades. Whatever the rule, every claim and trade is still checked for skills, rest and hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two settings on the team, fixed when a shift is posted",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "The two settings are on the Shift Planning card of a team, under Content, Teams. A team left on As the parent team follows the team above it."
+            },
+            {
+              "id": "how-2",
+              "text": "An open shift takes its rule from the team when it is posted, and a trade when it is offered. Changing the setting leaves the ones already there as they are."
+            },
+            {
+              "id": "how-3",
+              "text": "Managers record claims and trades under Calendars, in Open Shifts and Shift Trades. Workers make their own in the My Work portal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The first to claim",
+      "subtitle": "The shift is filled as soon as someone eligible claims it",
+      "short": "first-claim",
+      "clips": [
+        {
+          "id": "03-first",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "first-1",
+              "text": "Open Content, Teams and edit the team. On the Shift Planning card, set Open shifts go to, to The first eligible worker to claim, and click Save."
+            },
+            {
+              "id": "first-2",
+              "text": "Open Calendars, Open Shifts and click Post an Open Shift. Choose the Team and the Day, enter the Hours, and click Post. In the list, the shift carries the badge First to claim."
+            },
+            {
+              "id": "first-3",
+              "text": "On the shift's page, choose a person and click Record a Claim. The claim fills the shift at once: the status reads Filled, the shift is on the team calendar, and the claim reads Got the shift."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "By seniority",
+      "subtitle": "Claims are collected for a day, then the most senior claimant gets it",
+      "short": "seniority",
+      "clips": [
+        {
+          "id": "04-seniority",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sen-1",
+              "text": "Back on the team, choose The most senior claimant, after a day, and save. Post another open shift. Its page shows Awarded with a date and a time: one day from posting, or the start of the shift if that is sooner."
+            },
+            {
+              "id": "sen-2",
+              "text": "Record a claim for two people. Each claim reads Waiting, with the time it was made and the person's Seniority date. That is the seniority date on their staff record, or else their hire date."
+            },
+            {
+              "id": "sen-3",
+              "text": "At the awarded time, the shift goes to the claimant with the earliest seniority date who can still take it, and the other claims are declined. Until then, you can Approve a claim yourself, or Decline one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Swap two shifts",
+      "subtitle": "A trade that applies when the colleague accepts",
+      "short": "swap",
+      "clips": [
+        {
+          "id": "05-swap",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "swap-1",
+              "text": "For trades, set Shift trades on the team to They apply when the colleague accepts, and save. A trade offered after that needs no manager."
+            },
+            {
+              "id": "swap-2",
+              "text": "Open Calendars, Shift Trades and click Offer a Trade. Choose the Worker, and under Trade, Swap it for a colleague's shift. Choose the Shift, the Colleague, and Their shift, which the worker gets in return. Click Offer."
+            },
+            {
+              "id": "swap-3",
+              "text": "The trade's page says who swaps what. Under Accept for the colleague, the colleague reads Can take it when both people pass the checks. Click Accept for, with the colleague's name. The shifts change hands at once, and the trade reads Approved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Turn down or take back",
+      "subtitle": "Ending a trade that nobody accepted",
+      "short": "turn-down",
+      "clips": [
+        {
+          "id": "06-back",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "back-1",
+              "text": "A trade offered to one colleague can be refused for them. Its page has Turn Down for, with the colleague's name. Click it, and the trade reads Turned down. The shift stays with the person who offered it."
+            },
+            {
+              "id": "back-2",
+              "text": "Take Back for, with the name of the person who offered, withdraws a trade nobody has accepted, and it reads Canceled. In the Shift Trades list, the status filter shows the trades of one status, or Any status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "What it leaves on the schedule",
+      "subtitle": "The change log, and people who left the team",
+      "short": "change-log",
+      "clips": [
+        {
+          "id": "07-log",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "log-1",
+              "text": "Every shift that changed hands is on record. Open Calendars, Shift Schedules, and choose Change Log in the schedule's Actions menu. A swap shows as Swapped, with who had the shift before, and the badge Worker's request."
+            },
+            {
+              "id": "off-1",
+              "text": "On the planner board, a person who has left the team but still has shifts in the draft is listed after the others, with the badge Off team. Open each of their shifts to give it to someone else, or delete it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give each team the rule that fits it, and gaps fill and shifts swap without waiting for a manager. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
