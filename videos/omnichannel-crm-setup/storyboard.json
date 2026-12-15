@@ -1,7 +1,9 @@
 {
   "title": "Omnichannel CRM Setup",
   "output": "omnichannel-crm-setup",
-  "spoken": {},
+  "spoken": {
+    "CRM": "C.R.M."
+  },
   "chapters": [
     {
       "id": "00",
@@ -14,7 +16,7 @@
           "steps": [
             {
               "id": "intro",
-              "text": "This video shows how to turn on the Omnichannel CRM: why it keeps leads apart from your contacts, how to run the starter recipe, and how to set up the lead statuses, the opportunity stages and the lead sources that your team will work with."
+              "text": "This video shows how to turn on the Omnichannel CRM: why it keeps leads apart from your contacts, how to run the starter recipe, and how to set up the lead statuses, the opportunity stages and the lead sources that your team works with."
             }
           ]
         }
@@ -72,7 +74,7 @@
             },
             {
               "id": "what-4",
-              "text": "The starter recipe sets all of this up, and you can rename or extend every type afterwards."
+              "text": "The starter recipe sets the types up, the feature brings a first set of statuses and stages, and you can rename or extend all of it afterward."
             }
           ]
         }
@@ -82,6 +84,7 @@
       "id": "03",
       "title": "Run the starter recipe",
       "subtitle": "One click under Tools, Recipes",
+      "short": "recipe",
       "clips": [
         {
           "id": "03-recipe",
@@ -101,13 +104,13 @@
             }
           ]
         }
-      ],
-      "short": "recipe"
+      ]
     },
     {
       "id": "04",
       "title": "Lead statuses",
-      "subtitle": "Open, closed and converted",
+      "subtitle": "Open, closed, converted, and contacted",
+      "short": "statuses",
       "clips": [
         {
           "id": "04-statuses",
@@ -115,7 +118,7 @@
           "steps": [
             {
               "id": "statuses-1",
-              "text": "Open Interaction Center, Management, Lead Statuses. Each status has a name, an order, and a type: Open, Closed or Converted."
+              "text": "Open Interaction Center, Management, Lead Statuses. Each status has a name, an order, and a type: Open, Closed or Converted. Badges mark the Default, Contacted, Closed and Converted statuses."
             },
             {
               "id": "statuses-2",
@@ -123,17 +126,25 @@
             },
             {
               "id": "statuses-3",
-              "text": "Click Add Status. Give it a Name and a Description, set the Order, and choose the Type. Only an open status can be the one where a new lead starts. Click Save."
+              "text": "Click Add Lead Status. Give it a Name and a Description, set the Order, and choose the Type. Only an open status can be the one where a new lead starts."
+            },
+            {
+              "id": "statuses-4",
+              "text": "One other open status can be the one a lead moves to once it is contacted. When an activity for a lead in the default status is completed, the lead moves there, so the next load does not pick it again. Click Save."
+            },
+            {
+              "id": "statuses-5",
+              "text": "In the list, that status carries the Contacted badge. A disposition or a subject action that sets its own lead status still comes first."
             }
           ]
         }
-      ],
-      "short": "statuses"
+      ]
     },
     {
       "id": "05",
       "title": "Opportunity stages",
       "subtitle": "Probability, closed and won",
+      "short": "stages",
       "clips": [
         {
           "id": "05-stages",
@@ -145,21 +156,21 @@
             },
             {
               "id": "stages-2",
-              "text": "Closed says the opportunity is finished, and Won says it was a success. A stage can only be won if it is closed. The probability feeds the weighted pipeline."
+              "text": "Closed says the opportunity is finished, and Won says it was a success. Only a closed stage can be won. The probability feeds the weighted pipeline."
             },
             {
               "id": "stages-3",
-              "text": "Click Add Stage, enter the name, the order and the probability, and click Save. A new opportunity starts with its stage's probability."
+              "text": "Click Add Opportunity Stage, enter the Name, the Order and the Probability, and click Save. A new opportunity starts with its stage's probability."
             }
           ]
         }
-      ],
-      "short": "stages"
+      ]
     },
     {
       "id": "06",
       "title": "Lead sources",
       "subtitle": "Where leads come from",
+      "short": "sources",
       "clips": [
         {
           "id": "06-sources",
@@ -171,17 +182,17 @@
             },
             {
               "id": "sources-2",
-              "text": "A lead source is an ordinary content item. Click New to add one, such as Partner event, and publish it. It then appears in the lead source pickers of leads, opportunities, activity loads and imports."
+              "text": "A lead source is an ordinary content item. Add one, such as Partner event, and publish it. It then appears in the lead source pickers of leads, opportunities, activity loads and imports."
             }
           ]
         }
-      ],
-      "short": "sources"
+      ]
     },
     {
       "id": "07",
       "title": "Lead and opportunity types",
       "subtitle": "Which type converts into which",
+      "short": "types",
       "clips": [
         {
           "id": "07-types",
@@ -193,16 +204,15 @@
             },
             {
               "id": "types-2",
-              "text": "Choose the contact type that a converted lead becomes, and the opportunity type that is offered first."
+              "text": "Converts into is the contact type that a converted lead becomes, or Choose when converting. Opportunity type is the one offered first when a conversion also creates an opportunity."
             },
             {
               "id": "types-3",
-              "text": "An opportunity type has the Opportunity part. In its settings you choose the stages that type uses. If you pick none, every stage is available."
+              "text": "An opportunity type has the Opportunity part. Under Stages in its settings, tick the stages that type moves through. Leave every stage cleared to use them all."
             }
           ]
         }
-      ],
-      "short": "types"
+      ]
     },
     {
       "id": "08",
@@ -227,7 +237,7 @@
             },
             {
               "id": "use-4",
-              "text": "Use different opportunity types for new sales and renewals, each with its own stages."
+              "text": "Use different opportunity types for first sales and renewals, each with its own stages."
             }
           ]
         }
