@@ -1,41 +1,50 @@
 # Omnichannel Workflows
 
-**Feature:** `CrestApps.OrchardCore.ContactCenter` with `OrchardCore.Workflows`, plus the Omnichannel CRM and SMS messaging features · **Length:** see `video.json`
+**Feature:** `CrestApps.OrchardCore.ContactCenter` with `OrchardCore.Workflows`, plus the Omnichannel CRM and SMS messaging features
 
 Workflows for the contact center and the CRM: creating a workflow, the Contact Center Event and its Event type list, the
 tasks of the Contact Center category (Place Call or Send Message, Set Agent Presence, Find Agent Numbers, Enqueue
 Activity, Hand Off to Live Agent, Schedule Callback, Schedule Dialer Retry, Start and Stop Call Recording, Send Text
-Message), the CRM event Lead Converted and task Convert Lead, how each task ends, and the runs of a workflow. The video
-shows the admin only: no code or configuration files. The title, description, tags and chapters YouTube shows are in
-`video.json`.
+Message), the CRM event Lead Converted and the tasks Convert Lead and Update Contact, how each task ends, and the runs
+of a workflow. The video shows the admin only: no code or configuration files. The title, description, tags and
+chapters YouTube shows are in `video.json`.
+
+This is the next version of the published video `omnichannel-workflows`: `video.json` keeps the `youtube` block and
+history of `public/main`.
 
 ## Recording it again
 
-The video was recorded on a **fresh site** with fake data only: the made-up admin user, fake 555 numbers and a made-up
-Asterisk address that is never contacted, so it needs no mask script. No call or text ever leaves the machine, so the
-workflow that needs a real dialer call is built but not run: the Runs chapter uses the event Agent presence changed,
-which the soft phone raises.
+Fake data only: the made-up admin user, fake 555 numbers and a made-up phone provider address that is never contacted.
+No call or text leaves the machine, so the workflow that needs a real dialer call is built but not run: the Runs
+chapter uses the event Agent presence changed, which the soft phone raises.
 
-1. Run CrestApps.OrchardCore's `src/Startup/CrestApps.OrchardCore.Cms.Web` with `ORCHARD_APP_DATA` pointing at an empty
-   folder outside both repositories, with `HTTP_PROXY`/`HTTPS_PROXY` set to `http://127.0.0.1:9` and
-   `NO_PROXY=localhost,127.0.0.1`, so nothing reaches a phone provider.
-2. Set the site up with the **Blank** recipe, site name **Contoso**, SQLite and the admin user `admin`, then enable the
-   Contact Center, Omnichannel (management, messaging, SMS, voice, CRM), Telephony features and **Workflows**
-   (`OrchardCore.Workflows`), and run the recipe `OmnichannelCrmStarter`. Restart the site after enabling features.
-3. Build the recorder with this video's scenes, sign in, seed the site, and record the clips in order:
+1. `newsite workflows Blank`, enable the features listed in `shots.md`, run the recipe **Omnichannel CRM starter**, and
+   restart the site.
+2. In the designer, off camera, make the workflow **Look up agent numbers**: the event **Contact Center Event** with the
+   event type **Agent presence changed**, the task **Find Agent Numbers**, the **Matched** outcome dragged onto the
+   task, then **Publish**. The recorder's `prepare` does nothing now (the published one drove the old Add Event and Add
+   Task buttons, which the designer no longer has). Snapshot the site; use that snapshot before every take.
+3. Record in order: `02-create`, `03-event`, `04-picker`, `04-sms` (they build **Text customers the dialer could not
+   reach** on camera, from a site that does not have it yet), `05-forms` and `06-crm` (add each task, show its settings, delete it again),
+   `08-runs` (sets the presence of the signed-in admin to Available in the soft phone, which starts the runs it lists).
 
-   ```bash
-   cd .agents/skills/crestapps-video-producer/scripts/recorder
-   dotnet build -c Release -p:VideoScenes=<repo>/videos/omnichannel-workflows/recorder
-   export VIDEO_ROOT=<repo>/videos/omnichannel-workflows VIDEO_BASE_URL=http://localhost:5396
-   <bin>/Recorder setup
-   <bin>/Recorder prepare
-   <bin>/Recorder record 02-create 03-event 04-picker 04-sms 05-forms 06-crm 08-runs
-   ```
+## Notes from the take
 
-`prepare` creates the workflow **Look up agent numbers** (the event Agent presence changed, then Find Agent Numbers),
-the one the Runs chapter opens. The clips build **Text customers the dialer could not reach** on camera, so record
-`02-create`, `03-event`, `04-picker` and `04-sms` in that order, from a site that does not have it yet. The settings
-tour (`05-forms`) and the CRM clip only open the forms and cancel. `08-runs` sets the presence of the signed-in admin to
-Available in the soft phone, which starts the runs it lists. The two task forms Place Call or Send Message and Hand Off
-to Live Agent need the fix that makes their view models non-sealed (they showed only a Title field before it).
+Narration changed in six steps, where the live screen differs from the script:
+
+- **cre-2**: "click Save" is now "click Create and open the designer" (the Create Workflow page's button).
+- **cre-3**: "Add Event adds what starts the workflow, and Add Task adds a step" is now "The designer lists events and tasks in groups" (the designer has an Activities list with **All**, **Events** and **Tasks**, not Add Event and Add Task buttons).
+- **evt-3**: "Click Save" is now "Click Apply" (the settings panel under the canvas).
+- **pick-1**: "Click Add Task" is now "Open the Tasks list".
+- **sms-2**: "Click Save" is now "Click Apply".
+- **sms-3**: "and save" is now "and publish" (the **Publish** button is at the top of the designer).
+
+Checked on screen: **Contact Center** holds ten tasks under Tasks (Enqueue Activity, Find Agent Numbers, Hand Off to Live Agent, Place Call or Send Message, Schedule Callback, Schedule Dialer Retry, Send Text Message, Set Agent Presence, Start Call Recording, Stop Call Recording); the outcomes of every task (Place Call or Send Message ends in Done, Already Started, Failed or Declined; Find Agent Numbers adds NotFound); the **Status** list of Set Agent Presence (no reserved, busy or wrap-up); the **Priority** choices of Enqueue Activity (Use queue default, Lowest to Highest); the **Campaign** field of Send Text Message; **Convert Lead**, **Update Contact** and **Lead Converted** under **Omnichannel CRM**; the presence menu of the soft phone (Available, Break, Away and the rest).
+
+How the clips were made:
+
+- Long values in the **From**, **To** and **Message** fields are pasted rather than typed: the designer checks a field on every keystroke and redraws it, and a slow check swallows typed characters.
+- `05-forms` and `06-crm` add a task, show its fields and delete it again (the grey "Deleted 1 activity" notice is closed before the next card is clicked). Nothing is left on the workflow.
+- `08-runs` sets the presence of the signed-in admin to Available once, which starts one run of **Look up agent numbers**.
+- The soft phone says "No provider is configured" because the site has no phone provider; no call or text is made.
+- Things that look like bugs: the toolbox lists a core task **Send SMS** under **Messaging** next to the CrestApps **Send Text Message**; the second is the one the video uses.

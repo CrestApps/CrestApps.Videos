@@ -19,7 +19,7 @@
           "steps": [
             {
               "id": "intro",
-              "text": "Workflows let your contact center and CRM react to what happens, with no code. This video builds one, then tours every task, the CRM event and task, and the runs."
+              "text": "Workflows let your contact center and CRM react to what happens, with no code. This video builds one, then tours every task, the CRM event and tasks, and the runs."
             }
           ]
         }
@@ -54,15 +54,15 @@
           "steps": [
             {
               "id": "cre-1",
-              "text": "Open Design, Workflows. The list shows every workflow on the site. To make a new one, click Create Workflow."
+              "text": "Open Design, Workflows. The list shows every workflow on the site. Click Create Workflow."
             },
             {
               "id": "cre-2",
-              "text": "Name it for what it does, here Text customers the dialer could not reach, and click Save."
+              "text": "Name it for what it does, here Text customers the dialer could not reach, and click Create and open the designer."
             },
             {
               "id": "cre-3",
-              "text": "Add Event adds what starts the workflow, and Add Task adds a step. These modules add two event categories: Contact Center, and Omnichannel CRM."
+              "text": "The designer lists events and tasks in groups. The contact center's are under Contact Center, and the CRM's under Omnichannel CRM."
             }
           ]
         }
@@ -88,11 +88,11 @@
             },
             {
               "id": "evt-3",
-              "text": "Pick Dialer attempt completed, which fires after every call the dialer places, answered or not. Click Save."
+              "text": "Pick Dialer attempt completed, which fires after every call the dialer places, answered or not. Click Apply."
             },
             {
               "id": "evt-4",
-              "text": "The event has two outcomes. Matched is the type you chose, and Ignored is any other event. Connect the tasks you want to Matched."
+              "text": "Matched is the type you chose, and Ignored is any other event. Connect the tasks you want to Matched."
             }
           ]
         },
@@ -102,7 +102,7 @@
           "steps": [
             {
               "id": "val-1",
-              "text": "The event hands the workflow its details: the kind of event, the call or conversation, who acted, the agent, and its own data, such as the number the dialer called. Liquid fields read them."
+              "text": "The event hands the workflow its details: the kind of event, the call or conversation, who acted, the agent, and its own data, such as the number the dialer called."
             }
           ]
         }
@@ -120,7 +120,7 @@
           "steps": [
             {
               "id": "pick-1",
-              "text": "Click Add Task. Under Contact Center there are ten."
+              "text": "Open the Tasks list. Under Contact Center there are ten."
             },
             {
               "id": "pick-2",
@@ -138,11 +138,11 @@
             },
             {
               "id": "sms-2",
-              "text": "Message is the text. Agent is optional: name one so the customer's reply reaches them, or leave it empty. Click Save."
+              "text": "Message is the text. Agent and Campaign are optional: an agent receives the customer's reply, and a campaign lets the routing rules that name it take the reply. Click Apply."
             },
             {
               "id": "sms-3",
-              "text": "Drag from the Matched outcome of the event to the task, and save. This workflow reacts to dialer calls, so it needs a real phone provider, and never runs on this demo site."
+              "text": "Drag from the Matched outcome of the event to the task, and publish. This workflow needs a real dialer call, so it never runs on this demo site."
             }
           ]
         }
@@ -160,7 +160,7 @@
           "steps": [
             {
               "id": "frm-1",
-              "text": "Place Call or Send Message starts an automated activity now: a phone activity is dialed, a text activity is sent its first message. The one setting is the Activity."
+              "text": "Place Call or Send Message starts an automated activity at once: a phone activity is dialed, a text activity is sent its first message. The one setting is the Activity."
             },
             {
               "id": "frm-2",
@@ -180,7 +180,7 @@
             },
             {
               "id": "frm-6",
-              "text": "Schedule Callback books a callback to a Destination number. A Delay of zero minutes makes it due now. The rest is optional."
+              "text": "Schedule Callback books a callback to a Destination number. A Delay of zero minutes makes it due now."
             },
             {
               "id": "frm-7",
@@ -188,7 +188,7 @@
             },
             {
               "id": "frm-8",
-              "text": "Start Call Recording and Stop Call Recording each take the Interaction to act on."
+              "text": "Start Call Recording and Stop Call Recording each take one setting, the Interaction to act on."
             }
           ]
         }
@@ -196,8 +196,8 @@
     },
     {
       "id": "06",
-      "title": "The CRM event and task",
-      "subtitle": "Lead Converted and Convert Lead",
+      "title": "The CRM event and tasks",
+      "subtitle": "Lead Converted, Convert Lead and Update Contact",
       "short": "crm",
       "clips": [
         {
@@ -206,11 +206,15 @@
           "steps": [
             {
               "id": "crm-1",
-              "text": "The CRM adds one event and one task, under Omnichannel CRM. Lead Converted starts a workflow whenever a lead becomes a contact."
+              "text": "The CRM adds one event and two tasks, under Omnichannel CRM. Lead Converted starts a workflow whenever a lead becomes a contact."
             },
             {
               "id": "crm-2",
-              "text": "Convert Lead converts a lead, for example when a web form says it qualified. Account, Create an opportunity, Opportunity type and Other open activities decide what it creates."
+              "text": "Convert Lead converts a lead, for example when a web form says it qualified. Its settings decide the account, the opportunity, and what happens to open activities."
+            },
+            {
+              "id": "crm-3",
+              "text": "Update Contact sets fields on a contact or a lead. Contact says which record, and Fields to set names the fields to change. Unlike Update Content Item, it does not check the record's required fields."
             }
           ]
         }
@@ -228,7 +232,7 @@
           "steps": [
             {
               "id": "out-1",
-              "text": "Every task ends in an outcome you wire to the next task. Place Call or Send Message ends in Done, Already Started or Failed, so it never calls a customer twice."
+              "text": "Every task ends in an outcome you wire to the next task. Place Call or Send Message ends in Done, Already Started, Failed or Declined, so it never calls a customer twice."
             },
             {
               "id": "out-2",
@@ -236,7 +240,7 @@
             },
             {
               "id": "out-3",
-              "text": "Schedule Dialer Retry ends in Scheduled, Exhausted or Failed. Call recording can end in Indeterminate, when the change is unconfirmed. Convert Lead ends in Converted or Failed."
+              "text": "Schedule Dialer Retry ends in Scheduled, Exhausted or Failed. Call recording can end in Indeterminate, when the change is unconfirmed. Convert Lead ends in Converted or Failed, and Update Contact in Done or Failed."
             }
           ]
         }

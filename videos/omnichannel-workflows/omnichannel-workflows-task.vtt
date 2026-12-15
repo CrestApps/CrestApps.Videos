@@ -1,47 +1,47 @@
 WEBVTT
 
-00:00:03.204 --> 00:00:04.633
-Click Add Task.
+00:00:03.196 --> 00:00:04.946
+Open the Tasks list.
 
-00:00:04.633 --> 00:00:07.424
+00:00:04.946 --> 00:00:07.706
 Under Contact Center there are ten.
 
-00:00:07.926 --> 00:00:14.920
+00:00:08.422 --> 00:00:15.407
 Enqueue Activity, Find Agent Numbers, Schedule Callback, Schedule Dialer Retry, Send Text Message,
 
-00:00:14.920 --> 00:00:20.636
+00:00:15.407 --> 00:00:21.116
 Set Agent Presence, Start Call Recording, Place Call or Send Message, Stop Call
 
-00:00:20.636 --> 00:00:23.596
+00:00:21.116 --> 00:00:24.072
 Recording, and Hand Off to Live Agent.
 
-00:00:25.206 --> 00:00:26.879
+00:00:25.679 --> 00:00:27.437
 Add Send Text Message.
 
-00:00:26.879 --> 00:00:29.448
+00:00:27.437 --> 00:00:30.136
 From is one of your own text numbers.
 
-00:00:29.448 --> 00:00:34.706
+00:00:30.136 --> 00:00:35.659
 To is the customer's number, and a placeholder reads the number the dialer called.
 
-00:00:37.553 --> 00:00:39.268
+00:00:37.432 --> 00:00:39.040
 Message is the text.
 
-00:00:39.268 --> 00:00:40.851
-Agent is optional:
+00:00:39.040 --> 00:00:41.391
+Agent and Campaign are optional:
 
-00:00:40.851 --> 00:00:45.532
-name one so the customer's reply reaches them, or leave it empty.
+00:00:41.391 --> 00:00:46.525
+an agent receives the customer's reply, and a campaign lets the routing rules
 
-00:00:45.532 --> 00:00:46.653
-Click Save.
+00:00:46.525 --> 00:00:48.629
+that name it take the reply.
 
-00:00:47.497 --> 00:00:51.504
-Drag from the Matched outcome of the event to the task, and save.
+00:00:48.629 --> 00:00:49.742
+Click Apply.
 
-00:00:51.504 --> 00:00:55.906
-This workflow reacts to dialer calls, so it needs a real phone provider,
+00:00:50.461 --> 00:00:54.848
+Drag from the Matched outcome of the event to the task, and publish.
 
-00:00:55.906 --> 00:00:58.107
-and never runs on this demo site.
+00:00:54.848 --> 00:00:59.651
+This workflow needs a real dialer call, so it never runs on this demo site.
 
