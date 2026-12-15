@@ -288,7 +288,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Subject Flows: Who Works the Follow-Up, the Dialer or an Agent](videos/omnichannel-subject-flow-follow-ups) | 4:52 | [https://youtu.be/u2Gh3pO7YCY](https://youtu.be/u2Gh3pO7YCY) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Subject Flows: What Happens After Each Disposition](videos/omnichannel-subject-flows) | 4:00 | [https://youtu.be/dY7qYWvuUpA](https://youtu.be/dY7qYWvuUpA) | CrestApps/CrestApps.OrchardCore |
 | [Omnichannel Subjects: Outbound and Inbound, Manual and Automated](videos/omnichannel-subjects) | 4:07 | [https://youtu.be/4aoKdOZecFA](https://youtu.be/4aoKdOZecFA) | CrestApps/CrestApps.OrchardCore |
-| [Omnichannel Workflows: Contact Center and CRM Automation](videos/omnichannel-workflows) | 7:19 | [https://youtu.be/VaRSjW6yL1A](https://youtu.be/VaRSjW6yL1A) | CrestApps/CrestApps.OrchardCore |
+| [Omnichannel Workflows: Contact Center and CRM Automation](videos/omnichannel-workflows) | 7:19 | [https://youtu.be/fK9ca16PrQA](https://youtu.be/fK9ca16PrQA) | CrestApps/CrestApps.OrchardCore |
 | [Orders: Find, Refund, Cancel and Create Orders](videos/orders) | 7:03 | [https://youtu.be/HzERrW-lhiA](https://youtu.be/HzERrW-lhiA) | CrestApps/CrestApps.OrchardCore |
 | [Quotes, Order Bump, Add Items and Disputes in Your Store](videos/orders-quotes-disputes) | 5:24 | [https://youtu.be/KPJZuiGCjkY](https://youtu.be/KPJZuiGCjkY) | CrestApps/CrestApps.OrchardCore |
 | [Payment Terms: Net Days, End of Month and Early-Payment Discounts](videos/payment-terms) | 6:01 | [https://youtu.be/yaTTS99E5Cc](https://youtu.be/yaTTS99E5Cc) | CrestApps/CrestApps.OrchardCore |
