@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:03.201 --> 00:00:08.231
+In a workflow, the event External Score Received starts when a tool posts
+
+00:00:08.231 --> 00:00:10.014
+a score for a learner.
+
+00:00:10.014 --> 00:00:15.871
+Grading progress limits it to some states, one a line; leave it empty for every score.
+
+00:00:16.326 --> 00:00:21.000
+In a deployment plan, the step External tools exports every tool with its
+
+00:00:21.000 --> 00:00:26.265
+settings, so the ids each tool knows people by stay the same on the importing site.
+
+00:00:26.265 --> 00:00:28.276
+Keep the exported file safe.
+
