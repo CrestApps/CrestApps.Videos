@@ -38,11 +38,11 @@
             },
             {
               "id": "why-2",
-              "text": "A report group works like a folder: Sales can hold Regional, which holds the regional reports. In the admin menu each group is an item under Reports, with its groups first and then its reports."
+              "text": "A report group works like a folder: Service can hold Regional, which holds the regional reports."
             },
             {
               "id": "why-3",
-              "text": "A group shows only when it holds a report you may open, so people never see an empty folder. And a report that was a free-text category before is a group now."
+              "text": "A group shows only when it holds a report you may open, so people never see an empty folder."
             }
           ]
         }
@@ -50,12 +50,37 @@
     },
     {
       "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Report Groups, the Settings tab and the menu",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Groups are kept under Reports, Report Groups, by the people who may manage report groups."
+            },
+            {
+              "id": "how-2",
+              "text": "A report picks its group on the Settings tab of the builder, and can ask for a place in the admin menu."
+            },
+            {
+              "id": "how-3",
+              "text": "In the menu, each group is an item under Reports, with its groups first and then its reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
       "title": "Report groups",
       "subtitle": "Add, nest and order groups",
       "short": "groups",
       "clips": [
         {
-          "id": "02-groups",
+          "id": "03-groups",
           "kind": "clip",
           "steps": [
             {
@@ -68,41 +93,11 @@
             },
             {
               "id": "grp-3",
-              "text": "Display order puts the lower numbers first among the groups that share a parent; groups with the same number are sorted by name. Click Save."
+              "text": "Display order puts the lower numbers first among the groups that share a parent. Groups with the same number are sorted by name. Click Save."
             },
             {
               "id": "grp-4",
-              "text": "To nest a group, choose Add a group inside from a group's actions. Here Regional goes inside Service, and the list shows it under its parent."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "03",
-      "title": "Put a report in a group",
-      "subtitle": "The Settings tab",
-      "short": "settings",
-      "clips": [
-        {
-          "id": "03-settings",
-          "kind": "clip",
-          "steps": [
-            {
-              "id": "set-1",
-              "text": "Open a report in the builder. On its Settings tab, the Group list holds every group, nested ones with their path, and No group leaves the report out of any group."
-            },
-            {
-              "id": "set-2",
-              "text": "Show in the admin menu adds the report under Reports, inside its group, for everyone who can open it. Choose the group, and tick it."
-            },
-            {
-              "id": "set-3",
-              "text": "Let people the report is shared with export it decides whether the people it is shared with can download it. Leave it off to let them view the report only. Click Publish to apply the settings."
-            },
-            {
-              "id": "set-4",
-              "text": "Under Reports, the Service group now holds Regional, and Regional holds the report. A report in no group is added directly under Reports."
+              "text": "To nest a group, choose Add a Group Inside from a group's actions. Here Regional goes inside Service, and the list shows it under its parent."
             }
           ]
         }
@@ -110,12 +105,42 @@
     },
     {
       "id": "04",
+      "title": "Put a report in a group",
+      "subtitle": "The Settings tab",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "04-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open a report in the builder. On its Settings tab, the Group list holds every group, nested ones with their path. No group leaves the report out of any group, and Manage groups opens the list of groups."
+            },
+            {
+              "id": "set-2",
+              "text": "Show in the admin menu adds the report under Reports, inside its group, for everyone who can open it. Choose the group, and check it."
+            },
+            {
+              "id": "set-3",
+              "text": "Let people the report is shared with export it decides whether they can download it. Leave it off to let them view the report only. Click Publish to apply the settings."
+            },
+            {
+              "id": "set-4",
+              "text": "Under Reports, the Service group holds Regional, and Regional holds the report. A report in no group is added directly under Reports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
       "title": "Export with PDF",
       "subtitle": "CSV, Excel and PDF",
       "short": "pdf",
       "clips": [
         {
-          "id": "04-export",
+          "id": "05-export",
           "kind": "clip",
           "steps": [
             {
@@ -129,7 +154,7 @@
           ]
         },
         {
-          "id": "04b-files",
+          "id": "05-files",
           "kind": "slide",
           "steps": [
             {
@@ -141,12 +166,12 @@
       ]
     },
     {
-      "id": "05",
+      "id": "06",
       "title": "Where groups fit",
       "subtitle": "Use cases",
       "clips": [
         {
-          "id": "05-uses",
+          "id": "06-uses",
           "kind": "slide",
           "steps": [
             {
@@ -159,7 +184,7 @@
             },
             {
               "id": "use-3",
-              "text": "An upgrade: reports that had a category keep their place, as top-level groups with the same names."
+              "text": "A tidy list: the group shows as a badge on each report, and the search of the list finds a report by its group."
             }
           ]
         }
@@ -167,7 +192,7 @@
     },
     {
       "id": "99",
-      "title": "Report groups and PDF export",
+      "title": "Thanks for watching",
       "subtitle": "orchardcore.crestapps.com",
       "clips": [
         {

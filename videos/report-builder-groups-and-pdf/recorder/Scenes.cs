@@ -23,9 +23,9 @@ public static class Scenes
 
     private static readonly (string Name, Func<IBrowser, string, IReadOnlyDictionary<string, double>, Task> Record)[] s_clips =
     [
-        ("02-groups", GroupsAsync),
-        ("03-settings", SettingsAsync),
-        ("04-export", ExportAsync),
+        ("03-groups", GroupsAsync),
+        ("04-settings", SettingsAsync),
+        ("05-export", ExportAsync),
     ];
 
     public static async Task RecordAsync(IBrowser browser, string outputRoot, IReadOnlyDictionary<string, double> durations, string[] names)
@@ -193,7 +193,12 @@ public static class Scenes
             await scene.ClickAsync(Nav(scene, "Service"));
             await scene.PauseAsync(400);
             await scene.ClickAsync(Nav(scene, "Regional"));
-            await scene.HighlightAsync(scene.Page.Locator("#left-nav a:visible").Filter(new() { HasTextString = "Call dashboard" }).First);
+            var item = scene.Page.Locator("#left-nav a:visible").Filter(new() { HasTextString = "Call dashboard" }).First;
+            await scene.HighlightAsync(item);
+            await scene.PauseAsync(2200);
+            await scene.ClearHighlightsAsync();
+            await scene.ClickAndWaitForNavigationAsync(item);
+            await scene.PauseAsync(2500);
         });
 
         await scene.ClearHighlightsAsync();

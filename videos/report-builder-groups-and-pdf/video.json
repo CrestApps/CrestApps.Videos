@@ -1,6 +1,6 @@
 {
   "title": "Report Groups and PDF Export in the Report Builder | CrestApps for Orchard Core",
-  "description": "Report Builder reports pile up. Report groups arrange them in the admin menu like folders, nested as deep as you need, and every report can be exported to CSV, Excel or PDF. This video shows how to add and nest groups, put a report in a group and pin it to the admin menu, and export it as a PDF.\n\nIn this video:\n• Why report groups\n• Report Groups: Add Group, Parent group, Display order and Add a group inside\n• The Settings tab: Group, Show in the admin menu and export for shared people\n• The report in the admin menu, inside its nested group\n• Export with PDF",
+  "description": "Report Builder reports pile up. Report groups arrange them in the admin menu like folders, nested as deep as you need, and every report can be exported to CSV, Excel or PDF. This video shows how to add and nest groups, put a report in a group and pin it to the admin menu, and export it as a PDF.\n\nIn this video:\n• Why report groups, and how they are organized\n• Report Groups: Add Group, Parent group, Display order and Add a Group Inside\n• The Settings tab: Group, Show in the admin menu and export for shared people\n• The report in the admin menu, inside its nested group\n• Export with PDF, and what the file holds\n• Where groups fit",
   "hashtags": [
     "OrchardCore",
     "Reports",
@@ -35,37 +35,44 @@
       "title": "Why groups"
     },
     {
-      "time": "0:57",
+      "time": "0:47",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:11",
       "title": "Report groups"
     },
     {
-      "time": "1:39",
+      "time": "1:52",
       "title": "Put a report in a group"
     },
     {
-      "time": "2:23",
+      "time": "2:38",
       "title": "Export with PDF"
     },
     {
-      "time": "3:03",
+      "time": "3:17",
       "title": "Where groups fit"
     },
     {
-      "time": "3:30",
+      "time": "3:45",
       "title": "Wrap-up"
     }
   ],
   "links": [
     {
-      "label": "User manual",
+      "label": "User manual: share and run",
       "url": "https://orchardcore.crestapps.com/docs/user-manual/report-builder/share-and-run"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/report-builder"
     },
     {
       "label": "CrestApps for Orchard Core",
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {},
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.Reports.Builder"
@@ -73,5 +80,6 @@
   "embeddedIn": [
     "src/CrestApps.Docs/docs/user-manual/report-builder/share-and-run.md"
   ],
-  "length": "3:40"
+  "length": "3:55",
+  "produced": "2026-12-15"
 }
