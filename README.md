@@ -25,7 +25,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Agreements: Support Contracts, Covered Hours and Usage](videos/agreements) | 5:44 | [https://youtu.be/OEkbA3TEJ4s](https://youtu.be/OEkbA3TEJ4s) | CrestApps/CrestApps.OrchardCore |
 | [Agent-to-Agent (A2A): Specialist AI Agents Across Systems](videos/ai-a2a) | 5:16 | [https://youtu.be/Yf0FfborI2o](https://youtu.be/Yf0FfborI2o) | CrestApps/CrestApps.OrchardCore |
 | [AI Admin Assistant Side Panel: Chat Beside the Page You Edit](videos/ai-admin-assistant-side-panel) | 4:23 | [https://youtu.be/AAYxNrCW0Jo](https://youtu.be/AAYxNrCW0Jo) | CrestApps/CrestApps.OrchardCore |
-| [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
+| [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 4:52 | [https://youtu.be/bn_8W5UJsg4](https://youtu.be/bn_8W5UJsg4) | CrestApps/CrestApps.OrchardCore |
 | [AI Agents for the AI Setup: Profiles, Models and MCP by Asking](videos/ai-agents-ai-setup) | 7:07 | [https://youtu.be/4td0mAlxkKg](https://youtu.be/4td0mAlxkKg) | CrestApps/CrestApps.OrchardCore |
 | [Calendar AI Agents: Book Meetings and Appointments by Chat](videos/ai-agents-calendars-and-appointments) | 5:22 | [https://youtu.be/POwN9YRanXc](https://youtu.be/POwN9YRanXc) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Prices, Stock, Coupons and Shopper Help by Chat](videos/ai-agents-catalog-inventory-and-marketing) | 5:41 | [https://youtu.be/718W4KzL6XI](https://youtu.be/718W4KzL6XI) | CrestApps/CrestApps.OrchardCore |
