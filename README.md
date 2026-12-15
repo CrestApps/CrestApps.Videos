@@ -26,6 +26,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Agent-to-Agent (A2A): Specialist AI Agents Across Systems](videos/ai-a2a) | 5:16 | [https://youtu.be/Yf0FfborI2o](https://youtu.be/Yf0FfborI2o) | CrestApps/CrestApps.OrchardCore |
 | [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Prices, Stock, Coupons and Shopper Help by Chat](videos/ai-agents-catalog-inventory-and-marketing) | 5:41 | [https://youtu.be/718W4KzL6XI](https://youtu.be/718W4KzL6XI) | CrestApps/CrestApps.OrchardCore |
+| [Back Office AI Agents: Customers, Accounts and Invoices by Chat](videos/ai-agents-customers-accounts-and-billing) | 5:34 | [https://youtu.be/1zKFx75T5f4](https://youtu.be/1zKFx75T5f4) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Orders, Refunds, Shipments and Bookings by Chat](videos/ai-agents-orders-payments-and-fulfillment) | 5:01 | [https://youtu.be/g9MCOoqLa5M](https://youtu.be/g9MCOoqLa5M) | CrestApps/CrestApps.OrchardCore |
 | [AI API Keys: Let Programs and Web Pages Use Your AI](videos/ai-api-keys) | 5:17 | [https://youtu.be/l4hJI6NkMLw](https://youtu.be/l4hJI6NkMLw) | CrestApps/CrestApps.OrchardCore |
 | [AI Chat: Talk to Your Assistants in the Admin and on Your Website](videos/ai-chat) | 8:05 | [https://youtu.be/a2S4QqdEbLc](https://youtu.be/a2S4QqdEbLc) | CrestApps/CrestApps.OrchardCore |
