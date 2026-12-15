@@ -26,6 +26,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Agent-to-Agent (A2A): Specialist AI Agents Across Systems](videos/ai-a2a) | 5:16 | [https://youtu.be/Yf0FfborI2o](https://youtu.be/Yf0FfborI2o) | CrestApps/CrestApps.OrchardCore |
 | [AI Admin Assistant Side Panel: Chat Beside the Page You Edit](videos/ai-admin-assistant-side-panel) | 4:23 | [https://youtu.be/AAYxNrCW0Jo](https://youtu.be/AAYxNrCW0Jo) | CrestApps/CrestApps.OrchardCore |
 | [AI Agents: Specialists Your AI Assistant Can Call](videos/ai-agents) | 3:22 | [https://youtu.be/jXRlmWtw-00](https://youtu.be/jXRlmWtw-00) | CrestApps/CrestApps.OrchardCore |
+| [AI Agents for the AI Setup: Profiles, Models and MCP by Asking](videos/ai-agents-ai-setup) | 7:07 | [https://youtu.be/4td0mAlxkKg](https://youtu.be/4td0mAlxkKg) | CrestApps/CrestApps.OrchardCore |
 | [Calendar AI Agents: Book Meetings and Appointments by Chat](videos/ai-agents-calendars-and-appointments) | 5:22 | [https://youtu.be/POwN9YRanXc](https://youtu.be/POwN9YRanXc) | CrestApps/CrestApps.OrchardCore |
 | [Store AI Agents: Prices, Stock, Coupons and Shopper Help by Chat](videos/ai-agents-catalog-inventory-and-marketing) | 5:41 | [https://youtu.be/718W4KzL6XI](https://youtu.be/718W4KzL6XI) | CrestApps/CrestApps.OrchardCore |
 | [Contact Center AI Agents: Setup, Supervision and Your Status by Chat](videos/ai-agents-contact-center) | 4:43 | [https://youtu.be/NUoPsg0GUZU](https://youtu.be/NUoPsg0GUZU) | CrestApps/CrestApps.OrchardCore |
@@ -260,6 +261,8 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [The Messaging Inbox: Answer Customers' Texts as a Team](videos/messaging-inbox) | 5:43 | [https://youtu.be/Tk8ChfZiVNs](https://youtu.be/Tk8ChfZiVNs) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Inbox Filters: One Person, One Queue, One Campaign](videos/messaging-inbox-filters) | 4:09 | [https://youtu.be/FGw3hu5w6M0](https://youtu.be/FGw3hu5w6M0) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Routing and Transfers: Who Answers a Text](videos/messaging-routing-and-transfers) | 4:01 | [https://youtu.be/AM62j75B4YE](https://youtu.be/AM62j75B4YE) | CrestApps/CrestApps.OrchardCore |
+| [Messaging Routing Rules: Give Unowned Conversations to an Agent](videos/messaging-routing-rules) | 5:30 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Messaging Routing Rules: Who Gets the Conversation](videos/messaging-routing-rules-agents-and-picking) | 5:24 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Messaging Setup: Connect SMS and Start Receiving Texts](videos/messaging-setup) | 5:59 | [https://youtu.be/qglLcS_dp8s](https://youtu.be/qglLcS_dp8s) | CrestApps/CrestApps.OrchardCore |
 | [Text Messages with Telnyx: Set Up the Telnyx SMS Provider](videos/messaging-telnyx-sms) | 5:16 | [https://youtu.be/_HpAJWPXqOM](https://youtu.be/_HpAJWPXqOM) | CrestApps/CrestApps.OrchardCore |
 | [Messaging Templates and Broadcasts: Canned Replies and Group Texts](videos/messaging-templates-broadcasts) | 5:32 | [https://youtu.be/nBWsEwCUFsQ](https://youtu.be/nBWsEwCUFsQ) | CrestApps/CrestApps.OrchardCore |
