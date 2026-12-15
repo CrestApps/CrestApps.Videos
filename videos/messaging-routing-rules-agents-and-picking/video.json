@@ -1,0 +1,96 @@
+{
+  "title": "Messaging Routing Rules: Who Gets the Conversation | CrestApps for Orchard Core",
+  "description": "A messaging routing rule gives a conversation nobody owns to one agent. This video covers the Who Gets the Conversation card of a rule in CrestApps for Orchard Core: the five sources of eligible agents (agents signed in to a queue, every agent who works a queue, members of teams, users in roles, specific users), the three ways one is picked (round robin, fewest open conversations, least busy), the Available switch and the conversation limit, and how rules in order make a fallback chain.\n\nIn this video:\n• Why the choice matters, and how Agents, Pick and the two checkboxes fit together\n• Agents from a queue, and what a conversation with no queue does\n• Teams, roles and specific users\n• How one agent is picked, availability and the conversation limit\n• The Available switch in the inbox\n• Rules that work together, and waiting messages\n• What to check when agents are not picked",
+  "hashtags": [
+    "OrchardCore",
+    "SMS",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "messaging routing rules",
+    "round robin",
+    "least busy",
+    "agent availability",
+    "queues",
+    "teams",
+    "SMS",
+    "contact center",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Messaging and SMS",
+    "Contact Center"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:16",
+      "title": "Why the choice matters"
+    },
+    {
+      "time": "0:41",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:14",
+      "title": "Agents from a queue"
+    },
+    {
+      "time": "2:07",
+      "title": "Teams, roles and users"
+    },
+    {
+      "time": "2:50",
+      "title": "How one agent is picked"
+    },
+    {
+      "time": "3:41",
+      "title": "The Available switch"
+    },
+    {
+      "time": "4:01",
+      "title": "Rules that work together"
+    },
+    {
+      "time": "4:43",
+      "title": "When agents are not picked"
+    },
+    {
+      "time": "5:13",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: Messaging routing rules",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/messaging-routing-rules"
+    },
+    {
+      "label": "Technical guide: Messaging workspace",
+      "url": "https://orchardcore.crestapps.com/docs/omnichannel/messaging-workspace"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Omnichannel.Messaging"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/messaging-routing-rules.md"
+  ],
+  "length": "5:24"
+}

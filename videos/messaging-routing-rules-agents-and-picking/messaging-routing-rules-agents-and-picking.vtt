@@ -1,0 +1,227 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.188
+A routing rule gives a conversation to one agent.
+
+00:00:04.188 --> 00:00:07.550
+This video shows the Who Gets the Conversation card:
+
+00:00:07.550 --> 00:00:11.782
+where the eligible agents come from, how one of them is picked, who
+
+00:00:11.782 --> 00:00:14.970
+is left out, and how several rules work together.
+
+00:00:19.570 --> 00:00:22.990
+Giving a conversation to an agent is two decisions:
+
+00:00:22.990 --> 00:00:26.290
+who is eligible, and which of them gets this one.
+
+00:00:27.040 --> 00:00:31.531
+Eligible can mean the people on shift in a queue, a team, a
+
+00:00:31.531 --> 00:00:33.880
+role, or a few named people.
+
+00:00:34.630 --> 00:00:38.442
+And the pick should be fair, and should not land on someone who
+
+00:00:38.442 --> 00:00:40.100
+is away or already full.
+
+00:00:44.300 --> 00:00:48.997
+On a rule, Agents chooses where the eligible agents come from.
+
+00:00:48.997 --> 00:00:51.000
+There are five sources.
+
+00:00:51.750 --> 00:00:53.966
+Pick chooses one of them:
+
+00:00:53.966 --> 00:00:58.970
+in turn, by the fewest open conversations, or by the least work.
+
+00:00:59.720 --> 00:01:03.845
+Two checkboxes leave out agents who are not in the inbox, and agents
+
+00:01:03.845 --> 00:01:05.740
+at their conversation limit.
+
+00:01:06.490 --> 00:01:10.717
+A rule that finds nobody passes the conversation to the next rule, so
+
+00:01:10.717 --> 00:01:13.140
+rules in order make a fallback chain.
+
+00:01:17.334 --> 00:01:20.334
+Open Messaging, Routing Rules, and edit a rule.
+
+00:01:20.334 --> 00:01:24.410
+On the Who Gets the Conversation card, Agents signed in to a queue
+
+00:01:24.410 --> 00:01:28.996
+takes the agents signed in to the queue right now, whatever their presence,
+
+00:01:28.996 --> 00:01:31.034
+but not those who are offline.
+
+00:01:35.973 --> 00:01:40.194
+Every agent who works a queue takes every agent allowed to take the
+
+00:01:40.194 --> 00:01:42.333
+queue's work, signed in or not.
+
+00:01:42.785 --> 00:01:45.563
+For both, Queue names the queue to use.
+
+00:01:45.563 --> 00:01:49.328
+The conversation's own queue follows each conversation.
+
+00:01:49.328 --> 00:01:53.773
+A conversation that belongs to no queue, such as a text a workflow
+
+00:01:53.773 --> 00:01:56.365
+sent, takes the agents of any queue.
+
+00:01:56.816 --> 00:02:00.892
+To limit a rule to one department, pick that queue by name.
+
+00:02:00.892 --> 00:02:06.536
+Where the queue requires skills, only agents who have them are picked, as for calls.
+
+00:02:10.724 --> 00:02:13.196
+Members of teams shows a Teams list.
+
+00:02:13.196 --> 00:02:18.141
+The rule takes the members of the teams you pick, and of the teams under them.
+
+00:02:18.141 --> 00:02:23.204
+Saving with no team picked shows Choose at least one team, and nothing is saved.
+
+00:02:24.667 --> 00:02:29.128
+Users in roles shows a Roles list, and Specific users lets you search
+
+00:02:29.128 --> 00:02:31.627
+for people and pick them one by one.
+
+00:02:39.479 --> 00:02:44.703
+Whatever the source, only users with an agent profile can get conversations.
+
+00:02:44.703 --> 00:02:49.609
+A profile is created the first time a person opens the messaging inbox.
+
+00:02:53.801 --> 00:02:55.570
+Pick has three choices.
+
+00:02:55.570 --> 00:02:59.962
+Round robin gives the conversation to the agent who got one from a
+
+00:02:59.962 --> 00:03:04.721
+routing rule longest ago, so conversations go around the agents in turn.
+
+00:03:05.172 --> 00:03:09.599
+Fewest open conversations picks the agent who holds the fewest.
+
+00:03:09.599 --> 00:03:14.924
+Least busy counts open conversations and live calls together, and a live call
+
+00:03:14.924 --> 00:03:17.362
+weighs as several conversations.
+
+00:03:17.812 --> 00:03:22.800
+Only agents available for messaging picks agents whose Available switch is on and
+
+00:03:22.800 --> 00:03:25.380
+who have the inbox open at that moment.
+
+00:03:25.380 --> 00:03:30.482
+Clear it to also give conversations to agents who are away; they find them waiting.
+
+00:03:30.932 --> 00:03:35.732
+Skip agents at their conversation limit leaves out an agent who already holds
+
+00:03:35.732 --> 00:03:38.624
+as many conversations as their limit allows.
+
+00:03:38.624 --> 00:03:40.532
+Live calls count toward it.
+
+00:03:44.732 --> 00:03:48.652
+Agents find the Available switch at the top of the inbox, across from
+
+00:03:48.652 --> 00:03:50.063
+the name of the list.
+
+00:03:50.063 --> 00:03:53.304
+It is on until they turn it off, so they set nothing for
+
+00:03:53.304 --> 00:03:54.402
+a rule to work.
+
+00:03:54.852 --> 00:03:58.925
+An agent who turns it off, or who closes the inbox, stops being
+
+00:03:58.925 --> 00:04:00.872
+picked after a short while.
+
+00:04:05.081 --> 00:04:07.381
+Rules in order make a fallback.
+
+00:04:07.381 --> 00:04:12.602
+Here, the rule with order ten gives texts to the Sales line to the Sales team.
+
+00:04:12.602 --> 00:04:17.450
+The rule with order twenty takes every conversation, and gives it to any
+
+00:04:17.450 --> 00:04:20.371
+agent who works the conversation's queue.
+
+00:04:20.821 --> 00:04:23.896
+A text to the Sales line tries the first rule.
+
+00:04:23.896 --> 00:04:28.035
+If nobody on the team is available, that rule is skipped and the
+
+00:04:28.035 --> 00:04:29.631
+second rule is tried.
+
+00:04:31.060 --> 00:04:35.270
+If that finds nobody either, the conversation stays in the inbox.
+
+00:04:35.270 --> 00:04:40.251
+Each rule ticked for waiting messages tries again every minute after its wait,
+
+00:04:40.251 --> 00:04:42.030
+until an agent is there.
+
+00:04:46.230 --> 00:04:50.058
+If a conversation stays unassigned, check the rule first:
+
+00:04:50.058 --> 00:04:54.918
+it is enabled, its moment is ticked, and its channels, numbers, queues and
+
+00:04:54.918 --> 00:04:57.410
+campaigns include the conversation.
+
+00:04:58.160 --> 00:04:59.614
+Then check the people:
+
+00:04:59.614 --> 00:05:03.560
+the source finds someone, and for a queue, someone is signed in to it.
+
+00:05:04.310 --> 00:05:08.370
+Last, check that they have the inbox open with Available on, or clear
+
+00:05:08.370 --> 00:05:12.160
+that checkbox, and that they are below their conversation limit.
+
+00:05:14.160 --> 00:05:18.243
+Choose where the agents come from and how one is picked, and stack
+
+00:05:18.243 --> 00:05:21.135
+rules so a conversation always finds someone.
+
+00:05:21.135 --> 00:05:22.610
+Thanks for watching.
+
