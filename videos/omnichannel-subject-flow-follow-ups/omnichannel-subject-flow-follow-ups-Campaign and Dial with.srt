@@ -1,0 +1,48 @@
+1
+00:00:03,200 --> 00:00:06,694
+Campaign is the campaign the follow-up belongs to.
+
+2
+00:00:06,694 --> 00:00:09,377
+Keep its campaign leaves it as it is.
+
+3
+00:00:09,377 --> 00:00:13,620
+A dialer queues the follow-up on this campaign's dialer queue.
+
+4
+00:00:14,071 --> 00:00:16,517
+Dial with starts on Same as before:
+
+5
+00:00:16,517 --> 00:00:20,991
+a dialer activity goes back to the dialer under the same profile, and
+
+6
+00:00:20,991 --> 00:00:22,781
+other work stays manual.
+
+7
+00:00:23,233 --> 00:00:23,986
+Manual:
+
+8
+00:00:23,986 --> 00:00:28,334
+an agent works it means an agent completes the follow-up by hand, and
+
+9
+00:00:28,334 --> 00:00:33,263
+the dialer never calls it, even when the activity it follows was a dialer call.
+
+10
+00:00:33,713 --> 00:00:37,948
+Under Dialer profiles, pick a profile by name to have the dialer call
+
+11
+00:00:37,948 --> 00:00:42,861
+the follow-up, and offer it to whichever agent signed in to the campaign is free.
+
+12
+00:00:42,861 --> 00:00:46,193
+Assign to is then hidden, because the dialer chooses.
+

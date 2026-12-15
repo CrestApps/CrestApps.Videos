@@ -1,0 +1,92 @@
+{
+  "title": "Subject Flows: Who Works the Follow-Up, the Dialer or an Agent | CrestApps for Orchard Core",
+  "description": "When an activity ends with a disposition, a subject flow in CrestApps for Orchard Core can create the next one. The follow-up settings of the Try Again and New Activity actions decide where it goes: the campaign it joins, whether the dialer or an agent works it (Dial with), and who owns it (Assign to): the user who completed the activity, the agent the dialer called for, a specific user, or a pool of agents picked by round robin or fewest open activities.\n\nIn this video:\n• Why route the follow-up, and how the three settings fit together\n• Opening the follow-up settings of a Try Again action\n• Campaign and Dial with: same as before, manual, or a dialer profile\n• Assign to: the four choices, and the pool of agents\n• Seeing the follow-up created with its owner\n• Use cases",
+  "hashtags": [
+    "OrchardCore",
+    "CRM",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "subject flows",
+    "dispositions",
+    "follow-up activities",
+    "dialer",
+    "call backs",
+    "round robin",
+    "omnichannel",
+    "contact center",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "CRM and Omnichannel",
+    "Contact Center"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:17",
+      "title": "Why route the follow-up"
+    },
+    {
+      "time": "0:46",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:19",
+      "title": "Open the follow-up settings"
+    },
+    {
+      "time": "1:51",
+      "title": "Campaign and Dial with"
+    },
+    {
+      "time": "2:39",
+      "title": "Assign to"
+    },
+    {
+      "time": "3:35",
+      "title": "See the follow-up"
+    },
+    {
+      "time": "4:14",
+      "title": "Use cases"
+    },
+    {
+      "time": "4:42",
+      "title": "Wrap-up"
+    }
+  ],
+  "links": [
+    {
+      "label": "User manual: Subject flows",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/subject-flows"
+    },
+    {
+      "label": "Technical guide: Omnichannel management",
+      "url": "https://orchardcore.crestapps.com/docs/omnichannel/management"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Omnichannel.Managements"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/user-manual/subject-flows.md"
+  ],
+  "length": "4:52"
+}
