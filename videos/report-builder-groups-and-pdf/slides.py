@@ -1,22 +1,28 @@
-"""The slides of the Report groups and PDF export video."""
+"""The slides of the report groups and PDF export video."""
 from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from brand import BORDER, CODE_BACKGROUND, MARGIN, MUTED, PANEL, TEXT, W, bullets, font, mono, slide_base
+from brand import BORDER, CODE_BACKGROUND, MARGIN, MUTED, PANEL, TEXT, W, bullets, font, slide_base
 
 DOWNLOADS = Path(__file__).resolve().parent / "shots" / "downloads"
 
 WHY = [
-    ("1", "A folder for reports", "Sales can hold Regional, which holds the regional reports"),
-    ("2", "In the admin menu", "Each group is an item under Reports: groups first, then reports"),
-    ("3", "Never empty", "A group shows only when it holds a report you may open"),
+    ("1", "Reports pile up", "Nobody remembers which one answers which question"),
+    ("2", "A group is a folder", "Service holds Regional, which holds its reports"),
+    ("check", "Never an empty folder", "A group shows only with a report you may open"),
 ]
 
-USES = [
-    ("1", "A team menu", "Service, Sales and Finance: each team opens its own reports"),
-    ("2", "A monthly pack", "A PDF of the dashboard for a manager who does not open the site"),
-    ("3", "An upgrade", "Categories become top-level groups with the same names"),
+HOW = [
+    ("1", "Reports, Report Groups", "Add, nest and order the groups"),
+    ("2", "The Settings tab", "A report picks its group and its menu place"),
+    ("check", "The admin menu", "Groups first, then their reports"),
+]
+
+USE = [
+    ("1", "A team menu", "Service, Sales and Finance, each with its reports"),
+    ("2", "A monthly pack", "A PDF for a manager who never opens the site"),
+    ("3", "A tidy list", "A group badge on each report, found by search"),
 ]
 
 
@@ -57,15 +63,19 @@ def _pdf_slide(image):
 
 def slide(step_id, chapter_title, label):
     if step_id.startswith("why-"):
-        image = slide_base(chapter_title, label, "Reports in folders")
-        bullets(image, WHY, active={"why-1": {0}, "why-2": {0, 1}, "why-3": {2}}[step_id])
+        image = slide_base(chapter_title, label, "Find a report without searching")
+        bullets(image, WHY, active={int(step_id[-1]) - 1})
+        return image
+    if step_id.startswith("how-"):
+        image = slide_base(chapter_title, label, "Three places")
+        bullets(image, HOW, active={int(step_id[-1]) - 1})
         return image
     if step_id == "file-1":
         image = slide_base(chapter_title, label, "The PDF")
         _pdf_slide(image)
         return image
     if step_id.startswith("use-"):
-        image = slide_base(chapter_title, label, "Where groups fit")
-        bullets(image, USES, active={int(step_id[-1]) - 1})
+        image = slide_base(chapter_title, label, "Three ways to use them")
+        bullets(image, USE, active={int(step_id[-1]) - 1})
         return image
     raise SystemExit(f"No slide for {step_id}")
