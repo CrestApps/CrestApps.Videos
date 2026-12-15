@@ -1,143 +1,197 @@
 WEBVTT
 
-00:00:01.000 --> 00:00:03.859
+00:00:01.000 --> 00:00:03.896
 Some jobs are better done by a specialist.
 
-00:00:03.859 --> 00:00:08.029
+00:00:03.896 --> 00:00:08.120
 An AI agent is a profile with a narrow job, its own instructions
 
-00:00:08.029 --> 00:00:11.424
+00:00:08.120 --> 00:00:11.560
 and its own tools, that another assistant can call.
 
-00:00:11.424 --> 00:00:15.832
-This video creates an agent, lets an assistant use it, and tours the
-
-00:00:15.832 --> 00:00:18.930
-site tools that agents and assistants can use.
-
-00:00:23.530 --> 00:00:28.053
+00:00:16.160 --> 00:00:20.753
 A tool does one thing, such as search the documents or get the date.
 
-00:00:28.053 --> 00:00:30.253
+00:00:20.753 --> 00:00:22.987
 An agent is a whole assistant:
 
-00:00:30.253 --> 00:00:34.470
+00:00:22.987 --> 00:00:27.270
 it reads the request, thinks, and uses its own tools to answer.
 
-00:00:35.220 --> 00:00:39.723
+00:00:28.020 --> 00:00:32.576
 An assistant calls an agent when the request fits what the agent says it does.
 
-00:00:39.723 --> 00:00:43.690
+00:00:32.576 --> 00:00:36.590
 So the description of an agent is the most important thing to write.
 
-00:00:44.440 --> 00:00:48.809
+00:00:37.340 --> 00:00:41.847
+Each feature of the site brings agents of its own, and you can add yours.
+
+00:00:41.847 --> 00:00:46.069
 An agent can also be offered to other systems over the A2A protocol,
 
-00:00:48.809 --> 00:00:50.580
+00:00:46.069 --> 00:00:47.780
 which has its own video.
 
-00:00:54.785 --> 00:00:59.236
+00:00:51.982 --> 00:00:56.363
 Open Artificial Intelligence, Profiles, and click Add Profile.
 
-00:00:59.236 --> 00:01:03.885
-Choose where to start, and enter a Title, such as Research agent.
+00:00:56.363 --> 00:01:01.194
+In the New AI Profile window, click Start on Blank profile, and enter
 
-00:01:04.335 --> 00:01:06.314
+00:01:01.194 --> 00:01:03.642
+a Title, such as Research agent.
+
+00:01:10.407 --> 00:01:12.414
 Set Profile type to Agent.
 
-00:01:06.314 --> 00:01:08.415
-Now the Description matters.
+00:01:12.414 --> 00:01:16.489
+Three more fields appear, and the Description matters most.
 
-00:01:08.415 --> 00:01:12.866
+00:01:16.489 --> 00:01:21.004
 Other assistants read it to decide when to call this agent, so say
 
-00:01:12.866 --> 00:01:14.535
+00:01:21.004 --> 00:01:22.697
 exactly what it does.
 
-00:01:14.987 --> 00:01:18.387
+00:01:23.148 --> 00:01:26.543
 Availability is On demand, or Always available.
 
-00:01:18.387 --> 00:01:22.556
+00:01:26.543 --> 00:01:30.708
 On demand includes the agent only when the request fits it.
 
-00:01:22.556 --> 00:01:27.047
-Always available includes it in every request, which costs more.
+00:01:30.708 --> 00:01:36.538
+Always available includes it in every request, for every assistant, which costs more.
 
-00:01:27.047 --> 00:01:28.137
+00:01:36.989 --> 00:01:41.261
+If the agent should act, and not only answer, tick Let this agent
+
+00:01:41.261 --> 00:01:45.232
+use its tools, and tick those tools on its Capabilities tab.
+
+00:01:45.232 --> 00:01:50.346
+Without this box, the agent runs without tools when another assistant calls it.
+
+00:01:50.346 --> 00:01:51.369
 Click Save.
 
-00:01:32.343 --> 00:01:37.047
+00:01:55.576 --> 00:02:00.471
 Open the assistant that should call the agent, and open its Capabilities tab.
 
-00:01:37.047 --> 00:01:42.543
-The Agents section lists every agent that you can use, including the ones of other systems.
+00:02:00.471 --> 00:02:05.070
+In the Agents and Tools card, Agents lists every agent that you may use:
 
-00:01:42.995 --> 00:01:44.995
-Tick the agent, and save.
+00:02:05.070 --> 00:02:08.196
+your own, and the ones that come with the site.
 
-00:01:44.995 --> 00:01:48.735
-From now on, the assistant can hand a request to it.
+00:02:08.647 --> 00:02:12.330
+Search agents finds one by its name or its description.
 
-00:01:52.937 --> 00:01:57.553
-With the Orchard Core AI Agent feature on, the Tools section of the
+00:02:12.330 --> 00:02:14.865
+Tick Research agent, and click Save.
 
-00:01:57.553 --> 00:02:02.864
-same tab lists the actions that an assistant can take on this site, in groups:
+00:02:14.865 --> 00:02:19.877
+The assistant can hand a request to it, and uses the answer in its own reply.
 
-00:02:02.864 --> 00:02:08.997
-content definitions, content, features, recipes, roles, users, the time zones and the date.
+00:02:24.080 --> 00:02:28.898
+With the Orchard Core AI Agent feature on, each feature of the site
 
-00:02:09.447 --> 00:02:12.585
-Select All in a group ticks every tool of the group.
+00:02:28.898 --> 00:02:34.771
+adds its own agents to this list, such as Content Agent, Media Agent and SEO Agent.
 
-00:02:12.585 --> 00:02:16.641
-These tools can change the site, so give them only to assistants that
+00:02:34.771 --> 00:02:40.380
+Each looks after one part of the site, with instructions and tools set for you.
 
-00:02:16.641 --> 00:02:19.237
-need them, and to people who may use them.
+00:02:40.830 --> 00:02:42.225
+Tick Content Agent.
 
-00:02:23.454 --> 00:02:27.342
+00:02:42.225 --> 00:02:46.073
+The tools that it already has leave the Tools list below, and a
+
+00:02:46.073 --> 00:02:49.810
+note says how many are hidden, because the agent brings them.
+
+00:02:50.261 --> 00:02:54.433
+So for each part of the site, give an assistant either the agent
+
+00:02:54.433 --> 00:02:56.162
+or the tools, not both.
+
+00:02:56.162 --> 00:03:00.871
+Tick a few tools for a small job, and the agent when the area needs many.
+
+00:03:05.063 --> 00:03:10.358
+Being allowed to chat with an assistant does not give a person its agents.
+
+00:03:10.358 --> 00:03:13.667
+Open Access Control, Roles, and edit a role.
+
+00:03:13.667 --> 00:03:18.963
+Access any AI agent gives every agent, and it is marked Security Critical.
+
+00:03:19.413 --> 00:03:24.107
+Below it, each agent has its own permission, Access AI agent and the
+
+00:03:24.107 --> 00:03:25.630
+name of the agent.
+
+00:03:25.630 --> 00:03:28.675
+Tick only the agents that this role needs.
+
+00:03:28.675 --> 00:03:35.083
+When someone chats, the assistant offers only the ticked agents that the person's role may use.
+
+00:03:35.533 --> 00:03:40.248
+Visitors who are not signed in get the agents of the Anonymous role.
+
+00:03:40.248 --> 00:03:45.473
+An agent set to Always available is ticked nowhere, so it runs for everyone.
+
+00:03:49.677 --> 00:03:53.576
 To try an agent on its own, open its Actions menu in the
 
-00:02:27.342 --> 00:02:30.414
+00:03:53.576 --> 00:03:56.657
 list of profiles, and click Invoke Profile.
 
-00:02:31.046 --> 00:02:34.113
+00:03:57.108 --> 00:04:00.128
 Ask it something that fits its job, such as:
 
-00:02:34.113 --> 00:02:36.996
+00:04:00.128 --> 00:04:02.968
 give me three facts about shipping boxes.
 
-00:02:37.470 --> 00:02:38.978
+00:04:03.419 --> 00:04:05.030
 It answers by itself.
 
-00:02:38.978 --> 00:02:42.998
+00:04:05.030 --> 00:04:09.327
 When an assistant calls the agent, this is the kind of answer that
 
-00:02:42.998 --> 00:02:46.180
+00:04:09.327 --> 00:04:12.729
 the assistant gets back, and uses in its own reply.
 
-00:02:50.380 --> 00:02:55.440
+00:04:16.929 --> 00:04:21.779
 Give an agent one narrow job, and say it in the first sentence of the description.
 
-00:02:56.190 --> 00:03:00.087
+00:04:22.529 --> 00:04:26.364
 Give it only the tools and knowledge that the job needs.
 
-00:03:00.087 --> 00:03:03.920
+00:04:26.364 --> 00:04:30.139
 A smaller agent is faster, cheaper and easier to trust.
 
-00:03:04.670 --> 00:03:08.751
+00:04:30.889 --> 00:04:34.940
 Write the description for the assistant that reads it, not for people:
 
-00:03:08.751 --> 00:03:11.490
+00:04:34.940 --> 00:04:37.659
 say what the agent does, and what it returns.
 
-00:03:13.490 --> 00:03:17.780
-Create an agent with a clear description, tick it on the assistants that
+00:04:39.659 --> 00:04:43.503
+Create an agent with a clear description, or use the ones that come
 
-00:03:17.780 --> 00:03:19.980
-need it, and keep its tools small.
+00:04:43.503 --> 00:04:47.399
+with the site, tick them on the assistants that need them, and grant
 
-00:03:19.980 --> 00:03:21.410
+00:04:47.399 --> 00:04:49.189
+each one to the right roles.
+
+00:04:49.189 --> 00:04:50.559
 Thanks for watching.
 
