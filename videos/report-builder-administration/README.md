@@ -1,27 +1,37 @@
 # Report Builder administration
 
-**Feature:** `CrestApps.OrchardCore.Reports.Builder` · **Length:** see `video.json`
+**Feature:** `CrestApps.OrchardCore.Reports.Builder`
 
-For the person who looks after the Report Builder: the five permissions in a role (**Build reports and manage own custom
-reports and views**, **View all custom reports**, **Manage all custom reports and views**, **Share custom reports publicly
-and through share links** and **Manage report groups**), what a person without them sees and what changes after the build
-permission is given, how to bring reports to a site with **Tools > Deployments > Package Import** (the file holds the
-`ReportDesigns` step), what the limits mean on large data, and the usual problems with their fixes. The video shows the
-admin only: no code or configuration files. The title, description, tags and chapters YouTube shows are in `video.json`.
-
-The large-data and troubleshooting chapters are narrated slides (a limit or a problem cannot be shown on a small demo
-site). The **Report Designs** step of a deployment plan (**Tools > Deployments > Plans**) is not shown: at the time of
-recording, saving that step failed on the demo site with a serialization error, so the video imports a file instead.
+For the person who looks after the Report Builder: the five permissions in a role, what a person sees before and after
+the build permission, moving reports with the deployment plan step **Designed Reports and Views** and **JSON Import**
+or **Package Import**, the limits on large data, and the common problems. The video shows the admin only: no code or
+configuration files. This is the next version of the published video of the same slug. The title, description and
+tags YouTube shows are in `video.json`; the shot list is in `shots.md`.
 
 ## Recording it again
 
 Start from the site of `videos/reports-run-and-export` (fresh Contoso site, the Reports features and the fake data of
-`seed-reports-data.py` in that folder; behind a dead proxy). It needs a role named **Report viewer** with a user
+`seed-reports-data.py` in that folder; behind a dead proxy). It needs a role named **Report viewer** with the user
 **jamie.chen** in it.
 
-1. Build the recorder with this folder's scenes and run `Recorder prepare`: it turns on the Report Builder and
-   **Deployments**, imports `seed-reports.json` (**Call dashboard**) with **Tools > Deployments > JSON Import**, and signs
-   in as **jamie.chen** to save a sign-in. Copy `App_Data` aside.
-2. Record `01-roles`, `02-before`, `02b-grant`, `02c-after` and `03-deploy`. `02b-grant` gives the role the build
-   permission, so restore the copy before recording `02-before` or `02b-grant` again. `02c-after` signs in again, because a
-   person who is signed in when a role changes sees the change only after signing in again.
+1. Turn on the Report Builder and **Deployments**, import `seed-reports.json` of this folder on `public/main` (**Call
+   dashboard**) with **Tools > Deployments > JSON Import**, and save a sign-in of **jamie.chen**. Copy `App_Data`
+   aside.
+2. Record `03-roles`, `04-before`, `04-grant`, `04-after` and `05-deploy`. `04-grant` gives the role the build
+   permission, so restore the copy before recording `04-before` or `04-grant` again. `04-after` signs in again.
+   Chapters `01`, `02`, `06` and `07` are slides.
+3. Keep the `youtube` block and history of `video.json` on `public/main`.
+
+The recording session completes this section with what it actually did.
+
+## What the recording session did
+
+- Same site as the other Report Builder videos (Blank, Contoso, Omnichannel CRM starter, five demo users,
+  `seed-reports-data.py`), plus a role **Report viewer** (it can open the admin and the Contact Center reports) holding
+  **jamie.chen**, and **Call dashboard** imported from `seed-reports.json`. `04-grant` gives the role the build
+  permission, so the site copy taken before it is restored for each take.
+- `05-deploy` builds the plan **Reports to live** with the step **Designed Reports and Views** (unticking **Include all
+  reports and views** shows the **Reports** list and the line about views), then uses **Package Import** with a file
+  holding the same content as `seed-reports.json` (the JSON Import editor stays empty, so no text is on screen), and
+  ends on the Report Builder list and **Report Groups**.
+- The Contact Center agent bar ("Offline") is hidden by a style rule in the init script (outside the repository).

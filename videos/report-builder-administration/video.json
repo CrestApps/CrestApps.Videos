@@ -1,6 +1,6 @@
 {
-  "title": "Report Builder Administration: Permissions, Moving Reports and Large Data | CrestApps for Orchard Core",
-  "description": "Who may build, see and share reports? How do reports move to another site? What happens on large data, and what do you do when something does not work? This video is for the person who looks after the CrestApps Report Builder: it shows the five Report Builder permissions in a role, what a person sees before and after the build permission, how to import reports with JSON Import or Package Import, the limits on large data, and the usual problems with their fixes.\n\nIn this video:\n• The five Report Builder permissions\n• A role with no permission, then with one\n• Importing reports with the Report Designs step\n• Large data: batches, row limits and date filters\n• When something does not work",
+  "title": "Report Builder Administration: Permissions, Moving Reports, Large Data | CrestApps for Orchard Core",
+  "description": "Who may build, see and share reports? How do reports move to another site? What happens on large data, and what do you do when something does not work? This video is for the person who looks after the CrestApps Report Builder: the five Report Builder permissions in a role, what a person sees before and after the build permission, how to export reports with a deployment plan and import them on another site, the limits on large data, and the usual problems with their fixes.\n\nIn this video:\n• Why the Report Builder needs looking after, and how it is organized\n• The five Report Builder permissions\n• A role with no permission, then with one\n• Moving reports: the Designed Reports and Views step, JSON Import and Package Import\n• Large data: batches, row limits and date filters\n• When something does not work",
   "hashtags": [
     "OrchardCore",
     "Reports",
@@ -33,26 +33,34 @@
     },
     {
       "time": "0:14",
+      "title": "Why it needs looking after"
+    },
+    {
+      "time": "0:41",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:09",
       "title": "Five permissions"
     },
     {
-      "time": "1:10",
+      "time": "2:05",
       "title": "See it work"
     },
     {
-      "time": "1:42",
-      "title": "Bring reports to another site"
+      "time": "2:39",
+      "title": "Move reports to another site"
     },
     {
-      "time": "2:25",
+      "time": "3:37",
       "title": "Large data and limits"
     },
     {
-      "time": "3:07",
+      "time": "4:22",
       "title": "When something does not work"
     },
     {
-      "time": "3:54",
+      "time": "5:09",
       "title": "Wrap-up"
     }
   ],
@@ -62,11 +70,11 @@
       "url": "https://orchardcore.crestapps.com/docs/user-manual/report-builder"
     },
     {
-      "label": "Report Builder permissions",
+      "label": "Technical guide: permissions",
       "url": "https://orchardcore.crestapps.com/docs/modules/report-builder/permissions"
     },
     {
-      "label": "Large data",
+      "label": "Technical guide: large data",
       "url": "https://orchardcore.crestapps.com/docs/modules/report-builder/large-data"
     },
     {
@@ -74,7 +82,6 @@
       "url": "https://orchardcore.crestapps.com"
     }
   ],
-  "youtube": {},
   "source": {
     "repository": "CrestApps/CrestApps.OrchardCore",
     "feature": "CrestApps.OrchardCore.Reports.Builder"
@@ -86,5 +93,6 @@
     "src/CrestApps.Docs/docs/modules/report-builder/recipes-and-deployment.md",
     "src/CrestApps.Docs/docs/modules/report-builder/large-data.md"
   ],
-  "length": "4:05"
+  "length": "5:19",
+  "produced": "2026-12-15"
 }
