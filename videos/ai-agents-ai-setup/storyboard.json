@@ -1,0 +1,288 @@
+{
+  "title": "AI Agents That Set Up the AI",
+  "output": "ai-agents-ai-setup",
+  "spoken": {
+    "AI": "A.I.",
+    "MCP": "M.C.P.",
+    "A2A": "A. to A."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI Agents That Set Up the AI",
+      "subtitle": "Profiles, models, connections and figures, by asking",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The site comes with five AI agents that look after the AI features themselves. This video gives them to the admin assistant, then asks it to create a profile, price a deployment, add an MCP connection and read the chat figures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why agents for the AI setup",
+      "subtitle": "Many pages, one question",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Setting up the AI means many pages: profiles and their capabilities, deployments and their prices, connections to other systems, and the reports."
+            },
+            {
+              "id": "why-2",
+              "text": "Small jobs on those pages add up: a profile for a new team, a changed price, a figure for a weekly meeting."
+            },
+            {
+              "id": "why-3",
+              "text": "With the AI agents, you ask the admin assistant instead. It makes the change on the same records, and each page shows the result."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Five agents, their tools, and who may use them",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With Orchard Core AI Agent on, five agents are listed: AI Profiles, AI Models, AI Integrations, AI Operations and AI Knowledge. Each one is a specialist with its own instructions."
+            },
+            {
+              "id": "how-2",
+              "text": "An agent only carries the tools whose features are on. The MCP tools come with the MCP client, the chat figures with AI Chat Session Analytics, and so on."
+            },
+            {
+              "id": "how-3",
+              "text": "Each agent has its own permission. The tools that change something still check the permission of the person who is chatting, as the admin pages do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give the assistant the agents",
+      "subtitle": "Tick them on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile of the admin assistant, here Contoso admin assistant. On the Capabilities tab, the Agents list shows the five AI agents next to the others."
+            },
+            {
+              "id": "ag-2",
+              "text": "Each agent says what it does. AI Profiles Agent works with profiles, templates and personas. AI Models Agent works with connections, deployments and their prices, voices and API keys."
+            },
+            {
+              "id": "ag-3",
+              "text": "AI Integrations Agent handles tool instances, MCP and A2A connections, and the site's MCP prompts and resources. AI Operations Agent reads conversations, memory, quality, tests and chat figures. AI Knowledge Agent handles data sources."
+            },
+            {
+              "id": "ag-4",
+              "text": "Tick the five agents. A note under Tools says how many tools are hidden, because a ticked agent already brings them. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Create and check a profile",
+      "subtitle": "The AI Profiles Agent",
+      "short": "profiles",
+      "clips": [
+        {
+          "id": "04-profiles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "prf-1",
+              "text": "Open the assistant, and ask for a chat profile named Returns helper, which answers questions about returns in two sentences, with the Search Content Items tool."
+            },
+            {
+              "id": "prf-2",
+              "text": "The AI Profiles Agent creates the profile. Choosing its tools changes what it can do, so that step asks first: Allow this action? Click Allow."
+            },
+            {
+              "id": "prf-3",
+              "text": "Then ask it to check the profile. It reports whether the deployments exist, whether the model can call tools, and whether every tool is still there."
+            },
+            {
+              "id": "prf-4",
+              "text": "In Artificial Intelligence, Profiles, Returns helper is listed, with Search Content Items ticked. Its Versions page shows each change, noted as made by the AI assistant."
+            },
+            {
+              "id": "prf-5",
+              "text": "The agent never changes the assistant you are chatting with, or the agents it uses. For those, it names the admin page where you make the change yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Check deployments and prices",
+      "subtitle": "The AI Models Agent",
+      "short": "models",
+      "clips": [
+        {
+          "id": "05-models",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mdl-1",
+              "text": "Ask which deployments the site has, and which one chats by default. The AI Models Agent lists each one with its provider, what it can do, and the profiles that use it."
+            },
+            {
+              "id": "mdl-2",
+              "text": "Ask it to price the Contoso chat deployment: forty cents per million input tokens, and one dollar sixty per million output tokens. The prices only feed the cost estimates of the usage report."
+            },
+            {
+              "id": "mdl-3",
+              "text": "Open Artificial Intelligence, Deployments, and edit Contoso chat. The Pricing card shows both prices. Keys are never taken or shown: a person enters them here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Add an MCP connection",
+      "subtitle": "The AI Integrations Agent",
+      "short": "integrations",
+      "clips": [
+        {
+          "id": "06-integrations",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "int-1",
+              "text": "Ask the assistant to add an MCP connection named Contoso docs, at the address of the documentation server. A connection reaches outside the site, so the card asks first. Click Allow."
+            },
+            {
+              "id": "int-2",
+              "text": "The AI Integrations Agent saves it with no sign-in, and repeats the address. If the server needs a key, it gives you the link to the connection's page, where you enter it."
+            },
+            {
+              "id": "int-3",
+              "text": "Open Artificial Intelligence, Model Context Protocol, MCP Hosts. Contoso docs is listed, and its page shows the endpoint. You give the connection to a profile on that profile's Capabilities tab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Read the chat figures",
+      "subtitle": "The AI Operations Agent",
+      "short": "operations",
+      "clips": [
+        {
+          "id": "07-operations",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ops-1",
+              "text": "Ask what your latest conversations with the assistant were about. The AI Operations Agent lists them with their titles and times, and can read any one of them."
+            },
+            {
+              "id": "ops-2",
+              "text": "Ask how many chats the assistant had in the last seven days. The answer gives the figures it found, such as sessions and messages, and says which period it used."
+            },
+            {
+              "id": "ops-3",
+              "text": "Open Reports, Artificial Intelligence Reports, AI Chat Session Analytics. The report shows the same figures: the same number of sessions."
+            },
+            {
+              "id": "ops-4",
+              "text": "With AI Quality on, the same agent sums up quality scores, lists alerts, and turns a conversation that went wrong into a test case."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Knowledge and approvals",
+      "subtitle": "The AI Knowledge Agent, and what asks first",
+      "clips": [
+        {
+          "id": "08-knowledge",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "kno-1",
+              "text": "AI Knowledge Agent works with the knowledge the assistants answer from: it creates and syncs data sources, fills them from folders and websites, and test-searches them."
+            },
+            {
+              "id": "kno-2",
+              "text": "It needs a search service for the knowledge base index, such as Elasticsearch or Azure AI Search. Syncing and crawling run in the background, and use embedding tokens."
+            },
+            {
+              "id": "kno-3",
+              "text": "Across the five agents, a step that deletes, reaches outside the site, or changes access asks Allow this action? Reading and listing never ask."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent, and the person's own rights",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "09-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role, here AI managers. Access AI agent - AI Profiles Agent, and the same for each AI agent, lets the people in that role use it."
+            },
+            {
+              "id": "perm-2",
+              "text": "The tools that make changes still check the person. Without Manage AI profiles, the AI Profiles Agent creates and changes no profile, as on the Profiles page. Grant both, and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the five AI agents on the admin assistant, and the AI setup is one question away, with every change on its own admin page. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
