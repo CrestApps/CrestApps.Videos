@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:03.190 --> 00:00:06.178
+Ask which rate-limit policies there are.
+
+00:00:06.178 --> 00:00:08.517
+The Security Agent lists them:
+
+00:00:08.517 --> 00:00:12.480
+the default global policy is on, and Public API is off.
+
+00:00:16.129 --> 00:00:18.361
+Ask it to turn on Public API.
+
+00:00:18.361 --> 00:00:21.997
+It asks first, because a limit can lock people out.
+
+00:00:21.997 --> 00:00:24.803
+Allow it, and open Tools, Rate Limits:
+
+00:00:24.803 --> 00:00:26.589
+the policy is enabled.
+
+00:00:30.650 --> 00:00:36.910
+It also reads OpenID apps, lists secrets without their values, and revokes shared links.
+

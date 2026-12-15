@@ -1,0 +1,282 @@
+{
+  "title": "Admin AI Agents: Users, Security, Settings, Tenants and Workflows in the Admin Chat",
+  "output": "ai-agents-users-security-and-settings",
+  "spoken": {
+    "AI": "A.I.",
+    "OpenID": "Open I.D."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Admin AI Agents: Users, Security, Settings, Tenants and Workflows",
+      "subtitle": "Ask an assistant to run the site's setup",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The site comes with AI agents for its administration. This video gives an assistant seven of them, then asks it about users, rate limits, settings, colors, tenants, deployment plans and workflows, and checks each change on its page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why admin agents",
+      "subtitle": "The answer behind many screens",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Administration questions are rarely on one page. Why can't this person publish? Which limits protect the site? What does this workflow actually do?"
+            },
+            {
+              "id": "why-2",
+              "text": "The answer is spread over users, roles, settings and designers, and the change you want is on yet another screen."
+            },
+            {
+              "id": "why-3",
+              "text": "With the admin agents, you ask in the admin chat. The assistant reads what the site really does, makes the change, and asks first before anything that changes access."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Seven agents, each with its features",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Users adds the User Access Agent, Features the Site Configuration Agent, Tenants the Tenant Agent, Workflows the Workflow Agent."
+            },
+            {
+              "id": "how-2",
+              "text": "Recipes adds the Deployment Agent and the admin theme the Admin Design Agent. The Security Agent appears with OpenID, secrets, rate limits or shared links."
+            },
+            {
+              "id": "how-3",
+              "text": "Most of their changes touch who can do what, so their tools ask Allow this action? before they run. The AI agents video explains ticking agents on a profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agents",
+      "subtitle": "Seven agents on the Capabilities tab",
+      "short": "agents",
+      "clips": [
+        {
+          "id": "03-agents",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, edit Admin Assistant, and open the Capabilities tab. Under Agents, tick User Access Agent, Security Agent, Site Configuration Agent and Admin Design Agent."
+            },
+            {
+              "id": "ag-2",
+              "text": "Tick Tenant Agent, Deployment Agent and Workflow Agent too, and click Save. Give these agents only to the assistant your administrators use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Users and roles",
+      "subtitle": "The User Access Agent",
+      "short": "users",
+      "clips": [
+        {
+          "id": "04-users",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "usr-1",
+              "text": "On Access Control, Users, open the assistant and ask why marcus can't publish articles. The User Access Agent asks the site's own permission check, and explains which of his roles is missing what."
+            },
+            {
+              "id": "usr-2",
+              "text": "Ask it to give Marcus the Author role as well. Changing roles asks Allow this action? Allow it, and the list behind the chat shows both roles."
+            },
+            {
+              "id": "usr-3",
+              "text": "It also finds and edits accounts, disables, unlocks or deletes them, edits roles and their permissions, and changes who owns an item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Rate limits and security",
+      "subtitle": "The Security Agent",
+      "short": "security",
+      "clips": [
+        {
+          "id": "05-security",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sec-1",
+              "text": "Ask which rate-limit policies there are. The Security Agent lists them: the default global policy is on, and Public API is off."
+            },
+            {
+              "id": "sec-2",
+              "text": "Ask it to turn on Public API. It asks first, because a limit can lock people out. Allow it, and open Tools, Rate Limits: the policy is enabled."
+            },
+            {
+              "id": "sec-3",
+              "text": "It also reads OpenID apps, lists secrets without their values, and revokes shared links."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Settings and features",
+      "subtitle": "The Site Configuration Agent",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "06-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cfg-1",
+              "text": "Ask it to rename the site to Contoso Store. Settings changes ask first. Allow it, and Settings, General shows the name."
+            },
+            {
+              "id": "cfg-2",
+              "text": "Ask it to turn on the Publish Later feature. It finds the exact feature and enables it, and Tools, Features shows it on. Turning a feature off asks first."
+            },
+            {
+              "id": "cfg-3",
+              "text": "It also saves translations of the site's strings. Running a background task now, or sending a test email or text message, waits for you to allow it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Admin colors",
+      "subtitle": "The Admin Design Agent",
+      "short": "admin-design",
+      "clips": [
+        {
+          "id": "07-design",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "des-1",
+              "text": "Ask for an admin color scheme named Contoso, from two brand colors. The Admin Design Agent picks the four colors of a scheme and adds it. Design, Themes, Schemes lists it."
+            },
+            {
+              "id": "des-2",
+              "text": "Ask it to make Contoso the default for everyone. The card asks first. Choose Deny, and the assistant says the default stays as it was."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Tenants",
+      "subtitle": "The Tenant Agent",
+      "short": "tenants",
+      "clips": [
+        {
+          "id": "08-tenants",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ten-1",
+              "text": "Ask the Tenant Agent to create a tenant named Contoso Outlet, at the prefix outlet, with the Blank recipe. Open Multi-Tenancy, Tenants: it is there, waiting for setup."
+            },
+            {
+              "id": "ten-2",
+              "text": "It sets a tenant up with the admin details you give, enables, disables and reloads tenants, and saves feature profiles. Removing a tenant asks first, and works only on one that is not running."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Deployment plans and workflows",
+      "subtitle": "The Deployment Agent and the Workflow Agent",
+      "short": "deployment-and-workflows",
+      "clips": [
+        {
+          "id": "09-workflows",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "Ask for a deployment plan named Content export with all the content. The Deployment Agent asks before saving it. Allow it, and the plan is on the Deployment Plans page."
+            },
+            {
+              "id": "wf-1",
+              "text": "Ask what the Announce published events workflow does. The Workflow Agent explains it in plain words: what starts it, and each step in order."
+            },
+            {
+              "id": "wf-2",
+              "text": "Ask it to turn the workflow off, and allow it. On Workflows, the workflow shows as disabled. It also builds, runs and clones workflows, and reruns or cancels instances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Who may use the agents",
+      "subtitle": "A permission per agent",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "10-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Access AI agent - Workflow Agent and the other agents each have their own permission. The tools still check the person's own rights, as the admin page does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give the admin agents to your administrators' assistant, ask why and how, and allow each change that touches access. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
