@@ -1,0 +1,283 @@
+{
+  "title": "Report AI Tools",
+  "output": "report-builder-ai-tools",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Report AI Tools",
+      "subtitle": "Run, query, build, share and schedule reports in a chat",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The Reports module gives an AI assistant tools for every part of reporting. This video ticks them on an AI profile, then asks the admin chat to run and export reports, query the data, build, share and delete reports, and schedule report emails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why report tools",
+      "subtitle": "Reports one question away",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A quick question about calls or campaigns means finding the right report, setting its period and reading the right table."
+            },
+            {
+              "id": "why-2",
+              "text": "Building a report, sharing it or cleaning up old ones takes several screens of the Report Builder."
+            },
+            {
+              "id": "why-3",
+              "text": "With the report tools, an assistant does each of these from a sentence in the admin chat, with your own access, and asks before anything it cannot undo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two categories of tools and two agents",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Reports adds tools to AI profiles. The Reports category finds, describes, runs and exports reports, and manages report subscriptions."
+            },
+            {
+              "id": "how-2",
+              "text": "With the Report Builder on, the Report Builder category adds data sets and queries, designed reports, share links, report views and report groups."
+            },
+            {
+              "id": "how-3",
+              "text": "Two agents carry the same tools: Reports Agent and Report Builder Agent. Tick an agent instead when the assistant should hand reporting jobs to it."
+            },
+            {
+              "id": "how-4",
+              "text": "Each tool checks the permission of its page. Sharing, share links, report emails and deleting ask you to allow them first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Tick the tools",
+      "subtitle": "The Reports and Report Builder categories",
+      "short": "tools",
+      "clips": [
+        {
+          "id": "03-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tools-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile you chat with in the admin. On the Capabilities tab, under Tools, search for report."
+            },
+            {
+              "id": "tools-2",
+              "text": "The Reports category holds List Reports, Get Report, Run Report and Export Report, and the four subscription tools. Click Select All in Reports."
+            },
+            {
+              "id": "tools-3",
+              "text": "The Report Builder category holds the tools for data sets, designs, share links, views and groups. Click Select All in Report Builder, then Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Run and export a report",
+      "subtitle": "List, run and export from the chat",
+      "short": "run",
+      "clips": [
+        {
+          "id": "04-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Open the assistant on the Reports page and ask which reports show calls. List Reports answers with each report's name, category and what it shows."
+            },
+            {
+              "id": "run-2",
+              "text": "Ask for Call insights for the last thirty days. Run Report runs it for that period and answers with its headline numbers, such as total, answered and abandoned calls."
+            },
+            {
+              "id": "run-3",
+              "text": "A built-in report takes only a period from the chat. For a designed report, Get Report lists its filters and their allowed values, and Run Report applies them."
+            },
+            {
+              "id": "run-4",
+              "text": "Ask for the same report as an Excel file. Export Report answers with a download link; the file is built when you click it, with your own permission to export."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ask the data",
+      "subtitle": "When no report answers the question",
+      "short": "query",
+      "clips": [
+        {
+          "id": "05-query",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "q-1",
+              "text": "When no report answers the question, the assistant goes to the data. Ask how many activities each campaign had, by disposition."
+            },
+            {
+              "id": "q-2",
+              "text": "The step cards show List Report Data Sets finding the activities, Get Report Data Set Schema reading their exact fields, and Query Report Data grouping and counting."
+            },
+            {
+              "id": "q-3",
+              "text": "The answer is a table in the chat. The query runs with your own access, and nothing is saved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Build a report",
+      "subtitle": "Groups, designs and versions",
+      "short": "build",
+      "clips": [
+        {
+          "id": "06-build",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "b-1",
+              "text": "Ask for a report group named Weekly under Operations. Save Report Group creates it, and List Report Groups shows the tree of groups with their reports."
+            },
+            {
+              "id": "b-2",
+              "text": "Then ask to save the query as a report named Campaign dispositions, with a bar chart, in Weekly. Save Report Design publishes it and returns any errors for the assistant to fix."
+            },
+            {
+              "id": "b-3",
+              "text": "Under Reports, Report Builder, the report is published in Weekly. Ask to change the chart to lines, then to undo it: Get Report lists the versions, and Restore Report Design Version brings the earlier one back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Report views",
+      "subtitle": "A saved query other reports read",
+      "short": "views",
+      "clips": [
+        {
+          "id": "07-views",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "v-1",
+              "text": "A view is a saved query that reports read as a data set. Ask to save the activities with their agents as a view. Save Report View creates it."
+            },
+            {
+              "id": "v-2",
+              "text": "Ask which reports use a view. List Report Views answers with its owner, its refresh interval and the reports and views that read it."
+            },
+            {
+              "id": "v-3",
+              "text": "Ask to delete a view nothing reads. Delete Report View shows Allow this action? first. Click Allow, or Deny to keep it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Share and delete",
+      "subtitle": "With your approval",
+      "short": "share",
+      "clips": [
+        {
+          "id": "08-share",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "s-1",
+              "text": "Ask to share Campaign dispositions with the Sales team role. Share Report Design asks first, because the people it names see the data with the owner's access. Click Allow."
+            },
+            {
+              "id": "s-2",
+              "text": "Ask for a link for Jamie Chen that expires in seven days. Set Report Share Link emails it to him; the chat never shows the address, because it holds a secret."
+            },
+            {
+              "id": "s-3",
+              "text": "On the report's Sharing tab, Sales team is ticked, and the Share links section below is where links are created and revoked. Ask to delete the report, then its group: each asks first, and a group that still holds reports is kept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Report subscriptions",
+      "subtitle": "Scheduled report emails from the chat",
+      "short": "subscriptions",
+      "clips": [
+        {
+          "id": "09-subscriptions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sub-1",
+              "text": "With Report Subscriptions on, ask to email Call insights every Monday at eight to two addresses. Save Report Subscription asks first, then creates the schedule."
+            },
+            {
+              "id": "sub-2",
+              "text": "Under Reports, Subscriptions, it is listed with its schedule. List Report Subscriptions answers from the chat with the frequency, the recipients and the next run."
+            },
+            {
+              "id": "sub-3",
+              "text": "Send Report Subscription emails it now, and Delete Report Subscription removes it; both ask first. Subscriptions email built-in reports only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the report tools on an assistant, and running, querying, building, sharing and scheduling reports are each a sentence away, with your own access. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

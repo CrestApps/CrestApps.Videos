@@ -1,0 +1,328 @@
+1
+00:00:01,000 --> 00:00:06,010
+The Reports module gives an AI assistant tools for every part of reporting.
+
+2
+00:00:06,010 --> 00:00:10,339
+This video ticks them on an AI profile, then asks the admin chat
+
+3
+00:00:10,339 --> 00:00:15,349
+to run and export reports, query the data, build, share and delete reports,
+
+4
+00:00:15,349 --> 00:00:17,390
+and schedule report emails.
+
+5
+00:00:21,990 --> 00:00:27,039
+A quick question about calls or campaigns means finding the right report, setting
+
+6
+00:00:27,039 --> 00:00:29,650
+its period and reading the right table.
+
+7
+00:00:30,400 --> 00:00:34,628
+Building a report, sharing it or cleaning up old ones takes several screens
+
+8
+00:00:34,628 --> 00:00:36,090
+of the Report Builder.
+
+9
+00:00:36,840 --> 00:00:41,349
+With the report tools, an assistant does each of these from a sentence
+
+10
+00:00:41,349 --> 00:00:46,510
+in the admin chat, with your own access, and asks before anything it cannot undo.
+
+11
+00:00:50,710 --> 00:00:56,471
+With the Orchard Core AI Agent feature on, Reports adds tools to AI profiles.
+
+12
+00:00:56,471 --> 00:01:03,690
+The Reports category finds, describes, runs and exports reports, and manages report subscriptions.
+
+13
+00:01:04,440 --> 00:01:09,429
+With the Report Builder on, the Report Builder category adds data sets and
+
+14
+00:01:09,429 --> 00:01:14,230
+queries, designed reports, share links, report views and report groups.
+
+15
+00:01:14,980 --> 00:01:17,274
+Two agents carry the same tools:
+
+16
+00:01:17,274 --> 00:01:19,991
+Reports Agent and Report Builder Agent.
+
+17
+00:01:19,991 --> 00:01:24,820
+Tick an agent instead when the assistant should hand reporting jobs to it.
+
+18
+00:01:25,570 --> 00:01:28,638
+Each tool checks the permission of its page.
+
+19
+00:01:28,638 --> 00:01:33,730
+Sharing, share links, report emails and deleting ask you to allow them first.
+
+20
+00:01:37,907 --> 00:01:43,650
+Open Artificial Intelligence, Profiles, and edit the profile you chat with in the admin.
+
+21
+00:01:43,650 --> 00:01:47,437
+On the Capabilities tab, under Tools, search for report.
+
+22
+00:01:47,887 --> 00:01:53,706
+The Reports category holds List Reports, Get Report, Run Report and Export Report,
+
+23
+00:01:53,706 --> 00:01:56,219
+and the four subscription tools.
+
+24
+00:01:56,219 --> 00:01:58,467
+Click Select All in Reports.
+
+25
+00:01:58,918 --> 00:02:06,025
+The Report Builder category holds the tools for data sets, designs, share links, views and groups.
+
+26
+00:02:06,025 --> 00:02:09,578
+Click Select All in Report Builder, then Save.
+
+27
+00:02:13,770 --> 00:02:18,887
+Open the assistant on the Reports page and ask which reports show calls.
+
+28
+00:02:18,887 --> 00:02:24,070
+List Reports answers with each report's name, category and what it shows.
+
+29
+00:02:29,732 --> 00:02:32,863
+Ask for Call insights for the last thirty days.
+
+30
+00:02:32,863 --> 00:02:37,529
+Run Report runs it for that period and answers with its headline numbers,
+
+31
+00:02:37,529 --> 00:02:40,482
+such as total, answered and abandoned calls.
+
+32
+00:02:40,933 --> 00:02:44,291
+A built-in report takes only a period from the chat.
+
+33
+00:02:44,291 --> 00:02:49,095
+For a designed report, Get Report lists its filters and their allowed values,
+
+34
+00:02:49,095 --> 00:02:51,063
+and Run Report applies them.
+
+35
+00:02:51,514 --> 00:02:54,282
+Ask for the same report as an Excel file.
+
+36
+00:02:54,282 --> 00:02:58,759
+Export Report answers with a download link; the file is built when you
+
+37
+00:02:58,759 --> 00:03:01,764
+click it, with your own permission to export.
+
+38
+00:03:05,957 --> 00:03:10,719
+When no report answers the question, the assistant goes to the data.
+
+39
+00:03:10,719 --> 00:03:14,837
+Ask how many activities each campaign had, by disposition.
+
+40
+00:03:15,440 --> 00:03:20,425
+The step cards show List Report Data Sets finding the activities, Get Report
+
+41
+00:03:20,425 --> 00:03:26,140
+Data Set Schema reading their exact fields, and Query Report Data grouping and counting.
+
+42
+00:03:27,548 --> 00:03:29,940
+The answer is a table in the chat.
+
+43
+00:03:29,940 --> 00:03:33,768
+The query runs with your own access, and nothing is saved.
+
+44
+00:03:37,959 --> 00:03:41,495
+Ask for a report group named Weekly under Operations.
+
+45
+00:03:41,495 --> 00:03:46,051
+Save Report Group creates it, and List Report Groups shows the tree of
+
+46
+00:03:46,051 --> 00:03:47,969
+groups with their reports.
+
+47
+00:03:49,046 --> 00:03:53,770
+Then ask to save the query as a report named Campaign dispositions, with
+
+48
+00:03:53,770 --> 00:03:55,527
+a bar chart, in Weekly.
+
+49
+00:03:55,527 --> 00:04:00,736
+Save Report Design publishes it and returns any errors for the assistant to fix.
+
+50
+00:04:01,186 --> 00:04:05,559
+Under Reports, Report Builder, the report is published in Weekly.
+
+51
+00:04:05,559 --> 00:04:09,008
+Ask to change the chart to lines, then to undo it:
+
+52
+00:04:09,008 --> 00:04:15,106
+Get Report lists the versions, and Restore Report Design Version brings the earlier one back.
+
+53
+00:04:19,307 --> 00:04:23,240
+A view is a saved query that reports read as a data set.
+
+54
+00:04:23,240 --> 00:04:27,110
+Ask to save the activities with their agents as a view.
+
+55
+00:04:27,110 --> 00:04:29,267
+Save Report View creates it.
+
+56
+00:04:31,538 --> 00:04:33,585
+Ask which reports use a view.
+
+57
+00:04:33,585 --> 00:04:38,501
+List Report Views answers with its owner, its refresh interval and the reports
+
+58
+00:04:38,501 --> 00:04:40,198
+and views that read it.
+
+59
+00:04:40,648 --> 00:04:43,501
+Ask to delete a view nothing reads.
+
+60
+00:04:43,501 --> 00:04:46,910
+Delete Report View shows Allow this action?
+
+61
+00:04:46,910 --> 00:04:47,745
+first.
+
+62
+00:04:47,745 --> 00:04:50,388
+Click Allow, or Deny to keep it.
+
+63
+00:04:54,590 --> 00:04:58,433
+Ask to share Campaign dispositions with the Sales team role.
+
+64
+00:04:58,433 --> 00:05:02,975
+Share Report Design asks first, because the people it names see the data
+
+65
+00:05:02,975 --> 00:05:04,722
+with the owner's access.
+
+66
+00:05:04,722 --> 00:05:05,770
+Click Allow.
+
+67
+00:05:12,588 --> 00:05:16,516
+Ask for a link for Jamie Chen that expires in seven days.
+
+68
+00:05:16,516 --> 00:05:20,881
+Set Report Share Link emails it to him; the chat never shows the
+
+69
+00:05:20,881 --> 00:05:23,438
+address, because it holds a secret.
+
+70
+00:05:23,889 --> 00:05:28,522
+On the report's Sharing tab, Sales team is ticked, and the Share links
+
+71
+00:05:28,522 --> 00:05:32,119
+section below is where links are created and revoked.
+
+72
+00:05:32,119 --> 00:05:34,984
+Ask to delete the report, then its group:
+
+73
+00:05:34,984 --> 00:05:39,129
+each asks first, and a group that still holds reports is kept.
+
+74
+00:05:43,322 --> 00:05:50,134
+With Report Subscriptions on, ask to email Call insights every Monday at eight to two addresses.
+
+75
+00:05:50,134 --> 00:05:54,742
+Save Report Subscription asks first, then creates the schedule.
+
+76
+00:05:58,518 --> 00:06:02,662
+Under Reports, Subscriptions, it is listed with its schedule.
+
+77
+00:06:02,662 --> 00:06:09,218
+List Report Subscriptions answers from the chat with the frequency, the recipients and the next run.
+
+78
+00:06:09,669 --> 00:06:16,566
+Send Report Subscription emails it now, and Delete Report Subscription removes it; both ask first.
+
+79
+00:06:16,566 --> 00:06:19,749
+Subscriptions email built-in reports only.
+
+80
+00:06:21,749 --> 00:06:27,003
+Tick the report tools on an assistant, and running, querying, building, sharing and
+
+81
+00:06:27,003 --> 00:06:31,254
+scheduling reports are each a sentence away, with your own access.
+
+82
+00:06:31,254 --> 00:06:32,789
+Thanks for watching.
+
