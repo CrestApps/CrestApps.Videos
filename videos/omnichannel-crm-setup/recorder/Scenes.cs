@@ -3,24 +3,12 @@ using Microsoft.Playwright;
 namespace Recorder;
 
 /// <summary>
-/// The clips of the Omnichannel CRM Setup video, one method per "clip" of storyboard.json.
+/// The clips of the "Omnichannel CRM Setup" video, one method per "clip" of storyboard.json. They run on a Blank
+/// site named Contoso that has no CRM yet: 03-recipe runs the starter recipe on camera and the later clips work on
+/// what it made. admin is the only user.
 /// </summary>
-public static class Scenes
+public static partial class Scenes
 {
-    public static string BaseUrl { get; } = Environment.GetEnvironmentVariable("VIDEO_BASE_URL") ?? "http://localhost:5330";
-
-    public static string UserName { get; } = Environment.GetEnvironmentVariable("VIDEO_USER_NAME") ?? "admin";
-
-    // A throwaway local site: see references/recording.md.
-    public static string Password { get; } = Environment.GetEnvironmentVariable("VIDEO_PASSWORD") ?? "Password1!";
-
-    public static string Root { get; } = Environment.GetEnvironmentVariable("VIDEO_ROOT") ?? throw new InvalidOperationException("Set VIDEO_ROOT to the workspace.");
-
-    // The customers file made by make-data.py.
-    public static string DataFolder { get; } = Environment.GetEnvironmentVariable("VIDEO_DATA") ?? Path.Combine(Root, "data");
-
-    public static string StatePath => Path.Combine(Root, "state.json");
-
     private static readonly (string Name, Func<IBrowser, string, IReadOnlyDictionary<string, double>, Task> Record)[] s_clips =
     [
         ("03-recipe", RecipeAsync),
@@ -30,153 +18,79 @@ public static class Scenes
         ("07-types", TypesAsync),
     ];
 
-    public static async Task RecordAsync(IBrowser browser, string outputRoot, IReadOnlyDictionary<string, double> durations, string[] names)
+    public static Task PrepareAsync(IBrowser browser) => Task.CompletedTask;
+
+    // The link of the left menu whose address holds the text, once its group is open.
+    private static ILocator Nav(Scene scene, string hrefPart)
+        => scene.Page.Locator($"#left-nav a[href*='{hrefPart}']").Filter(new() { Visible = true }).First;
+
+    private static ILocator Group(Scene scene, string className) => scene.Page.Locator($"#left-nav button.{className}").First;
+
+    // Opens the menu groups that hide the link, like a person would, and returns the link.
+    private static async Task<ILocator> ReachAsync(Scene scene, string hrefPart, params string[] groups)
     {
-        var selected = names is ["all"] ? s_clips : s_clips.Where(clip => names.Contains(clip.Name)).ToArray();
-
-        foreach (var (name, record) in selected)
+        foreach (var group in groups)
         {
-            Console.WriteLine($"Recording {name}");
-            await record(browser, Path.Combine(outputRoot, name), durations);
-        }
-    }
-
-    private static Task<Scene> NewSceneAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
-        => Scene.StartAsync(browser, Path.GetFileName(directory), BaseUrl, StatePath, Path.GetDirectoryName(directory), durations);
-
-    /// <summary>
-    /// Enables the provider features (not recorded).
-    /// </summary>
-    public static async Task PrepareAsync(IBrowser browser)
-    {
-        var context = await browser.NewContextAsync(new BrowserNewContextOptions
-        {
-            StorageStatePath = StatePath,
-            ViewportSize = new ViewportSize { Width = Scene.Width, Height = Scene.Height },
-        });
-        var page = await context.NewPageAsync();
-        page.SetDefaultTimeout(60_000);
-
-        foreach (var feature in new string[]
-        {
-        })
-        {
-            await page.GotoAsync(BaseUrl + "/Admin/Features");
-            var enable = page.Locator($"a[href$=\"/{feature}/Enable\"]");
-
-            if (await enable.CountAsync() > 0)
+            if (await Nav(scene, hrefPart).CountAsync() == 0)
             {
-                await page.RunAndWaitForNavigationAsync(() => enable.First.ClickAsync());
-                Console.WriteLine($"Enabled {feature}");
+                await scene.ClickAsync(Group(scene, group), pauseAfter: 700);
             }
         }
 
-        
-
-        await context.CloseAsync();
+        return Nav(scene, hrefPart);
     }
-
-    // ----- Helpers -----
-
-    // Runs a recipe through Configuration > Import/Export > JSON Import (not recorded).
-    private static async Task ImportRecipeAsync(IPage page, string path)
-    {
-        await page.GotoAsync(BaseUrl + "/Admin/DeploymentPlan/Import/Json");
-        var status = await page.EvaluateAsync<int>(
-            @"async (json) => {
-                const form = document.querySelector('form[action*=""Import/Json""], form:has(textarea#Json)');
-                const data = new URLSearchParams(new FormData(form));
-                data.set('Json', json);
-                const response = await fetch(form.action, { method: 'POST', body: data, redirect: 'manual' });
-                return response.status;
-            }",
-            await File.ReadAllTextAsync(path));
-        Console.WriteLine($"Imported {Path.GetFileName(path)} ({status})");
-    }
-
-    // Creates a user with one role through Access Control > Users, and saves the person's sign-in as state-<name>.json (not recorded).
-    private static async Task CreateUserAsync(IBrowser browser, IPage page, string userName, string email, string role)
-    {
-        await page.GotoAsync(BaseUrl + "/Admin/Users/Create");
-        await page.Locator("#User_UserName").FillAsync(userName);
-        await page.Locator("#User_Email").FillAsync(email);
-        await page.Locator("#User_Password").FillAsync(Password);
-        await page.Locator("#User_PasswordConfirmation").FillAsync(Password);
-        await page.EvaluateAsync(
-            @"(role) => {
-                const hidden = [...document.querySelectorAll(""input[type=hidden][name$='.Role']"")].find(input => input.value === role);
-                const index = hidden.name.match(/Roles\[(\d+)\]/)[1];
-                document.getElementById('User_Roles_' + index + '__IsSelected').click();
-            }",
-            role);
-        await page.RunAndWaitForNavigationAsync(() => page.Locator("form button[type=submit]").Filter(new() { HasTextString = "Save" }).Last.ClickAsync());
-        Console.WriteLine($"Created {userName} ({role})");
-
-        var context = await browser.NewContextAsync();
-        var login = await context.NewPageAsync();
-        await login.GotoAsync(BaseUrl + "/Login");
-        await login.Locator("#LoginForm_UserName").FillAsync(userName);
-        await login.Locator("#LoginForm_Password").FillAsync(Password);
-        await login.Locator("#LoginForm_Password").PressAsync("Enter");
-        await login.WaitForURLAsync(url => !url.Contains("/Login", StringComparison.OrdinalIgnoreCase));
-        await context.StorageStateAsync(new BrowserContextStorageStateOptions { Path = Path.Combine(Root, $"state-{userName}.json") });
-        await context.CloseAsync();
-    }
-
-    private static ILocator Menu(Scene scene, string href) => scene.Page.Locator($"#left-nav a[href$='{href}']").First;
-
-    private static ILocator Block(ILocator field) => field.Locator("xpath=ancestor::div[contains(@class,'mb-3')][1]");
-
-    private static ILocator Section(ILocator field) => field.Locator("xpath=ancestor::*[contains(@class,'ocat-wrapper')][1]");
-
-    private static ILocator Limited(ILocator field) => field.Locator("xpath=ancestor::*[contains(@class,'ocat-limited-wrapper')][1]");
-
-    private static ILocator SaveButton(Scene scene) => scene.Page.Locator("form button[type=submit]").Filter(new() { HasTextString = "Save" }).Last;
-
-    private static async Task TickAsync(Scene scene, string id, bool on)
-    {
-        var box = scene.Page.Locator("#" + id);
-
-        if (await box.IsCheckedAsync() != on)
-        {
-            await scene.ClickAsync(box, pauseAfter: 400);
-        }
-    }
-
-    // ----- Clips -----
 
     private static async Task RecipeAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
 
-        await scene.OpenAsync("/Admin/Features");
+        await scene.OpenAsync("/Admin");
+        await scene.PauseAsync(1200);
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("recipe-1", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/Recipes"));
+            await ShowAsync(scene, Group(scene, "tools"), "Tools", 900);
+            var recipes = await ReachAsync(scene, "/Admin/Recipes", "tools");
+            await ShowAsync(scene, recipes, "Tools > Recipes", 1500);
+            await scene.ClickAndWaitForNavigationAsync(recipes);
+            await scene.PauseAsync(1000);
             await scene.TypeAsync(scene.Page.Locator("input[type=search], input[name$='Search'], #search-box").First, "CRM", delay: 90);
-            await scene.HighlightAsync(scene.Page.Locator("a[id^='btn-run-']:visible").First.Locator("xpath=ancestor::*[contains(@class,'list-group-item') or contains(@class,'card')][1]"), "Omnichannel CRM starter");
+            await scene.PauseAsync(900);
+            var card = scene.Page.Locator("a[id^='btn-run-']:visible").First.Locator("xpath=ancestor::*[contains(@class,'list-group-item') or contains(@class,'card')][1]");
+            await ShowAsync(scene, card, "Omnichannel CRM starter", 4500);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("recipe-2", async () =>
         {
-            await scene.ClickAsync(scene.Page.Locator("a[id^='btn-run-']:visible").First, pauseAfter: 1200);
+            await scene.ClickAsync(scene.Page.Locator("a[id^='btn-run-']:visible").First, pauseAfter: 1400);
             await scene.ClickAsync(scene.Page.Locator(".modal.show button, .modal.show a").Filter(new() { HasTextString = "Yes" }).First, pauseAfter: 500);
             await scene.OffCameraAsync(async () =>
             {
                 await scene.Page.WaitForLoadStateAsync(LoadState.NetworkIdle);
-                await Task.Delay(8000);
+                await Task.Delay(12000);
             });
         });
 
         await scene.StepAsync("recipe-3", async () =>
         {
-            await scene.NavigateAsync("/Admin/Recipes");
-            await scene.PauseAsync(800);
-            await scene.HighlightAsync(scene.Page.Locator("#left-nav a.item-label, #left-nav .title").Filter(new() { HasTextString = "Interaction Center" }).First, "Interaction Center");
+            await scene.NavigateAsync("/Admin");
+            await scene.PauseAsync(900);
+            await scene.ClickAsync(Group(scene, "interaction-center"), pauseAfter: 900);
+
+            foreach (var (part, caption) in new[] { ("/ContentItems/Lead", "Leads"), ("/ContentItems/Account", "Accounts"), ("/ContentItems/SalesOpportunity", "Opportunities") })
+            {
+                await ShowAsync(scene, Nav(scene, part), caption, 1300);
+            }
+
+            await scene.ClickAsync(Group(scene, "interaction-center-management"), pauseAfter: 900);
+
+            foreach (var (part, caption) in new[] { ("/omnichannel/lead-statuses", "Lead Statuses"), ("/ContentItems/LeadSource", "Lead Sources"), ("/omnichannel/opportunity-stages", "Opportunity Stages") })
+            {
+                await ShowAsync(scene, Nav(scene, part), caption, 1300);
+            }
+
+            await scene.PauseAsync(1500);
         });
 
         await scene.ClearHighlightsAsync();
@@ -187,40 +101,67 @@ public static class Scenes
         await using var scene = await NewSceneAsync(browser, directory, durations);
 
         await scene.OpenAsync("/Admin/omnichannel/cadences");
+        await scene.PauseAsync(1000);
         await scene.StartCaptureAsync();
+
+        var row = (string name) => scene.Page.Locator(".list-group-item").Filter(new() { HasTextRegex = new System.Text.RegularExpressions.Regex("^\\s*" + System.Text.RegularExpressions.Regex.Escape(name)) }).First;
 
         await scene.StepAsync("statuses-1", async () =>
         {
-            await scene.HighlightAsync(Menu(scene, "/Admin/omnichannel/lead-statuses"), "Interaction Center > Management > Lead Statuses");
-            await scene.PauseAsync(2200);
-            await scene.ClearHighlightsAsync();
-            await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/omnichannel/lead-statuses"));
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { HasText = "Open - Not Contacted" }).First, "Open, and the default");
+            var link = Nav(scene, "/omnichannel/lead-statuses");
+            await ShowAsync(scene, link, "Interaction Center > Management > Lead Statuses", 1800);
+            await scene.ClickAndWaitForNavigationAsync(link);
+            await scene.PauseAsync(800);
+            await ShowAsync(scene, row("Open - Not Contacted"), "Open, and the default", 2600);
+            await ShowAsync(scene, row("Working - Contacted").Locator(".badge").First, "Contacted", 1800);
+            await ShowAsync(scene, row("Closed - Not Converted").Locator(".badge").First, "Closed", 1800);
+            await ShowAsync(scene, row("Converted").Locator(".badge").Last, "Converted", 1800);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("statuses-2", async () =>
         {
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { HasText = "Closed - Not Converted" }).First, "Closed");
-            await scene.PauseAsync(3500);
-            await scene.ClearHighlightsAsync();
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { HasText = "A lead takes this status when it is converted" }).First, "Converted");
+            await ShowAsync(scene, row("Nurturing"), "Open: still worked and loaded", 4200);
+            await ShowAsync(scene, row("Closed - Not Converted"), "Closed: finished, not converted", 4200);
+            await ShowAsync(scene, row("Converted"), "Converted: the lead became a contact", 4200);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("statuses-3", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn").Filter(new() { HasTextString = "Add Lead Status" }).First);
-            await scene.TypeAsync(scene.Page.Locator("#LeadStatus_Name"), "Meeting Booked", delay: 45);
-            await scene.TypeAsync(scene.Page.Locator("#LeadStatus_Description"), "A meeting with the lead is on the calendar.", delay: 12);
-            await scene.Page.Locator("#LeadStatus_Order").FillAsync("25");
-            await scene.HighlightAsync(scene.Page.Locator("#LeadStatus_Kind"), "Type");
-            await scene.PauseAsync(1800);
-            await scene.ClearHighlightsAsync();
-            await scene.ClickAndWaitForNavigationAsync(SaveButton(scene));
+            await scene.ClickAndWaitForNavigationAsync(Link(scene, "Add Lead Status"));
+            await scene.Page.WaitForSelectorAsync("#LeadStatus_Name", new() { Timeout = 30000 });
+            await scene.PauseAsync(600);
+            await scene.TypeAsync(scene.Page.Locator("#LeadStatus_Name"), "Callback requested", delay: 45);
+            await scene.TypeAsync(scene.Page.Locator("#LeadStatus_Description"), "The lead asked to be called back.", delay: 18);
+            await scene.ClickAsync(scene.Page.Locator("#LeadStatus_Order"), pauseAfter: 200);
+            await scene.Page.Locator("#LeadStatus_Order").FillAsync("");
+            await scene.TypeAsync(scene.Page.Locator("#LeadStatus_Order"), "25");
+            await ShowAsync(scene, Field(scene, "Type"), "Type", 2000);
+            await ShowAsync(scene, scene.Page.Locator("#LeadStatus_IsDefault").Locator("xpath=ancestor::div[contains(@class,'form-check') or contains(@class,'mb-3')][1]"), "A new lead starts in this status", 3200);
         });
+
+        await scene.StepAsync("statuses-4", async () =>
+        {
+            var box = scene.Page.Locator("#LeadStatus_IsContacted").Locator("xpath=ancestor::div[contains(@class,'form-check') or contains(@class,'mb-3')][1]");
+            await ScrollToAsync(scene, scene.Page.Locator("#LeadStatus_IsContacted"), 300);
+            await ShowAsync(scene, box, "A lead moves here once it is contacted", 4500);
+            await scene.SelectAsync(scene.Page.Locator("#LeadStatus_Kind"), "Closed", 1700);
+            await scene.SelectAsync(scene.Page.Locator("#LeadStatus_Kind"), "Open", 1500);
+            await scene.ClickAndWaitForNavigationAsync(SaveButton(scene));
+            await scene.PauseAsync(1200);
+        });
+
+        await scene.StepAsync("statuses-5", async () =>
+        {
+            await scene.Page.WaitForSelectorAsync(".list-group-item", new() { Timeout = 30000 });
+            var badge = row("Working - Contacted").Locator(".badge").First;
+            await scene.HighlightAsync(badge, "Contacted");
+            await scene.MoveToAsync(badge);
+            await scene.PauseAsync(3800);
+            await scene.ClearHighlightsAsync();
+            await ShowAsync(scene, row("Callback requested"), "The new status", 2200);
+        });
+
+        await scene.ClearHighlightsAsync();
     }
 
     private static async Task StagesAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
@@ -228,40 +169,49 @@ public static class Scenes
         await using var scene = await NewSceneAsync(browser, directory, durations);
 
         await scene.OpenAsync("/Admin/omnichannel/cadences");
+        await scene.PauseAsync(1000);
         await scene.StartCaptureAsync();
+
+        var row = (string name) => scene.Page.Locator(".list-group-item").Filter(new() { HasTextRegex = new System.Text.RegularExpressions.Regex("^\\s*" + System.Text.RegularExpressions.Regex.Escape(name)) }).First;
 
         await scene.StepAsync("stages-1", async () =>
         {
-            await scene.HighlightAsync(Menu(scene, "/Admin/omnichannel/opportunity-stages"), "Interaction Center > Management > Opportunity Stages");
-            await scene.PauseAsync(2000);
-            await scene.ClearHighlightsAsync();
-            await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/omnichannel/opportunity-stages"));
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Nth(1), "Name, order and probability");
+            var link = Nav(scene, "/omnichannel/opportunity-stages");
+            await ShowAsync(scene, link, "Interaction Center > Management > Opportunity Stages", 1800);
+            await scene.ClickAndWaitForNavigationAsync(link);
+            await scene.PauseAsync(800);
+            await ShowAsync(scene, row("Prospecting"), "Name, order and probability", 2600);
+            await ShowAsync(scene, row("Closed Won"), "Probability 100", 2200);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("stages-2", async () =>
         {
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { HasText = "Won" }).First, "Closed and won");
-            await scene.PauseAsync(3500);
-            await scene.ClearHighlightsAsync();
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { HasText = "Lost" }).First, "Closed, not won");
+            await ShowAsync(scene, row("Closed Won").Locator(".badge").First, "Closed", 2200);
+            await ShowAsync(scene, row("Closed Won").Locator(".badge").Last, "Won", 2200);
+            await ShowAsync(scene, row("Closed Lost"), "Closed, not won", 3000);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("stages-3", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn").Filter(new() { HasTextString = "Add Opportunity Stage" }).First);
-            await scene.TypeAsync(scene.Page.Locator("#OpportunityStage_Name"), "Contract Review", delay: 45);
-            await scene.Page.Locator("#OpportunityStage_Order").FillAsync("45");
-            await scene.Page.Locator("#OpportunityStage_Probability").FillAsync("75");
-            await scene.HighlightAsync(scene.Page.Locator("#OpportunityStage_Probability"), "Probability");
-            await scene.PauseAsync(1800);
-            await scene.ClearHighlightsAsync();
+            await scene.ClickAndWaitForNavigationAsync(Link(scene, "Add Opportunity Stage"));
+            await scene.Page.WaitForSelectorAsync("#OpportunityStage_Name", new() { Timeout = 30000 });
+            await scene.PauseAsync(600);
+            await scene.TypeAsync(scene.Page.Locator("#OpportunityStage_Name"), "Verbal agreement", delay: 45);
+            await scene.ClickAsync(scene.Page.Locator("#OpportunityStage_Order"), pauseAfter: 200);
+            await scene.Page.Locator("#OpportunityStage_Order").FillAsync("");
+            await scene.TypeAsync(scene.Page.Locator("#OpportunityStage_Order"), "45");
+            await scene.ClickAsync(scene.Page.Locator("#OpportunityStage_Probability"), pauseAfter: 200);
+            await scene.Page.Locator("#OpportunityStage_Probability").FillAsync("");
+            await scene.TypeAsync(scene.Page.Locator("#OpportunityStage_Probability"), "90");
+            await ShowAsync(scene, Field(scene, "Probability"), "Probability", 2000);
+            await ScrollToAsync(scene, scene.Page.Locator("#OpportunityStage_IsWon"), 300);
+            await ShowAsync(scene, scene.Page.Locator("#OpportunityStage_IsClosed").Locator("xpath=ancestor::div[contains(@class,'form-check') or contains(@class,'mb-3')][1]"), "Closed: leave clear", 1800);
+            await ShowAsync(scene, scene.Page.Locator("#OpportunityStage_IsWon").Locator("xpath=ancestor::div[contains(@class,'form-check') or contains(@class,'mb-3')][1]"), "Won: leave clear", 1800);
             await scene.ClickAndWaitForNavigationAsync(SaveButton(scene));
+            await scene.PauseAsync(2000);
         });
+
+        await scene.ClearHighlightsAsync();
     }
 
     private static async Task SourcesAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
@@ -269,57 +219,86 @@ public static class Scenes
         await using var scene = await NewSceneAsync(browser, directory, durations);
 
         await scene.OpenAsync("/Admin/omnichannel/cadences");
+        await scene.PauseAsync(1000);
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("sources-1", async () =>
         {
-            await scene.HighlightAsync(Menu(scene, "/Admin/Contents/ContentItems/LeadSource"), "Interaction Center > Management > Lead Sources");
-            await scene.PauseAsync(1800);
-            await scene.ClearHighlightsAsync();
-            await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/Contents/ContentItems/LeadSource"));
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { HasText = "Trade show" }).First, "Trade show");
+            var link = Nav(scene, "/ContentItems/LeadSource");
+            await ShowAsync(scene, link, "Interaction Center > Management > Lead Sources", 1800);
+            await scene.ClickAndWaitForNavigationAsync(link);
+            await scene.PauseAsync(800);
+            await ShowAsync(scene, scene.Page.Locator("li, tr").Filter(new() { HasTextString = "Trade show" }).Last, "Trade show", 2600);
+            await ShowAsync(scene, scene.Page.Locator("li, tr").Filter(new() { HasTextString = "Web form" }).Last, "Web form", 2200);
         });
-
-        await scene.ClearHighlightsAsync();
 
         await scene.StepAsync("sources-2", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn, button.btn").Filter(new() { HasTextString = "New" }).First);
+            await scene.ClickAndWaitForNavigationAsync(Link(scene, "New Lead Source"));
+            await scene.Page.WaitForSelectorAsync("#TitlePart_Title", new() { Timeout = 30000 });
+            await scene.PauseAsync(600);
             await scene.TypeAsync(scene.Page.Locator("#TitlePart_Title"), "Partner event", delay: 50);
+            await scene.PauseAsync(1500);
             await scene.ClickAsync(scene.Page.Locator("button[name='submit.Publish']").First, pauseAfter: 100);
-            await scene.PauseAsync(2500);
+            await scene.PauseAsync(3500);
         });
+
+        await scene.ClearHighlightsAsync();
     }
 
     private static async Task TypesAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
 
-        await scene.OpenAsync("/Admin/ContentTypes/List");
+        await scene.OpenAsync("/Admin");
+        await scene.PauseAsync(1000);
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("types-1", async () =>
         {
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href$='/Admin/ContentTypes/Edit/Lead']").Last);
-            await scene.ScrollAsync(0, 700);
+            var link = await ReachAsync(scene, "/Admin/ContentTypes/List", "design", "oc-navigation-admin-design-content_definition");
+            await ShowAsync(scene, link, "Design > Content Definition > Content Types", 1800);
+            await scene.ClickAndWaitForNavigationAsync(link);
+            await scene.PauseAsync(900);
+            await scene.TypeAsync(scene.Page.Locator("input[type=search], input[name$='Search'], #search-box, input[placeholder*='Search']").First, "Lead", delay: 90);
+            await scene.PauseAsync(900);
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href$='/Admin/ContentTypes/Edit/Lead']").Filter(new() { Visible = true }).Last);
+            await ScrollToAsync(scene, scene.Page.Locator("a[href$='/Admin/ContentTypes/Lead/ContentParts/LeadPart/Edit']").First, 340);
+            await scene.PauseAsync(900);
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href$='/Admin/ContentTypes/Lead/ContentParts/LeadPart/Edit']").First);
+            await scene.PauseAsync(1200);
         });
 
         await scene.StepAsync("types-2", async () =>
         {
-            await scene.ScrollAsync(0, 300);
-            await scene.HighlightAsync(scene.Page.Locator("select").First, "A setting of the Lead part");
-            await scene.PauseAsync(3500);
-            await scene.ClearHighlightsAsync();
+            await ShowAsync(scene, Field(scene, "Converts into"), "Converts into", 2600);
+            await ShowAsync(scene, Field(scene, "Opportunity type"), "Opportunity type", 3200);
+            await scene.ClickAndWaitForNavigationAsync(Link(scene, "Cancel"));
+            await scene.PauseAsync(800);
         });
 
         await scene.StepAsync("types-3", async () =>
         {
             await scene.NavigateAsync("/Admin/ContentTypes/List");
-            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href$='/Admin/ContentTypes/Edit/SalesOpportunity']").Last);
-            await scene.ScrollAsync(0, 700);
+            await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href$='/Admin/ContentTypes/Edit/SalesOpportunity']").Filter(new() { Visible = true }).Last);
+            await ScrollToAsync(scene, scene.Page.Locator("a[href$='/Admin/ContentTypes/SalesOpportunity/ContentParts/OpportunityPart/Edit']").First, 340);
+            await scene.PauseAsync(800);
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a[href$='/Admin/ContentTypes/SalesOpportunity/ContentParts/OpportunityPart/Edit']").First);
-            await scene.ScrollAsync(0, 300);
+            await scene.PauseAsync(1200);
+            await ShowAsync(scene, scene.Page.Locator("input[name$='StageIds']").First.Locator("xpath=ancestor::div[count(.//input[contains(@name,'StageIds')])>=6][1]"), "Stages", 3500);
+            await ShowAsync(scene, scene.Page.Locator(".hint").Filter(new() { HasTextString = "pipeline order" }).First, "Leave every stage cleared to use them all", 3800);
+            await scene.ClickAndWaitForNavigationAsync(Link(scene, "Cancel"));
+            await scene.PauseAsync(800);
         });
+
+        await scene.ClearHighlightsAsync();
+    }
+
+    private static async Task ScrollToAsync(Scene scene, ILocator target, double top)
+    {
+        await scene.Page.EvaluateAsync("() => document.activeElement && document.activeElement.blur()");
+        var y = await target.EvaluateAsync<double>("e => e.getBoundingClientRect().top");
+        await scene.ScrollAsync(0, y - top);
+        await scene.PauseAsync(500);
     }
 }

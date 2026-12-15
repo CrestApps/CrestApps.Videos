@@ -1,40 +1,64 @@
 1
-00:00:03,202 --> 00:00:07,412
+00:00:03,202 --> 00:00:07,498
 Open Interaction Center, Management, Lead Statuses.
 
 2
-00:00:07,412 --> 00:00:11,179
+00:00:07,498 --> 00:00:11,343
 Each status has a name, an order, and a type:
 
 3
-00:00:11,179 --> 00:00:13,542
+00:00:11,343 --> 00:00:13,755
 Open, Closed or Converted.
 
 4
-00:00:13,996 --> 00:00:17,451
-Leads in an Open status are still worked and loaded.
+00:00:13,755 --> 00:00:19,182
+Badges mark the Default, Contacted, Closed and Converted statuses.
 
 5
-00:00:17,451 --> 00:00:21,324
-Closed means the lead was finished without being converted.
+00:00:19,633 --> 00:00:23,131
+Leads in an Open status are still worked and loaded.
 
 6
-00:00:21,324 --> 00:00:25,376
-Converted is the status a lead gets when it becomes a contact.
+00:00:23,131 --> 00:00:27,052
+Closed means the lead was finished without being converted.
 
 7
-00:00:25,829 --> 00:00:27,301
-Click Add Status.
+00:00:27,052 --> 00:00:31,153
+Converted is the status a lead gets when it becomes a contact.
 
 8
-00:00:27,301 --> 00:00:32,101
-Give it a Name and a Description, set the Order, and choose the Type.
+00:00:32,320 --> 00:00:34,136
+Click Add Lead Status.
 
 9
-00:00:32,101 --> 00:00:36,261
-Only an open status can be the one where a new lead starts.
+00:00:34,136 --> 00:00:39,002
+Give it a Name and a Description, set the Order, and choose the Type.
 
 10
-00:00:36,261 --> 00:00:37,349
+00:00:39,002 --> 00:00:43,220
+Only an open status can be the one where a new lead starts.
+
+11
+00:00:45,739 --> 00:00:50,505
+One other open status can be the one a lead moves to once it is contacted.
+
+12
+00:00:50,505 --> 00:00:54,853
+When an activity for a lead in the default status is completed, the
+
+13
+00:00:54,853 --> 00:00:58,666
+lead moves there, so the next load does not pick it again.
+
+14
+00:00:58,666 --> 00:00:59,679
 Click Save.
+
+15
+00:01:00,130 --> 00:01:04,003
+In the list, that status carries the Contacted badge.
+
+16
+00:01:04,003 --> 00:01:09,780
+A disposition or a subject action that sets its own lead status still comes first.
 
