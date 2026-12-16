@@ -1,0 +1,223 @@
+{
+  "title": "My Work Agent: Shifts, Time Off and the Time Clock in a Chat",
+  "output": "workforce-my-work-agent",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "My Work Agent: Shifts, Time Off and the Time Clock in a Chat",
+      "subtitle": "A worker asks, the assistant answers from their own records",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Workforce comes with an AI agent for each person's own work. This video gives an assistant the My Work Agent, then a worker asks it about her shifts and time off, claims an open shift, and clocks in, all in a chat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why a My Work agent",
+      "subtitle": "A question is quicker than a page",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A worker's questions are short. When do I work this week? How much vacation do I have left? Is there a shift I can pick up?"
+            },
+            {
+              "id": "why-2",
+              "text": "Each answer has its own page in My Work, and asking for a day off or clocking in takes a few clicks more."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the My Work Agent answers in a chat from the person's own records, and makes the request or the punch when they ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An agent, its tools, and the person who is chatting",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Workforce adds agents. An agent is a specialist with its own instructions and tools, and My Work Agent is the one for a person's own work."
+            },
+            {
+              "id": "how-2",
+              "text": "You tick the agent on the Capabilities tab of an AI profile. AI profiles and the chat in the admin have their own videos."
+            },
+            {
+              "id": "how-3",
+              "text": "Its tools follow the features that are on: shifts with shift planning, time off with time off, the clock with Time Tracker and the time clock. With Payroll on, it also explains a pay statement."
+            },
+            {
+              "id": "how-4",
+              "text": "Every tool acts for the person who is chatting and nobody else, with the permissions they have in My Work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agent",
+      "subtitle": "Tick it on the Capabilities tab",
+      "short": "agent",
+      "clips": [
+        {
+          "id": "03-agent",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your staff chats with. On the Capabilities tab, the Agents section lists the Workforce agents, and My Work Agent is one of them."
+            },
+            {
+              "id": "ag-2",
+              "text": "Its description says what it does: it clocks the person in and out, lists their shifts, gives their time-off balances, asks for time off, and finds and claims open shifts."
+            },
+            {
+              "id": "ag-3",
+              "text": "Tick My Work Agent. Under Tools, a note says how many tools are hidden because an agent you ticked already has them. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about shifts and time off",
+      "subtitle": "The schedule, the balance and a request",
+      "short": "ask",
+      "clips": [
+        {
+          "id": "04-ask",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ask-1",
+              "text": "Jamie Chen signs in, opens the assistant on any admin page, and asks when she works this week. A card shows the step the assistant takes, and the answer lists her published shifts with the team and the hours."
+            },
+            {
+              "id": "ask-2",
+              "text": "She asks how much vacation she has left. The answer gives each kind of time off with what is available, what is booked and what waits for approval."
+            },
+            {
+              "id": "ask-3",
+              "text": "She asks for next Friday off as vacation. The assistant checks her balance first, then sends the request, and says whether it was approved at once or waits for her manager."
+            },
+            {
+              "id": "ask-4",
+              "text": "The request follows the same rules and approvals as one made by hand. It is in My Work, Time Off, under My Requests, where she can still withdraw it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Pick up an open shift",
+      "subtitle": "What is open, and a claim",
+      "short": "open-shifts",
+      "clips": [
+        {
+          "id": "05-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "She asks whether there are open shifts she can pick up. The answer lists the open shifts of her teams, soonest first, and for a shift she can't take, it says why."
+            },
+            {
+              "id": "open-2",
+              "text": "She asks to claim the one on Saturday. When the shift goes to the first person who claims it, it is hers at once. Otherwise the claim waits for a manager, and My Work, Shifts shows that she claimed it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Clock in from the chat",
+      "subtitle": "The time clock, with its own rules",
+      "short": "clock",
+      "clips": [
+        {
+          "id": "06-clock",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "clk-1",
+              "text": "She asks whether she is clocked in. The assistant reads her clock: not clocked in, and what she can do next."
+            },
+            {
+              "id": "clk-2",
+              "text": "She asks to be clocked in. Her team uses the Workforce time clock, so the punch goes there, with the same checks as the buttons in My Work. The Time clock card on My Work, Home says You're clocked in."
+            },
+            {
+              "id": "clk-3",
+              "text": "Starting a meal, ending it and clocking out work the same way. For a person who tracks time in Time Tracker stages instead, the same request clocks in to a stage or switches stage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who may use the agent",
+      "subtitle": "A permission for the agent, and the person's own",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "07-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit the role of your staff. Access AI agent - My Work Agent lets the people in that role use the agent."
+            },
+            {
+              "id": "perm-2",
+              "text": "Each tool still checks the person. Use the My Work portal, Request time off and Clock in and out decide what the assistant can do for them, the same as on the pages. Someone without the time clock needs Track one's own time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the My Work Agent on an assistant, and each person can ask about their own shifts, time off and clock, and act on the answer in the same chat. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
