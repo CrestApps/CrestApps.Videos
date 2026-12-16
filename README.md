@@ -186,6 +186,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Work Orders from Bookings, Calls and Service Agreements](videos/field-service-work-orders-from-bookings-and-agreements) | 5:33 | [https://youtu.be/DlK_q1ZaARQ](https://youtu.be/DlK_q1ZaARQ) | CrestApps/CrestApps.OrchardCore |
 | [Work Orders: Set Up Service Levels, Checklists and Job Types](videos/field-service-work-orders-setup) | 6:31 | [https://youtu.be/zntrK_qPZt0](https://youtu.be/zntrK_qPZt0) | CrestApps/CrestApps.OrchardCore |
 | [Field Service: Workflow Events and AI Tools for Work Orders and Visits](videos/field-service-workflows-and-ai) | 5:29 | [https://youtu.be/CeIa9Aypxc4](https://youtu.be/CeIa9Aypxc4) | CrestApps/CrestApps.OrchardCore |
+| [Fulfillment Partners: Send Paid Orders to the Companies That Ship Them](videos/fulfillment-partners) | 6:46 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Fundraising: Run a Donation Campaign With Tax Receipts](videos/fundraising) | 5:14 | [https://youtu.be/cadjonCpk1k](https://youtu.be/cadjonCpk1k) | CrestApps/CrestApps.OrchardCore |
 | [Territories and Maps: Service Areas, Geocoding and Travel Times](videos/geo-territories) | 6:13 | [https://youtu.be/J2d9y5toAzc](https://youtu.be/J2d9y5toAzc) | CrestApps/CrestApps.OrchardCore |
 | [Gift Cards: Sell, Issue and Pay with a Code](videos/gift-cards) | 6:21 | [https://youtu.be/eXgOhLnrcYg](https://youtu.be/eXgOhLnrcYg) | CrestApps/CrestApps.OrchardCore |
@@ -229,6 +230,8 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | [https://youtu.be/kpKtkOtVvJs](https://youtu.be/kpKtkOtVvJs) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Notifications, Reminders and Enrollment Workflows](videos/learning-enrollment-workflows-and-notifications) | 4:58 | [https://youtu.be/mAQ2WcSjA70](https://youtu.be/mAQ2WcSjA70) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | [https://youtu.be/UnXPzWaKe1Y](https://youtu.be/UnXPzWaKe1Y) | CrestApps/CrestApps.OrchardCore |
+| [External Tools: LTI Activities in a Course, Launches and Grades](videos/learning-external-tool-activities) | 5:19 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [External Tools: Register an LTI 1.3 Tool for Your Courses](videos/learning-external-tools) | 5:35 | [https://youtu.be/vgwYsVajfr4](https://youtu.be/vgwYsVajfr4) | CrestApps/CrestApps.OrchardCore |
 | [Learning Gradebook: Course Grades, Grade Scales and Quiz Reports](videos/learning-gradebook-and-grade-scales) | 4:30 | [https://youtu.be/EMAZFC9V9rc](https://youtu.be/EMAZFC9V9rc) | CrestApps/CrestApps.OrchardCore |
 | [Learning Grading: Grade Quiz Answers, Change Scores, Void Attempts](videos/learning-grading) | 5:11 | [https://youtu.be/u_jj3PwiFiI](https://youtu.be/u_jj3PwiFiI) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Find a Course and Take It on the Learner Pages](videos/learning-learner-pages) | 4:25 | [https://youtu.be/Y_q7dp0YHb4](https://youtu.be/Y_q7dp0YHb4) | CrestApps/CrestApps.OrchardCore |
@@ -396,6 +399,9 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Subscriptions and Memberships: Plans, Sign-up and Agreements](videos/subscriptions) | 5:23 | [https://youtu.be/et7VwbG0KWk](https://youtu.be/et7VwbG0KWk) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions: Pause, Resume, Cancel and the Whole Lifecycle](videos/subscriptions-lifecycle) | 4:33 | [https://youtu.be/Lr63-rmJiII](https://youtu.be/Lr63-rmJiII) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Who May Respond, Anonymity, Schedules and Limits](videos/surveys-access-and-anonymity) | 5:37 | [https://youtu.be/2RlwFlT92Bs](https://youtu.be/2RlwFlT92Bs) | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Extra Time, Extra Attempts and Other Dates with Accommodations](videos/surveys-accommodations) | 4:36 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys AI: Summarize Answers, Translate Surveys and Suggest Scores](videos/surveys-ai) | 5:23 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: What Respondents See, from the Link to the Thank-You Page](videos/surveys-answering-a-survey) | 5:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Create a Survey, Poll or Quiz From a Template](videos/surveys-create-a-survey) | 6:35 | [https://youtu.be/89GfjbX3jHU](https://youtu.be/89GfjbX3jHU) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Design Pages, Questions and Choices in the Survey Designer](videos/surveys-designer-pages-and-questions) | 5:57 | [https://youtu.be/sSDIGHncv08](https://youtu.be/sSDIGHncv08) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Grade Essay Answers and Change a Quiz Score](videos/surveys-grading) | 4:46 | [https://youtu.be/NL7VnL4Gkag](https://youtu.be/NL7VnL4Gkag) | CrestApps/CrestApps.OrchardCore |
