@@ -401,7 +401,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Who May Respond, Anonymity, Schedules and Limits](videos/surveys-access-and-anonymity) | 5:37 | [https://youtu.be/2RlwFlT92Bs](https://youtu.be/2RlwFlT92Bs) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Extra Time, Extra Attempts and Other Dates with Accommodations](videos/surveys-accommodations) | 4:36 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys AI: Summarize Answers, Translate Surveys and Suggest Scores](videos/surveys-ai) | 5:23 | [https://youtu.be/lRBkIBRT7y0](https://youtu.be/lRBkIBRT7y0) | CrestApps/CrestApps.OrchardCore |
-| [Surveys: What Respondents See, from the Link to the Thank-You Page](videos/surveys-answering-a-survey) | 5:05 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: What Respondents See, from the Link to the Thank-You Page](videos/surveys-answering-a-survey) | 5:05 | [https://youtu.be/EAfvZQuXcIY](https://youtu.be/EAfvZQuXcIY) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Create a Survey, Poll or Quiz From a Template](videos/surveys-create-a-survey) | 6:35 | [https://youtu.be/89GfjbX3jHU](https://youtu.be/89GfjbX3jHU) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Design Pages, Questions and Choices in the Survey Designer](videos/surveys-designer-pages-and-questions) | 5:57 | [https://youtu.be/sSDIGHncv08](https://youtu.be/sSDIGHncv08) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Grade Essay Answers and Change a Quiz Score](videos/surveys-grading) | 4:46 | [https://youtu.be/NL7VnL4Gkag](https://youtu.be/NL7VnL4Gkag) | CrestApps/CrestApps.OrchardCore |
