@@ -1,0 +1,243 @@
+{
+  "title": "Surveys: AI help",
+  "output": "surveys-ai",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: AI help",
+      "subtitle": "Summaries, translations and suggested scores",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Surveys AI reads written answers, translates a survey and suggests scores to graders. This video shows each helper, and the survey tools you can give to an AI assistant. A person always checks the result."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why AI help",
+      "subtitle": "The first pass, done for you",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A survey with a written question collects hundreds of comments, and somebody has to read them all to find what people keep saying."
+            },
+            {
+              "id": "why-2",
+              "text": "Translating every question and choice by hand takes hours, and grading essays one by one takes longer."
+            },
+            {
+              "id": "why-3",
+              "text": "Surveys AI does the first pass: a summary of the answers, a draft translation, a suggested score. You review each one before anybody else sees it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "One feature, three helpers, three tools",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Surveys AI is one feature. It uses the AI deployment your site already has, so an administrator sets up a connection and a deployment first."
+            },
+            {
+              "id": "how-2",
+              "text": "Two pages hang off each survey's menu in the list: Summarize Answers With AI, and Translate With AI."
+            },
+            {
+              "id": "how-3",
+              "text": "On a grading page, a button next to each answer that waits for a person suggests the points and a comment."
+            },
+            {
+              "id": "how-4",
+              "text": "And with the Orchard Core AI Agent feature on, an AI assistant gets three survey tools and a ready-made Surveys Agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn it on",
+      "subtitle": "The Surveys AI feature",
+      "clips": [
+        {
+          "id": "03-enable",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "on-1",
+              "text": "Open Tools, Features, search for Surveys AI and enable it. It needs the Surveys feature and the AI services of the site."
+            },
+            {
+              "id": "on-2",
+              "text": "Then open Surveys, Surveys, and open the menu on a survey's row. Two items are there: Summarize Answers With AI, and Translate With AI. If no AI model is set up, each page says so and its button stays off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Summarize answers",
+      "subtitle": "What people keep saying",
+      "short": "Summarize answers",
+      "clips": [
+        {
+          "id": "04-summarize",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sum-1",
+              "text": "Click Summarize Answers With AI on Customer satisfaction. The Question card lists the written questions of the published version. Pick one in Written question."
+            },
+            {
+              "id": "sum-2",
+              "text": "Click Summarize. The AI reads the latest answers to that question, up to two hundred, and writes the themes and the mood it finds."
+            },
+            {
+              "id": "sum-3",
+              "text": "The summary card says how many answers it covers. It never names a respondent, and the note under it reminds you to check it against the answers before you share it."
+            },
+            {
+              "id": "sum-4",
+              "text": "On an anonymous survey, the page refuses when there are too few answers, so that nobody can be recognized from a summary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Translate with AI",
+      "subtitle": "A draft translation to review",
+      "short": "Translate with AI",
+      "clips": [
+        {
+          "id": "05-translate",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tr-1",
+              "text": "Translate With AI works on the draft of a survey. The site needs more than one culture, which an administrator adds in the localization settings."
+            },
+            {
+              "id": "tr-2",
+              "text": "Pick the language in Translate into. Leave Replace existing translations off to fill in only the texts that have no translation yet, or tick it to translate every text again."
+            },
+            {
+              "id": "tr-3",
+              "text": "Click Translate. When it finishes, the Translations page opens, and a message says how many texts were written into the draft."
+            },
+            {
+              "id": "tr-4",
+              "text": "Read every line and correct what you need. Respondents see nothing until you publish the survey. If someone else changed the survey meanwhile, nothing is saved, and you translate again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Suggest a score",
+      "subtitle": "Help for graders, who decide",
+      "short": "Suggest a score",
+      "clips": [
+        {
+          "id": "06-score",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sc-1",
+              "text": "Open Surveys, Grading, and click Grade on a response. Each answer that a person must score shows the answer, the guidance for graders, and the Points and Comment boxes."
+            },
+            {
+              "id": "sc-2",
+              "text": "Click Suggest a Score With AI. The button reads Asking AI for a moment, then the points and a comment are filled in."
+            },
+            {
+              "id": "sc-3",
+              "text": "The suggestion is only a start. Change the points and the comment as you see fit. The box I used AI help to grade this answer is ticked, so the record shows it."
+            },
+            {
+              "id": "sc-4",
+              "text": "Click Save Grades. The grader decides the score, never the AI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Ask an assistant",
+      "subtitle": "Survey tools and the Surveys Agent",
+      "short": "Ask an assistant",
+      "clips": [
+        {
+          "id": "07-assistant",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "as-1",
+              "text": "The last part is for your AI assistants. Open Artificial Intelligence, Profiles, edit a profile and open its Capabilities tab."
+            },
+            {
+              "id": "as-2",
+              "text": "In the Tools section, the Surveys category has three tools: List surveys, Get survey results, and Create survey draft. Tick the ones this assistant needs and save."
+            },
+            {
+              "id": "as-3",
+              "text": "Ask the assistant which surveys you have, then ask it to sum up the results of one. It reaches only the surveys you may manage or read, and it reports the published version."
+            },
+            {
+              "id": "as-4",
+              "text": "Ask it to draft a survey, such as five questions about a delivery. It saves a draft and never publishes: you open the draft in the designer, review it, and publish it yourself."
+            },
+            {
+              "id": "as-5",
+              "text": "The Agents section of the same tab offers the Surveys Agent, which carries the same three tools. Tick it on an assistant that should hand survey jobs over."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Surveys AI summarizes, translates, suggests scores and answers questions about your surveys, and a person stays in charge of every result. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

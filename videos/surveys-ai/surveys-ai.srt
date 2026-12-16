@@ -1,0 +1,304 @@
+1
+00:00:01,000 --> 00:00:06,716
+Surveys AI reads written answers, translates a survey and suggests scores to graders.
+
+2
+00:00:06,716 --> 00:00:12,307
+This video shows each helper, and the survey tools you can give to an AI assistant.
+
+3
+00:00:12,307 --> 00:00:14,820
+A person always checks the result.
+
+4
+00:00:19,420 --> 00:00:24,062
+A survey with a written question collects hundreds of comments, and somebody has
+
+5
+00:00:24,062 --> 00:00:27,030
+to read them all to find what people keep saying.
+
+6
+00:00:27,780 --> 00:00:33,285
+Translating every question and choice by hand takes hours, and grading essays one
+
+7
+00:00:33,285 --> 00:00:34,930
+by one takes longer.
+
+8
+00:00:35,680 --> 00:00:38,151
+Surveys AI does the first pass:
+
+9
+00:00:38,151 --> 00:00:42,893
+a summary of the answers, a draft translation, a suggested score.
+
+10
+00:00:42,893 --> 00:00:46,500
+You review each one before anybody else sees it.
+
+11
+00:00:50,700 --> 00:00:52,796
+Surveys AI is one feature.
+
+12
+00:00:52,796 --> 00:00:57,972
+It uses the AI deployment your site already has, so an administrator sets
+
+13
+00:00:57,972 --> 00:01:00,920
+up a connection and a deployment first.
+
+14
+00:01:01,670 --> 00:01:05,640
+Two pages hang off each survey's menu in the list:
+
+15
+00:01:05,640 --> 00:01:09,540
+Summarize Answers With AI, and Translate With AI.
+
+16
+00:01:10,290 --> 00:01:14,324
+On a grading page, a button next to each answer that waits for
+
+17
+00:01:14,324 --> 00:01:17,230
+a person suggests the points and a comment.
+
+18
+00:01:17,980 --> 00:01:22,762
+And with the Orchard Core AI Agent feature on, an AI assistant gets
+
+19
+00:01:22,762 --> 00:01:26,430
+three survey tools and a ready-made Surveys Agent.
+
+20
+00:01:30,632 --> 00:01:34,995
+Open Tools, Features, search for Surveys AI and enable it.
+
+21
+00:01:34,995 --> 00:01:39,562
+It needs the Surveys feature and the AI services of the site.
+
+22
+00:01:40,013 --> 00:01:45,105
+Then open Surveys, Surveys, and open the menu on a survey's row.
+
+23
+00:01:45,105 --> 00:01:46,996
+Two items are there:
+
+24
+00:01:46,996 --> 00:01:50,997
+Summarize Answers With AI, and Translate With AI.
+
+25
+00:01:50,997 --> 00:01:56,453
+If no AI model is set up, each page says so and its button stays off.
+
+26
+00:02:00,658 --> 00:02:04,304
+Click Summarize Answers With AI on Customer satisfaction.
+
+27
+00:02:04,304 --> 00:02:08,762
+The Question card lists the written questions of the published version.
+
+28
+00:02:08,762 --> 00:02:10,788
+Pick one in Written question.
+
+29
+00:02:11,239 --> 00:02:12,574
+Click Summarize.
+
+30
+00:02:12,574 --> 00:02:17,064
+The AI reads the latest answers to that question, up to two hundred,
+
+31
+00:02:17,064 --> 00:02:20,099
+and writes the themes and the mood it finds.
+
+32
+00:02:20,549 --> 00:02:23,524
+The summary card says how many answers it covers.
+
+33
+00:02:23,524 --> 00:02:27,364
+It never names a respondent, and the note under it reminds you to
+
+34
+00:02:27,364 --> 00:02:30,339
+check it against the answers before you share it.
+
+35
+00:02:30,789 --> 00:02:35,540
+On an anonymous survey, the page refuses when there are too few answers,
+
+36
+00:02:35,540 --> 00:02:38,829
+so that nobody can be recognized from a summary.
+
+37
+00:02:43,004 --> 00:02:46,389
+Translate With AI works on the draft of a survey.
+
+38
+00:02:46,389 --> 00:02:52,604
+The site needs more than one culture, which an administrator adds in the localization settings.
+
+39
+00:02:53,055 --> 00:02:55,692
+Pick the language in Translate into.
+
+40
+00:02:55,692 --> 00:03:00,778
+Leave Replace existing translations off to fill in only the texts that have
+
+41
+00:03:00,778 --> 00:03:04,985
+no translation yet, or tick it to translate every text again.
+
+42
+00:03:05,436 --> 00:03:06,834
+Click Translate.
+
+43
+00:03:06,834 --> 00:03:11,915
+When it finishes, the Translations page opens, and a message says how many
+
+44
+00:03:11,915 --> 00:03:14,456
+texts were written into the draft.
+
+45
+00:03:14,912 --> 00:03:17,818
+Read every line and correct what you need.
+
+46
+00:03:17,818 --> 00:03:21,390
+Respondents see nothing until you publish the survey.
+
+47
+00:03:21,390 --> 00:03:27,082
+If someone else changed the survey meanwhile, nothing is saved, and you translate again.
+
+48
+00:03:31,256 --> 00:03:34,895
+Open Surveys, Grading, and click Grade on a response.
+
+49
+00:03:34,895 --> 00:03:39,645
+Each answer that a person must score shows the answer, the guidance for
+
+50
+00:03:39,645 --> 00:03:42,606
+graders, and the Points and Comment boxes.
+
+51
+00:03:43,056 --> 00:03:44,982
+Click Suggest a Score With AI.
+
+52
+00:03:44,982 --> 00:03:48,619
+The button reads Asking AI for a moment, then the points and a
+
+53
+00:03:48,619 --> 00:03:50,116
+comment are filled in.
+
+54
+00:03:50,568 --> 00:03:52,716
+The suggestion is only a start.
+
+55
+00:03:52,716 --> 00:03:55,910
+Change the points and the comment as you see fit.
+
+56
+00:03:55,910 --> 00:03:59,568
+The box I used AI help to grade this answer is ticked, so
+
+57
+00:03:59,568 --> 00:04:01,078
+the record shows it.
+
+58
+00:04:01,528 --> 00:04:03,113
+Click Save Grades.
+
+59
+00:04:03,113 --> 00:04:06,348
+The grader decides the score, never the AI.
+
+60
+00:04:10,553 --> 00:04:13,501
+The last part is for your AI assistants.
+
+61
+00:04:13,501 --> 00:04:19,333
+Open Artificial Intelligence, Profiles, edit a profile and open its Capabilities tab.
+
+62
+00:04:19,784 --> 00:04:24,123
+In the Tools section, the Surveys category has three tools:
+
+63
+00:04:24,123 --> 00:04:28,396
+List surveys, Get survey results, and Create survey draft.
+
+64
+00:04:28,396 --> 00:04:31,734
+Tick the ones this assistant needs and save.
+
+65
+00:04:32,187 --> 00:04:36,236
+Ask the assistant which surveys you have, then ask it to sum up
+
+66
+00:04:36,236 --> 00:04:37,703
+the results of one.
+
+67
+00:04:37,703 --> 00:04:43,277
+It reaches only the surveys you may manage or read, and it reports the published version.
+
+68
+00:04:45,774 --> 00:04:50,086
+Ask it to draft a survey, such as five questions about a delivery.
+
+69
+00:04:50,086 --> 00:04:52,662
+It saves a draft and never publishes:
+
+70
+00:04:52,662 --> 00:04:57,274
+you open the draft in the designer, review it, and publish it yourself.
+
+71
+00:04:57,897 --> 00:05:02,701
+The Agents section of the same tab offers the Surveys Agent, which carries
+
+72
+00:05:02,701 --> 00:05:04,323
+the same three tools.
+
+73
+00:05:04,323 --> 00:05:08,167
+Tick it on an assistant that should hand survey jobs over.
+
+74
+00:05:10,167 --> 00:05:16,840
+Surveys AI summarizes, translates, suggests scores and answers questions about your surveys, and
+
+75
+00:05:16,840 --> 00:05:19,915
+a person stays in charge of every result.
+
+76
+00:05:19,915 --> 00:05:21,617
+Thanks for watching.
+
