@@ -1,0 +1,284 @@
+{
+  "title": "Fulfillment partners",
+  "output": "fulfillment-partners",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Fulfillment partners",
+      "subtitle": "Send paid orders to the companies that make and ship them",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "A fulfillment partner is an outside company that makes and ships your products for you, such as a print-on-demand service. This video shows how a store connects its partners, sends paid orders to them, and follows what was sent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why fulfillment partners",
+      "subtitle": "The order has to reach the company that makes it",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "When another company makes your products, every paid order has to reach that company, with the right items and the buyer's address."
+            },
+            {
+              "id": "why-2",
+              "text": "Typed over by hand, an order is forgotten, or sent twice."
+            },
+            {
+              "id": "why-3",
+              "text": "With Fulfillment Partners, the store sends each paid order to the partner that makes it, once, and keeps a record of what the partner answered."
+            },
+            {
+              "id": "why-4",
+              "text": "When an answer is not clear, the store does not guess. It marks the order as needing attention and tells the people who ship orders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A settings page, a card on the order, and one list",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Fulfillment Partners is one feature. Each company is a feature of its own, added to your site separately, so the partners you see depend on your site."
+            },
+            {
+              "id": "how-2",
+              "text": "Partners are connected under Settings, Commerce, Fulfillment Partners. The same page decides whether paid orders are sent by themselves."
+            },
+            {
+              "id": "how-3",
+              "text": "A paid order has a Fulfillment partners card, where you send it and read each partner's answer."
+            },
+            {
+              "id": "how-4",
+              "text": "Commerce, Fulfillment Requests lists every order sent, or waiting to be sent, to a partner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn it on",
+      "subtitle": "The feature, and Shipping with it",
+      "short": "enable",
+      "clips": [
+        {
+          "id": "03-enable",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "on-1",
+              "text": "Open Tools, Features, and search for Fulfillment. Enable Fulfillment Partners. Shipping is turned on with it, because what a partner is sent is kept as a shipment of the order."
+            },
+            {
+              "id": "on-2",
+              "text": "Then enable the feature of each company you use. Each one adds its own section to the settings page, and may add a card to the product editor, to link your products to the partner's."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The settings page",
+      "subtitle": "Partners, and sending orders",
+      "short": "settings",
+      "clips": [
+        {
+          "id": "04-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open Settings, Commerce, Fulfillment Partners. The Partners card lists each partner that is turned on, with Connected or Not connected beside its name."
+            },
+            {
+              "id": "set-2",
+              "text": "On a site with no partner turned on, the card says so, and tells you to turn on a partner's feature and come back to this page."
+            },
+            {
+              "id": "set-3",
+              "text": "Each partner's own section sits below the list. It usually asks for an access key from your account with the partner. The store keeps keys encrypted."
+            },
+            {
+              "id": "set-4",
+              "text": "The Sending Orders card has one box, Send paid orders automatically. When it is ticked, each paid order is sent to the partner that makes its products within a few minutes."
+            },
+            {
+              "id": "set-5",
+              "text": "When it is off, you send each order from its own page under Commerce, Orders. Click Save to keep your choice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Sending an order",
+      "subtitle": "The Fulfillment partners card of a paid order",
+      "clips": [
+        {
+          "id": "05-send",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "send-1",
+              "text": "Once a partner is connected, a paid order shows a Fulfillment partners card. Click Send to Fulfillment Partners."
+            },
+            {
+              "id": "send-2",
+              "text": "Each partner receives only the items it makes that are still left to ship. The store ships bundles itself, and an order the buyer picks up is never sent."
+            },
+            {
+              "id": "send-3",
+              "text": "What a partner is sent is set aside in the order's Shipments card, as a pending shipment noted Sent to, and the partner's name, so nobody ships those items twice."
+            },
+            {
+              "id": "send-4",
+              "text": "When the partner ships the parcel, type the Carrier and the Tracking number on that shipment and click Mark Shipped. Tracking numbers do not come back from the partner by themselves."
+            },
+            {
+              "id": "stat-1",
+              "text": "The card shows a status for each partner. Sent means the partner has the order, and the card gives the partner's order number."
+            },
+            {
+              "id": "stat-2",
+              "text": "Nothing to send means this partner makes none of the items left. Waiting to be sent means the partner asked to wait, and the store tries again later."
+            },
+            {
+              "id": "stat-3",
+              "text": "Needs attention means the order was not sent, or it is not certain that it arrived. The card says why, and adds what the partner said."
+            },
+            {
+              "id": "stat-4",
+              "text": "If the partner may already have the order, Send Again asks you to confirm first. Check the partner's dashboard first, so the order is not made twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Fulfillment Requests list",
+      "subtitle": "Every order sent to a partner, in one place",
+      "short": "requests",
+      "clips": [
+        {
+          "id": "06-requests",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "list-1",
+              "text": "Open Commerce, Fulfillment Requests. The list holds every order sent, or waiting to be sent, to a partner, latest change first. Until an order is sent, it is empty."
+            },
+            {
+              "id": "list-2",
+              "text": "Type in Search by order number to find one order. In the grid layout, the columns are Order, Partner, Status and Last Change."
+            },
+            {
+              "id": "list-3",
+              "text": "Open the Status filter in the toolbar. Besides Any status, it offers Waiting to be sent, Sending, Sent, Nothing to send and Needs attention. Choose Needs attention to see the orders that wait for a person."
+            },
+            {
+              "id": "list-4",
+              "text": "Each row links to its order, gives the reason and the items, and counts the attempts. A row that was not sent has a Send Again button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who may do what",
+      "subtitle": "Two permissions, and an alert",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "07-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Manage fulfillment partners and their credentials opens the settings page. Administrators have it."
+            },
+            {
+              "id": "perm-2",
+              "text": "Sending orders, the card and the list need a Shipping permission instead: Ship orders and update their shipments."
+            },
+            {
+              "id": "perm-3",
+              "text": "With Notifications on, everyone who may ship orders is notified when an order needs attention, with a link to the order. The type is Fulfillment needing attention, and each person can turn it off in their notification preferences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "AI tools, deployment and the background task",
+      "subtitle": "What else the feature adds to the admin",
+      "short": "more",
+      "clips": [
+        {
+          "id": "08-more",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "more-1",
+              "text": "On an AI profile's Capabilities tab, the Fulfillment Partners group offers two tools: List Fulfillment Requests, and Send Order To Fulfillment Partners, which asks a person to approve before anything is sent."
+            },
+            {
+              "id": "more-2",
+              "text": "Under Tools, Deployments, a plan can carry the Fulfillment settings step. It moves the choice to send paid orders automatically to another site."
+            },
+            {
+              "id": "more-3",
+              "text": "Under Tools, Background Tasks, Send orders to fulfillment partners runs every minute. It sends the orders that wait, and flags a send that was interrupted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Connect your partners, send each paid order once, and follow every request in one list. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
