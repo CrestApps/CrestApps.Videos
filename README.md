@@ -399,7 +399,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Subscriptions and Memberships: Plans, Sign-up and Agreements](videos/subscriptions) | 5:23 | [https://youtu.be/et7VwbG0KWk](https://youtu.be/et7VwbG0KWk) | CrestApps/CrestApps.OrchardCore |
 | [Subscriptions: Pause, Resume, Cancel and the Whole Lifecycle](videos/subscriptions-lifecycle) | 4:33 | [https://youtu.be/Lr63-rmJiII](https://youtu.be/Lr63-rmJiII) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Who May Respond, Anonymity, Schedules and Limits](videos/surveys-access-and-anonymity) | 5:37 | [https://youtu.be/2RlwFlT92Bs](https://youtu.be/2RlwFlT92Bs) | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Extra Time, Extra Attempts and Other Dates with Accommodations](videos/surveys-accommodations) | 4:36 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Extra Time, Extra Attempts and Other Dates with Accommodations](videos/surveys-accommodations) | 4:36 | [https://youtu.be/-jN14BBmSuc](https://youtu.be/-jN14BBmSuc) | CrestApps/CrestApps.OrchardCore |
 | [Surveys AI: Summarize Answers, Translate Surveys and Suggest Scores](videos/surveys-ai) | 5:23 | [https://youtu.be/lRBkIBRT7y0](https://youtu.be/lRBkIBRT7y0) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: What Respondents See, from the Link to the Thank-You Page](videos/surveys-answering-a-survey) | 5:05 | [https://youtu.be/EAfvZQuXcIY](https://youtu.be/EAfvZQuXcIY) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Create a Survey, Poll or Quiz From a Template](videos/surveys-create-a-survey) | 6:35 | [https://youtu.be/89GfjbX3jHU](https://youtu.be/89GfjbX3jHU) | CrestApps/CrestApps.OrchardCore |
