@@ -1,0 +1,254 @@
+{
+  "title": "Surveys: workflows",
+  "output": "surveys-workflows",
+  "spoken": {
+    "CrestApps": "Crest Apps"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: workflows",
+      "subtitle": "Follow up on every response",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Surveys can start a workflow when someone answers, passes, fails or needs grading, and a workflow can open, close and send surveys. This video goes through every survey event and task, and builds one workflow from start to finish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why survey workflows",
+      "subtitle": "The follow-up happens by itself",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "A response is rarely the end of the job. A low score needs a call, a failed quiz needs a second attempt, an essay needs a grader."
+            },
+            {
+              "id": "why-2",
+              "text": "Somebody has to notice each of those and act, and on a busy survey that does not always happen."
+            },
+            {
+              "id": "why-3",
+              "text": "With the Workflows feature on, Surveys adds events that start a workflow, and tasks that act on surveys and responses, so the follow-up happens by itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Events start, tasks act",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Workflows are under Design, Workflows. In the workflow designer, the survey activities sit in the Surveys category."
+            },
+            {
+              "id": "how-2",
+              "text": "Events for responses start a workflow as a person moves through a survey: started, a page completed, completed, graded, passed or failed."
+            },
+            {
+              "id": "how-3",
+              "text": "Events for the survey itself start a workflow when a version is published, when the survey closes, or when a quota fills up."
+            },
+            {
+              "id": "how-4",
+              "text": "Tasks do the work: make a link, send an invitation, open or close a survey, void or regrade a response, or grant an accommodation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The survey events",
+      "subtitle": "What can start a workflow",
+      "short": "Survey events",
+      "clips": [
+        {
+          "id": "03-events",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ev-1",
+              "text": "In a workflow, choose Events and open the Surveys category. Survey Response Started fires when a respondent begins, and Survey Page Completed fires after each page."
+            },
+            {
+              "id": "ev-2",
+              "text": "Survey Response Completed fires when the respondent finishes. Survey Response Screened Out fires when an ending turns them away, and Survey Response Abandoned when an unfinished response is given up."
+            },
+            {
+              "id": "ev-3",
+              "text": "For quizzes, Survey Response Needs Grading fires when answers wait for a person, Survey Response Graded when every answer has a score, then Survey Response Passed or Survey Response Failed against the pass mark."
+            },
+            {
+              "id": "ev-4",
+              "text": "Survey Response Score Changed fires after a regrade or a changed score. Survey Response Matches Condition fires for completed responses that match a rule over their answers, which an administrator writes in the event."
+            },
+            {
+              "id": "ev-5",
+              "text": "Three events are about the survey itself: Survey Published, Survey Closed and Survey Quota Reached. Test responses never start a workflow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Limit an event",
+      "subtitle": "Which surveys, links and pages",
+      "short": "Limit an event",
+      "clips": [
+        {
+          "id": "04-filters",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "lim-1",
+              "text": "Every event starts with the same fields. Surveys picks the surveys that start the workflow; choose none for every survey. Kinds narrows it to surveys, quizzes or polls."
+            },
+            {
+              "id": "lim-2",
+              "text": "Response events add Collectors and Context kinds, to listen only to certain links, or to responses that belong to a kind of record, such as a ticket."
+            },
+            {
+              "id": "lim-3",
+              "text": "Also start for changes a workflow made is off by default, so a workflow that voids or regrades a response does not start itself again."
+            },
+            {
+              "id": "lim-4",
+              "text": "Survey Page Completed has Pages, Survey Response Screened Out has Endings, and Survey Quota Reached has Quotas. Type the names, separated by commas, or leave the box empty for all of them."
+            },
+            {
+              "id": "lim-5",
+              "text": "The note on the form matters for anonymous surveys: a response starts the workflow only once enough responses share its link and version, and it carries no identity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "The survey tasks",
+      "subtitle": "What a workflow can do",
+      "short": "Survey tasks",
+      "clips": [
+        {
+          "id": "05-tasks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "Choose Tasks and open the Surveys category. Create Survey Link makes a personal link for a user or an e-mail address, with an optional expiry, and writes it to an output for a later e-mail or text task."
+            },
+            {
+              "id": "task-2",
+              "text": "Send Survey Invitation creates and sends an invitation to a user or an e-mail address. It needs the Survey Invitations feature."
+            },
+            {
+              "id": "task-3",
+              "text": "Close Survey and Open Survey take a survey id. Void Survey Response and Regrade Survey Response take a response id and a Reason, which is kept with the change."
+            },
+            {
+              "id": "task-4",
+              "text": "Grant Survey Accommodation gives a user Extra minutes or Extra attempts, with a reason. Set Survey Response Property writes a named value onto the response."
+            },
+            {
+              "id": "task-5",
+              "text": "Each task has an Output name for its result, and outcomes to branch on: Done and Failed, plus a not found outcome on the tasks that take a response."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Build a workflow",
+      "subtitle": "A second attempt after a failed quiz",
+      "short": "Build a workflow",
+      "clips": [
+        {
+          "id": "06-build",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bld-1",
+              "text": "Here is one from start to finish. Create a workflow named Second chance, and add the event Survey Response Failed. In Surveys, pick the General knowledge quiz, and apply."
+            },
+            {
+              "id": "bld-2",
+              "text": "Add the task Grant Survey Accommodation. Survey id and User id take their values from the event; the hint under each box shows what to type."
+            },
+            {
+              "id": "bld-3",
+              "text": "Set Extra attempts to one, and type a Reason, such as Automatic second attempt. Apply it."
+            },
+            {
+              "id": "bld-4",
+              "text": "The event is already the start of the workflow. Connect its Done outcome to the task, then click Publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "See it work",
+      "subtitle": "The accommodation and the instance",
+      "clips": [
+        {
+          "id": "07-run",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "run-1",
+              "text": "Jamie takes the quiz and misses the pass mark. The response is graded at once, so the event fires."
+            },
+            {
+              "id": "run-2",
+              "text": "On the survey's Accommodations page, a row for Jamie shows the extra attempt and the reason, granted by the workflow."
+            },
+            {
+              "id": "run-3",
+              "text": "Under Design, Workflows, the Second chance workflow lists the instance that ran. That is where to look when a follow-up did not happen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Survey events start the follow-up and survey tasks carry it out, with the same filters on every event. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

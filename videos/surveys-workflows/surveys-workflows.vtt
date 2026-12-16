@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.925
+Surveys can start a workflow when someone answers, passes, fails or needs grading,
+
+00:00:06.925 --> 00:00:10.561
+and a workflow can open, close and send surveys.
+
+00:00:10.561 --> 00:00:16.082
+This video goes through every survey event and task, and builds one workflow
+
+00:00:16.082 --> 00:00:17.900
+from start to finish.
+
+00:00:22.500 --> 00:00:25.606
+A response is rarely the end of the job.
+
+00:00:25.606 --> 00:00:30.264
+A low score needs a call, a failed quiz needs a second attempt,
+
+00:00:30.264 --> 00:00:32.290
+an essay needs a grader.
+
+00:00:33.040 --> 00:00:36.897
+Somebody has to notice each of those and act, and on a busy
+
+00:00:36.897 --> 00:00:39.330
+survey that does not always happen.
+
+00:00:40.080 --> 00:00:45.417
+With the Workflows feature on, Surveys adds events that start a workflow, and
+
+00:00:45.417 --> 00:00:50.690
+tasks that act on surveys and responses, so the follow-up happens by itself.
+
+00:00:54.890 --> 00:00:57.572
+Workflows are under Design, Workflows.
+
+00:00:57.572 --> 00:01:02.570
+In the workflow designer, the survey activities sit in the Surveys category.
+
+00:01:03.320 --> 00:01:08.663
+Events for responses start a workflow as a person moves through a survey:
+
+00:01:08.663 --> 00:01:13.330
+started, a page completed, completed, graded, passed or failed.
+
+00:01:14.080 --> 00:01:18.833
+Events for the survey itself start a workflow when a version is published,
+
+00:01:18.833 --> 00:01:22.100
+when the survey closes, or when a quota fills up.
+
+00:01:22.850 --> 00:01:24.535
+Tasks do the work:
+
+00:01:24.535 --> 00:01:29.449
+make a link, send an invitation, open or close a survey, void or
+
+00:01:29.449 --> 00:01:33.100
+regrade a response, or grant an accommodation.
+
+00:01:37.302 --> 00:01:41.689
+In a workflow, choose Events and open the Surveys category.
+
+00:01:41.689 --> 00:01:49.112
+Survey Response Started fires when a respondent begins, and Survey Page Completed fires after each page.
+
+00:01:49.562 --> 00:01:53.782
+Survey Response Completed fires when the respondent finishes.
+
+00:01:53.782 --> 00:01:59.009
+Survey Response Screened Out fires when an ending turns them away, and Survey
+
+00:01:59.009 --> 00:02:03.102
+Response Abandoned when an unfinished response is given up.
+
+00:02:03.554 --> 00:02:08.919
+For quizzes, Survey Response Needs Grading fires when answers wait for a person,
+
+00:02:08.919 --> 00:02:14.346
+Survey Response Graded when every answer has a score, then Survey Response Passed
+
+00:02:14.346 --> 00:02:17.714
+or Survey Response Failed against the pass mark.
+
+00:02:18.164 --> 00:02:22.804
+Survey Response Score Changed fires after a regrade or a changed score.
+
+00:02:22.804 --> 00:02:28.348
+Survey Response Matches Condition fires for completed responses that match a rule over
+
+00:02:28.348 --> 00:02:32.204
+their answers, which an administrator writes in the event.
+
+00:02:32.655 --> 00:02:35.716
+Three events are about the survey itself:
+
+00:02:35.716 --> 00:02:39.819
+Survey Published, Survey Closed and Survey Quota Reached.
+
+00:02:39.819 --> 00:02:42.685
+Test responses never start a workflow.
+
+00:02:46.887 --> 00:02:49.952
+Every event starts with the same fields.
+
+00:02:49.952 --> 00:02:55.682
+Surveys picks the surveys that start the workflow; choose none for every survey.
+
+00:02:55.682 --> 00:02:59.147
+Kinds narrows it to surveys, quizzes or polls.
+
+00:02:59.600 --> 00:03:05.067
+Response events add Collectors and Context kinds, to listen only to certain links,
+
+00:03:05.067 --> 00:03:09.540
+or to responses that belong to a kind of record, such as a ticket.
+
+00:03:09.990 --> 00:03:14.108
+Also start for changes a workflow made is off by default, so a
+
+00:03:14.108 --> 00:03:18.770
+workflow that voids or regrades a response does not start itself again.
+
+00:03:19.222 --> 00:03:25.462
+Survey Page Completed has Pages, Survey Response Screened Out has Endings, and Survey
+
+00:03:25.462 --> 00:03:27.588
+Quota Reached has Quotas.
+
+00:03:27.588 --> 00:03:33.212
+Type the names, separated by commas, or leave the box empty for all of them.
+
+00:03:33.662 --> 00:03:36.972
+The note on the form matters for anonymous surveys:
+
+00:03:36.972 --> 00:03:41.733
+a response starts the workflow only once enough responses share its link and
+
+00:03:41.733 --> 00:03:44.172
+version, and it carries no identity.
+
+00:03:48.367 --> 00:03:51.388
+Choose Tasks and open the Surveys category.
+
+00:03:51.388 --> 00:03:55.704
+Create Survey Link makes a personal link for a user or an e-mail
+
+00:03:55.704 --> 00:04:00.144
+address, with an optional expiry, and writes it to an output for a
+
+00:04:00.144 --> 00:04:02.117
+later e-mail or text task.
+
+00:04:02.568 --> 00:04:08.501
+Send Survey Invitation creates and sends an invitation to a user or an e-mail address.
+
+00:04:08.501 --> 00:04:11.468
+It needs the Survey Invitations feature.
+
+00:04:11.918 --> 00:04:15.148
+Close Survey and Open Survey take a survey id.
+
+00:04:15.148 --> 00:04:20.055
+Void Survey Response and Regrade Survey Response take a response id and a
+
+00:04:20.055 --> 00:04:22.788
+Reason, which is kept with the change.
+
+00:04:23.239 --> 00:04:29.292
+Grant Survey Accommodation gives a user Extra minutes or Extra attempts, with a reason.
+
+00:04:29.292 --> 00:04:34.109
+Set Survey Response Property writes a named value onto the response.
+
+00:04:34.559 --> 00:04:39.406
+Each task has an Output name for its result, and outcomes to branch on:
+
+00:04:39.406 --> 00:04:44.569
+Done and Failed, plus a not found outcome on the tasks that take a response.
+
+00:04:48.778 --> 00:04:51.279
+Here is one from start to finish.
+
+00:04:51.279 --> 00:04:56.795
+Create a workflow named Second chance, and add the event Survey Response Failed.
+
+00:04:56.795 --> 00:05:00.708
+In Surveys, pick the General knowledge quiz, and apply.
+
+00:05:02.474 --> 00:05:05.396
+Add the task Grant Survey Accommodation.
+
+00:05:05.396 --> 00:05:09.843
+Survey id and User id take their values from the event; the hint
+
+00:05:09.843 --> 00:05:12.384
+under each box shows what to type.
+
+00:05:12.835 --> 00:05:18.708
+Set Extra attempts to one, and type a Reason, such as Automatic second attempt.
+
+00:05:18.708 --> 00:05:19.745
+Apply it.
+
+00:05:20.197 --> 00:05:23.166
+The event is already the start of the workflow.
+
+00:05:23.166 --> 00:05:26.697
+Connect its Done outcome to the task, then click Publish.
+
+00:05:30.898 --> 00:05:34.471
+Jamie takes the quiz and misses the pass mark.
+
+00:05:34.471 --> 00:05:38.388
+The response is graded at once, so the event fires.
+
+00:05:38.951 --> 00:05:44.147
+On the survey's Accommodations page, a row for Jamie shows the extra attempt
+
+00:05:44.147 --> 00:05:47.061
+and the reason, granted by the workflow.
+
+00:05:47.512 --> 00:05:52.431
+Under Design, Workflows, the Second chance workflow lists the instance that ran.
+
+00:05:52.431 --> 00:05:55.862
+That is where to look when a follow-up did not happen.
+
+00:05:57.862 --> 00:06:02.665
+Survey events start the follow-up and survey tasks carry it out, with the
+
+00:06:02.665 --> 00:06:04.732
+same filters on every event.
+
+00:06:04.732 --> 00:06:06.312
+Thanks for watching.
+

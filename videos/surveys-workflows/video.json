@@ -1,0 +1,91 @@
+{
+  "title": "Surveys: Workflow Events and Tasks for Responses and Quizzes | CrestApps for Orchard Core",
+  "description": "A response is rarely the end of the job: a low score needs a call, a failed quiz needs a second attempt, an essay needs a grader. With the Workflows feature on, the CrestApps Surveys module adds events that start a workflow as people answer, pass, fail or wait for grading, and tasks that create links, send invitations, open and close surveys, void and regrade responses and grant accommodations. This video goes through every event and task and builds one workflow from start to finish.\n\nIn this video:\n• Why survey workflows, and how events and tasks are organized\n• The survey events: started, completed, graded, passed, failed, published, closed and more\n• Limit an event to surveys, kinds, links, pages, endings or quotas\n• The survey tasks: links, invitations, open and close, void, regrade, accommodations\n• Build a workflow that grants a second attempt after a failed quiz\n• See the accommodation and the workflow instance",
+  "hashtags": [
+    "OrchardCore",
+    "Surveys",
+    "Workflows",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "surveys",
+    "workflows",
+    "survey automation",
+    "quiz",
+    "survey invitations",
+    "workflow events",
+    "workflow tasks",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:19",
+      "title": "Why survey workflows"
+    },
+    {
+      "time": "0:51",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:34",
+      "title": "The survey events"
+    },
+    {
+      "time": "2:43",
+      "title": "Limit an event"
+    },
+    {
+      "time": "3:45",
+      "title": "The survey tasks"
+    },
+    {
+      "time": "4:45",
+      "title": "Build a workflow"
+    },
+    {
+      "time": "5:27",
+      "title": "See it work"
+    },
+    {
+      "time": "5:56",
+      "title": "Wrap-up"
+    }
+  ],
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "links": [
+    {
+      "label": "Surveys (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/surveys"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/surveys/workflows"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Surveys"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/surveys/workflows.md",
+    "src/CrestApps.Docs/docs/user-manual/surveys/view-results.md"
+  ],
+  "length": "6:07"
+}

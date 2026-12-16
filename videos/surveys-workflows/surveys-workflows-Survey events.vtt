@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:03.202 --> 00:00:07.589
+In a workflow, choose Events and open the Surveys category.
+
+00:00:07.589 --> 00:00:15.012
+Survey Response Started fires when a respondent begins, and Survey Page Completed fires after each page.
+
+00:00:15.462 --> 00:00:19.682
+Survey Response Completed fires when the respondent finishes.
+
+00:00:19.682 --> 00:00:24.909
+Survey Response Screened Out fires when an ending turns them away, and Survey
+
+00:00:24.909 --> 00:00:29.002
+Response Abandoned when an unfinished response is given up.
+
+00:00:29.454 --> 00:00:34.819
+For quizzes, Survey Response Needs Grading fires when answers wait for a person,
+
+00:00:34.819 --> 00:00:40.246
+Survey Response Graded when every answer has a score, then Survey Response Passed
+
+00:00:40.246 --> 00:00:43.614
+or Survey Response Failed against the pass mark.
+
+00:00:44.064 --> 00:00:48.704
+Survey Response Score Changed fires after a regrade or a changed score.
+
+00:00:48.704 --> 00:00:54.248
+Survey Response Matches Condition fires for completed responses that match a rule over
+
+00:00:54.248 --> 00:00:58.104
+their answers, which an administrator writes in the event.
+
+00:00:58.555 --> 00:01:01.616
+Three events are about the survey itself:
+
+00:01:01.616 --> 00:01:05.719
+Survey Published, Survey Closed and Survey Quota Reached.
+
+00:01:05.719 --> 00:01:08.585
+Test responses never start a workflow.
+
