@@ -1,0 +1,228 @@
+{
+  "title": "The Time and Attendance AI Agent",
+  "output": "workforce-time-and-attendance-agent",
+  "spoken": {
+    "AI": "A.I.",
+    "PIN": "pin"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "The Time and Attendance AI Agent",
+      "subtitle": "Ask an assistant about timesheets, punches and attendance",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Workforce comes with an AI agent for timesheets, punches and attendance. This video gives an assistant the Time and Attendance Agent, then asks it to find and approve timesheets, fix punches, and decide attendance exceptions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why an agent for time and attendance",
+      "subtitle": "The same questions, every pay period",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "At the end of a pay period, a manager asks the same questions again. Whose timesheet is still open? Who forgot to clock out? Who was late this week?"
+            },
+            {
+              "id": "why-2",
+              "text": "Each answer is a list, a filter and a few clicks away, once for every team and every person."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the Time and Attendance Agent answers in the chat, from the same timesheets, and makes the change when you ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "An agent, its tools, and the person who asks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Workforce adds the Time and Attendance Agent: a specialist with its own instructions and tools. Its timesheet tools come with the time clock."
+            },
+            {
+              "id": "how-2",
+              "text": "You tick the agent on the Capabilities tab of an AI profile, and chat with that profile in the admin. AI profiles and the chat have their own videos."
+            },
+            {
+              "id": "how-3",
+              "text": "The agent works for the person who is chatting. It sees the teams they manage, and its tools need the same permissions as the pages they stand in for."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Give an assistant the agent",
+      "subtitle": "Tick it on the Capabilities tab",
+      "short": "agent",
+      "clips": [
+        {
+          "id": "03-agent",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ag-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your managers chat with. On the Capabilities tab, find Time and Attendance Agent in the Agents section."
+            },
+            {
+              "id": "ag-2",
+              "text": "Its description says what it does: timesheets, punches, attendance exceptions and a worker's time clock setup, and also predictability pay, Time Tracker entries and what changed in a pay run."
+            },
+            {
+              "id": "ag-3",
+              "text": "Tick it. Under Tools, the Workforce group has the same tools one by one, such as List timesheets, for a profile that should get only a few. A note counts the tools the agent already has. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Ask about timesheets",
+      "subtitle": "Find them, read one, approve or send back",
+      "short": "timesheets",
+      "clips": [
+        {
+          "id": "04-timesheets",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ts-1",
+              "text": "Open the assistant on any admin page, and ask which timesheets of this pay period are still open. A card shows the step it takes, and the answer lists each worker with their hours and open exceptions."
+            },
+            {
+              "id": "ts-2",
+              "text": "Ask for Jamie Chen's timesheet. The answer gives each day's punches and hours, the totals by pay code, and the punch Jamie asked for."
+            },
+            {
+              "id": "ts-3",
+              "text": "Ask it to approve Priya Patel's timesheet, and to send Sofia Garcia's back with what to fix. Each worker is told, as when you decide on the Timesheets page."
+            },
+            {
+              "id": "ts-4",
+              "text": "When a team has no timesheets for a pay period yet, ask it to prepare them. It makes one for every worker who has a time clock policy and no timesheet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Fix punches",
+      "subtitle": "It asks before it changes what someone is paid",
+      "short": "punches",
+      "clips": [
+        {
+          "id": "05-punches",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fix-1",
+              "text": "Ask it to add the clock-out Daniel Kim missed on Tuesday, at five, because he left without clocking out. A punch changes pay, so a card asks, Allow this action? Click Allow."
+            },
+            {
+              "id": "fix-2",
+              "text": "The punch is added with your reason, which stays in the timesheet's history. Deny leaves the timesheet as it was."
+            },
+            {
+              "id": "fix-3",
+              "text": "A punch a worker asked for is decided the same way: ask it to add the one Jamie asked for, or to decline it. It also adds hours by hand under a pay code, such as a holiday."
+            },
+            {
+              "id": "fix-4",
+              "text": "It can also remove a punch, with a reason, or a line added by hand. No tool locks a pay period, exports payroll or changes a pay rate: those stay on their own pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Attendance and the time clock",
+      "subtitle": "Who was late, and what to do about it",
+      "short": "attendance",
+      "clips": [
+        {
+          "id": "06-attendance",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "att-1",
+              "text": "Ask which attendance exceptions are open this week. The answer lists each one with its worker, kind and day, and the worker's attendance points so far."
+            },
+            {
+              "id": "att-2",
+              "text": "Ask it to excuse Jamie Chen's late start with a note, and to confirm Daniel Kim's. A confirmed exception earns its points, and an excused one earns none."
+            },
+            {
+              "id": "att-3",
+              "text": "Ask about one person's time clock. It gives the policy that applies, whether they are clocked in, whether they have a kiosk PIN, and their points. It never shows the PIN."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Who may use the agent",
+      "subtitle": "A permission for the agent, and the person's own rights",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "07-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. The permission Access AI agent - Time and Attendance Agent lets the people in that role use the agent."
+            },
+            {
+              "id": "perm-2",
+              "text": "Its tools still check the person. Reading and deciding timesheets needs Approve timesheets, changing punches needs Edit punches as well, and every answer stays within the teams they manage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the Time and Attendance Agent on an assistant, and a manager can ask for the timesheet, the punch or the exception they need. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
