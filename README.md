@@ -230,7 +230,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Learning Enrollments: Approve, Suspend, Extend and Complete](videos/learning-enrollment-changes) | 4:31 | [https://youtu.be/kpKtkOtVvJs](https://youtu.be/kpKtkOtVvJs) | CrestApps/CrestApps.OrchardCore |
 | [Learning: Notifications, Reminders and Enrollment Workflows](videos/learning-enrollment-workflows-and-notifications) | 4:58 | [https://youtu.be/mAQ2WcSjA70](https://youtu.be/mAQ2WcSjA70) | CrestApps/CrestApps.OrchardCore |
 | [Learning Enrollments: Enroll, Find and Follow Learners](videos/learning-enrollments) | 4:29 | [https://youtu.be/UnXPzWaKe1Y](https://youtu.be/UnXPzWaKe1Y) | CrestApps/CrestApps.OrchardCore |
-| [External Tools: LTI Activities in a Course, Launches and Grades](videos/learning-external-tool-activities) | 5:19 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [External Tools: LTI Activities in a Course, Launches and Grades](videos/learning-external-tool-activities) | 5:19 | [https://youtu.be/djijY7Zefq8](https://youtu.be/djijY7Zefq8) | CrestApps/CrestApps.OrchardCore |
 | [External Tools: Register an LTI 1.3 Tool for Your Courses](videos/learning-external-tools) | 5:35 | [https://youtu.be/vgwYsVajfr4](https://youtu.be/vgwYsVajfr4) | CrestApps/CrestApps.OrchardCore |
 | [Learning Gradebook: Course Grades, Grade Scales and Quiz Reports](videos/learning-gradebook-and-grade-scales) | 4:30 | [https://youtu.be/EMAZFC9V9rc](https://youtu.be/EMAZFC9V9rc) | CrestApps/CrestApps.OrchardCore |
 | [Learning Grading: Grade Quiz Answers, Change Scores, Void Attempts](videos/learning-grading) | 5:11 | [https://youtu.be/u_jj3PwiFiI](https://youtu.be/u_jj3PwiFiI) | CrestApps/CrestApps.OrchardCore |
