@@ -1,0 +1,205 @@
+{
+  "title": "Time Tracker AI Tools",
+  "output": "time-tracker-ai-tools",
+  "spoken": {
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Time Tracker AI Tools",
+      "subtitle": "Clock in, total the hours and correct time in a chat",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Time Tracker gives an AI assistant six tools. This video ticks them on an AI profile, then a person clocks in, switches stage and clocks out in a chat, and a manager asks for totals and corrects an entry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why Time Tracker tools",
+      "subtitle": "The clock and the totals, one question away",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Clocking in means opening My Time. Knowing how many hours someone worked this week means running a report."
+            },
+            {
+              "id": "why-2",
+              "text": "A correction means finding the entry in a long list, opening it and changing it, with a reason."
+            },
+            {
+              "id": "why-3",
+              "text": "An assistant with the Time Tracker tools does each of these from one sentence, and keeps the same reason and the same history as the pages do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two tools for your own clock, four for managers",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With the Orchard Core AI Agent feature on, Time Tracker adds a category of tools to AI profiles. You tick them on the Capabilities tab. AI profiles have their own video."
+            },
+            {
+              "id": "how-2",
+              "text": "My time status and Clock my time work only on the time of the person who is chatting."
+            },
+            {
+              "id": "how-3",
+              "text": "List time entries, Get time totals, Save time entry and Delete time entry work on anyone's time, for the people who may see or edit it."
+            },
+            {
+              "id": "how-4",
+              "text": "Each tool asks for the permission of its page. Two of the Workforce agents, My Work Agent and Time and Attendance Agent, carry the same tools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Tick the tools",
+      "subtitle": "The Time Tracker category of an AI profile",
+      "short": "tools",
+      "clips": [
+        {
+          "id": "03-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tools-1",
+              "text": "Open Artificial Intelligence, Profiles, and edit the profile your staff chats with. On the Capabilities tab, under Tools, find the Time Tracker category."
+            },
+            {
+              "id": "tools-2",
+              "text": "My time status says whether you are clocked in, in which stage and since when. Clock my time clocks you in, switches your stage or clocks you out."
+            },
+            {
+              "id": "tools-3",
+              "text": "The other four are for managers: List time entries, Get time totals, Save time entry and Delete time entry. Tick all six, or use Select All in Time Tracker, and click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Your own clock",
+      "subtitle": "Clock in, switch stage, clock out",
+      "short": "clock",
+      "clips": [
+        {
+          "id": "04-clock",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "clock-1",
+              "text": "Sofia Garcia opens the assistant and asks whether she is clocked in. The answer says she is not, and names the stages she can clock in to."
+            },
+            {
+              "id": "clock-2",
+              "text": "She asks to be clocked in to Work. My Time shows the Work stage and since when. For a person on the Workforce time clock, the same request punches on that clock instead."
+            },
+            {
+              "id": "clock-3",
+              "text": "She asks to switch to Lunch, and later to clock out. Each change is the one the buttons on My Time make, so the day has no gap and the week's totals follow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Totals and corrections",
+      "subtitle": "A manager asks, and changes an entry with a reason",
+      "short": "manage",
+      "clips": [
+        {
+          "id": "05-manage",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "mgr-1",
+              "text": "Marcus Hill asks how many hours Sofia Garcia worked this week. Get time totals answers per category, such as Payable and Break, and can give each day apart."
+            },
+            {
+              "id": "mgr-2",
+              "text": "He asks for her entries of yesterday. List time entries gives each one with its stage, start and end, and who changed it and why."
+            },
+            {
+              "id": "mgr-3",
+              "text": "The last one ends at twenty to eight, a forgotten clock-out. He asks to end it at five in the afternoon, because she forgot to clock out. A change needs a reason, and the assistant asks for one when it is missing."
+            },
+            {
+              "id": "mgr-4",
+              "text": "In Time Tracker, Time Entries, the entry is marked Changed, and it keeps what it was, who changed it and why. Adding time that was never clocked works the same way."
+            },
+            {
+              "id": "mgr-5",
+              "text": "He asks to delete a test entry. Deleting cannot be undone, so a card asks Allow this action? before the tool runs. Click Allow, or Deny to keep the entry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Permissions",
+      "subtitle": "The same rights as the pages",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "06-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access Control, Roles, and edit a role. Each tool has an Access AI tool permission of its own, and Query AI profile lets the role chat with the profile."
+            },
+            {
+              "id": "perm-2",
+              "text": "The tools then check the Time Tracker permissions: Track one's own time for the clock, View anyone's time and the time report for lists and totals, and Edit anyone's time for changes. Stages and categories stay read-only to the assistant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Tick the Time Tracker tools on an assistant, and the clock, the totals and the corrections are each one sentence away, with the same reasons and history. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
