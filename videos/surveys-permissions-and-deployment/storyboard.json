@@ -1,0 +1,224 @@
+{
+  "title": "Surveys: permissions and deployment",
+  "output": "surveys-permissions-and-deployment",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "API": "A.P.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Surveys: permissions and deployment",
+      "subtitle": "Who may do what, and moving surveys",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "This video is for the administrator of a site that runs surveys: who may do what, how surveys move from one site to another, and what the site records and tells people along the way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why it matters",
+      "subtitle": "Answers are personal",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Surveys hold answers from customers and staff, and some of them are personal. Not everyone who writes a survey should read every response, or export responses with names."
+            },
+            {
+              "id": "why-2",
+              "text": "And a survey built on a test site has to reach the live site without being typed again."
+            },
+            {
+              "id": "why-3",
+              "text": "Surveys has a permission for each job, deployment steps for each kind of record, and an audit trail of what was done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Roles, plans, recipes and records",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Permissions are on the role. Open Access Control, Roles, edit a role, and find the Surveys section."
+            },
+            {
+              "id": "how-2",
+              "text": "Most permissions come in two sizes: one for a person's own surveys, and one for all surveys."
+            },
+            {
+              "id": "how-3",
+              "text": "Deployment plans, under Tools, Deployments, gain a step for each kind of survey record, from the surveys themselves to their responses."
+            },
+            {
+              "id": "how-4",
+              "text": "A sample recipe, the audit trail and notifications complete the picture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The survey permissions",
+      "subtitle": "One for each job",
+      "short": "Survey permissions",
+      "clips": [
+        {
+          "id": "03-permissions",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Edit a role and scroll to Surveys. Manage all surveys covers creating and designing any survey. Manage own surveys limits a person to the ones they made."
+            },
+            {
+              "id": "perm-2",
+              "text": "Publishing is separate: Publish, restore and close surveys, or the same for own surveys. So one person can draft a survey that another person puts live."
+            },
+            {
+              "id": "perm-3",
+              "text": "Responses have their own permissions: View responses, Void and delete responses, and Export survey responses with respondent identity, which is the one to guard."
+            },
+            {
+              "id": "perm-4",
+              "text": "Grade survey responses, Manage survey accommodations and Manage survey invitations each exist for all surveys and for own surveys."
+            },
+            {
+              "id": "perm-5",
+              "text": "Manage question banks and View question banks separate writing shared questions from using them. Manage survey templates and Manage survey settings are for administrators."
+            },
+            {
+              "id": "perm-6",
+              "text": "Respond to surveys lets a signed-in person answer a survey that is open to signed-in users."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "What the roles start with",
+      "subtitle": "Administrator, Editor, Authenticated",
+      "clips": [
+        {
+          "id": "04-roles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "roles-1",
+              "text": "The Administrator role has everything. The Editor role works on its own surveys: manage, publish, view and delete responses, grade and grant accommodations, and it can view question banks."
+            },
+            {
+              "id": "roles-2",
+              "text": "Editors cannot send invitations until you tick Manage invitations of own surveys, because invitations send e-mail from your site."
+            },
+            {
+              "id": "roles-3",
+              "text": "The Authenticated role has Respond to surveys. For a team of survey authors, create a role, tick the own permissions, and give the role to those people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Deployment steps",
+      "subtitle": "Move surveys between sites",
+      "short": "Deployment steps",
+      "clips": [
+        {
+          "id": "05-deployment",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "dep-1",
+              "text": "Open Tools, Deployments, open a plan and click Add Step. The survey steps are Surveys, Survey Templates, Question Banks, Survey Responses, Survey Accommodations and Survey Invitations."
+            },
+            {
+              "id": "dep-2",
+              "text": "Surveys exports each survey with its draft, versions, links and access settings. Export all takes every survey. Clear it, and pick the ones you want in Choose."
+            },
+            {
+              "id": "dep-3",
+              "text": "Include link tokens and passwords is off by default, so imported links get fresh addresses. Tick it only when links you already shared must keep working. It needs the export permission."
+            },
+            {
+              "id": "dep-4",
+              "text": "Survey Responses adds a date range, Include responses in progress and Include test responses. Responses leave the site only for a user with the export permission, and each export is recorded."
+            },
+            {
+              "id": "dep-5",
+              "text": "Question Banks carries the questions with their answer keys, Survey Templates the templates, Survey Accommodations the extra time and attempts, and Survey Invitations the personal invitations, whose links keep working."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Samples, audit trail and notifications",
+      "subtitle": "What the site records and tells",
+      "clips": [
+        {
+          "id": "06-more",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "more-1",
+              "text": "Under Tools, Recipes, the recipe Surveys: samples adds three published sample surveys and a question bank, which is a quick way to try the module."
+            },
+            {
+              "id": "more-2",
+              "text": "With the Audit Trail feature on, its settings list the Surveys events, among them created, published, closed, access changed, responses exported, response voided, score changed and accommodation granted."
+            },
+            {
+              "id": "more-3",
+              "text": "With Notifications on, the owner of a survey is told when a response needs grading, and an identified respondent is told when their response is graded."
+            },
+            {
+              "id": "more-4",
+              "text": "Two more features have no screen of their own. Surveys API lets another system list surveys and submit responses, and with Webhooks on, Surveys announces a published survey and completed or graded responses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give each role only the survey permissions its job needs, move surveys with deployment steps, and let the audit trail keep the record. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Surveys: Permissions, Roles, Deployment Steps and the Audit Trail | CrestApps for Orchard Core",
+  "description": "Surveys hold answers from customers and staff, and not everyone who writes a survey should read every response or export them with names. The CrestApps Surveys module has a permission for each job, most of them for a person's own surveys or for all surveys, deployment steps that move surveys, templates, question banks, responses, accommodations and invitations between sites, and audit trail events for what was done. This video is the administrator's tour.\n\nIn this video:\n• Why permissions and deployment matter for surveys\n• The survey permissions on a role, one for each job\n• What the Administrator, Editor and Authenticated roles start with\n• The survey steps of a deployment plan and what each one exports\n• The sample recipe, the audit trail events, notifications, the Surveys API and webhooks",
+  "hashtags": [
+    "OrchardCore",
+    "Surveys",
+    "DotNet",
+    "CrestApps"
+  ],
+  "tags": [
+    "Orchard Core",
+    "CrestApps",
+    "surveys",
+    "permissions",
+    "roles",
+    "deployment plan",
+    "audit trail",
+    "survey responses export",
+    "notifications",
+    "ASP.NET Core",
+    ".NET",
+    "CMS"
+  ],
+  "categoryId": "28",
+  "privacyStatus": "public",
+  "chapters": [
+    {
+      "time": "0:00",
+      "title": "Introduction"
+    },
+    {
+      "time": "0:12",
+      "title": "Why it matters"
+    },
+    {
+      "time": "0:42",
+      "title": "How it is organized"
+    },
+    {
+      "time": "1:17",
+      "title": "The survey permissions"
+    },
+    {
+      "time": "2:21",
+      "title": "What the roles start with"
+    },
+    {
+      "time": "2:58",
+      "title": "Deployment steps"
+    },
+    {
+      "time": "4:08",
+      "title": "Samples, audit trail and notifications"
+    },
+    {
+      "time": "5:02",
+      "title": "Wrap-up"
+    }
+  ],
+  "playlists": [
+    "CrestApps for Orchard Core",
+    "Site Administration and Setup"
+  ],
+  "links": [
+    {
+      "label": "Surveys (user manual)",
+      "url": "https://orchardcore.crestapps.com/docs/user-manual/surveys"
+    },
+    {
+      "label": "Technical guide",
+      "url": "https://orchardcore.crestapps.com/docs/modules/surveys/recipes-and-deployment"
+    },
+    {
+      "label": "CrestApps for Orchard Core",
+      "url": "https://orchardcore.crestapps.com"
+    }
+  ],
+  "source": {
+    "repository": "CrestApps/CrestApps.OrchardCore",
+    "feature": "CrestApps.OrchardCore.Surveys"
+  },
+  "embeddedIn": [
+    "src/CrestApps.Docs/docs/modules/surveys/recipes-and-deployment.md",
+    "src/CrestApps.Docs/docs/modules/surveys/index.md"
+  ],
+  "length": "5:14"
+}

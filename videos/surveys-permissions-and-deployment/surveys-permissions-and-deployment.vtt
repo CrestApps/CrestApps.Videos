@@ -1,0 +1,197 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.709
+This video is for the administrator of a site that runs surveys:
+
+00:00:04.709 --> 00:00:08.364
+who may do what, how surveys move from one site to another, and
+
+00:00:08.364 --> 00:00:11.490
+what the site records and tells people along the way.
+
+00:00:16.090 --> 00:00:21.217
+Surveys hold answers from customers and staff, and some of them are personal.
+
+00:00:21.217 --> 00:00:27.270
+Not everyone who writes a survey should read every response, or export responses with names.
+
+00:00:28.020 --> 00:00:31.456
+And a survey built on a test site has to reach the live
+
+00:00:31.456 --> 00:00:33.540
+site without being typed again.
+
+00:00:34.290 --> 00:00:38.958
+Surveys has a permission for each job, deployment steps for each kind of
+
+00:00:38.958 --> 00:00:41.950
+record, and an audit trail of what was done.
+
+00:00:46.150 --> 00:00:48.508
+Permissions are on the role.
+
+00:00:48.508 --> 00:00:53.780
+Open Access Control, Roles, edit a role, and find the Surveys section.
+
+00:00:54.530 --> 00:00:57.416
+Most permissions come in two sizes:
+
+00:00:57.416 --> 00:01:01.780
+one for a person's own surveys, and one for all surveys.
+
+00:01:02.530 --> 00:01:07.339
+Deployment plans, under Tools, Deployments, gain a step for each kind of survey
+
+00:01:07.339 --> 00:01:10.790
+record, from the surveys themselves to their responses.
+
+00:01:11.540 --> 00:01:16.360
+A sample recipe, the audit trail and notifications complete the picture.
+
+00:01:20.548 --> 00:01:23.320
+Edit a role and scroll to Surveys.
+
+00:01:23.320 --> 00:01:27.893
+Manage all surveys covers creating and designing any survey.
+
+00:01:27.893 --> 00:01:32.258
+Manage own surveys limits a person to the ones they made.
+
+00:01:32.709 --> 00:01:34.603
+Publishing is separate:
+
+00:01:34.603 --> 00:01:39.174
+Publish, restore and close surveys, or the same for own surveys.
+
+00:01:39.174 --> 00:01:43.679
+So one person can draft a survey that another person puts live.
+
+00:01:44.130 --> 00:01:46.729
+Responses have their own permissions:
+
+00:01:46.729 --> 00:01:52.895
+View responses, Void and delete responses, and Export survey responses with respondent identity,
+
+00:01:52.895 --> 00:01:54.830
+which is the one to guard.
+
+00:01:55.280 --> 00:02:01.592
+Grade survey responses, Manage survey accommodations and Manage survey invitations each exist for
+
+00:02:01.592 --> 00:02:03.920
+all surveys and for own surveys.
+
+00:02:04.371 --> 00:02:10.166
+Manage question banks and View question banks separate writing shared questions from using them.
+
+00:02:10.166 --> 00:02:14.711
+Manage survey templates and Manage survey settings are for administrators.
+
+00:02:15.161 --> 00:02:20.941
+Respond to surveys lets a signed-in person answer a survey that is open to signed-in users.
+
+00:02:25.143 --> 00:02:27.975
+The Administrator role has everything.
+
+00:02:27.975 --> 00:02:31.000
+The Editor role works on its own surveys:
+
+00:02:31.000 --> 00:02:38.273
+manage, publish, view and delete responses, grade and grant accommodations, and it can view question banks.
+
+00:02:39.074 --> 00:02:44.706
+Editors cannot send invitations until you tick Manage invitations of own surveys, because
+
+00:02:44.706 --> 00:02:47.374
+invitations send e-mail from your site.
+
+00:02:47.825 --> 00:02:50.871
+The Authenticated role has Respond to surveys.
+
+00:02:50.871 --> 00:02:55.323
+For a team of survey authors, create a role, tick the own permissions,
+
+00:02:55.323 --> 00:02:57.665
+and give the role to those people.
+
+00:03:01.867 --> 00:03:06.147
+Open Tools, Deployments, open a plan and click Add Step.
+
+00:03:06.147 --> 00:03:15.327
+The survey steps are Surveys, Survey Templates, Question Banks, Survey Responses, Survey Accommodations and Survey Invitations.
+
+00:03:15.777 --> 00:03:21.650
+Surveys exports each survey with its draft, versions, links and access settings.
+
+00:03:21.650 --> 00:03:24.108
+Export all takes every survey.
+
+00:03:24.108 --> 00:03:27.727
+Clear it, and pick the ones you want in Choose.
+
+00:03:28.179 --> 00:03:33.980
+Include link tokens and passwords is off by default, so imported links get fresh addresses.
+
+00:03:33.980 --> 00:03:37.986
+Tick it only when links you already shared must keep working.
+
+00:03:37.986 --> 00:03:40.199
+It needs the export permission.
+
+00:03:40.649 --> 00:03:46.929
+Survey Responses adds a date range, Include responses in progress and Include test responses.
+
+00:03:46.929 --> 00:03:51.876
+Responses leave the site only for a user with the export permission, and
+
+00:03:51.876 --> 00:03:53.779
+each export is recorded.
+
+00:03:54.229 --> 00:03:59.816
+Question Banks carries the questions with their answer keys, Survey Templates the templates,
+
+00:03:59.816 --> 00:04:05.802
+Survey Accommodations the extra time and attempts, and Survey Invitations the personal invitations,
+
+00:04:05.802 --> 00:04:07.569
+whose links keep working.
+
+00:04:11.773 --> 00:04:14.678
+Under Tools, Recipes, the recipe Surveys:
+
+00:04:14.678 --> 00:04:19.683
+samples adds three published sample surveys and a question bank, which is a
+
+00:04:19.683 --> 00:04:21.783
+quick way to try the module.
+
+00:04:22.234 --> 00:04:27.955
+With the Audit Trail feature on, its settings list the Surveys events, among
+
+00:04:27.955 --> 00:04:37.164
+them created, published, closed, access changed, responses exported, response voided, score changed and accommodation granted.
+
+00:04:37.614 --> 00:04:42.022
+With Notifications on, the owner of a survey is told when a response
+
+00:04:42.022 --> 00:04:47.264
+needs grading, and an identified respondent is told when their response is graded.
+
+00:04:47.715 --> 00:04:50.921
+Two more features have no screen of their own.
+
+00:04:50.921 --> 00:04:56.471
+Surveys API lets another system list surveys and submit responses, and with Webhooks
+
+00:04:56.471 --> 00:05:01.465
+on, Surveys announces a published survey and completed or graded responses.
+
+00:05:03.465 --> 00:05:07.875
+Give each role only the survey permissions its job needs, move surveys with
+
+00:05:07.875 --> 00:05:11.359
+deployment steps, and let the audit trail keep the record.
+
+00:05:11.359 --> 00:05:12.775
+Thanks for watching.
+
