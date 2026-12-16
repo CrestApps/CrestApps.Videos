@@ -408,6 +408,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Personal Invitations, Statuses and Reminders](videos/surveys-invitations) | 6:37 | [https://youtu.be/t8s3acp3gvQ](https://youtu.be/t8s3acp3gvQ) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Show Questions, Skip Pages and Branch by Answer with Logic](videos/surveys-logic) | 6:15 | [https://youtu.be/uXIWAtGx42o](https://youtu.be/uXIWAtGx42o) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Show a Survey in Pages, Widgets and Text](videos/surveys-pages-widgets-and-shortcodes) | 4:57 | [https://youtu.be/b67VC7ds_eI](https://youtu.be/b67VC7ds_eI) | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Permissions, Roles, Deployment Steps and the Audit Trail](videos/surveys-permissions-and-deployment) | 5:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Publish a Survey and Compare or Restore Its Versions](videos/surveys-publish-and-versions) | 5:45 | [https://youtu.be/dQMqE1hWKic](https://youtu.be/dQMqE1hWKic) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Question Banks, Spreadsheet and QTI Import, Random Draws](videos/surveys-question-banks) | 6:55 | [https://youtu.be/shKEp9nX_dE](https://youtu.be/shKEp9nX_dE) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Choice and Text Question Types and Their Settings](videos/surveys-question-types-choice-and-text) | 5:50 | [https://youtu.be/H0Nf09Pyth4](https://youtu.be/H0Nf09Pyth4) | CrestApps/CrestApps.OrchardCore |
@@ -424,6 +425,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Templates That Every Survey Starts From](videos/surveys-templates) | 5:26 | [https://youtu.be/9R8UFvy1fMc](https://youtu.be/9R8UFvy1fMc) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Translate a Survey Into Every Language of Your Site](videos/surveys-translations) | 5:13 | [https://youtu.be/VQ3pdF8fEn4](https://youtu.be/VQ3pdF8fEn4) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Variables, Quotas, Random Order and Question Pools](videos/surveys-variables-quotas-and-pools) | 5:28 | [https://youtu.be/SArFSF3z158](https://youtu.be/SArFSF3z158) | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Workflow Events and Tasks for Responses and Quizzes](videos/surveys-workflows) | 6:07 | [https://youtu.be/DXGiwotcx_Y](https://youtu.be/DXGiwotcx_Y) | CrestApps/CrestApps.OrchardCore |
 | [Tax E-Filing: File Returns and Record the Agency's Answer](videos/tax-e-filing) | 6:30 | [https://youtu.be/Bi2h4AW4CKw](https://youtu.be/Bi2h4AW4CKw) | CrestApps/CrestApps.OrchardCore |
 | [Tax Form Fields and Formulas: Build a Return Line by Line](videos/tax-form-fields-and-formulas) | 7:06 | [https://youtu.be/HIpcuj6Dbug](https://youtu.be/HIpcuj6Dbug) | CrestApps/CrestApps.OrchardCore |
 | [Tax Form Statements, Yearly Values and Checks: W-2s, 1099s and Returns](videos/tax-form-statements-and-checks) | 7:02 | [https://youtu.be/k6T4UUyB9VU](https://youtu.be/k6T4UUyB9VU) | CrestApps/CrestApps.OrchardCore |
