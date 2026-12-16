@@ -1,0 +1,52 @@
+1
+00:00:03,195 --> 00:00:06,216
+Choose Tasks and open the Surveys category.
+
+2
+00:00:06,216 --> 00:00:10,532
+Create Survey Link makes a personal link for a user or an e-mail
+
+3
+00:00:10,532 --> 00:00:14,972
+address, with an optional expiry, and writes it to an output for a
+
+4
+00:00:14,972 --> 00:00:16,945
+later e-mail or text task.
+
+5
+00:00:17,396 --> 00:00:23,329
+Send Survey Invitation creates and sends an invitation to a user or an e-mail address.
+
+6
+00:00:23,329 --> 00:00:26,296
+It needs the Survey Invitations feature.
+
+7
+00:00:26,746 --> 00:00:29,976
+Close Survey and Open Survey take a survey id.
+
+8
+00:00:29,976 --> 00:00:34,883
+Void Survey Response and Regrade Survey Response take a response id and a
+
+9
+00:00:34,883 --> 00:00:37,616
+Reason, which is kept with the change.
+
+10
+00:00:38,067 --> 00:00:44,120
+Grant Survey Accommodation gives a user Extra minutes or Extra attempts, with a reason.
+
+11
+00:00:44,120 --> 00:00:48,937
+Set Survey Response Property writes a named value onto the response.
+
+12
+00:00:49,387 --> 00:00:54,234
+Each task has an Output name for its result, and outcomes to branch on:
+
+13
+00:00:54,234 --> 00:00:59,397
+Done and Failed, plus a not found outcome on the tasks that take a response.
+

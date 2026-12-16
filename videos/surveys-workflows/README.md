@@ -1,0 +1,20 @@
+# Surveys: workflows
+
+**Feature:** `CrestApps.OrchardCore.Surveys`
+
+Why survey workflows, the **Surveys** category of the workflow designer, every survey event (the response events from **Survey Response Started** to **Survey Response Matches Condition**, and **Survey Published**, **Survey Closed**, **Survey Quota Reached**), the fields that limit an event (**Surveys**, **Kinds**, **Collectors**, **Context kinds**, **Also start for changes a workflow made**, **Pages**, **Endings**, **Quotas**), every survey task (**Create Survey Link**, **Send Survey Invitation**, **Close Survey**, **Open Survey**, **Void Survey Response**, **Regrade Survey Response**, **Grant Survey Accommodation**, **Set Survey Response Property**), and one workflow built and run: **Second chance** grants an extra attempt after a failed quiz. The video shows the admin and the respondent's page only: no code or configuration files.
+
+## Recording it again
+
+Site: setup recipe **Blank**, site name **Contoso**, user `admin`, the Blue admin scheme, behind the dead proxy. Nothing in this video contacts an outside service.
+Features: **Surveys**, **Survey Invitations**, **Workflows**. Run the recipe **Surveys: samples**.
+
+Seed data (the exact values are in `shots.md` of the content package): the user `jamie` (Jamie Chen); **General knowledge quiz** set to **Signed-in users** with a **Pass mark**, published; an empty workflow **Survey activities** used to show the pickers and editors. The workflow **Second chance** is built on camera.
+
+Designer notes (the Orchard Core workflow designer of the build used, with the **Activities** list on the left): there is no **Add Event** or **Add Task** button. The list has the tabs **All**, **Events** and **Tasks**, a search box and categories (**Surveys** holds 14 events and 8 tasks); drag a card onto the canvas (a click or double-click on a card adds it at a fixed spot, so nodes overlap) and double-click the node to open its settings in the panel under the canvas, which has **Apply**. The first event added is marked **Start** by itself, an outcome is connected by dragging its dot onto the next node, a workflow is created **Enabled**, and **Publish** makes the version run (the designer saves a draft as you work, so the clips discard it, off camera, with **Discard draft**). Workflows are under **Design > Workflows**. The narration says so in those words (the shot list assumed an older designer).
+
+Seed details: **General knowledge quiz** has the audience **Signed-in users** and **Pass mark** 100, published (version 3), so one wrong answer fails; its public link is read off the **Collect Responses** page (`/s/...`). `07-run` signs out and in as `jamie` (password from the local-sites rule) inside the clip, off camera: Jamie answers Lyon for the capital of France, 2, 3 and 5 for the primes and Pacific, then the clip clicks **Submit** on camera and the page reads "Your score: 3 of 4 (75%) Not passed". Then the clip signs back in as `admin`. **Void Survey Response** shows the outcomes Done, NotFound and Failed on the canvas.
+
+What to check on screen: the **Accommodations** row for Jamie reads "1 attempt" and the reason `Automatic second attempt`, and the workflow's instance list shows one Finished instance (version 2). Possible bugs from the shot list, for the docs: the outcome label **NotFound** should read **Not Found**; the **Rule** box of **Survey Response Matches Condition** takes hand-written JSON; the task fields (**Survey id**, **User id**...) are sentence case; tasks take a typed survey id where events have a **Surveys** picker. Docs: `modules/surveys/workflows.md` calls the option "Include changes made by workflows" (the screen says **Also start for changes a workflow made**) and lists the filters without their labels; the user manual has no page about workflows.
+
+Clips, in order: `03-events`, `04-filters`, `05-tasks`, `06-build`, `07-run`. `07-run` starts with Jamie's failed attempt, made in a second browser session between `06-build` and `07-run`. Copy the site's `App_Data` aside after seeding (`snap`) and restore it before another take.

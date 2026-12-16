@@ -1,0 +1,52 @@
+1
+00:00:03,202 --> 00:00:06,267
+Every event starts with the same fields.
+
+2
+00:00:06,267 --> 00:00:11,997
+Surveys picks the surveys that start the workflow; choose none for every survey.
+
+3
+00:00:11,997 --> 00:00:15,462
+Kinds narrows it to surveys, quizzes or polls.
+
+4
+00:00:15,915 --> 00:00:21,382
+Response events add Collectors and Context kinds, to listen only to certain links,
+
+5
+00:00:21,382 --> 00:00:25,855
+or to responses that belong to a kind of record, such as a ticket.
+
+6
+00:00:26,305 --> 00:00:30,422
+Also start for changes a workflow made is off by default, so a
+
+7
+00:00:30,422 --> 00:00:35,085
+workflow that voids or regrades a response does not start itself again.
+
+8
+00:00:35,536 --> 00:00:41,777
+Survey Page Completed has Pages, Survey Response Screened Out has Endings, and Survey
+
+9
+00:00:41,777 --> 00:00:43,903
+Quota Reached has Quotas.
+
+10
+00:00:43,903 --> 00:00:49,526
+Type the names, separated by commas, or leave the box empty for all of them.
+
+11
+00:00:49,977 --> 00:00:53,287
+The note on the form matters for anonymous surveys:
+
+12
+00:00:53,287 --> 00:00:58,048
+a response starts the workflow only once enough responses share its link and
+
+13
+00:00:58,048 --> 00:01:00,487
+version, and it carries no identity.
+
