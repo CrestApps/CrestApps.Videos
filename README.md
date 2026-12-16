@@ -469,6 +469,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Contact Center Workforce: Adherence Reports, Alerts and AI Tools](videos/workforce-contact-center-reports-and-automation) | 5:38 | [https://youtu.be/YgqF2cEDcXQ](https://youtu.be/YgqF2cEDcXQ) | CrestApps/CrestApps.OrchardCore |
 | [Workforce Labor Rules: Check Every Schedule Against Your Limits](videos/workforce-labor-rules) | 6:24 | [https://youtu.be/BhabsQM1ptA](https://youtu.be/BhabsQM1ptA) | CrestApps/CrestApps.OrchardCore |
 | [My Work Portal: Schedules, Time Off and Shift Trades for Every Worker](videos/workforce-my-work) | 6:11 | [https://youtu.be/yStiZf0Gh6E](https://youtu.be/yStiZf0Gh6E) | CrestApps/CrestApps.OrchardCore |
+| [My Work Agent: Ask an AI Assistant About Your Shifts and Time Off](videos/workforce-my-work-agent) | 4:54 | [https://youtu.be/Wqhc3Z_ywQE](https://youtu.be/Wqhc3Z_ywQE) | CrestApps/CrestApps.OrchardCore |
 | [Open Shifts and Trades: First to Claim, Seniority and Swaps](videos/workforce-open-shift-rules-and-swaps) | 5:50 | [https://youtu.be/9q4aPOsd7iI](https://youtu.be/9q4aPOsd7iI) | CrestApps/CrestApps.OrchardCore |
 | [Open Shifts and Shift Trades: Fill Gaps and Swap Shifts](videos/workforce-open-shifts-and-trades) | 5:30 | [https://youtu.be/dr_u8mtM4II](https://youtu.be/dr_u8mtM4II) | CrestApps/CrestApps.OrchardCore |
 | [Pay Codes and Payroll Export: From Timesheets to a Payroll File](videos/workforce-pay-codes-and-payroll-export) | 6:31 | [https://youtu.be/uqt7OluHcLM](https://youtu.be/uqt7OluHcLM) | CrestApps/CrestApps.OrchardCore |
