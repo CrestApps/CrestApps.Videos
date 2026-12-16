@@ -408,7 +408,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Surveys: Personal Invitations, Statuses and Reminders](videos/surveys-invitations) | 6:37 | [https://youtu.be/t8s3acp3gvQ](https://youtu.be/t8s3acp3gvQ) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Show Questions, Skip Pages and Branch by Answer with Logic](videos/surveys-logic) | 6:15 | [https://youtu.be/uXIWAtGx42o](https://youtu.be/uXIWAtGx42o) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Show a Survey in Pages, Widgets and Text](videos/surveys-pages-widgets-and-shortcodes) | 4:57 | [https://youtu.be/b67VC7ds_eI](https://youtu.be/b67VC7ds_eI) | CrestApps/CrestApps.OrchardCore |
-| [Surveys: Permissions, Roles, Deployment Steps and the Audit Trail](videos/surveys-permissions-and-deployment) | 5:14 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Surveys: Permissions, Roles, Deployment Steps and the Audit Trail](videos/surveys-permissions-and-deployment) | 5:14 | [https://youtu.be/tcCZnYCmmCQ](https://youtu.be/tcCZnYCmmCQ) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Publish a Survey and Compare or Restore Its Versions](videos/surveys-publish-and-versions) | 5:45 | [https://youtu.be/dQMqE1hWKic](https://youtu.be/dQMqE1hWKic) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Question Banks, Spreadsheet and QTI Import, Random Draws](videos/surveys-question-banks) | 6:55 | [https://youtu.be/shKEp9nX_dE](https://youtu.be/shKEp9nX_dE) | CrestApps/CrestApps.OrchardCore |
 | [Surveys: Choice and Text Question Types and Their Settings](videos/surveys-question-types-choice-and-text) | 5:50 | [https://youtu.be/H0Nf09Pyth4](https://youtu.be/H0Nf09Pyth4) | CrestApps/CrestApps.OrchardCore |
