@@ -67,7 +67,7 @@
             },
             {
               "id": "how-3",
-              "text": "The agent works for the person who is chatting. It sees the teams they manage, and its tools need the same permissions as the pages they stand in for."
+              "text": "The agent works for the person who is chatting, and only on the teams they manage. Whoever may chat with the profile may use all of its tools."
             }
           ]
         }
@@ -188,7 +188,7 @@
     {
       "id": "07",
       "title": "Who may use the agent",
-      "subtitle": "A permission for the agent, and the person's own rights",
+      "subtitle": "A permission for the agent, and the teams a person manages",
       "short": "permissions",
       "clips": [
         {
@@ -201,7 +201,7 @@
             },
             {
               "id": "perm-2",
-              "text": "Its tools still check the person. Reading and deciding timesheets needs Approve timesheets, changing punches needs Edit punches as well, and every answer stays within the teams they manage."
+              "text": "Permissions such as Approve timesheets and Edit punches belong to the pages. The agent's tools do not ask for them again: whoever may chat with the profile may use all of them, and every answer stays within the teams that person manages."
             }
           ]
         }

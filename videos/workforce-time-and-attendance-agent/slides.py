@@ -10,7 +10,7 @@ WHY = [
 HOW = [
     ("1", "Time and Attendance Agent", "Comes with Workforce and AI Agent"),
     ("2", "Ticked on an AI profile", "Capabilities tab, Agents section"),
-    ("3", "Works as the person asking", "Their teams and their permissions"),
+    ("3", "Works for the person asking", "Only the teams they manage"),
 ]
 
 

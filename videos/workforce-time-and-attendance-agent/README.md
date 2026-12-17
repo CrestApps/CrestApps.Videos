@@ -42,3 +42,4 @@ are the model's own and differ between takes.
 - The answers are the model's own. Two prompts needed a retake because the model asked a clarifying question
   instead of calling the agent; the final takes are the ones in the video. Approval cards show the tool's inputs,
   with ids blurred.
+- Version 2 changes the wording about permissions: the agent's tools do not ask for **Approve timesheets** or **Edit punches** again, so whoever may chat with the AI profile may use all of them, within the teams the person manages. The slide, the narration of the chapters *How it is organized* and *Who may use the agent*, and the description were changed, and every clip was recorded again.
