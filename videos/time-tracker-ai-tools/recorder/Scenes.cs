@@ -151,13 +151,13 @@ public static partial class Scenes
 
         await scene.StepAsync("mgr-3", async () =>
         {
-            await AskAndWaitAsync(scene, "mgr-3", "Her last entry yesterday should end at 17:00.");
+            await AskAndWaitAsync(scene, "mgr-3", "Her last entry yesterday should end at 17:00, because she forgot to clock out.");
 
             // The assistant asks why when it is not said: answer.
             var text = await Widget(scene).InnerTextAsync();
             var reply = text[(text.LastIndexOf("ASSISTANT", StringComparison.OrdinalIgnoreCase) + 1)..];
 
-            if (reply.Contains("reason", StringComparison.OrdinalIgnoreCase) && !reply.Contains("17:00", StringComparison.Ordinal))
+            if (reply.Contains("reason", StringComparison.OrdinalIgnoreCase) && !reply.Contains("17:00", StringComparison.Ordinal) && !reply.Contains("Save time entry", StringComparison.Ordinal))
             {
                 await AskAndWaitAsync(scene, "mgr-3b", "She forgot to clock out.");
             }
@@ -211,8 +211,6 @@ public static partial class Scenes
             await scene.PauseAsync(600);
             await ClickCutAsync(scene, ListRow(scene, "Time staff").Locator("a").Filter(new() { HasTextRegex = Exact("Edit") }).First);
             await scene.PauseAsync(600);
-            await SearchPermissionsAsync(scene, "Access AI tool");
-            await ShowManyAsync(scene, 2800, PermissionRow(scene, "Access AI tool - getMyTimeStatus"), PermissionRow(scene, "Access AI tool - clockMyTime"));
             await SearchPermissionsAsync(scene, "Query AI profile");
             await ShowManyAsync(scene, 2600, PermissionRow(scene, "Query AI profile - Time assistant"));
         });

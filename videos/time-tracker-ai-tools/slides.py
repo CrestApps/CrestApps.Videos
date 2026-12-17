@@ -11,7 +11,7 @@ HOW = [
     ("1", "A category of tools", "Ticked on an AI profile, under Tools"),
     ("2", "Your own clock", "My time status and Clock my time"),
     ("3", "Anyone's time", "List, total, save and delete entries"),
-    ("check", "The page's permission", "Also carried by two Workforce agents"),
+    ("check", "Who may chat with it", "May use all its tools; two Workforce agents carry them"),
 ]
 
 
