@@ -5,7 +5,7 @@
 The six tools Time Tracker gives an AI assistant: ticking the **Time Tracker** category on the Capabilities tab of an
 AI profile, then real conversations in the admin chat where a person checks their clock, clocks in to a stage,
 switches stage and clocks out, and a manager asks for a week's hours by category and a day's entries, changes an
-entry with a reason and deletes one after the approval card; and the permissions behind each tool. The Time Tracker
+entry with a reason and deletes one after the approval card; and who may use the tools. The Time Tracker
 pages, AI profiles, the chat widget and the Workforce agents that carry the same tools have their own videos. The
 title, description, tags and chapters YouTube shows are in `video.json`; the shot list is in `shots.md`.
 
@@ -35,3 +35,4 @@ The recording session completes this section with what it actually did.
 - Seeded Sofia Garcia's time for Monday and Tuesday of the recording week through the `TimeTracker` recipe step (Tuesday's last Work entry ends at 19:40, and Monday has a ten-minute Training entry marked test). The site's time zone is America/New_York, so the recipe times are in UTC, five hours later.
 - Recorded in order on one copy of the site: the admin ticks the six tools, Sofia clocks in, switches and out, Marcus asks for totals, fixes the entry and deletes the test entry, then the role editor. The answers are live.
 - The recipe step could not read times written as text; fixed in CrestApps.OrchardCore PR 1581 (the seed used a build with the fix).
+- Version 2 changes the wording about permissions: the tools do not check the Time Tracker permissions again, so whoever may chat with the AI profile may use all of its tools. The slide, the narration of the chapters *How it is organized* and *Permissions*, the role editor shots (only **Query AI profile** and the Time Tracker permissions are shown) and the description were changed, and every clip was recorded again with a prompt that gives the reason for the change.
