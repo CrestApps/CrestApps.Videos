@@ -1,6 +1,6 @@
 {
   "title": "Advanced SEO: Structured Data for Search Engines and AI | CrestApps for Orchard Core",
-  "description": "A search engine or an AI agent reads your page as text, and has to guess which number is the price, which date is the event, and who published it. The CrestApps Advanced SEO feature removes the guessing: it adds schema.org structured data to every page, describing the site, who publishes it, and the content item the page shows. You choose what each content type is and where each value comes from in an editor, and editors fill in the details only they know.\n\nIn this video:\n• Why structured data, and how the site, the content type and the item fit together\n• Describing who publishes the site: the publisher, its logo and its profiles on other sites\n• Describing a content type with the Schema.org part: a type, its properties and where each value comes from, fixed values and Liquid templates\n• Filling in an item's details on the Schema.org tab",
+  "description": "A search engine or an AI agent reads your page as text, and has to guess which number is the price, which date is the event, and who published it. The CrestApps Advanced SEO feature removes the guessing: it adds schema.org structured data to every page, describing the site, who publishes it, and the content item the page shows. You choose what each content type is and where each value comes from in an editor, and editors fill in the details only they know.\n\nIn this video:\n• Why structured data, and how the site, the content type and the item fit together\n• Describing the site: the Structured data tab, breadcrumbs, and who publishes it with its logo and profiles on other sites\n• Describing a content type with the Schema.org part: a type, its properties and where each value comes from, fixed values and Liquid templates\n• Filling in an item's details on the Schema.org tab",
   "hashtags": [
     "OrchardCore",
     "SEO",
@@ -17,6 +17,7 @@
     "search engine optimization",
     "AI agents",
     "content types",
+    "breadcrumbs",
     "ASP.NET Core",
     ".NET",
     "CMS"
@@ -41,19 +42,19 @@
       "title": "How it is organized"
     },
     {
-      "time": "1:43",
-      "title": "Describe who publishes the site"
+      "time": "1:42",
+      "title": "Describe the site and its publisher"
     },
     {
-      "time": "2:45",
+      "time": "3:06",
       "title": "Describe a content type"
     },
     {
-      "time": "4:47",
+      "time": "5:09",
       "title": "Fill in an item's details"
     },
     {
-      "time": "5:40",
+      "time": "6:11",
       "title": "Wrap-up"
     }
   ],
@@ -79,7 +80,8 @@
     "src/CrestApps.Docs/docs/user-manual/administration/advanced-seo.md",
     "src/CrestApps.Docs/docs/modules/advanced-seo.md"
   ],
-  "length": "5:57",
+  "length": "6:29",
+  "produced": "2026-12-18",
   "youtube": {
     "id": "pTG4X6c5GkI",
     "url": "https://youtu.be/pTG4X6c5GkI",

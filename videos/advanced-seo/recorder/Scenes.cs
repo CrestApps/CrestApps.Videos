@@ -32,15 +32,18 @@ public static partial class Scenes
 
         await scene.StepAsync("pub-1", async () =>
         {
-            await scene.HighlightAsync(scene.Page.Locator(".list-group-item").Filter(new() { Has = scene.Page.Locator("#btn-disable-CrestApps_OrchardCore_Seo") }).First, "Advanced SEO is on");
+            await scene.HighlightAsync(scene.Page.Locator("li[data-feature-id='CrestApps.OrchardCore.Seo']").First, "Advanced SEO is on");
             await scene.PauseAsync(2200);
             await scene.ClearHighlightsAsync();
             await scene.ClickAsync(scene.Page.Locator("#left-nav button").Filter(new() { HasTextString = "Settings" }).First, pauseAfter: 500);
             await scene.ClickAsync(scene.Page.Locator("#left-nav button").GetByText("Search", new() { Exact = true }).Last, pauseAfter: 500);
-            await scene.ClickAsync(scene.Page.Locator("#left-nav button").Filter(new() { HasTextString = "Search Engine Optimization" }).First, pauseAfter: 500);
+            await scene.ClickAsync(scene.Page.Locator("#left-nav button").Filter(new() { HasTextString = "Search engine optimization" }).First, pauseAfter: 500);
             await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/Settings/advanced-seo"));
-            await scene.HighlightAsync(scene.Page.Locator(".card-header", new() { HasTextString = "Structured Data" }).First, "Structured Data");
-            await scene.HighlightAsync(scene.Page.Locator(".card-header", new() { HasTextString = "Publisher" }).First, "Publisher");
+            await scene.HighlightAsync(scene.Page.Locator("ul.nav-tabs").First, "The page has tabs");
+            await scene.PauseAsync(1800);
+            await scene.ClearHighlightsAsync();
+            await scene.HighlightAsync(scene.Page.Locator("fieldset.ocat-card-pages legend").First, "Pages");
+            await scene.HighlightAsync(scene.Page.Locator("fieldset.ocat-card-publisher legend").First, "Publisher");
         });
 
         await scene.ClearHighlightsAsync();
@@ -58,6 +61,11 @@ public static partial class Scenes
 
         await scene.StepAsync("pub-4", async () =>
         {
+            await ShowAsync(scene, Field(scene, "Describe breadcrumbs"), "Describe breadcrumbs", 3500);
+        });
+
+        await scene.StepAsync("pub-5", async () =>
+        {
             await scene.ScrollAsync(0, 380);
             await scene.PauseAsync(500);
             await scene.ClickAsync(Fld(scene, "ISite.StructuredDataSettings.PublisherType"), pauseAfter: 600);
@@ -66,7 +74,7 @@ public static partial class Scenes
             await scene.TypeAsync(Fld(scene, "ISite.StructuredDataSettings.PublisherName"), "Contoso", delay: 70);
         });
 
-        await scene.StepAsync("pub-5", async () =>
+        await scene.StepAsync("pub-6", async () =>
         {
             await scene.Page.Locator("[name='ISite.StructuredDataSettings.PublisherLogoUrl']").FillAsync("");
             await scene.TypeAsync(Fld(scene, "ISite.StructuredDataSettings.PublisherLogoUrl"), "/media/contoso-logo.png", delay: 40);
