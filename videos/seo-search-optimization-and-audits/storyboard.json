@@ -1,0 +1,283 @@
+{
+  "title": "Search Optimization and SEO Audits",
+  "output": "seo-search-optimization-and-audits",
+  "spoken": {
+    "llms.txt": "L.L.M.s dot text",
+    "IndexNow": "Index Now",
+    "SEO": "S.E.O.",
+    "AI": "A.I.",
+    "URL": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Search Optimization and SEO Audits",
+      "subtitle": "Tell the audit what each page targets",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The page audit reads each page as a crawler does, but only you know what a page should be found for. This video adds that to a content type, shows how the checks change, and sets when pages are audited and who sees the scores."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why tell the audit",
+      "subtitle": "What only an editor knows",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The audit sees that a page has a title, headings and text. It can't know which phrase people should search to find it, or which questions it answers."
+            },
+            {
+              "id": "why-2",
+              "text": "The Search Optimization part holds that for each page. With it, the audit looks for the phrase in the right places, and for a heading for each question."
+            },
+            {
+              "id": "why-3",
+              "text": "It also marks your most important pages, and can keep a page out of the files offered to AI agents, or out of the audit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A part, a settings tab, a background task",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "You add the Search Optimization part to a content type. Its fields then appear on the SEO tab of each item's editor."
+            },
+            {
+              "id": "how-2",
+              "text": "The Audits tab of the Advanced SEO settings says when pages are audited, which content types and checks, and the limits the checks use."
+            },
+            {
+              "id": "how-3",
+              "text": "A background task, SEO page audits, does the work. Two permissions decide who sees the scores and who starts an audit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Add the part",
+      "subtitle": "Search Optimization on a content type",
+      "short": "add-the-part",
+      "clips": [
+        {
+          "id": "03-part",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "part-1",
+              "text": "Open Design, Content definition, Content types, and click Edit next to Guide. Click Add parts, tick Search Optimization, and click Add selected parts."
+            },
+            {
+              "id": "part-2",
+              "text": "Add it to each content type whose pages you want to target. Pages without it are still audited: their report says they have no focus keyphrase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Fill it in",
+      "subtitle": "Keyphrase, questions, cornerstone",
+      "short": "fill-it-in",
+      "clips": [
+        {
+          "id": "04-fill",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fill-1",
+              "text": "Edit the guide Composting at home, and open the SEO tab. Below the score panel and the SEO part are the Search Optimization fields."
+            },
+            {
+              "id": "fill-2",
+              "text": "In Focus keyphrase, type the phrase people search for: compost bin. Related keyphrases takes synonyms and variants, one per line; the audit checks only the focus keyphrase."
+            },
+            {
+              "id": "fill-3",
+              "text": "Questions this page answers takes one question per line, as people ask them. Here: What can go in a compost bin, and How long does compost take."
+            },
+            {
+              "id": "fill-4",
+              "text": "Tick Cornerstone page for one of the site's most important pages: the audit then expects more text. Do not offer this page to AI agents keeps it out of llms.txt, the Markdown pages and IndexNow."
+            },
+            {
+              "id": "fill-5",
+              "text": "Do not audit this page takes the page out of the audits and the scores. Leave both unticked, and click Publish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "How the checks change",
+      "subtitle": "The report, audited again",
+      "short": "checks",
+      "clips": [
+        {
+          "id": "05-checks",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "chk-1",
+              "text": "Open the page's report from Content, SEO, Pages, and click Audit now. In the Content group, The focus keyphrase is in the right places lists where the phrase is missing: here, the main heading and the URL."
+            },
+            {
+              "id": "chk-2",
+              "text": "The title check adds that the title doesn't hold the phrase, and the meta description is checked for it too. Another check makes sure the phrase isn't overused."
+            },
+            {
+              "id": "chk-3",
+              "text": "Under Answers, Subheadings ask the readers' questions names the question that has no heading of its own: How long does compost take."
+            },
+            {
+              "id": "chk-4",
+              "text": "And because the page is now a cornerstone, The page has enough text asks for more words than it asks of other pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Breadcrumbs",
+      "subtitle": "Where a page sits in the site",
+      "short": "breadcrumbs",
+      "clips": [
+        {
+          "id": "06-breadcrumbs",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "bc-1",
+              "text": "Under Structured data, The page has breadcrumbs passes. Every page describes the trail from the home page to it, which search engines may show instead of the address."
+            },
+            {
+              "id": "bc-2",
+              "text": "The trail follows the addresses: this guide's address starts with that of the Garden guides page. Describe breadcrumbs, on the settings' Structured data tab, turns it off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "When pages are audited",
+      "subtitle": "The Audits tab",
+      "short": "audit-settings",
+      "clips": [
+        {
+          "id": "07-settings",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "set-1",
+              "text": "Open the Audits tab. Audit pages after they are published checks each page a few minutes after it is published."
+            },
+            {
+              "id": "set-2",
+              "text": "Audit again after, in days, runs older audits again, so changes to the theme or the settings show. Pages per run caps how many pages each run of the background task audits."
+            },
+            {
+              "id": "set-3",
+              "text": "Content types limits the audit to the types you pick; left empty, every content type whose items have pages of their own is audited. Each audit opens the page, so pick what matters."
+            },
+            {
+              "id": "set-4",
+              "text": "Under Checks, untick a check to leave it out of the scores: here, The text quotes people. Saved audits remember which checks they ran, so the history shows a change of rules."
+            },
+            {
+              "id": "set-5",
+              "text": "Below are the limits the content checks use: the fewest words of a page and of a cornerstone page, the most words without a subheading, and the lowest reading ease. Click Save."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "The background task",
+      "subtitle": "SEO page audits",
+      "short": "background-task",
+      "clips": [
+        {
+          "id": "08-task",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "task-1",
+              "text": "Open Tools, Background tasks. SEO page audits runs every five minutes: it audits the pages waiting for an audit, pages never audited, and audits older than your interval."
+            },
+            {
+              "id": "task-2",
+              "text": "Run now starts it at once. No setting stops the audits: to stop them, disable this task."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Who sees the scores",
+      "subtitle": "The permissions",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "09-roles",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "perm-1",
+              "text": "Open Access control, Roles, and edit Editor. View the SEO scores and reports of pages opens Content, SEO, and shows the score panel on the SEO tab."
+            },
+            {
+              "id": "perm-2",
+              "text": "Audit pages for SEO on demand adds Audit now and Audit all pages. Editors have both by default. Manage the advanced SEO settings opens the settings, and includes the other two."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Give each page its phrase and its questions, choose what is audited and when, and let your editors see the scores. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
