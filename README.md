@@ -15,7 +15,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Account Invitations: Let a Business Add Its Own People to Its Account](videos/account-invitations) | 5:46 | [https://youtu.be/1-T3NW-DTBc](https://youtu.be/1-T3NW-DTBc) | CrestApps/CrestApps.OrchardCore |
 | [Accounts: One Record for Every Business You Work With](videos/accounts) | 7:31 | [https://youtu.be/owrqjsPpXgw](https://youtu.be/owrqjsPpXgw) | CrestApps/CrestApps.OrchardCore |
 | [Accounts and B2B for Administrators: Permissions, Reports, Deployment](videos/accounts-b2b-administration) | 6:50 | [https://youtu.be/-fzQfvQDDuk](https://youtu.be/-fzQfvQDDuk) | CrestApps/CrestApps.OrchardCore |
-| [Advanced SEO: Structured Data for Search Engines and AI](videos/advanced-seo) | 5:57 | [https://youtu.be/pTG4X6c5GkI](https://youtu.be/pTG4X6c5GkI) | CrestApps/CrestApps.OrchardCore |
+| [Advanced SEO: Structured Data for Search Engines and AI](videos/advanced-seo) | 6:29 | [https://youtu.be/yIC251ZMN8Q](https://youtu.be/yIC251ZMN8Q) | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: AI Assistant, Permissions and Deployment](videos/advanced-seo-assistant-and-administration) | 5:25 | [https://youtu.be/AnmQJE5NXeU](https://youtu.be/AnmQJE5NXeU) | CrestApps/CrestApps.OrchardCore |
 | [Agentic Commerce for Administrators: Features, Permissions and Recipes](videos/agentic-commerce-administration) | 7:15 | [https://youtu.be/XXW-_UmC-8Q](https://youtu.be/XXW-_UmC-8Q) | CrestApps/CrestApps.OrchardCore |
 | [AI Agent Checkout, Payments and Orders in Your Store](videos/agentic-commerce-checkout-and-orders) | 6:39 | [https://youtu.be/RnPA30O_Mqg](https://youtu.be/RnPA30O_Mqg) | CrestApps/CrestApps.OrchardCore |
