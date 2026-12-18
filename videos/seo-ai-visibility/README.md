@@ -16,36 +16,29 @@ for depth. Admin screens only.
 Fake data only (the made-up Contoso Garden Centre). No outside service and no AI call.
 
 1. Site: `newsite seo Blank` (site name **Contoso**), Blue admin scheme, import `seed.recipe.json` (shared with the
-   two other WS1 SEO videos). Code: CrestApps.OrchardCore `1ed4ec8c20`.
+   two other WS1 SEO videos). Code: CrestApps.OrchardCore `1a6fce4946` (Release build of `origin/main` after #1626).
 2. Settings, General: **Base URL** = `http://localhost:<your port>`. Tools, Background tasks, **SEO page audits**,
-   **Run now** until 8 pages are audited. `snap seeded`.
-3. Prepare (`shots.md`, Site): add the Search Optimization part to Guide, fill in the tomatoes guide and audit it,
-   then disable **Advanced SEO**. `snap ai-visibility`.
+   **Actions**, **Run now** until Content, SEO, Overview says 8 pages audited. `snap seeded`.
+3. Prepare (`shots.md`, Site): Design, Content definition, Content types, **Guide**, Add parts, tick **Search
+   Optimization**, **Add selected parts**; fill in the tomatoes guide (focus keyphrase, two questions), **Publish**,
+   then **Audit now** on its report; then Tools, Features, switch **Advanced SEO** off, **Apply**, **Apply and
+   restart**. `snap ai-visibility`.
 4. Clips in order: `03-on`, `04-scores`, `05-part`, `06-ai`. Chapters `01`, `02` and `07` are slides.
-   `restore ai-visibility` before each full take.
+   `restore ai-visibility` before each full take, then `record all` (one take, about 2.5 minutes of recording).
 
-Facts from the recording (CrestApps.OrchardCore `origin/main`, built at `cf331b4066`, which contains PR #1609):
+What the recording shows, and what it had to change:
 
-- The **Features** screen has no per-feature **Enable** button: each feature has a switch, then **Apply** at the bottom opens "Apply changes" with **Apply and restart**. The search box also matches "Purchase Orders" for `SEO`, so the clip searches `Advanced SEO`.
-- The Guide editor shows the **Search Optimization** fields on the **SEO** tab, under the page's SEO meta fields; the audit score panel is the first thing on that tab.
-- The settings page keeps no tab after **Save**: it reopens on **Structured data**.
-- **Content types** on the llms.txt tab is a drop-down list (Guide, Page); only Guide is picked.
-- Seed steps were done with a script that drives the admin screens (same clicks as `shots.md`), then `snap ai-visibility`.
-
-## What the recording did
-
-Site: Contoso on port 5507 (Blank, Blue admin scheme), the seed recipe, Base URL `http://localhost:5507`, the eight pages audited (Overview: "8 pages audited"), the **Search Optimization** part on **Guide**, the tomatoes guide with the focus keyphrase `tomatoes in containers` and the two questions, audited again (A, 93), then **Advanced SEO** switched off.
-`03-on`: **Tools**, **Features**, types `Advanced SEO` in the search box, highlights the row, switches it on, **Apply**, the "Apply changes" box, **Apply and restart** (the restart is cut), then **Settings**, **Search**, **Search engine optimization**, **Advanced SEO** with the five tabs highlighted left to right; then the **Structured data** options, **Audits** ("Audit pages after they are published") and **llms.txt** ("Serve /llms.txt", unticked).
-`04-scores`: **Content**, **SEO**, **Overview** (five score cards, **Top issues**), **All pages**, **Report** on **Watering tomatoes**, scrolling two groups of checks.
-`05-part`: the editor of **How to grow tomatoes in containers**, **SEO** tab: the score panel, **Focus keyphrase**, **Questions this page answers**, then **Cornerstone page**, **Do not offer this page to AI agents** and **Do not audit this page**, none ticked, nothing saved.
-`06-ai`: **llms.txt**: ticks **Serve /llms.txt**, opens **Content types**, picks **Guide**, **Save**; the **Preview** card lists the five guides under "Guide"; **Serve Markdown versions of pages** is highlighted and left unticked; **AI crawlers**: **Preset** **Allow AI search, block training**, **Save**, the **Robots.txt** card; **IndexNow**: the notice about the base URL and **Send changed pages to IndexNow** (unticked, nothing changed).
-Differences from the shot list: the feature switch and **Apply and restart** replace **Enable**; the search is `Advanced SEO`. The slides (chapters 01, 02 and 07) are made from `slides.py`.
-
+- Tools, Features has an on/off switch and **Apply** (then **Apply and restart** in a dialog), not an **Enable**
+  button, and a search for `SEO` also lists unrelated features: step `on-1` says to search for Advanced SEO, switch it
+  on and apply the change. The restart wait is cut.
+- Advanced SEO has four tabs (Structured data, llms.txt, Audits, IndexNow). `on-2` then highlights **Robots** in the
+  same menu group (its page id is `robotsSettings`). `ai-3` opens **Robots**, scrolls to **AI crawlers**, picks the
+  preset **Allow AI search, block training**, saves and shows the **Preview** (the robots.txt with `# AI crawlers
+  (Robots settings)`); `ai-4` goes back to Advanced SEO, **IndexNow**.
+- After **Save** on Advanced SEO the page reopens on **Structured data**; `ai-2` clicks **llms.txt** off camera.
+- The Preview of llms.txt lists the five guides (Anonymous can view them).
 
 ## Notes for the lane
 
-- **Build first**: the shared build in `C:\cavideo\r4\oc-main` (3 December) predates PR #1609 and has none of
-  these screens; rebuild at `1ed4ec8c20` (Orchard Core 4.0.0-preview-19266, sentence-case labels) before recording.
-- Doc-vs-code mismatch: the feature's description on Tools, Features speaks only of structured data; the user manual
-  never defines the five terms in plain words or says the AI crawler rules need Orchard Core's SEO feature.
-- Suspected bugs: none new on this tour; see the two other WS1 packages.
+- Suspected bugs: none new on this tour; see the two other WS1 packages. The old description of the feature on
+  Tools, Features (structured data only) was fixed by CrestApps.OrchardCore#1615.
