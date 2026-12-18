@@ -362,6 +362,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Scheduling: Resources and Appointment Types for Bookable Time](videos/scheduling-people-rooms-appointment-types) | 4:25 | [https://youtu.be/eyv91yZlgyA](https://youtu.be/eyv91yZlgyA) | CrestApps/CrestApps.OrchardCore |
 | [Scheduling: Workflows, the AI Assistant and Deployment](videos/scheduling-workflows-and-ai) | 5:12 | [https://youtu.be/NiU71TcWJag](https://youtu.be/NiU71TcWJag) | CrestApps/CrestApps.OrchardCore |
 | [Selling Sites: Sell a Whole Website as a Subscription](videos/selling-sites) | 5:32 | [https://youtu.be/0bnu2jU3qHM](https://youtu.be/0bnu2jU3qHM) | CrestApps/CrestApps.OrchardCore |
+| [llms.txt and Markdown Pages: Offer Your Site to AI Agents](videos/seo-llms-txt-and-markdown) | 6:50 | [https://youtu.be/J6p9iKRJkQE](https://youtu.be/J6p9iKRJkQE) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: AI Assistant for Suggested Replies and Triage](videos/service-desk-ai-assistant) | 5:27 | [https://youtu.be/WKQb_gBI6WE](https://youtu.be/WKQb_gBI6WE) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Answer a Ticket with Replies, Notes and Templates](videos/service-desk-answer-a-ticket) | 7:40 | [https://youtu.be/FKdoAtSDHN0](https://youtu.be/FKdoAtSDHN0) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Approvals by a Manager or Named Approvers](videos/service-desk-approvals) | 5:14 | [https://youtu.be/ydQ9ljg538M](https://youtu.be/ydQ9ljg538M) | CrestApps/CrestApps.OrchardCore |
