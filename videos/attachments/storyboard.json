@@ -1,0 +1,228 @@
+{
+  "title": "Attachments",
+  "output": "attachments",
+  "spoken": {
+    "CrestApps": "Crest Apps",
+    "PDF": "P.D.F.",
+    "CSV": "C.S.V.",
+    "JPEG": "J-peg",
+    "PNG": "P.N.G.",
+    "GIF": "gif",
+    "ZIP": "zip"
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "Attachments",
+      "subtitle": "Files on the notes of a record",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Attachments lets people add files, such as photos and documents, to the notes on a record. This video shows how to attach and open files, which files the site accepts, and who may open them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why attachments",
+      "subtitle": "The files stay with the record",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "Work on a record often comes with files: a photo of a broken part, a signed quote, a floor plan, a screenshot of an error."
+            },
+            {
+              "id": "why-2",
+              "text": "Sent by e-mail or kept on someone's laptop, those files drift away from the record, and anyone may end up holding a copy."
+            },
+            {
+              "id": "why-3",
+              "text": "With Attachments, the files go on the note itself. They stay with the record, and only the people who may read the note may open them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it works",
+      "subtitle": "A file area on the notes card",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Turn on the feature Attachments under Tools, Features. It has no page of its own: it adds a file area to the notes card of every record that has one."
+            },
+            {
+              "id": "how-2",
+              "text": "That includes work orders, orders, accounts and contacts, and the conversation of a ticket. This video uses a work order and its Notes and history card."
+            },
+            {
+              "id": "how-3",
+              "text": "Each file is checked by what it really contains, kept encrypted, and scanned first when the site has a virus scanner."
+            },
+            {
+              "id": "how-4",
+              "text": "Which kinds of files, how large and how many at a time are set by whoever hosts the site. There is no settings page for them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Attach files to a note",
+      "subtitle": "Drop, paste or browse",
+      "short": "Attach files to a note",
+      "clips": [
+        {
+          "id": "03-attach",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "att-1",
+              "text": "Open Field service, Work orders, and a work order. Under Notes and history, the box for the note has an area below it: drag and drop files here, paste them, or browse."
+            },
+            {
+              "id": "att-2",
+              "text": "Click browse and choose files. They are listed with their sizes and a button to remove each, so a wrong pick goes before anything is sent."
+            },
+            {
+              "id": "att-3",
+              "text": "A picture on the clipboard, such as a screenshot, can be pasted straight into the note, and it joins the list."
+            },
+            {
+              "id": "att-4",
+              "text": "Type the note and click Add note. The entry shows each file with its name and size: a picture icon for pictures, a paperclip for the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Open a file",
+      "subtitle": "Pictures show, other files download",
+      "short": "Open a file",
+      "clips": [
+        {
+          "id": "04-open",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "open-1",
+              "text": "Click a picture to open it in a tab of its own. Any other kind of file, such as a PDF, downloads instead."
+            },
+            {
+              "id": "open-2",
+              "text": "A note can also be only files. Leave the text empty, drop the files on the area, and click Add note."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Files the site accepts",
+      "subtitle": "Kinds, size and number",
+      "short": "Files the site accepts",
+      "clips": [
+        {
+          "id": "05-accept",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acc-1",
+              "text": "Out of the box, the site takes JPEG, PNG, GIF and WebP pictures, PDF, Word, Excel and PowerPoint files, and text, CSV and vCard files: up to 20 MB each, and 10 at a time."
+            },
+            {
+              "id": "acc-2",
+              "text": "Attach a ZIP file, and the note is not added. The message names the file and lists the kinds the site accepts. What you typed stays in the box, so you can fix it and try again."
+            },
+            {
+              "id": "acc-3",
+              "text": "The site looks at what a file contains, not at its name. A text file renamed to look like a PNG picture is refused too."
+            },
+            {
+              "id": "acc-4",
+              "text": "A file over the size limit is refused with the limit in the message. When one file of several is refused, none of them is attached."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Who can open the files",
+      "subtitle": "As private as the note",
+      "short": "Who can open the files",
+      "clips": [
+        {
+          "id": "06-access",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "acs-1",
+              "text": "Files are exactly as private as their note. Paste a file's address into a signed-out browser, and the site asks you to sign in first: only people who may read the note get the file."
+            },
+            {
+              "id": "acs-2",
+              "text": "To remove files for good, redact their entry: its text and its files are removed, and the entry says it was redacted. The timeline video shows redacting in full."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Where else files are attached",
+      "subtitle": "Tickets, certificates and surveys",
+      "clips": [
+        {
+          "id": "07-else",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "else-1",
+              "text": "Tickets use the same rules: agents attach files to replies and notes, and requesters attach them to their tickets on the portal."
+            },
+            {
+              "id": "else-2",
+              "text": "Copies of staff certificates and the files people upload in a survey are kept by Attachments too, checked and stored the same way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Put the files on the note, and they stay with the record: checked, private, and one click away. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
