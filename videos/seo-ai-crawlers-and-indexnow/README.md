@@ -1,3 +1,5 @@
+**Version 2** (#1626): the AI crawler rules are on Orchard Core's Robots page; see `shots.md`.
+
 # AI crawler rules and IndexNow
 
 **Feature:** `CrestApps.OrchardCore.Seo`
@@ -18,7 +20,7 @@ site is on `localhost`, so IndexNow sends nothing, which the IndexNow tab says o
 
 1. Site: the `seeded` snapshot of `seo-llms-txt-and-markdown` (`newsite seo Blog`, The Theme on the front end, Blue
    admin scheme). Code: CrestApps.OrchardCore `1ed4ec8c20`.
-2. Features: `OrchardCore.Seo` (SEO; the AI crawlers tab and the robots.txt rules need it) and
+2. Features: `OrchardCore.Seo` (SEO; the AI crawler cards on its Robots page need it) and
    `CrestApps.OrchardCore.Seo` (Advanced SEO). Base URL empty in Settings, General.
 3. Seed: nothing beyond that snapshot.
 4. Clips in order: `03-kinds`, `04-preset` (saves), `05-crawler`, `06-add` (saves), `07-robots` (front end),
@@ -29,14 +31,15 @@ What the lane must verify on the live site before narrating: that the IndexNow n
 the key file link opens the key, and that nothing on the site lists IndexNow sends (no status, history or audit trail
 entry): if the lane finds one, it shows it in `09` instead of inventing anything, and notes it in `DONE.md`.
 
-What the recording session did:
+What the recording session did (version 2):
 
-- Site: `newsite seo Blog` (Contoso, Blue admin scheme), The Theme as the current site theme, `OrchardCore.Seo` and `CrestApps.OrchardCore.Seo` turned on, everything else at its defaults. Code: CrestApps.OrchardCore `1ed4ec8c20`. The blog posts of the 4-04 seed are not needed: no clip shows content. Settings, General, Base URL stayed empty, so the site is `http://localhost:<port>` and the IndexNow tab shows its notice.
-- Clips were recorded in one run in this order, each from the state the one before left: `04-preset` (saves), `05-crawler` (does not save), `06-add` (sets CCBot to Allow again off camera, then adds ExampleBot and saves), `07-robots`, `08-indexnow` (saves; opens the key file). `03-kinds` can be recorded on its own.
-- On screen: the menu path is Settings, Search, Search engine optimization, Advanced SEO. The page reopens on the first tab (Structured data) after every save: the click back on the tab is cut. Orchard Core's own `User-agent: *` group comes first in robots.txt, then the AI groups, then the `Content-Signal` group.
+- Site: `newsite seo Blog` (Contoso, Blue admin scheme), The Theme as the current site theme, `OrchardCore.Seo` and `CrestApps.OrchardCore.Seo` turned on, everything else at its defaults, Base URL empty. Code: CrestApps.OrchardCore `1a6fce4946` (#1626).
+- Clips were recorded again in one run, each from the `seeded` state: `03-kinds`, `04-preset` (typing `Disallow: /members` in Orchard Core's Additional rules, saving), `05-crawler`, `06-add` (sets CCBot to Allow again off camera, adds ExampleBot and saves), `07-robots`, `08-indexnow` (saves; the key file link is shown, not opened).
+- On screen: the menu path is Settings, Search, Search engine optimization, Robots; the cards are Rules (Orchard Core), AI crawlers, AI crawler list and Preview. The page keeps its place after a save (it scrolls to the top). IndexNow stays on the Advanced SEO page, tab IndexNow.
+- Narration changed to match the screen: none beyond the storyboard text of this version.
 - Native drop-down lists are not drawn by the capture: opening one shows the click and the value.
-- The site keeps no list, status or audit trail of IndexNow sends (nothing in the module's screens, no audit-trail event): chapter 09 stays a slide.
-- The robots.txt and the key file are shown larger than the browser's default so they read on screen; the text is the site's own.
+- The robots.txt is shown larger than the browser's default so it reads on screen; the text is the site's own.
+- The site keeps no list, status or audit trail of IndexNow sends: chapter 09 stays a slide.
 
 ## Notes for the docs pull request
 

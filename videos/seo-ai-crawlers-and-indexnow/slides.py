@@ -10,7 +10,7 @@ WHY = [
 
 HOW = [
     ("1", "Advanced SEO settings", "Settings, Search, SEO, Advanced SEO"),
-    ("2", "The AI crawlers tab", "Policies, Crawlers, Robots.txt preview"),
+    ("2", "On the Robots page", "AI crawlers, AI crawler list, Preview"),
     ("check", "The IndexNow tab", "On or off, the key, where pages go"),
 ]
 
@@ -27,7 +27,7 @@ def slide(step_id, chapter_title, label):
         bullets(image, WHY, active=set(range(int(step_id[-1]))))
         return image
     if step_id.startswith("how-"):
-        image = slide_base(chapter_title, label, "Two tabs of the Advanced SEO settings")
+        image = slide_base(chapter_title, label, "A section of the Robots page, and a tab")
         bullets(image, HOW, active={int(step_id[-1]) - 1})
         return image
     if step_id.startswith("sent-"):
