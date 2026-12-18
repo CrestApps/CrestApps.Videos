@@ -1,0 +1,287 @@
+{
+  "title": "AI crawler rules and IndexNow",
+  "output": "seo-ai-crawlers-and-indexnow",
+  "spoken": {
+    "Open robots.txt": "Open robots dot T.X.T.",
+    "Robots.txt": "Robots dot T.X.T.",
+    "robots.txt": "robots dot T.X.T.",
+    "IndexNow": "Index Now",
+    "CCBot": "C.C. Bot",
+    "ExampleBot": "Example Bot",
+    "SEO": "S.E.O.",
+    "AI": "A.I."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "AI crawler rules and IndexNow",
+      "subtitle": "Who may read the site, and who hears about changes",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Advanced SEO tells the crawlers of AI companies what they may read, in your site's robots.txt, and tells search engines as soon as a page changes, with IndexNow. This video sets up both and opens the files the site serves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why crawler rules and IndexNow",
+      "subtitle": "Different crawlers, different jobs",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "AI companies send different crawlers for different jobs. Some read pages for AI search answers, some open a page because a person asked an assistant to, and some collect pages to train models."
+            },
+            {
+              "id": "why-2",
+              "text": "You may want one and not another: to be cited in AI answers, but not used for training. Robots.txt is where a site asks, one crawler name at a time."
+            },
+            {
+              "id": "why-3",
+              "text": "Advanced SEO knows the main AI crawlers and groups them by job, so you choose a rule per group and it writes the lines. Robots.txt is a request: well-behaved crawlers follow it, others may not."
+            },
+            {
+              "id": "why-4",
+              "text": "Search engines also learn about changes late, on their next visit. IndexNow tells the engines that share it as soon as a page is published, changed or removed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Two tabs of the Advanced SEO settings",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Both are tabs of Settings, Search, Search engine optimization, Advanced SEO. The AI crawlers tab needs Orchard Core's SEO feature, which serves the site's robots.txt."
+            },
+            {
+              "id": "how-2",
+              "text": "The AI crawlers tab has three cards: Policies for each kind of crawler, Crawlers for single ones, and Robots.txt, a preview of the file."
+            },
+            {
+              "id": "how-3",
+              "text": "The IndexNow tab turns the sending on, holds the site's key, and chooses where changed pages are sent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Four kinds of AI crawler",
+      "subtitle": "The Policies card",
+      "clips": [
+        {
+          "id": "03-kinds",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "kinds-1",
+              "text": "Open the AI crawlers tab. Its hint says it plainly: nothing is written until you choose a policy. The Robots.txt preview at the bottom holds only Orchard Core's own lines."
+            },
+            {
+              "id": "kinds-2",
+              "text": "Each kind has the choice of No rule, Allow or Disallow. AI search covers crawlers that read pages to cite them in AI answers. Blocking them keeps the site out of those answers."
+            },
+            {
+              "id": "kinds-3",
+              "text": "Assistant fetch covers assistants that open a page because a person asked them to. AI training covers crawlers that collect pages to train models; blocking them doesn't remove the site from AI search."
+            },
+            {
+              "id": "kinds-4",
+              "text": "AI use tokens aren't crawlers. Disallowing them keeps pages out of those companies' AI models, while their search crawlers still index the site."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Set the policies",
+      "subtitle": "A preset, paths and content signals",
+      "clips": [
+        {
+          "id": "04-preset",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "preset-1",
+              "text": "Preset sets all four kinds at once when you save. Choose Allow AI search, block training. A preset also clears any policy you gave a single crawler."
+            },
+            {
+              "id": "preset-2",
+              "text": "Paths allowed crawlers may not read keeps them out of parts of the site, one path per line. The admin is always kept out; add the members area."
+            },
+            {
+              "id": "preset-3",
+              "text": "Write content signals adds a line that states the same choices, which some crawlers and networks read. Tick it, and click Save."
+            },
+            {
+              "id": "preset-4",
+              "text": "The four lists show the preset's choices: Allow for AI search and assistants, Disallow for training and use tokens. The preview shows the lines that were written."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "One crawler on its own",
+      "subtitle": "The Crawlers card",
+      "clips": [
+        {
+          "id": "05-crawler",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "crawler-1",
+              "text": "The Crawlers card lists the AI crawlers the site knows: the user agent, the company, the kind, and under Now, the rule it follows. The icon by a name opens the company's page about it."
+            },
+            {
+              "id": "crawler-2",
+              "text": "A crawler follows the policy of its kind unless you choose one for it. Say you are happy to be in Common Crawl's open archive: set CCBot to Allow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Add a crawler",
+      "subtitle": "One that is not in the list",
+      "clips": [
+        {
+          "id": "06-add",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "add-1",
+              "text": "A crawler that isn't listed can have rules too. Click Add crawler, and type its user agent, the name it gives in robots.txt, and its company."
+            },
+            {
+              "id": "add-2",
+              "text": "Choose its kind, here AI training, and keep Same as its kind as its policy. The trash button removes a crawler you added. Click Save."
+            },
+            {
+              "id": "add-3",
+              "text": "Under Now, CCBot is Allowed, unlike the other training crawlers, and ExampleBot is Disallowed, like the rest of its kind."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "See robots.txt",
+      "subtitle": "What crawlers read",
+      "clips": [
+        {
+          "id": "07-robots",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "robots-1",
+              "text": "Click Open robots.txt. The file holds Orchard Core's lines and the AI crawler groups: the disallowed crawlers first, then the allowed ones, with the paths they may not read."
+            },
+            {
+              "id": "robots-2",
+              "text": "The content signal line says AI answers may use the site and training may not. Change a policy and save, and the file follows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Turn on IndexNow",
+      "subtitle": "The key and where pages are sent",
+      "clips": [
+        {
+          "id": "08-indexnow",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "index-1",
+              "text": "Open the IndexNow tab. Bing, Yandex, Naver, Seznam and other engines share IndexNow. Google doesn't take part, and keeps using the sitemaps."
+            },
+            {
+              "id": "index-2",
+              "text": "This test site runs on a local address, so a notice says nothing is sent: search engines must be able to fetch the key file. A live site sets its public address in Settings, General."
+            },
+            {
+              "id": "index-3",
+              "text": "Tick Send changed pages to IndexNow, leave Key empty, and click Save. A key is made for you."
+            },
+            {
+              "id": "index-4",
+              "text": "The key proves the site sent its own pages, and it is public by design. The link under it opens the key file, which holds just the key. Make a new key when saving replaces it."
+            },
+            {
+              "id": "index-5",
+              "text": "Send to picks the one address pages are sent to. Keep All IndexNow engines: each engine passes on what it receives, so sending to more would send each page twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "What is sent, and when",
+      "subtitle": "After each published change",
+      "clips": [
+        {
+          "id": "09-sent",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "sent-1",
+              "text": "When you publish a page, publish a change to it, unpublish it or remove it, its address is sent once the change is saved. Saving a draft sends nothing."
+            },
+            {
+              "id": "sent-2",
+              "text": "Pages hidden from search engines, and pages kept from AI agents with the Search Optimization part, aren't sent when they are published."
+            },
+            {
+              "id": "sent-3",
+              "text": "Only the address is sent, never the page itself; the engines then visit it. The site keeps no list of what it sent: a search engine's webmaster tools show the addresses it received."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Choose what each kind of AI crawler may read, and let search engines know as soon as a page changes. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
