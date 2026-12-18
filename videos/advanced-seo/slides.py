@@ -9,7 +9,7 @@ WHY = [
 ]
 
 HOW = [
-    ("1", "The site", "Settings, Search, Search Engine Optimization"),
+    ("1", "The site", "Settings, Search, Search engine optimization"),
     ("2", "The content type", "The Schema.org part: a type and its properties"),
     ("check", "The item", "A Schema.org tab for what only an editor knows"),
 ]
