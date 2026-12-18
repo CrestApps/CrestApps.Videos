@@ -1,0 +1,257 @@
+{
+  "title": "SEO Page Scores",
+  "output": "seo-page-scores",
+  "spoken": {
+    "LLMO": "L.L.M.O.",
+    "AIO": "A.I.O.",
+    "AEO": "A.E.O.",
+    "GEO": "G.E.O.",
+    "SEO": "S.E.O.",
+    "AI": "A.I.",
+    "URL": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "SEO Page Scores",
+      "subtitle": "Find what to improve on every page",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Advanced SEO scores every published page for search engines and AI answers, and says what to fix. This video tours the overview, the list of pages and a page's report, then raises a page's score."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why page scores",
+      "subtitle": "Links, answers and AI summaries",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People find pages in more ways than a list of links: a direct answer above the results, a voice assistant, an AI summary, or a chat that cites its sources."
+            },
+            {
+              "id": "why-2",
+              "text": "Each one rewards different things. A page can rank well and still never be the answer, or never be quoted by an AI assistant."
+            },
+            {
+              "id": "why-3",
+              "text": "The scores check every page against published guidelines, such as Google's and Lighthouse's, and show what to fix for each goal. They are not a search engine's ranking, which no tool can know."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "Five scores, made of checks",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "Each page gets five scores from 0 to 100. SEO is ranking in search results. AEO, for answer engines, is being the direct answer, such as a featured snippet or a voice answer."
+            },
+            {
+              "id": "how-2",
+              "text": "GEO, for generative engines, is being cited in AI answers. AIO is appearing in the AI summaries of search engines. LLMO is being understood and described correctly by AI models."
+            },
+            {
+              "id": "how-3",
+              "text": "The scores come from checks. Each check counts toward one or more scores and weighs more the more it matters. A failed critical check holds its scores at 40 at most."
+            },
+            {
+              "id": "how-4",
+              "text": "Grades run from A, at 90 and over, through B, C and D, at 75, 60 and 40, to F below that. You find them under Content, SEO, and on each page's SEO tab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The overview",
+      "subtitle": "Content, SEO, Overview",
+      "short": "overview",
+      "clips": [
+        {
+          "id": "03-overview",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ov-1",
+              "text": "Open Content, SEO, Overview. The bar at the top says how many pages are audited and when the last audit ran; the hint below says where the checks come from."
+            },
+            {
+              "id": "ov-2",
+              "text": "Five cards give the site's average for each score, with its grade and a line on what the score measures."
+            },
+            {
+              "id": "ov-3",
+              "text": "Pages by SEO grade counts the pages in each grade; click a grade to list them. Top issues lists the checks failed, or met only in part, on the most pages, with their severity."
+            },
+            {
+              "id": "ov-4",
+              "text": "Audit all pages asks for every page to be checked again. The badge shows the pages waiting, and the SEO page audits background task works through them over the next few minutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The list of pages",
+      "subtitle": "Content, SEO, Pages",
+      "short": "pages",
+      "clips": [
+        {
+          "id": "04-pages",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pg-1",
+              "text": "Click All pages. The lowest SEO score comes first. Each row shows the page, its SEO grade and score, its content type, when it was audited, its five scores and how many checks failed."
+            },
+            {
+              "id": "pg-2",
+              "text": "Holiday opening hours comes first, every score at 40. Its SEO settings ask search engines not to index it: a critical check fails, and it holds all five scores down."
+            },
+            {
+              "id": "pg-3",
+              "text": "Search by title, or pick a content type or a grade to narrow the list. Here, only the pages of the Guide content type."
+            },
+            {
+              "id": "pg-4",
+              "text": "From the overview, clicking an issue under Top issues lists only the pages that have it. A banner names the issue, and Show all pages clears it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "A page's report",
+      "subtitle": "Every check, what it found, how to fix it",
+      "short": "report",
+      "clips": [
+        {
+          "id": "05-report",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "rep-1",
+              "text": "Click Report next to Watering tomatoes. The top bar has the page's address, when it was audited, Edit content and Audit now. Five cards give its scores and grades."
+            },
+            {
+              "id": "rep-2",
+              "text": "Below them are the word count, the reading ease and how fast the page answered. Then the checks, in groups: crawling and indexing, content, structured data, answers, generative engines and AI access."
+            },
+            {
+              "id": "rep-3",
+              "text": "In each group, failed checks come first, then warnings, then passed checks. One badge gives the severity, from Info to Critical; the others name the scores the check counts toward."
+            },
+            {
+              "id": "rep-4",
+              "text": "A problem says what was found and, below it, how to fix it. Here, the page has no meta description, and its opening paragraph is too long to be quoted as an answer."
+            },
+            {
+              "id": "rep-5",
+              "text": "The last line of a check names the guideline it comes from, such as Lighthouse or Google Search Central, with a link. A check that does not apply to the page says so and does not count."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Scores in the editor",
+      "subtitle": "The SEO tab",
+      "short": "editor",
+      "clips": [
+        {
+          "id": "06-editor",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ed-1",
+              "text": "Click Edit content, and open the SEO tab. A panel at the top shows the page's SEO grade and score, its other four scores, how many checks failed, and Open the report."
+            },
+            {
+              "id": "ed-2",
+              "text": "The panel shows the published page: after you publish a change, the page is audited again in the background a few minutes later. Below the panel are the SEO part's fields."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Raise a score",
+      "subtitle": "Edit, publish, audit again",
+      "short": "raise-a-score",
+      "clips": [
+        {
+          "id": "07-fix",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "fix-1",
+              "text": "The report asked for a meta description. In Meta description, write a sentence that makes people want to open the page: search engines often show it under the title."
+            },
+            {
+              "id": "fix-2",
+              "text": "On the Content tab, add a subheading that asks what people search for, How often should you water tomatoes, and answer it right below in two short sentences."
+            },
+            {
+              "id": "fix-3",
+              "text": "Under the answer, add a short list with a link to a related guide. Answer engines quote lists as they are, and links help crawlers find your pages."
+            },
+            {
+              "id": "fix-4",
+              "text": "Click Publish, and you are back on the report. Rather than wait for the background task, click Audit now: the page is checked again at once."
+            },
+            {
+              "id": "fix-5",
+              "text": "The notice gives the SEO score after the change. AEO and GEO rise the most: the checks for a question heading and a short answer now pass."
+            },
+            {
+              "id": "fix-6",
+              "text": "Each day's scores are kept. Once a page has been audited on two different days, its report ends with a History table, so you can follow it over time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Start from the overview, open the reports of your lowest pages, fix what they name, and audit again. Another video shows how to tell the audit what each page targets. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

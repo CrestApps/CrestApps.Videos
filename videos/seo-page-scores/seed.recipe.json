@@ -1,0 +1,586 @@
+{
+  "name": "SeoScoresSeed",
+  "displayName": "SEO scores seed",
+  "description": "Seed data for the SEO page scores, Search optimization and audits, and SEO and AI visibility videos: features, The Theme, the Guide and Page content types and eight published pages of a made-up garden centre.",
+  "author": "CrestApps",
+  "website": "https://orchardcore.crestapps.com",
+  "version": "1.0.0",
+  "issetuprecipe": false,
+  "categories": [],
+  "tags": [],
+  "steps": [
+    {
+      "name": "feature",
+      "enable": [
+        "OrchardCore.Contents",
+        "OrchardCore.ContentTypes",
+        "OrchardCore.Title",
+        "OrchardCore.Autoroute",
+        "OrchardCore.Markdown",
+        "OrchardCore.Liquid",
+        "OrchardCore.Seo",
+        "OrchardCore.BackgroundTasks",
+        "OrchardCore.Roles",
+        "CrestApps.OrchardCore.Seo",
+        "TheTheme",
+        "TheAdmin"
+      ],
+      "disable": []
+    },
+    {
+      "name": "themes",
+      "admin": "TheAdmin",
+      "site": "TheTheme"
+    },
+    {
+      "name": "ContentDefinition",
+      "ContentTypes": [
+        {
+          "Name": "Guide",
+          "DisplayName": "Guide",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": true,
+              "Versionable": true,
+              "Securable": true
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "0"
+                }
+              }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "1"
+                },
+                "AutoroutePartSettings": {
+                  "Pattern": "guides/{{ ContentItem | display_text | slugify }}",
+                  "AllowCustomPath": true,
+                  "ShowHomepageOption": false
+                }
+              }
+            },
+            {
+              "PartName": "MarkdownBodyPart",
+              "Name": "MarkdownBodyPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "2"
+                }
+              }
+            },
+            {
+              "PartName": "SeoMetaPart",
+              "Name": "SeoMetaPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "3"
+                }
+              }
+            },
+            {
+              "PartName": "SchemaOrgPart",
+              "Name": "SchemaOrgPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "4"
+                },
+                "SchemaOrgPartSettings": {
+                  "SchemaType": "Article",
+                  "Properties": [
+                    {
+                      "Name": "headline",
+                      "Source": "Content",
+                      "Value": "Item:DisplayText"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Page",
+          "DisplayName": "Page",
+          "Settings": {
+            "ContentTypeSettings": {
+              "Creatable": true,
+              "Listable": true,
+              "Draftable": true,
+              "Versionable": true,
+              "Securable": true
+            }
+          },
+          "ContentTypePartDefinitionRecords": [
+            {
+              "PartName": "TitlePart",
+              "Name": "TitlePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "0"
+                }
+              }
+            },
+            {
+              "PartName": "AutoroutePart",
+              "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "1"
+                },
+                "AutoroutePartSettings": {
+                  "Pattern": "{{ ContentItem | display_text | slugify }}",
+                  "AllowCustomPath": true,
+                  "ShowHomepageOption": true
+                }
+              }
+            },
+            {
+              "PartName": "MarkdownBodyPart",
+              "Name": "MarkdownBodyPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "2"
+                }
+              }
+            },
+            {
+              "PartName": "SeoMetaPart",
+              "Name": "SeoMetaPart",
+              "Settings": {
+                "ContentTypePartSettings": {
+                  "Position": "3"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "ContentParts": []
+    },
+    {
+      "name": "content",
+      "data": [
+        {
+          "ContentItemId": "seopagegardenguides0000001",
+          "ContentItemVersionId": "seopagegardenguides0000001v1",
+          "ContentType": "Page",
+          "DisplayText": "Garden guides",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-10-05T14:00:00Z",
+          "PublishedUtc": "2026-10-05T14:00:00Z",
+          "CreatedUtc": "2026-10-05T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Garden guides"
+          },
+          "AutoroutePart": {
+            "Path": "guides",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "Practical guides from the Contoso Garden Centre team, for gardens, patios and balconies of every size. Each guide answers the questions our customers ask most often in the store.\n\n## Vegetables\n\n- [How to grow tomatoes in containers](/guides/how-to-grow-tomatoes-in-containers)\n- [Watering tomatoes](/guides/watering-tomatoes)\n- [Spring planting checklist](/guides/spring-planting-checklist)\n\n## Soil and care\n\n- [Composting at home](/guides/composting-at-home)\n- [Pruning roses](/guides/pruning-roses)"
+          },
+          "SeoMetaPart": {
+            "PageTitle": null,
+            "Render": true,
+            "MetaDescription": "Practical garden guides from Contoso Garden Centre: growing vegetables in pots, watering, composting, pruning and spring planting.",
+            "MetaKeywords": null,
+            "Canonical": null,
+            "MetaRobots": null,
+            "CustomMetaTags": [],
+            "DefaultSocialImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphType": null,
+            "OpenGraphTitle": null,
+            "OpenGraphDescription": null,
+            "TwitterImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "TwitterTitle": null,
+            "TwitterDescription": null,
+            "TwitterCard": null,
+            "TwitterCreator": null,
+            "TwitterSite": null,
+            "GoogleSchema": null
+          }
+        },
+        {
+          "ContentItemId": "seopageaboutcontoso000001",
+          "ContentItemVersionId": "seopageaboutcontoso000001v1",
+          "ContentType": "Page",
+          "DisplayText": "About Contoso",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-10-01T14:00:00Z",
+          "PublishedUtc": "2026-10-01T14:00:00Z",
+          "CreatedUtc": "2026-10-01T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "About Contoso"
+          },
+          "AutoroutePart": {
+            "Path": "about",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "Contoso Garden Centre sells plants, seeds and garden tools. Come and see us any day of the week."
+          }
+        },
+        {
+          "ContentItemId": "seopageholidayhours000001",
+          "ContentItemVersionId": "seopageholidayhours000001v1",
+          "ContentType": "Page",
+          "DisplayText": "Holiday opening hours",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-12-01T14:00:00Z",
+          "PublishedUtc": "2026-12-01T14:00:00Z",
+          "CreatedUtc": "2026-12-01T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Holiday opening hours"
+          },
+          "AutoroutePart": {
+            "Path": "holiday-opening-hours",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "Contoso Garden Centre opens shorter hours over the holidays, so our team can spend time with their families.\n\n- December 24: 9 am to 2 pm\n- December 25 and 26: closed\n- December 27 to 31: 10 am to 4 pm\n- January 1: closed\n- January 2: back to our usual hours\n\nOnline orders placed over the holidays leave the store from January 2."
+          },
+          "SeoMetaPart": {
+            "PageTitle": null,
+            "Render": true,
+            "MetaDescription": "The holiday opening hours of Contoso Garden Centre, from December 24 to January 2, and when online orders leave the store.",
+            "MetaKeywords": null,
+            "Canonical": null,
+            "MetaRobots": "noindex",
+            "CustomMetaTags": [],
+            "DefaultSocialImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphType": null,
+            "OpenGraphTitle": null,
+            "OpenGraphDescription": null,
+            "TwitterImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "TwitterTitle": null,
+            "TwitterDescription": null,
+            "TwitterCard": null,
+            "TwitterCreator": null,
+            "TwitterSite": null,
+            "GoogleSchema": null
+          }
+        },
+        {
+          "ContentItemId": "seoguidetomatoes000000001",
+          "ContentItemVersionId": "seoguidetomatoes000000001v1",
+          "ContentType": "Guide",
+          "DisplayText": "How to grow tomatoes in containers",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-10-12T14:00:00Z",
+          "PublishedUtc": "2026-10-12T14:00:00Z",
+          "CreatedUtc": "2026-10-12T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "How to grow tomatoes in containers"
+          },
+          "AutoroutePart": {
+            "Path": "guides/how-to-grow-tomatoes-in-containers",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "Tomatoes grow well in containers on a patio, a balcony or a sunny step. With a big enough pot, good compost and steady watering, one plant can give you fresh tomatoes from midsummer until the first frost.\n\n## What size pot do tomatoes need?\n\nUse a pot of at least 20 litres for each plant, with drainage holes in the base. Cherry and bush tomatoes manage in smaller pots, but tall varieties need 20 litres or more to keep their roots cool and moist.\n\n> \"Choose the biggest pot you can still move. A small pot dries out by lunchtime in July.\" Priya Patel, head gardener at Contoso\n\n## Which tomatoes grow best in pots?\n\nCherry and bush tomatoes grow best in containers. They stay compact, ripen early and need less support than the tall vine tomatoes that grow in greenhouses.\n\n- Cherry tomatoes, for small and sweet fruit\n- Bush tomatoes, which need no tying\n- Dwarf slicing tomatoes, for sandwiches and salads\n\n## How much sun do container tomatoes need?\n\nTomatoes need six to eight hours of direct sun a day. Put the pots against a wall that faces the sun, and turn them once a week so every side of the plant gets light.\n\n## How to plant a tomato in a container\n\n1. Fill the pot with peat-free compost to 5 cm below the rim.\n2. Plant the tomato deeper than it sat in its first pot, up to its lowest leaves.\n3. Push a cane into the compost beside the stem and tie the stem loosely.\n4. Water well, then water again whenever the top of the compost feels dry.\n\nWatering is the step most people get wrong, so read our guide to [watering tomatoes](/guides/watering-tomatoes). Feed the plants once a week with a tomato feed when the first flowers open. In a trial by the [Example Horticulture Institute](https://www.example.org/tomato-feeding), weekly feeding gave 30 percent more fruit than feeding once a month.\n\n## When are container tomatoes ready to pick?\n\nPick tomatoes when they are fully coloured and give a little when you press them, usually 60 to 80 days after planting. Leave them on the plant as long as you can, because they taste sweeter.\n\nFor more to plant this season, see the [spring planting checklist](/guides/spring-planting-checklist)."
+          },
+          "SeoMetaPart": {
+            "PageTitle": null,
+            "Render": true,
+            "MetaDescription": "Grow tomatoes in pots on a patio or balcony: the pot size, the varieties, the sun and the care they need, step by step.",
+            "MetaKeywords": null,
+            "Canonical": null,
+            "MetaRobots": null,
+            "CustomMetaTags": [],
+            "DefaultSocialImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphType": null,
+            "OpenGraphTitle": null,
+            "OpenGraphDescription": null,
+            "TwitterImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "TwitterTitle": null,
+            "TwitterDescription": null,
+            "TwitterCard": null,
+            "TwitterCreator": null,
+            "TwitterSite": null,
+            "GoogleSchema": null
+          },
+          "SchemaOrgPart": {
+            "Disabled": false,
+            "Values": {}
+          }
+        },
+        {
+          "ContentItemId": "seoguidewatering000000001",
+          "ContentItemVersionId": "seoguidewatering000000001v1",
+          "ContentType": "Guide",
+          "DisplayText": "Watering tomatoes",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-10-19T14:00:00Z",
+          "PublishedUtc": "2026-10-19T14:00:00Z",
+          "CreatedUtc": "2026-10-19T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Watering tomatoes"
+          },
+          "AutoroutePart": {
+            "Path": "guides/watering-tomatoes",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "Tomatoes are thirsty plants and the way you water them makes a big difference to how many fruits you get and how good they taste, because a plant that dries out and is then soaked again tends to split its fruit, drop its flowers or grow dark patches at the bottom of the fruit, which gardeners call blossom end rot, and this happens most often to plants in pots and grow bags in the middle of summer, when the weather is hot and the plants are at their largest.\n\nAs mentioned above, plants in pots dry out faster than plants in beds. Water in the morning, at the base of the plant rather than over the leaves, and try to keep the soil evenly moist. A layer of mulch on top of the soil helps it stay moist for longer."
+          },
+          "SchemaOrgPart": {
+            "Disabled": false,
+            "Values": {}
+          }
+        },
+        {
+          "ContentItemId": "seoguidespring0000000001",
+          "ContentItemVersionId": "seoguidespring0000000001v1",
+          "ContentType": "Guide",
+          "DisplayText": "Spring planting checklist",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-10-26T14:00:00Z",
+          "PublishedUtc": "2026-10-26T14:00:00Z",
+          "CreatedUtc": "2026-10-26T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Spring planting checklist"
+          },
+          "AutoroutePart": {
+            "Path": "guides/spring-planting-checklist",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "Spring is the busiest time of the year in the garden. Work through this checklist from March to May and your beds will be ready for summer.\n\n## Prepare the beds\n\n- Pull out the weeds before they flower.\n- Dig in 5 cm of compost or well-rotted manure.\n- Rake the soil level and remove the stones.\n\n## Sow and plant\n\n- Sow peas, lettuce and radishes outdoors from March.\n- Start tomatoes, peppers and squash indoors on a sunny windowsill.\n- Plant potatoes in April, 30 cm apart.\n\n## Protect young plants\n\n- Cover seedlings with fleece on cold nights.\n- Put up netting against birds.\n- Check for slugs after rain.\n\nMake your own compost for next year with our guide to [composting at home](/guides/composting-at-home)."
+          },
+          "SeoMetaPart": {
+            "PageTitle": null,
+            "Render": true,
+            "MetaDescription": "A spring checklist for the vegetable garden: prepare the beds, sow and plant, and protect young plants, from March to May.",
+            "MetaKeywords": null,
+            "Canonical": null,
+            "MetaRobots": null,
+            "CustomMetaTags": [],
+            "DefaultSocialImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphType": null,
+            "OpenGraphTitle": null,
+            "OpenGraphDescription": null,
+            "TwitterImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "TwitterTitle": null,
+            "TwitterDescription": null,
+            "TwitterCard": null,
+            "TwitterCreator": null,
+            "TwitterSite": null,
+            "GoogleSchema": null
+          },
+          "SchemaOrgPart": {
+            "Disabled": false,
+            "Values": {}
+          }
+        },
+        {
+          "ContentItemId": "seoguidecompost000000001",
+          "ContentItemVersionId": "seoguidecompost000000001v1",
+          "ContentType": "Guide",
+          "DisplayText": "Composting at home",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-11-02T14:00:00Z",
+          "PublishedUtc": "2026-11-02T14:00:00Z",
+          "CreatedUtc": "2026-11-02T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Composting at home"
+          },
+          "AutoroutePart": {
+            "Path": "guides/composting-at-home",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "A compost bin turns kitchen scraps and garden waste into rich, dark compost for your beds and pots. It takes little space, costs little, and cuts the waste you send to landfill.\n\n## What can go in a compost bin?\n\nMost kitchen and garden waste can go in a compost bin: fruit and vegetable peelings, coffee grounds, tea bags, grass cuttings, leaves and shredded cardboard. Keep out meat, fish, dairy, cooked food and diseased plants.\n\nMix two kinds of material for the best results:\n\n- Greens, such as grass cuttings and vegetable peelings, which are wet and rich in nitrogen\n- Browns, such as dry leaves, straw and cardboard, which are dry and rich in carbon\n\nAim for about one part greens to two parts browns. A heap with too many greens turns wet and smelly; a heap with too many browns hardly breaks down at all.\n\n## Where to put your compost bin\n\nPut the bin on bare soil in a spot with some shade, so worms can move in from below and the heap does not dry out in summer. Leave room to open the lid and to reach the hatch at the bottom.\n\n## Turn and water the heap\n\nTurn the heap with a fork every few weeks to let air in. If it looks dry, add water or more greens; if it looks wet, add browns. Compost is ready when it is dark, crumbly and smells of soil.\n\nUse it on your beds in spring, or mix it into potting compost for containers. Find more ideas in our [garden guides](/guides)."
+          },
+          "SeoMetaPart": {
+            "PageTitle": null,
+            "Render": true,
+            "MetaDescription": "How to start a compost bin at home: what can go in, where to put it, and how to turn kitchen scraps into compost for your garden.",
+            "MetaKeywords": null,
+            "Canonical": null,
+            "MetaRobots": null,
+            "CustomMetaTags": [],
+            "DefaultSocialImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphType": null,
+            "OpenGraphTitle": null,
+            "OpenGraphDescription": null,
+            "TwitterImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "TwitterTitle": null,
+            "TwitterDescription": null,
+            "TwitterCard": null,
+            "TwitterCreator": null,
+            "TwitterSite": null,
+            "GoogleSchema": null
+          },
+          "SchemaOrgPart": {
+            "Disabled": false,
+            "Values": {}
+          }
+        },
+        {
+          "ContentItemId": "seoguideroses00000000001",
+          "ContentItemVersionId": "seoguideroses00000000001v1",
+          "ContentType": "Guide",
+          "DisplayText": "Pruning roses",
+          "Latest": true,
+          "Published": true,
+          "ModifiedUtc": "2026-11-09T14:00:00Z",
+          "PublishedUtc": "2026-11-09T14:00:00Z",
+          "CreatedUtc": "2026-11-09T14:00:00Z",
+          "Owner": null,
+          "Author": "admin",
+          "TitlePart": {
+            "Title": "Pruning roses"
+          },
+          "AutoroutePart": {
+            "Path": "guides/pruning-roses",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "MarkdownBodyPart": {
+            "Markdown": "Pruning keeps roses healthy and full of flowers. Most roses are pruned once a year, at the end of winter, just as the buds begin to swell.\n\n## When and how to prune\n\nCut out dead, damaged and crossing stems first. Then shorten the strongest stems by about a third, cutting just above an outward-facing bud, so the new growth opens up the middle of the plant and lets air through. Climbing roses are pruned in autumn instead, after they flower.\n\n#### Tools\n\nUse clean, sharp secateurs, and wear thick gloves. A pruning saw helps with old, woody stems at the base of the plant."
+          },
+          "SeoMetaPart": {
+            "PageTitle": null,
+            "Render": true,
+            "MetaDescription": "When and how to prune roses so they stay healthy and flower well: which stems to cut first, how far to cut back the strongest stems, and the tools you need for the job.",
+            "MetaKeywords": null,
+            "Canonical": null,
+            "MetaRobots": null,
+            "CustomMetaTags": [],
+            "DefaultSocialImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "OpenGraphType": null,
+            "OpenGraphTitle": null,
+            "OpenGraphDescription": null,
+            "TwitterImage": {
+              "Paths": [],
+              "MediaTexts": []
+            },
+            "TwitterTitle": null,
+            "TwitterDescription": null,
+            "TwitterCard": null,
+            "TwitterCreator": null,
+            "TwitterSite": null,
+            "GoogleSchema": null
+          },
+          "SchemaOrgPart": {
+            "Disabled": false,
+            "Values": {}
+          }
+        }
+      ]
+    }
+  ]
+}
