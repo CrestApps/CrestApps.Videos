@@ -85,6 +85,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Approvals: Approve, Reject and Follow Requests](videos/approvals-deciding-requests) | 4:47 | [https://youtu.be/KSvZkq_9Dy0](https://youtu.be/KSvZkq_9Dy0) | CrestApps/CrestApps.OrchardCore |
 | [Approvals: Policies, Stages and Approver Rules](videos/approvals-policies) | 5:48 | [https://youtu.be/9Q-5c5AEMko](https://youtu.be/9Q-5c5AEMko) | CrestApps/CrestApps.OrchardCore |
 | [Approvals: Reminder Workflows, Events and Tasks](videos/approvals-reminders-and-automation) | 6:09 | [https://youtu.be/YkSaP2RGXXU](https://youtu.be/YkSaP2RGXXU) | CrestApps/CrestApps.OrchardCore |
+| [Attachments: Files on the Notes of Any Record, Checked and Private](videos/attachments) | 4:28 | [https://youtu.be/x1xsj96SwGA](https://youtu.be/x1xsj96SwGA) | CrestApps/CrestApps.OrchardCore |
 | [B2B Accounts: Buyers, Payment Terms and Pay on Account](videos/b2b-accounts) | 6:36 | [https://youtu.be/AiHDtcOXitA](https://youtu.be/AiHDtcOXitA) | CrestApps/CrestApps.OrchardCore |
 | [B2B Price Lists, Order Approvals, Budgets and Punchout](videos/b2b-price-lists-approvals-quotes) | 6:34 | [https://youtu.be/JjMBa-PPCqM](https://youtu.be/JjMBa-PPCqM) | CrestApps/CrestApps.OrchardCore |
 | [Banking Automation: Workflows, Audit Trail and Deployment](videos/banking-automation-and-deployment) | 6:28 | [https://youtu.be/NC2zTW1k-E0](https://youtu.be/NC2zTW1k-E0) | CrestApps/CrestApps.OrchardCore |
