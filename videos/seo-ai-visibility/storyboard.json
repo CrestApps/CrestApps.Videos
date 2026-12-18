@@ -1,0 +1,231 @@
+{
+  "title": "SEO and AI Visibility",
+  "output": "seo-ai-visibility",
+  "spoken": {
+    "llms.txt": "L.L.M.s dot text",
+    "robots.txt": "robots dot text",
+    "IndexNow": "Index Now",
+    "LLMO": "L.L.M.O.",
+    "AIO": "A.I.O.",
+    "AEO": "A.E.O.",
+    "GEO": "G.E.O.",
+    "SEO": "S.E.O.",
+    "AI": "A.I.",
+    "ChatGPT": "Chat G.P.T."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "SEO and AI Visibility",
+      "subtitle": "Be found by search engines and AI",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "Search engines and AI assistants are both ways people find your site. This video explains the terms you will hear, and tours what Advanced SEO does to help a site be found, quoted and described correctly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why it matters",
+      "subtitle": "More ways to be found",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "People still search and click links. But more and more, they read an answer at the top of the results, ask a voice assistant, or ask an AI chat."
+            },
+            {
+              "id": "why-2",
+              "text": "In those answers, a site is quoted or cited, or it is left out. The visit often never happens unless your page is the source."
+            },
+            {
+              "id": "why-3",
+              "text": "The good news: what helps AI answers is mostly what helps search. Clear pages, direct answers, honest facts and a site that machines can read."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Five terms in plain words",
+      "subtitle": "SEO, AEO, GEO, AIO and LLMO",
+      "clips": [
+        {
+          "id": "02-terms",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "t-1",
+              "text": "SEO, search engine optimization, is the classic one: help search engines find, understand and rank your pages in their list of results."
+            },
+            {
+              "id": "t-2",
+              "text": "AEO, answer engine optimization, aims to be the direct answer: the box above the results, or what a voice assistant reads out."
+            },
+            {
+              "id": "t-3",
+              "text": "GEO, generative engine optimization, aims to be cited when an AI writes an answer, as in ChatGPT search or Perplexity."
+            },
+            {
+              "id": "t-4",
+              "text": "AIO is about the AI summaries search engines show above their results, such as Google's AI Overviews."
+            },
+            {
+              "id": "t-5",
+              "text": "LLMO, large language model optimization, makes sure AI models understand your site and describe it correctly, from facts they can read and trust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Turn it on",
+      "subtitle": "The feature and its settings",
+      "short": "turn-it-on",
+      "clips": [
+        {
+          "id": "03-on",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "on-1",
+              "text": "Open Tools, Features, search for Advanced SEO, switch it on, and apply the change. Orchard Core's own SEO feature, which adds meta descriptions and robots.txt, is needed for the AI crawler rules."
+            },
+            {
+              "id": "on-2",
+              "text": "The settings are under Settings, Search, Search engine optimization, Advanced SEO, in five tabs: Structured data, llms.txt, AI crawlers, Audits and IndexNow."
+            },
+            {
+              "id": "on-3",
+              "text": "Structured data and page audits work from the start. The files for AI agents, the crawler rules and IndexNow wait until you turn them on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Scores for every page",
+      "subtitle": "Content, SEO",
+      "short": "scores",
+      "clips": [
+        {
+          "id": "04-scores",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "sc-1",
+              "text": "Under Content, SEO, the overview scores the whole site from 0 to 100 for each of the five goals, and lists the issues found on most pages."
+            },
+            {
+              "id": "sc-2",
+              "text": "Each published page is audited and gets its own report: every check, what it found, how to fix it, and the guideline it comes from. The SEO page scores video goes through them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Tell the audit what a page targets",
+      "subtitle": "The Search Optimization part",
+      "short": "search-optimization",
+      "clips": [
+        {
+          "id": "05-part",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pt-1",
+              "text": "On the SEO tab of a page, the score panel shows its latest scores. With the Search Optimization part, editors add the phrase the page should be found for and the questions it answers."
+            },
+            {
+              "id": "pt-2",
+              "text": "The audit then checks them. The video on search optimization and audits covers the part, when pages are audited, and who sees the scores."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Open the site to AI agents",
+      "subtitle": "llms.txt, AI crawlers, IndexNow",
+      "short": "ai-agents",
+      "clips": [
+        {
+          "id": "06-ai",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ai-1",
+              "text": "On the llms.txt tab, tick Serve llms.txt, choose the Guide content type, and save. AI agents get a short Markdown index of the site's key pages."
+            },
+            {
+              "id": "ai-2",
+              "text": "The Preview shows the file the site serves. Pages can also be served as plain Markdown, which agents read more reliably than a designed page."
+            },
+            {
+              "id": "ai-3",
+              "text": "On AI crawlers, a preset such as Allow AI search, block training writes the rules into robots.txt when you save. The Robots.txt card shows the result."
+            },
+            {
+              "id": "ai-4",
+              "text": "IndexNow tells several search engines at once when a page changes. On a site without a public address, it says nothing is sent. Each of these has its own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "The SEO Expert",
+      "subtitle": "An AI assistant for editors",
+      "clips": [
+        {
+          "id": "07-expert",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "ex-1",
+              "text": "With the AI modules enabled, the SEO Expert profile template gives editors a chat assistant that reads the audits, explains the scores and finds the pages with the most to gain."
+            },
+            {
+              "id": "ex-2",
+              "text": "It suggests better titles, descriptions and content. Changes you accept are saved as drafts, so an editor reviews and publishes them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Score your pages, tell the audit what they target, and open the site to AI agents on your terms. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
