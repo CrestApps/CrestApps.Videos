@@ -16,16 +16,14 @@ public static partial class Scenes
         ("07-deploy", DeployAsync),
     ];
 
-    private const string SeoGroup = "Search-Engine-Optimization";
-
     private static ILocator NavButton(Scene scene, string text)
         => scene.Page.Locator("#left-nav button").Filter(new() { HasTextString = text }).First;
 
-    // The row of a tool: its tick box with the title and description.
-    private static ILocator Tool(Scene scene, int index)
-        => scene.Page.Locator($"#AIProfile_SelectedToolNames_{SeoGroup}_{index}").Locator("xpath=ancestor::div[1]");
+    // The row of a tool, picked by its title: its tick box with the title and description.
+    private static ILocator Tool(Scene scene, string title)
+        => scene.Page.Locator($".tool-group[data-group-name='Search engine optimization'] .tool-item[data-tool-name='{title}']").First;
 
-    private static ILocator ToolBox(Scene scene, int index) => scene.Page.Locator($"#AIProfile_SelectedToolNames_{SeoGroup}_{index}");
+    private static ILocator ToolBox(Scene scene, string title) => Tool(scene, title).Locator("input[type=checkbox]");
 
     private static async Task ScrollToAsync(ILocator target, string block = "start")
         => await target.EvaluateAsync("(e, block) => e.scrollIntoView({ block, behavior: 'smooth' })", block);
@@ -41,33 +39,44 @@ public static partial class Scenes
 
         await scene.StepAsync("tool-1", async () =>
         {
-            await ShowAsync(scene, scene.Page.Locator(".list-group-item").Filter(new() { Has = scene.Page.Locator("[id='btn-disable-CrestApps_OrchardCore_AI_Agent']") }).First, "Orchard Core AI Agent is on", 1200);
+            await ShowAsync(scene, scene.Page.Locator("li[data-feature-id='CrestApps.OrchardCore.AI.Agent']").First, "Orchard Core AI Agent is on", 1200);
             await scene.ClickAsync(NavButton(scene, "Artificial Intelligence"), pauseAfter: 500);
             await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/ai/profiles"));
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator("a.btn[href*='/Admin/ai/profile/edit/']").First);
             await OpenCapabilitiesAsync(scene);
-            await ScrollToAsync(scene.Page.Locator("h5", new() { HasTextString = "Search Engine Optimization" }).First);
+            await ScrollToAsync(scene.Page.Locator("h5", new() { HasTextString = "Search engine optimization" }).First);
             await scene.PauseAsync(800);
         });
 
         await scene.StepAsync("tool-2", async () =>
         {
-            await ShowAsync(scene, Tool(scene, 4), "Get Schema.org Options", 1800);
-            await scene.ClickAsync(ToolBox(scene, 4), pauseAfter: 500);
+            await ShowAsync(scene, Tool(scene, "Get Schema.org options"), "Get Schema.org options", 1800);
+            await scene.ClickAsync(ToolBox(scene, "Get Schema.org options"), pauseAfter: 500);
         });
 
         await scene.StepAsync("tool-3", async () =>
         {
-            await ShowAsync(scene, Tool(scene, 0), "Configure Content Type Schema.org", 1800);
-            await scene.ClickAsync(ToolBox(scene, 0), pauseAfter: 500);
-            await ShowAsync(scene, Tool(scene, 1), "Configure Site Structured Data", 1800);
-            await scene.ClickAsync(ToolBox(scene, 1), pauseAfter: 500);
+            await ShowAsync(scene, Tool(scene, "Configure content type Schema.org"), "Configure content type Schema.org", 1800);
+            await scene.ClickAsync(ToolBox(scene, "Configure content type Schema.org"), pauseAfter: 500);
+            await ShowAsync(scene, Tool(scene, "Configure site structured data"), "Configure site structured data", 1800);
+            await scene.ClickAsync(ToolBox(scene, "Configure site structured data"), pauseAfter: 500);
         });
 
         await scene.StepAsync("tool-4", async () =>
         {
-            await ShowAsync(scene, Tool(scene, 2), "Get Content Item Structured Data", 1800);
-            await scene.ClickAsync(ToolBox(scene, 2), pauseAfter: 500);
+            await ShowAsync(scene, Tool(scene, "Get content item structured data"), "Get content item structured data", 1800);
+            await scene.ClickAsync(ToolBox(scene, "Get content item structured data"), pauseAfter: 500);
+
+            // The SEO Expert's tools: passed over, not ticked.
+            foreach (var title in new[] { "Get site SEO overview", "Find SEO pages", "Get page SEO report", "Get page Markdown", "Update SEO metadata", "Update search optimization", "Propose content edit" })
+            {
+                var row = Tool(scene, title);
+
+                if (await row.CountAsync() > 0)
+                {
+                    await ShowAsync(scene, row, title, 700);
+                }
+            }
         });
 
         await scene.StepAsync("tool-5", async () =>
@@ -77,7 +86,7 @@ public static partial class Scenes
             await scene.PauseAsync(700);
             await scene.TypeAsync(agents, "SEO", delay: 90);
             var agent = scene.Page.Locator("input[name^='AIProfile.Agents'][type=checkbox]").Filter(new() { Visible = true }).First;
-            await ShowAsync(scene, agent.Locator("xpath=ancestor::div[1]"), "SEO Agent", 1400);
+            await ShowAsync(scene, agent.Locator("xpath=ancestor::div[1]"), "SEO agent", 1400);
             await scene.ClickAsync(agent, pauseAfter: 600);
             var note = scene.Page.GetByText("tools are hidden because an agent you ticked already has them.").First;
             await ScrollToAsync(note, "center");
@@ -129,14 +138,14 @@ public static partial class Scenes
                 {
                     await Task.Delay(1500);
                     var text = await messages.InnerTextAsync();
-                    stable = text.Contains("SEO Agent") && text == last ? stable + 1 : 0;
+                    stable = text == last ? stable + 1 : 0;
                     last = text;
-                }
 
-                if (stable >= 3)
-                {
-                    var response = await scene.Page.Context.APIRequest.GetAsync(BaseUrl + "/Admin/ContentTypes/Edit/Article");
-                    stable = (await response.TextAsync()).Contains("SchemaOrgPart") ? stable : 0;
+                    if (stable >= 3)
+                    {
+                        var response = await scene.Page.Context.APIRequest.GetAsync(BaseUrl + "/Admin/ContentTypes/Edit/Article");
+                        stable = (await response.TextAsync()).Contains("SchemaOrgPart") ? stable : 0;
+                    }
                 }
 
                 if (stable < 3)
@@ -173,20 +182,23 @@ public static partial class Scenes
         {
             await scene.ClickAndWaitForNavigationAsync(EditLink(scene, "Spring Open House"));
             await scene.ClickAsync(SeoTab(scene), pauseAfter: 400);
+            await ShowAsync(scene, scene.Page.Locator("div.border.rounded").Filter(new() { HasTextString = "SEO score" }).First, "SEO score", 2000);
+            await ShowAsync(scene, Field(scene, "Focus keyphrase"), "Search Optimization", 2000);
+            await scene.PauseAsync(500);
         });
 
         await scene.StepAsync("seo-2", async () =>
         {
-            await ShowAsync(scene, Field(scene, "Meta Description"), "Meta Description", 2200);
+            await ShowAsync(scene, Field(scene, "Meta description"), "Meta description", 2200);
             await ShowAsync(scene, Field(scene, "Default social image"), "Default social image", 2200);
         });
 
         await scene.StepAsync("seo-3", async () =>
         {
-            var card = scene.Page.Locator("legend").Filter(new() { HasTextString = "Google Schema" }).First;
+            var card = scene.Page.Locator("legend").Filter(new() { HasTextString = "Google schema" }).First;
             await ScrollToAsync(card, "start");
             await scene.PauseAsync(700);
-            await ShowAsync(scene, Field(scene, "Google Schema"), "Google Schema", 3000);
+            await ShowAsync(scene, Field(scene, "Google schema"), "Google schema", 3000);
         });
     }
 
@@ -206,6 +218,12 @@ public static partial class Scenes
             var row = scene.Page.Locator("tr").Filter(new() { Has = scene.Page.Locator("[id='Checkbox.ManageAdvancedSeoSettings']") }).First;
             await ShowAsync(scene, row, "Manage the advanced SEO settings", 1800);
             await scene.ClickAsync(scene.Page.Locator("[id='Checkbox.ManageAdvancedSeoSettings']"), pauseAfter: 600);
+
+            foreach (var id in new[] { "ViewSeoReports", "RunSeoAudits", "UseSeoAI" })
+            {
+                var other = scene.Page.Locator("tr").Filter(new() { Has = scene.Page.Locator($"[id='Checkbox.{id}']") }).First;
+                await ShowAsync(scene, other, null, 1200);
+            }
         });
 
         await scene.StepAsync("perm-2", async () =>
@@ -231,7 +249,7 @@ public static partial class Scenes
             await scene.ClickAsync(scene.Page.Locator("#left-nav button.oc-navigation-admin-tools-deployments").First, pauseAfter: 400);
             await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/DeploymentPlan/Index"));
             await scene.ClickAndWaitForNavigationAsync(Link(scene, "Copy site settings"));
-            await scene.ClickAsync(scene.Page.Locator("button").Filter(new() { HasTextString = "Add Step" }).First, pauseAfter: 900);
+            await scene.ClickAsync(scene.Page.Locator("button").Filter(new() { HasTextString = "Add step" }).First, pauseAfter: 900);
             await scene.TypeAsync(scene.Page.Locator(".modal.show #search-box"), "Structured", delay: 70);
             await scene.PauseAsync(700);
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator(".modal.show a").Filter(new() { HasTextString = "Add", Visible = true }).First);
@@ -240,7 +258,26 @@ public static partial class Scenes
 
         await scene.StepAsync("dep-2", async () =>
         {
-            await scene.ClickAsync(scene.Page.Locator("button").Filter(new() { HasTextString = "Add Step" }).First, pauseAfter: 900);
+            await scene.ClickAsync(scene.Page.Locator("button").Filter(new() { HasTextString = "Add step" }).First, pauseAfter: 900);
+            await scene.TypeAsync(scene.Page.Locator(".modal.show #search-box"), "settings", delay: 70);
+            await scene.PauseAsync(700);
+
+            foreach (var title in new[] { "llms.txt settings", "AI crawler settings", "SEO audit settings", "IndexNow settings" })
+            {
+                var step = scene.Page.Locator(".modal.show").GetByText(title, new() { Exact = true }).First.Locator("xpath=ancestor::div[.//*[normalize-space(text())='Add']][1]");
+
+                if (await step.CountAsync() > 0)
+                {
+                    await ShowAsync(scene, step, title, 1400);
+                }
+            }
+
+            await scene.ClickAsync(scene.Page.Locator(".modal.show").GetByRole(AriaRole.Button, new() { Name = "Close" }).First, pauseAfter: 700);
+        });
+
+        await scene.StepAsync("dep-3", async () =>
+        {
+            await scene.ClickAsync(scene.Page.Locator("button").Filter(new() { HasTextString = "Add step" }).First, pauseAfter: 900);
             await scene.TypeAsync(scene.Page.Locator(".modal.show #search-box"), "Update Content", delay: 70);
             await scene.PauseAsync(700);
             await scene.ClickAndWaitForNavigationAsync(scene.Page.Locator(".modal.show a").Filter(new() { HasTextString = "Add", Visible = true }).First);

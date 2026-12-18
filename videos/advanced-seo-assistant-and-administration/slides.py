@@ -8,15 +8,15 @@ WHY = [
 ]
 
 HOW = [
-    ("1", "Four AI tools", "The Search Engine Optimization group"),
+    ("1", "Four structured data tools", "The Search engine optimization group"),
     ("2", "The SEO part", "What editors entered there is used too"),
     ("3", "A permission", "Manage the advanced SEO settings"),
-    ("check", "A deployment step", "Structured data settings"),
+    ("check", "Deployment steps", "Structured data settings, and the rest"),
 ]
 
 CHECK = [
-    ("1", "Use a validator", "Rich Results Test, or Schema Markup Validator"),
-    ("2", "Fix what it reports", "On the property cards, or the Schema.org tab"),
+    ("1", "The page's SEO report", "Content, SEO: its structured data checks"),
+    ("2", "Or a validator", "Such as Google's Rich Results Test"),
     ("check", "Pages built by a developer", "They can describe themselves too"),
 ]
 
@@ -27,11 +27,11 @@ def slide(step_id, chapter_title, label):
         bullets(image, WHY, active=set(range(int(step_id[-1]))))
         return image
     if step_id.startswith("how-"):
-        image = slide_base(chapter_title, label, "Tools, the SEO part, a permission and a step")
+        image = slide_base(chapter_title, label, "Tools, the SEO part, permissions and steps")
         bullets(image, HOW, active={int(step_id[-1]) - 1})
         return image
     if step_id.startswith("chk-"):
-        image = slide_base(chapter_title, label, "Validators, and pages built by a developer")
+        image = slide_base(chapter_title, label, "The report, validators, and developer pages")
         bullets(image, CHECK, active={int(step_id[-1]) - 1})
         return image
     raise SystemExit(f"No slide for {step_id}")
