@@ -1,0 +1,280 @@
+{
+  "title": "SEO Expert",
+  "output": "seo-expert",
+  "spoken": {
+    "SEO": "S.E.O.",
+    "AI": "A.I.",
+    "AEO": "A.E.O.",
+    "GEO": "G.E.O.",
+    "AIO": "A.I.O.",
+    "LLMO": "L.L.M.O.",
+    "seo-expert": "S.E.O. expert",
+    "URL": "U.R.L."
+  },
+  "chapters": [
+    {
+      "id": "00",
+      "title": "SEO Expert",
+      "subtitle": "An AI assistant that reads your SEO scores and drafts the fixes",
+      "clips": [
+        {
+          "id": "00-intro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "intro",
+              "text": "The SEO Expert is an AI assistant that knows the SEO scores of your pages. This video creates it, asks it which pages to fix, lets it draft the fixes, and publishes them after a review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "title": "Why an SEO Expert",
+      "subtitle": "Knowing what is wrong is half the work",
+      "clips": [
+        {
+          "id": "01-why",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "why-1",
+              "text": "The page audits score every page and list the checks each one fails. Writing the better title, description or answer is still the slow part."
+            },
+            {
+              "id": "why-2",
+              "text": "The SEO Expert reads the same audits, explains a score in plain words, ranks the fixes by impact, and writes the text for you."
+            },
+            {
+              "id": "why-3",
+              "text": "It never publishes. What you accept is saved as a draft of the page, and nothing changes on the site until you review the draft and publish it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "How it is organized",
+      "subtitle": "A profile template, its tools, and the SEO agent",
+      "clips": [
+        {
+          "id": "02-how",
+          "kind": "slide",
+          "steps": [
+            {
+              "id": "how-1",
+              "text": "With AI Chat, Orchard Core AI Agent and Advanced SEO on, the SEO Expert is a profile template, under Artificial intelligence, Profiles, Add profile."
+            },
+            {
+              "id": "how-2",
+              "text": "Its tools are in the Search engine optimization group. Four read the scores, the reports and the pages, and three save drafts."
+            },
+            {
+              "id": "how-3",
+              "text": "The SEO agent carries the same tools, for an assistant you already have. Either way, the pages must be audited first: the scores have their own video."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Create the SEO Expert",
+      "subtitle": "From the profile template",
+      "short": "create",
+      "clips": [
+        {
+          "id": "03-create",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "cr-1",
+              "text": "Open Artificial intelligence, Profiles, and click Add profile. The New AI profile window lists the starting points. Type SEO in the filter, and the SEO Expert card shows, under Site management."
+            },
+            {
+              "id": "cr-2",
+              "text": "Click Start. The title is filled in. Type a technical name, leave the chat deployment on Default to use the site's default, and click Create profile."
+            },
+            {
+              "id": "cr-3",
+              "text": "The profile opens in the full editor. Its instructions are written for you: ask before changing anything, never invent facts, and never change a page's address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "What its tools do",
+      "subtitle": "Four that read, three that save drafts",
+      "short": "tools",
+      "clips": [
+        {
+          "id": "04-tools",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "tl-1",
+              "text": "Open the Capabilities tab. In the Agents and tools card, the Search engine optimization group has the SEO Expert's tools ticked."
+            },
+            {
+              "id": "tl-2",
+              "text": "Get site SEO overview sums up every audited page. Find SEO pages lists pages, lowest score first. Get page SEO report gives one page's failed checks and their fixes."
+            },
+            {
+              "id": "tl-3",
+              "text": "Get page Markdown reads a published page the way crawlers do. Search content items, in the Content management group, finds a page you name by its title."
+            },
+            {
+              "id": "tl-4",
+              "text": "Update SEO metadata saves a page title and meta description. Update search optimization saves the focus keyphrase and the questions the page answers. Propose content edit rewrites or adds one passage of the body. All three save a draft."
+            },
+            {
+              "id": "tl-5",
+              "text": "On an assistant you already have, tick SEO agent under Agents instead. It carries these tools and more, and the tool list hides the ones it already has."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Ask which pages to fix",
+      "subtitle": "The whole site, then one page",
+      "short": "ask",
+      "clips": [
+        {
+          "id": "05-ask",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "ask-1",
+              "text": "In the profiles list, open the SEO Expert's Actions menu and click New chat. Its welcome message invites you to ask which pages to improve first."
+            },
+            {
+              "id": "ask-2",
+              "text": "Ask which pages score worst, and why. The assistant reads the site's overview, then lists the pages with the lowest scores first, with the problems they share."
+            },
+            {
+              "id": "ask-3",
+              "text": "The scores follow published guidelines. They show what to improve, not how a search engine ranks you, and the assistant says so."
+            },
+            {
+              "id": "ask-4",
+              "text": "Then ask about one page by its title, here Garden notes. The assistant finds it, reads its report, and reads the page itself as Markdown, as crawlers see it."
+            },
+            {
+              "id": "ask-5",
+              "text": "The answer gives the page's scores and its failed checks, the critical and major ones first, each with what to write instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Let it draft the fixes",
+      "subtitle": "Title, description, an answer, the keyphrase",
+      "short": "improve",
+      "clips": [
+        {
+          "id": "06-improve",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "imp-1",
+              "text": "Ask for a better page title and meta description, and a short answer under a question heading near the top. The assistant writes them out in full, and asks before it saves anything."
+            },
+            {
+              "id": "imp-2",
+              "text": "Say yes. It saves the title and the description to the SEO part, and the heading with its answer to the body, in one draft, and tells you where to open it in the editor."
+            },
+            {
+              "id": "imp-3",
+              "text": "Then ask it to set the focus keyphrase, vegetable garden, and the questions the page answers. It saves them to the same draft, and says the published page has not changed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Review and publish the draft",
+      "subtitle": "You decide what goes live",
+      "short": "publish",
+      "clips": [
+        {
+          "id": "07-publish",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "pub-1",
+              "text": "Open the editor address the answer gives. The editor opens on the draft: the heading and its answer are in the body, where you can still change any word."
+            },
+            {
+              "id": "pub-2",
+              "text": "On the SEO tab, Page title and Meta description hold the suggested text, and Focus keyphrase and Questions this page answers hold what you asked for. The score at the top is still the published page's."
+            },
+            {
+              "id": "pub-3",
+              "text": "Compare with the page on the site, in another tab: it does not have the heading yet. When you are happy with the draft, click Publish."
+            },
+            {
+              "id": "pub-4",
+              "text": "Back in the chat, ask it to check Garden notes again. It audits the published page once more, and gives the scores it has now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Who may use it",
+      "subtitle": "The profile, the reports, and the right to edit",
+      "short": "permissions",
+      "clips": [
+        {
+          "id": "08-who",
+          "kind": "clip",
+          "steps": [
+            {
+              "id": "who-1",
+              "text": "Open Access control, Roles, and edit Editor. Query AI profile, seo-expert, lets the role chat with the SEO Expert. Query any AI profile covers every profile."
+            },
+            {
+              "id": "who-2",
+              "text": "Each tool also checks the person chatting. The reading tools need View the SEO scores and reports of pages; without it, they refuse."
+            },
+            {
+              "id": "who-3",
+              "text": "The draft tools save only to a page the person may edit in the admin, with Edit content for others, or Edit own content for their own pages."
+            },
+            {
+              "id": "who-4",
+              "text": "The two structured data tools the template also ticks only read, and need nothing more. Ask AI to review pages and suggest SEO improvements gives no access on its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Thanks for watching",
+      "subtitle": "orchardcore.crestapps.com",
+      "clips": [
+        {
+          "id": "99-outro",
+          "kind": "card",
+          "steps": [
+            {
+              "id": "outro",
+              "text": "Let the SEO Expert find the pages with the most to gain and write the fixes, then review each draft and publish it yourself. Thanks for watching."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
