@@ -363,9 +363,11 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Scheduling: Workflows, the AI Assistant and Deployment](videos/scheduling-workflows-and-ai) | 5:12 | [https://youtu.be/NiU71TcWJag](https://youtu.be/NiU71TcWJag) | CrestApps/CrestApps.OrchardCore |
 | [Selling Sites: Sell a Whole Website as a Subscription](videos/selling-sites) | 5:32 | [https://youtu.be/0bnu2jU3qHM](https://youtu.be/0bnu2jU3qHM) | CrestApps/CrestApps.OrchardCore |
 | [AI Crawler Rules and IndexNow: Choose Who Reads Your Site](videos/seo-ai-crawlers-and-indexnow) | 6:43 | not uploaded | CrestApps/CrestApps.OrchardCore |
-| [SEO and AI Visibility: SEO, AEO, GEO, AIO and LLMO Explained](videos/seo-ai-visibility) | 4:43 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [SEO and AI Visibility: SEO, AEO, GEO, AIO and LLMO Explained](videos/seo-ai-visibility) | 4:43 | [https://youtu.be/AzupedijJ3c](https://youtu.be/AzupedijJ3c) | CrestApps/CrestApps.OrchardCore |
+| [SEO Expert: An AI Assistant That Drafts Your SEO Fixes](videos/seo-expert) | 6:50 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [llms.txt and Markdown Pages: Offer Your Site to AI Agents](videos/seo-llms-txt-and-markdown) | 6:50 | [https://youtu.be/J6p9iKRJkQE](https://youtu.be/J6p9iKRJkQE) | CrestApps/CrestApps.OrchardCore |
 | [SEO Page Scores: SEO, AEO, GEO, AIO and LLMO for Every Page](videos/seo-page-scores) | 6:27 | [https://youtu.be/9ziDLm94P_E](https://youtu.be/9ziDLm94P_E) | CrestApps/CrestApps.OrchardCore |
+| [Search Optimization and SEO Audits: Keyphrases, Questions, Settings](videos/seo-search-optimization-and-audits) | 6:32 | not uploaded | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: AI Assistant for Suggested Replies and Triage](videos/service-desk-ai-assistant) | 5:27 | [https://youtu.be/WKQb_gBI6WE](https://youtu.be/WKQb_gBI6WE) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Answer a Ticket with Replies, Notes and Templates](videos/service-desk-answer-a-ticket) | 7:40 | [https://youtu.be/FKdoAtSDHN0](https://youtu.be/FKdoAtSDHN0) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Approvals by a Manager or Named Approvers](videos/service-desk-approvals) | 5:14 | [https://youtu.be/ydQ9ljg538M](https://youtu.be/ydQ9ljg538M) | CrestApps/CrestApps.OrchardCore |
