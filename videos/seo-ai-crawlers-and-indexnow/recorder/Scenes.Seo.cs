@@ -42,8 +42,14 @@ public static partial class Scenes
         await scene.PauseAsync(900);
     }
 
+    // The AI crawler cards are on Orchard Core's Robots page, below its own Rules card.
+    private const string RobotsPath = "/Admin/Settings/robotsSettings";
+
+    private static ILocator Card(Scene scene, string name)
+        => scene.Page.Locator(".ocat-card-" + name).First;
+
     private static ILocator RobotsPreview(Scene scene)
-        => scene.Page.Locator("#tab-a-i-crawlers pre").Last;
+        => Card(scene, "preview").Locator("pre").Last;
 
     // A plain-text page (robots.txt, the key file) is shown larger, with room around it, so it reads on screen.
     private static async Task EnlargeTextAsync(Scene scene, int fontSize)
@@ -59,14 +65,15 @@ public static partial class Scenes
             """);
 
     // Selects a stretch of the text of a plain-text page (the browser's own selection color), so the viewer sees where to look.
-    private static async Task SelectTextAsync(Scene scene, string from, string to)
+    private static async Task SelectTextAsync(Scene scene, string from, string to, string after = "")
     {
         await scene.Page.EvaluateAsync("""
-            ([a, b]) => {
+            ([a, b, after]) => {
               const holder = document.querySelector('pre') || document.body;
               const node = [...holder.childNodes].find(n => n.nodeType === 3) || holder.firstChild;
               const text = node.textContent;
-              const i = text.indexOf(a);
+              const start = after ? text.indexOf(after) : 0;
+              const i = text.indexOf(a, start);
               const j = text.indexOf(b, i);
               if (i < 0 || j < 0) return;
               const range = document.createRange();
@@ -76,7 +83,7 @@ public static partial class Scenes
               selection.removeAllRanges();
               selection.addRange(range);
             }
-            """, new[] { from, to });
+            """, new[] { from, to, after });
         await scene.PauseAsync(300);
     }
 
@@ -101,12 +108,13 @@ public static partial class Scenes
 
         await scene.StepAsync("kinds-1", async () =>
         {
-            await MenuAsync(scene, "Settings", "Search", "Search engine optimization", "Advanced SEO");
-            await scene.ClickAsync(SettingsTab(scene, "tab-a-i-crawlers"), pauseAfter: 500);
-            await ShowAsync(scene, scene.Page.GetByText("Tells the crawlers of AI companies in robots.txt").First, 1700);
+            await MenuAsync(scene, "Settings", "Search", "Search engine optimization", "Robots");
+            await scene.PauseAsync(600);
+            await ShowAsync(scene, Card(scene, "rules"), 1400);
+            await ToLocatorAsync(scene, Card(scene, "a-i-crawlers"));
+            await ShowAsync(scene, scene.Page.GetByText("Tells the crawlers of AI companies in robots.txt").First, 2200);
             await ToLocatorAsync(scene, RobotsPreview(scene));
-            await scene.ScrollAsync(0, 400);
-            await ShowAsync(scene, scene.Page.Locator("#tab-a-i-crawlers .ocat-card-robots-txt").First, 1400);
+            await ShowAsync(scene, Card(scene, "preview"), 2200);
             await ToLocatorAsync(scene, Crawlers(scene, "Preset"));
             await scene.PauseAsync(300);
         });
@@ -135,16 +143,18 @@ public static partial class Scenes
         });
     }
 
-    // The row of a field of the Policies card: its label, the list and the hint.
+    // The row of a field of the AI crawlers card: its label, the list and the hint.
     private static ILocator RowOf2(Scene scene, string id)
-        => scene.Page.Locator("#tab-a-i-crawlers .ocat-wrapper").Filter(new() { Has = Crawlers(scene, id) }).First;
+        => Card(scene, "a-i-crawlers").Locator(".ocat-wrapper").Filter(new() { Has = Crawlers(scene, id) }).First;
 
     // ----- 04-preset -----
 
     private static async Task PresetAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
-        await OpenTabAsync(scene, "tab-a-i-crawlers");
+        await scene.OpenAsync(RobotsPath);
+        await scene.Page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+        await scene.PauseAsync(500);
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("preset-1", async () =>
@@ -160,10 +170,14 @@ public static partial class Scenes
         await scene.StepAsync("preset-2", async () =>
         {
             await scene.ClearHighlightsAsync();
-            var paths = Crawlers(scene, "DisallowedPaths");
-            await ToLocatorAsync(scene, paths);
-            await scene.TypeAsync(paths, "/members", delay: 90);
-            await scene.HighlightAsync(RowOf2(scene, "DisallowedPaths"));
+            var hint = scene.Page.GetByText("An allowed crawler gets a group of its own").First;
+            await ToLocatorAsync(scene, hint);
+            await ShowAsync(scene, hint, 2800);
+            var rules = Id(scene, "ISite_RobotsSettings_AdditionalRules");
+            await ToLocatorAsync(scene, rules);
+            await scene.TypeAsync(rules, "Disallow: /members", delay: 80);
+            await scene.PauseAsync(1000);
+            await ToLocatorAsync(scene, Card(scene, "a-i-crawlers"));
         });
 
         await scene.StepAsync("preset-3", async () =>
@@ -178,7 +192,6 @@ public static partial class Scenes
 
         await scene.StepAsync("preset-4", async () =>
         {
-            await EnsureTabAsync(scene, "tab-a-i-crawlers");
             await ToLocatorAsync(scene, Crawlers(scene, "Preset"));
             await scene.PauseAsync(1500);
             await ToLocatorAsync(scene, Crawlers(scene, "UseTokenPolicy"));
@@ -200,13 +213,14 @@ public static partial class Scenes
     private static async Task CrawlerAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
-        await OpenTabAsync(scene, "tab-a-i-crawlers");
+        await scene.OpenAsync(RobotsPath);
+        await scene.Page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+        await ToLocatorAsync(scene, Card(scene, "a-i-crawler-list"));
         await scene.StartCaptureAsync();
 
         await scene.StepAsync("crawler-1", async () =>
         {
             var table = scene.Page.Locator("[data-ai-crawlers] table").First;
-            await ToLocatorAsync(scene, scene.Page.Locator("[data-ai-crawlers] table thead").First);
             await ShowAsync(scene, scene.Page.GetByText("The AI crawlers the site knows").First, 1800);
             await scene.ScrollAsync(0, 160);
             await scene.PauseAsync(600);
@@ -231,7 +245,8 @@ public static partial class Scenes
     private static async Task AddAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
-        await OpenTabAsync(scene, "tab-a-i-crawlers");
+        await scene.OpenAsync(RobotsPath);
+        await scene.Page.WaitForLoadStateAsync(LoadState.NetworkIdle);
         // CCBot's own policy from the previous clip is set again here, so this clip stands on its own.
         await CrawlerRow(scene, "CCBot").Locator("select").SelectOptionAsync("Allow");
         await ToLocatorAsync(scene, scene.Page.Locator("[data-add-ai-crawler]").First);
@@ -261,7 +276,6 @@ public static partial class Scenes
 
         await scene.StepAsync("add-3", async () =>
         {
-            await EnsureTabAsync(scene, "tab-a-i-crawlers");
             var last = scene.Page.Locator("tr[data-ai-crawler-custom]").Last;
             await ToLocatorAsync(scene, last);
             await ShowAsync(scene, CrawlerRow(scene, "CCBot"), 2000);
@@ -274,7 +288,8 @@ public static partial class Scenes
     private static async Task RobotsAsync(IBrowser browser, string directory, IReadOnlyDictionary<string, double> durations)
     {
         await using var scene = await NewSceneAsync(browser, directory, durations);
-        await OpenTabAsync(scene, "tab-a-i-crawlers");
+        await scene.OpenAsync(RobotsPath);
+        await scene.Page.WaitForLoadStateAsync(LoadState.NetworkIdle);
         await ToLocatorAsync(scene, RobotsPreview(scene));
         await scene.StartCaptureAsync();
 
@@ -285,12 +300,14 @@ public static partial class Scenes
             await scene.MoveToAsync(link);
             await scene.PauseAsync(1200);
             await scene.NavigateAsync("/robots.txt");
-            await EnlargeTextAsync(scene, 22);
+            await EnlargeTextAsync(scene, 20);
             await scene.PauseAsync(1500);
             await SelectTextAsync(scene, "User-agent: GPTBot", "Disallow: /");
-            await scene.PauseAsync(2800);
+            await scene.PauseAsync(2600);
             await SelectTextAsync(scene, "User-agent: OAI-SearchBot", "Disallow: /members");
             await scene.PauseAsync(2800);
+            await SelectTextAsync(scene, "Disallow: /members", "Disallow: /members", "User-agent: OAI-SearchBot");
+            await scene.PauseAsync(2600);
         });
 
         await scene.StepAsync("robots-2", async () =>
@@ -326,6 +343,7 @@ public static partial class Scenes
 
         await scene.StepAsync("index-3", async () =>
         {
+            await scene.ClearHighlightsAsync();
             var enabled = scene.Page.Locator("#ISite_IndexNowSettings_Enabled");
             await scene.ClickAsync(enabled, pauseAfter: 900);
             await ShowAsync(scene, scene.Page.Locator("#tab-index-now .form-check").First, 1300);

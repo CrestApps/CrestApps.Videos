@@ -61,7 +61,7 @@
     {
       "id": "02",
       "title": "How it is organized",
-      "subtitle": "Two tabs of the Advanced SEO settings",
+      "subtitle": "A section of the Robots page, and a tab",
       "clips": [
         {
           "id": "02-how",
@@ -69,11 +69,11 @@
           "steps": [
             {
               "id": "how-1",
-              "text": "Both are tabs of Settings, Search, Search engine optimization, Advanced SEO. The AI crawlers tab needs Orchard Core's SEO feature, which serves the site's robots.txt."
+              "text": "IndexNow is a tab of Settings, Search, Search engine optimization, Advanced SEO. The AI crawler rules are on Orchard Core's own Robots page, with the rest of robots.txt, and need Orchard Core's SEO feature, which serves the file."
             },
             {
               "id": "how-2",
-              "text": "The AI crawlers tab has three cards: Policies for each kind of crawler, Crawlers for single ones, and Robots.txt, a preview of the file."
+              "text": "Below Orchard Core's own cards, Advanced SEO adds three: AI crawlers, with a policy for each kind of crawler, AI crawler list for single ones, and Preview, the file as the site serves it."
             },
             {
               "id": "how-3",
@@ -86,7 +86,7 @@
     {
       "id": "03",
       "title": "Four kinds of AI crawler",
-      "subtitle": "The Policies card",
+      "subtitle": "The AI crawlers card",
       "clips": [
         {
           "id": "03-kinds",
@@ -94,7 +94,7 @@
           "steps": [
             {
               "id": "kinds-1",
-              "text": "Open the AI crawlers tab. Its hint says it plainly: nothing is written until you choose a policy. The Robots.txt preview at the bottom holds only Orchard Core's own lines."
+              "text": "Open Settings, Search, Search engine optimization, Robots. Below Orchard Core's own cards is AI crawlers. Its hint says it plainly: nothing is written until you choose a policy. The Preview at the bottom holds only Orchard Core's lines."
             },
             {
               "id": "kinds-2",
@@ -127,7 +127,7 @@
             },
             {
               "id": "preset-2",
-              "text": "Paths allowed crawlers may not read keeps them out of parts of the site, one path per line. The admin is always kept out; add the members area."
+              "text": "Paths are typed once, in Orchard Core's Additional rules above. Add Disallow: /members. An allowed AI crawler gets a group of its own, so the admin path and these rules are copied into it."
             },
             {
               "id": "preset-3",
@@ -144,7 +144,7 @@
     {
       "id": "05",
       "title": "One crawler on its own",
-      "subtitle": "The Crawlers card",
+      "subtitle": "The AI crawler list",
       "clips": [
         {
           "id": "05-crawler",
@@ -152,7 +152,7 @@
           "steps": [
             {
               "id": "crawler-1",
-              "text": "The Crawlers card lists the AI crawlers the site knows: the user agent, the company, the kind, and under Now, the rule it follows. The icon by a name opens the company's page about it."
+              "text": "The AI crawler list shows the crawlers the site knows: the user agent, the company, the kind, and under Now, the rule it follows. The icon by a name opens the company's page about it."
             },
             {
               "id": "crawler-2",
@@ -198,7 +198,7 @@
           "steps": [
             {
               "id": "robots-1",
-              "text": "Click Open robots.txt. The file holds Orchard Core's lines and the AI crawler groups: the disallowed crawlers first, then the allowed ones, with the paths they may not read."
+              "text": "Click Open robots.txt. The file holds Orchard Core's lines and the AI crawler groups: the disallowed crawlers first, then the allowed ones. Disallow: /members, typed once in Additional rules, is in the allowed group too."
             },
             {
               "id": "robots-2",
