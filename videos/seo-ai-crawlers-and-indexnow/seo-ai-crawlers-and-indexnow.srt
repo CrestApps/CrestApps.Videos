@@ -1,0 +1,368 @@
+1
+00:00:01,000 --> 00:00:05,873
+Advanced SEO tells the crawlers of AI companies what they may read, in
+
+2
+00:00:05,873 --> 00:00:12,028
+your site's robots.txt, and tells search engines as soon as a page changes, with IndexNow.
+
+3
+00:00:12,028 --> 00:00:16,260
+This video sets up both and opens the files the site serves.
+
+4
+00:00:20,860 --> 00:00:24,753
+AI companies send different crawlers for different jobs.
+
+5
+00:00:24,753 --> 00:00:29,211
+Some read pages for AI search answers, some open a page because a
+
+6
+00:00:29,211 --> 00:00:33,920
+person asked an assistant to, and some collect pages to train models.
+
+7
+00:00:34,670 --> 00:00:37,467
+You may want one and not another:
+
+8
+00:00:37,467 --> 00:00:41,697
+to be cited in AI answers, but not used for training.
+
+9
+00:00:41,697 --> 00:00:46,430
+Robots.txt is where a site asks, one crawler name at a time.
+
+10
+00:00:47,180 --> 00:00:51,921
+Advanced SEO knows the main AI crawlers and groups them by job, so
+
+11
+00:00:51,921 --> 00:00:55,739
+you choose a rule per group and it writes the lines.
+
+12
+00:00:55,739 --> 00:00:57,715
+Robots.txt is a request:
+
+13
+00:00:57,715 --> 00:01:01,270
+well-behaved crawlers follow it, others may not.
+
+14
+00:01:02,020 --> 00:01:06,463
+Search engines also learn about changes late, on their next visit.
+
+15
+00:01:06,463 --> 00:01:10,598
+IndexNow tells the engines that share it as soon as a page is
+
+16
+00:01:10,598 --> 00:01:12,820
+published, changed or removed.
+
+17
+00:01:17,020 --> 00:01:22,913
+Both are tabs of Settings, Search, Search engine optimization, Advanced SEO.
+
+18
+00:01:22,913 --> 00:01:29,740
+The AI crawlers tab needs Orchard Core's SEO feature, which serves the site's robots.txt.
+
+19
+00:01:30,490 --> 00:01:33,289
+The AI crawlers tab has three cards:
+
+20
+00:01:33,289 --> 00:01:38,887
+Policies for each kind of crawler, Crawlers for single ones, and Robots.txt, a
+
+21
+00:01:38,887 --> 00:01:40,620
+preview of the file.
+
+22
+00:01:41,370 --> 00:01:46,340
+The IndexNow tab turns the sending on, holds the site's key, and chooses
+
+23
+00:01:46,340 --> 00:01:48,570
+where changed pages are sent.
+
+24
+00:01:52,750 --> 00:01:54,784
+Open the AI crawlers tab.
+
+25
+00:01:54,784 --> 00:01:56,819
+Its hint says it plainly:
+
+26
+00:01:56,819 --> 00:02:00,166
+nothing is written until you choose a policy.
+
+27
+00:02:00,166 --> 00:02:05,350
+The Robots.txt preview at the bottom holds only Orchard Core's own lines.
+
+28
+00:02:05,801 --> 00:02:09,766
+Each kind has the choice of No rule, Allow or Disallow.
+
+29
+00:02:09,766 --> 00:02:14,641
+AI search covers crawlers that read pages to cite them in AI answers.
+
+30
+00:02:14,641 --> 00:02:18,281
+Blocking them keeps the site out of those answers.
+
+31
+00:02:18,731 --> 00:02:23,864
+Assistant fetch covers assistants that open a page because a person asked them to.
+
+32
+00:02:23,864 --> 00:02:29,173
+AI training covers crawlers that collect pages to train models; blocking them doesn't
+
+33
+00:02:29,173 --> 00:02:31,331
+remove the site from AI search.
+
+34
+00:02:31,781 --> 00:02:33,892
+AI use tokens aren't crawlers.
+
+35
+00:02:33,892 --> 00:02:39,051
+Disallowing them keeps pages out of those companies' AI models, while their search
+
+36
+00:02:39,051 --> 00:02:41,161
+crawlers still index the site.
+
+37
+00:02:45,455 --> 00:02:49,134
+Preset sets all four kinds at once when you save.
+
+38
+00:02:49,134 --> 00:02:52,144
+Choose Allow AI search, block training.
+
+39
+00:02:52,144 --> 00:02:56,425
+A preset also clears any policy you gave a single crawler.
+
+40
+00:02:56,962 --> 00:03:01,504
+Paths allowed crawlers may not read keeps them out of parts of the
+
+41
+00:03:01,504 --> 00:03:03,396
+site, one path per line.
+
+42
+00:03:03,396 --> 00:03:06,992
+The admin is always kept out; add the members area.
+
+43
+00:03:07,446 --> 00:03:12,157
+Write content signals adds a line that states the same choices, which some
+
+44
+00:03:12,157 --> 00:03:14,100
+crawlers and networks read.
+
+45
+00:03:14,100 --> 00:03:15,866
+Tick it, and click Save.
+
+46
+00:03:17,814 --> 00:03:20,557
+The four lists show the preset's choices:
+
+47
+00:03:20,557 --> 00:03:25,169
+Allow for AI search and assistants, Disallow for training and use tokens.
+
+48
+00:03:25,169 --> 00:03:28,204
+The preview shows the lines that were written.
+
+49
+00:03:32,417 --> 00:03:36,166
+The Crawlers card lists the AI crawlers the site knows:
+
+50
+00:03:36,166 --> 00:03:41,082
+the user agent, the company, the kind, and under Now, the rule it follows.
+
+51
+00:03:41,082 --> 00:03:44,707
+The icon by a name opens the company's page about it.
+
+52
+00:03:45,168 --> 00:03:49,874
+A crawler follows the policy of its kind unless you choose one for it.
+
+53
+00:03:49,874 --> 00:03:53,650
+Say you are happy to be in Common Crawl's open archive:
+
+54
+00:03:53,650 --> 00:03:55,198
+set CCBot to Allow.
+
+55
+00:03:59,412 --> 00:04:02,862
+A crawler that isn't listed can have rules too.
+
+56
+00:04:02,862 --> 00:04:07,419
+Click Add crawler, and type its user agent, the name it gives in
+
+57
+00:04:07,419 --> 00:04:09,632
+robots.txt, and its company.
+
+58
+00:04:10,084 --> 00:04:15,265
+Choose its kind, here AI training, and keep Same as its kind as its policy.
+
+59
+00:04:15,265 --> 00:04:18,527
+The trash button removes a crawler you added.
+
+60
+00:04:18,527 --> 00:04:19,614
+Click Save.
+
+61
+00:04:20,650 --> 00:04:25,897
+Under Now, CCBot is Allowed, unlike the other training crawlers, and ExampleBot is
+
+62
+00:04:25,897 --> 00:04:28,520
+Disallowed, like the rest of its kind.
+
+63
+00:04:32,820 --> 00:04:34,701
+Click Open robots.txt.
+
+64
+00:04:34,701 --> 00:04:39,271
+The file holds Orchard Core's lines and the AI crawler groups:
+
+65
+00:04:39,271 --> 00:04:45,520
+the disallowed crawlers first, then the allowed ones, with the paths they may not read.
+
+66
+00:04:45,975 --> 00:04:51,481
+The content signal line says AI answers may use the site and training may not.
+
+67
+00:04:51,481 --> 00:04:54,955
+Change a policy and save, and the file follows.
+
+68
+00:04:58,858 --> 00:05:00,750
+Open the IndexNow tab.
+
+69
+00:05:00,750 --> 00:05:05,277
+Bing, Yandex, Naver, Seznam and other engines share IndexNow.
+
+70
+00:05:05,277 --> 00:05:09,398
+Google doesn't take part, and keeps using the sitemaps.
+
+71
+00:05:09,849 --> 00:05:14,808
+This test site runs on a local address, so a notice says nothing is sent:
+
+72
+00:05:14,808 --> 00:05:18,324
+search engines must be able to fetch the key file.
+
+73
+00:05:18,324 --> 00:05:22,279
+A live site sets its public address in Settings, General.
+
+74
+00:05:22,730 --> 00:05:28,184
+Tick Send changed pages to IndexNow, leave Key empty, and click Save.
+
+75
+00:05:28,184 --> 00:05:30,220
+A key is made for you.
+
+76
+00:05:30,934 --> 00:05:35,828
+The key proves the site sent its own pages, and it is public by design.
+
+77
+00:05:35,828 --> 00:05:40,213
+The link under it opens the key file, which holds just the key.
+
+78
+00:05:40,213 --> 00:05:43,074
+Make a new key when saving replaces it.
+
+79
+00:05:43,524 --> 00:05:47,164
+Send to picks the one address pages are sent to.
+
+80
+00:05:47,164 --> 00:05:49,321
+Keep All IndexNow engines:
+
+81
+00:05:49,321 --> 00:05:55,524
+each engine passes on what it receives, so sending to more would send each page twice.
+
+82
+00:05:59,724 --> 00:06:04,079
+When you publish a page, publish a change to it, unpublish it or
+
+83
+00:06:04,079 --> 00:06:07,936
+remove it, its address is sent once the change is saved.
+
+84
+00:06:07,936 --> 00:06:10,114
+Saving a draft sends nothing.
+
+85
+00:06:10,864 --> 00:06:15,405
+Pages hidden from search engines, and pages kept from AI agents with the
+
+86
+00:06:15,405 --> 00:06:19,364
+Search Optimization part, aren't sent when they are published.
+
+87
+00:06:20,114 --> 00:06:25,146
+Only the address is sent, never the page itself; the engines then visit it.
+
+88
+00:06:25,146 --> 00:06:27,942
+The site keeps no list of what it sent:
+
+89
+00:06:27,942 --> 00:06:32,354
+a search engine's webmaster tools show the addresses it received.
+
+90
+00:06:34,354 --> 00:06:38,632
+Choose what each kind of AI crawler may read, and let search engines
+
+91
+00:06:38,632 --> 00:06:40,771
+know as soon as a page changes.
+
+92
+00:06:40,771 --> 00:06:42,274
+Thanks for watching.
+
