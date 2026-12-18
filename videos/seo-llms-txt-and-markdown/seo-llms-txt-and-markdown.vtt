@@ -1,0 +1,275 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.704
+Advanced SEO can offer your site to AI agents in the form they read best:
+
+00:00:06.704 --> 00:00:12.553
+an llms.txt index, an llms-full.txt file with the full text, and a Markdown
+
+00:00:12.553 --> 00:00:14.502
+version of each page.
+
+00:00:14.502 --> 00:00:18.690
+This video turns them on and chooses what they list.
+
+00:00:23.290 --> 00:00:27.289
+An AI agent that opens a web page gets menus, scripts and layout
+
+00:00:27.289 --> 00:00:29.231
+around the text it came for.
+
+00:00:29.231 --> 00:00:32.430
+It has to guess where the content starts and ends.
+
+00:00:33.180 --> 00:00:36.970
+The llms.txt proposal gives agents a better start:
+
+00:00:36.970 --> 00:00:41.708
+one Markdown file at a known address, with what the site is, the
+
+00:00:41.708 --> 00:00:45.160
+pages that matter, and a short note for each.
+
+00:00:45.910 --> 00:00:50.736
+Advanced SEO writes that file from your content, a second file with the
+
+00:00:50.736 --> 00:00:55.750
+full text of every listed page, and a plain Markdown version of each page.
+
+00:00:56.500 --> 00:00:59.318
+Not every AI service reads these files.
+
+00:00:59.318 --> 00:01:04.640
+The assistants, coding tools and answer engines that do get your content clean.
+
+00:01:08.840 --> 00:01:16.264
+Everything is on the llms.txt tab of Settings, Search, Search engine optimization, Advanced SEO.
+
+00:01:16.264 --> 00:01:19.540
+Nothing is served until you turn it on.
+
+00:01:20.290 --> 00:01:22.356
+The tab has three sections:
+
+00:01:22.356 --> 00:01:27.052
+Files turns on what is served and chooses what is listed, Limits caps
+
+00:01:27.052 --> 00:01:29.870
+the size, and Preview shows the result.
+
+00:01:30.620 --> 00:01:36.002
+Only published pages that anyone may view and that search engines may index are offered.
+
+00:01:36.002 --> 00:01:40.410
+An editor can keep a single page out with the Search Optimization part.
+
+00:01:44.597 --> 00:01:52.231
+Open Settings, Search, Search engine optimization, Advanced SEO, and click the llms.txt tab.
+
+00:01:52.231 --> 00:01:59.787
+The Files section says which pages are offered, with a link to the proposal at llmstxt.org.
+
+00:02:00.239 --> 00:02:04.483
+Tick Serve /llms.txt, the index of the site.
+
+00:02:04.483 --> 00:02:12.719
+Then tick Serve /llms-full.txt, the same index with the full Markdown of every listed page.
+
+00:02:13.170 --> 00:02:16.272
+Tick Serve Markdown versions of pages.
+
+00:02:16.272 --> 00:02:22.334
+Each public page is then also served as Markdown, at its address with .md added.
+
+00:02:22.334 --> 00:02:24.590
+The home page is index.md.
+
+00:02:25.041 --> 00:02:28.314
+Point pages to their Markdown version stays ticked.
+
+00:02:28.314 --> 00:02:32.505
+Each page then tells an agent where its Markdown version is, in the
+
+00:02:32.505 --> 00:02:35.261
+part of the page that browsers don't show.
+
+00:02:39.436 --> 00:02:44.013
+Under the four boxes, Title is the heading of the file; left empty,
+
+00:02:44.013 --> 00:02:45.642
+it is the site name.
+
+00:02:45.642 --> 00:02:50.344
+Summary says in a sentence or two what the site is and who it is for.
+
+00:02:50.344 --> 00:02:52.036
+Agents read it first.
+
+00:02:52.488 --> 00:02:56.939
+Details takes more text, in Markdown, such as what the site offers and
+
+00:02:56.939 --> 00:02:58.988
+how its content is organized.
+
+00:02:58.988 --> 00:03:00.218
+It is optional.
+
+00:03:00.669 --> 00:03:05.136
+Key links are the pages an agent should read first, one per line:
+
+00:03:05.136 --> 00:03:11.051
+the title in square brackets, the address in parentheses, then a colon and a short note.
+
+00:03:11.051 --> 00:03:13.819
+Key links heading names their section.
+
+00:03:14.269 --> 00:03:18.854
+Content types adds a section for each type you pick, with its public
+
+00:03:18.854 --> 00:03:20.899
+pages, latest change first.
+
+00:03:20.899 --> 00:03:24.244
+The list holds the types whose items have pages.
+
+00:03:24.244 --> 00:03:25.669
+Choose Blog Post.
+
+00:03:26.120 --> 00:03:31.104
+Optional content types are listed last, in a section named Optional, which an
+
+00:03:31.104 --> 00:03:34.107
+agent may skip when it needs a shorter read.
+
+00:03:34.107 --> 00:03:37.230
+Choose Blog, whose page lists the posts again.
+
+00:03:41.406 --> 00:03:47.555
+In Limits, Links per section caps how many pages each content type lists.
+
+00:03:47.555 --> 00:03:52.226
+An agent reads llms.txt whole, so this keeps it short.
+
+00:03:52.677 --> 00:03:59.051
+Pages in llms-full.txt and Size of llms-full.txt cap the full file:
+
+00:03:59.051 --> 00:04:03.067
+it stops at whichever limit comes first.
+
+00:04:03.518 --> 00:04:08.419
+Cache time is how long the files are kept before they are built again.
+
+00:04:08.419 --> 00:04:14.868
+Publishing, unpublishing or removing an item, or saving these settings, rebuilds them at once.
+
+00:04:15.319 --> 00:04:16.439
+Click Save.
+
+00:04:16.439 --> 00:04:20.457
+The Preview section shows the llms.txt the site serves:
+
+00:04:20.457 --> 00:04:25.331
+the title, the summary, the key links, a section for blog posts, and
+
+00:04:25.331 --> 00:04:27.439
+the Optional section last.
+
+00:04:31.603 --> 00:04:33.530
+Click Open llms.txt.
+
+00:04:33.530 --> 00:04:37.533
+The browser shows the file as an agent reads it.
+
+00:04:37.994 --> 00:04:42.316
+The key links come first, then the Blog Post section, with the post
+
+00:04:42.316 --> 00:04:44.091
+changed last at the top.
+
+00:04:44.091 --> 00:04:48.294
+Each post links to its Markdown version rather than its web page.
+
+00:04:48.746 --> 00:04:51.588
+Change the address to llms-full.txt.
+
+00:04:51.588 --> 00:04:56.392
+The same list follows, with the whole text of each post under its
+
+00:04:56.392 --> 00:05:00.046
+link, so an agent can read the site in one file.
+
+00:05:04.235 --> 00:05:08.156
+Open a post on the site, then add .md to its address.
+
+00:05:08.156 --> 00:05:11.413
+The same post comes back as plain Markdown:
+
+00:05:11.413 --> 00:05:16.065
+its headings, lists and links, without the menus and the layout.
+
+00:05:16.517 --> 00:05:20.398
+A short block at the top gives the title, the address of the
+
+00:05:20.398 --> 00:05:24.691
+page, its content type, and when it was published and last changed.
+
+00:05:24.691 --> 00:05:27.867
+Search engines are asked not to index this copy.
+
+00:05:28.319 --> 00:05:30.873
+The home page's version is index.md.
+
+00:05:30.873 --> 00:05:35.617
+When a page isn't written in Markdown, its Markdown version is made from
+
+00:05:35.617 --> 00:05:37.199
+what the page shows.
+
+00:05:41.402 --> 00:05:45.087
+Back in the admin, edit the post about sharing the trail.
+
+00:05:45.087 --> 00:05:50.352
+Change its title to How to share the trail with bikes and horses, and click Publish.
+
+00:05:50.803 --> 00:05:52.428
+Reload llms.txt.
+
+00:05:52.428 --> 00:05:57.302
+The post shows its changed title, at the top of its section:
+
+00:05:57.302 --> 00:06:03.063
+publishing rebuilt the file at once, without waiting for the cache time.
+
+00:06:07.251 --> 00:06:12.931
+Some public pages aren't meant for AI agents, such as this post about a volunteer retreat.
+
+00:06:12.931 --> 00:06:17.723
+With the Search Optimization part on the content type, the editor's SEO tab
+
+00:06:17.723 --> 00:06:19.321
+has an option for it.
+
+00:06:19.771 --> 00:06:23.602
+Tick Do not offer this page to AI agents, and click Publish.
+
+00:06:23.602 --> 00:06:26.271
+Visitors still see the page on the site.
+
+00:06:27.036 --> 00:06:28.679
+Reload llms.txt:
+
+00:06:28.679 --> 00:06:30.770
+the post isn't listed.
+
+00:06:30.770 --> 00:06:37.116
+Its Markdown address finds nothing, and the page isn't sent to IndexNow either.
+
+00:06:39.116 --> 00:06:43.157
+Turn on the files, choose what they list, and AI agents get a
+
+00:06:43.157 --> 00:06:47.318
+clean, current map of your site, with every page in plain text.
+
+00:06:47.318 --> 00:06:48.886
+Thanks for watching.
+
