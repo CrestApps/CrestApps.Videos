@@ -16,7 +16,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [Accounts: One Record for Every Business You Work With](videos/accounts) | 7:31 | [https://youtu.be/owrqjsPpXgw](https://youtu.be/owrqjsPpXgw) | CrestApps/CrestApps.OrchardCore |
 | [Accounts and B2B for Administrators: Permissions, Reports, Deployment](videos/accounts-b2b-administration) | 6:50 | [https://youtu.be/-fzQfvQDDuk](https://youtu.be/-fzQfvQDDuk) | CrestApps/CrestApps.OrchardCore |
 | [Advanced SEO: Structured Data for Search Engines and AI](videos/advanced-seo) | 6:29 | [https://youtu.be/yIC251ZMN8Q](https://youtu.be/yIC251ZMN8Q) | CrestApps/CrestApps.OrchardCore |
-| [Advanced SEO: AI Assistant, Permissions and Deployment](videos/advanced-seo-assistant-and-administration) | 5:25 | [https://youtu.be/AnmQJE5NXeU](https://youtu.be/AnmQJE5NXeU) | CrestApps/CrestApps.OrchardCore |
+| [Advanced SEO: AI Assistant, Permissions and Deployment](videos/advanced-seo-assistant-and-administration) | 6:09 | [https://youtu.be/AnmQJE5NXeU](https://youtu.be/AnmQJE5NXeU) | CrestApps/CrestApps.OrchardCore |
 | [Agentic Commerce for Administrators: Features, Permissions and Recipes](videos/agentic-commerce-administration) | 7:15 | [https://youtu.be/XXW-_UmC-8Q](https://youtu.be/XXW-_UmC-8Q) | CrestApps/CrestApps.OrchardCore |
 | [AI Agent Checkout, Payments and Orders in Your Store](videos/agentic-commerce-checkout-and-orders) | 6:39 | [https://youtu.be/RnPA30O_Mqg](https://youtu.be/RnPA30O_Mqg) | CrestApps/CrestApps.OrchardCore |
 | [Product Feeds for AI Agents and ChatGPT, and Your Own AI Assistant](videos/agentic-commerce-product-feeds) | 5:39 | [https://youtu.be/SO2IDdt6e9w](https://youtu.be/SO2IDdt6e9w) | CrestApps/CrestApps.OrchardCore |
@@ -367,7 +367,7 @@ Everything kept here is what's needed to make a video again, or to change how it
 | [SEO Expert: An AI Assistant That Drafts Your SEO Fixes](videos/seo-expert) | 6:50 | [https://youtu.be/jozXri5cdt4](https://youtu.be/jozXri5cdt4) | CrestApps/CrestApps.OrchardCore |
 | [llms.txt and Markdown Pages: Offer Your Site to AI Agents](videos/seo-llms-txt-and-markdown) | 6:50 | [https://youtu.be/J6p9iKRJkQE](https://youtu.be/J6p9iKRJkQE) | CrestApps/CrestApps.OrchardCore |
 | [SEO Page Scores: SEO, AEO, GEO, AIO and LLMO for Every Page](videos/seo-page-scores) | 6:27 | [https://youtu.be/9ziDLm94P_E](https://youtu.be/9ziDLm94P_E) | CrestApps/CrestApps.OrchardCore |
-| [Search Optimization and SEO Audits: Keyphrases, Questions, Settings](videos/seo-search-optimization-and-audits) | 6:32 | not uploaded | CrestApps/CrestApps.OrchardCore |
+| [Search Optimization and SEO Audits: Keyphrases, Questions, Settings](videos/seo-search-optimization-and-audits) | 6:32 | [https://youtu.be/oojxLaBXRfs](https://youtu.be/oojxLaBXRfs) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: AI Assistant for Suggested Replies and Triage](videos/service-desk-ai-assistant) | 5:27 | [https://youtu.be/WKQb_gBI6WE](https://youtu.be/WKQb_gBI6WE) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Answer a Ticket with Replies, Notes and Templates](videos/service-desk-answer-a-ticket) | 7:40 | [https://youtu.be/FKdoAtSDHN0](https://youtu.be/FKdoAtSDHN0) | CrestApps/CrestApps.OrchardCore |
 | [Service Desk: Ticket Approvals by a Manager or Named Approvers](videos/service-desk-approvals) | 5:14 | [https://youtu.be/ydQ9ljg538M](https://youtu.be/ydQ9ljg538M) | CrestApps/CrestApps.OrchardCore |
