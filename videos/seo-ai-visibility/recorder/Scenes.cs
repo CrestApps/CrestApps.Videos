@@ -83,12 +83,17 @@ public static partial class Scenes
                 await scene.Page.WaitForSelectorAsync(".nav-tabs");
             });
             await scene.PauseAsync(500);
-            foreach (var tab in new[] { "Structured data", "llms.txt", "AI crawlers", "Audits", "IndexNow" })
+            foreach (var tab in new[] { "Structured data", "llms.txt", "Audits", "IndexNow" })
             {
                 await scene.HighlightAsync(Tab(scene, tab));
                 await scene.PauseAsync(1700);
                 await scene.ClearHighlightsAsync();
             }
+
+            await scene.HighlightAsync(Menu(scene, "/Admin/Settings/robotsSettings"));
+            await scene.PauseAsync(2300);
+            await scene.ClearHighlightsAsync();
+            await scene.ClickAsync(Tab(scene, "Structured data"), pauseAfter: 300);
         });
 
         await scene.StepAsync("on-3", async () =>
@@ -226,16 +231,17 @@ public static partial class Scenes
 
         await scene.StepAsync("ai-3", async () =>
         {
-            await scene.ClickAsync(Tab(scene, "AI crawlers"), pauseAfter: 600);
+            await scene.ScrollAsync(0, -4000);
+            await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/Settings/robotsSettings"));
+            await scene.PauseAsync(700);
+            var crawlers = Card(scene, "AI crawlers");
+            await ScrollToAsync(crawlers, "start");
+            await scene.PauseAsync(900);
             await PickAsync(scene, Field(scene, "Preset").Locator("select").First, "Allow AI search, block training", 900);
             await SubmitAsync(scene, Button(scene, "Save"), pauseAfter: 200);
-            await scene.OffCameraAsync(async () =>
-            {
-                await Tab(scene, "AI crawlers").ClickAsync();
-            });
 
-            await ScrollToAsync(Card(scene, "Robots.txt"));
-            await scene.HighlightAsync(Card(scene, "Robots.txt"));
+            await ScrollToAsync(Card(scene, "Preview"));
+            await scene.HighlightAsync(Card(scene, "Preview"));
             await scene.PauseAsync(3500);
             await scene.ClearHighlightsAsync();
         });
@@ -243,6 +249,8 @@ public static partial class Scenes
         await scene.StepAsync("ai-4", async () =>
         {
             await scene.ScrollAsync(0, -4000);
+            await scene.ClickAndWaitForNavigationAsync(Menu(scene, "/Admin/Settings/advanced-seo"));
+            await scene.PauseAsync(500);
             await scene.ClickAsync(Tab(scene, "IndexNow"), pauseAfter: 900);
             await scene.HighlightAsync(scene.Page.Locator(".alert-info").First);
             await scene.PauseAsync(2500);

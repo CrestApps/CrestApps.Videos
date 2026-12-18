@@ -83,150 +83,154 @@ LLMO, large language model optimization, makes sure AI models understand your si
 describe it correctly, from facts they can read and trust.
 
 22
-00:01:47,081 --> 00:01:53,145
+00:01:47,080 --> 00:01:53,144
 Open Tools, Features, search for Advanced SEO, switch it on, and apply the change.
 
 23
-00:01:53,145 --> 00:01:59,485
+00:01:53,144 --> 00:01:59,483
 Orchard Core's own SEO feature, which adds meta descriptions and robots.txt, is needed
 
 24
-00:01:59,485 --> 00:02:01,621
+00:01:59,483 --> 00:02:01,620
 for the AI crawler rules.
 
 25
-00:02:02,073 --> 00:02:10,245
-The settings are under Settings, Search, Search engine optimization, Advanced SEO, in five tabs:
+00:02:02,070 --> 00:02:09,673
+The settings are under Settings, Search, Search engine optimization, Advanced SEO, in four tabs:
 
 26
-00:02:10,245 --> 00:02:15,533
-Structured data, llms.txt, AI crawlers, Audits and IndexNow.
+00:02:09,673 --> 00:02:13,624
+Structured data, llms.txt, Audits and IndexNow.
 
 27
-00:02:15,984 --> 00:02:19,597
-Structured data and page audits work from the start.
+00:02:13,624 --> 00:02:18,170
+The AI crawler rules sit on Orchard Core's Robots page.
 
 28
-00:02:19,597 --> 00:02:25,204
-The files for AI agents, the crawler rules and IndexNow wait until you turn them on.
+00:02:18,621 --> 00:02:22,234
+Structured data and page audits work from the start.
 
 29
-00:02:29,389 --> 00:02:34,251
-Under Content, SEO, the overview scores the whole site from 0 to 100
+00:02:22,234 --> 00:02:27,841
+The files for AI agents, the crawler rules and IndexNow wait until you turn them on.
 
 30
-00:02:34,251 --> 00:02:39,179
-for each of the five goals, and lists the issues found on most pages.
+00:02:32,041 --> 00:02:36,903
+Under Content, SEO, the overview scores the whole site from 0 to 100
 
 31
-00:02:39,631 --> 00:02:43,116
-Each published page is audited and gets its own report:
+00:02:36,903 --> 00:02:41,831
+for each of the five goals, and lists the issues found on most pages.
 
 32
-00:02:43,116 --> 00:02:47,744
-every check, what it found, how to fix it, and the guideline it comes from.
+00:02:42,283 --> 00:02:45,768
+Each published page is audited and gets its own report:
 
 33
-00:02:47,744 --> 00:02:50,601
-The SEO page scores video goes through them.
+00:02:45,768 --> 00:02:50,396
+every check, what it found, how to fix it, and the guideline it comes from.
 
 34
-00:02:54,793 --> 00:02:59,127
-On the SEO tab of a page, the score panel shows its latest scores.
+00:02:50,396 --> 00:02:53,253
+The SEO page scores video goes through them.
 
 35
-00:02:59,127 --> 00:03:04,064
-With the Search Optimization part, editors add the phrase the page should be
+00:02:57,457 --> 00:03:01,791
+On the SEO tab of a page, the score panel shows its latest scores.
 
 36
-00:03:04,064 --> 00:03:06,773
-found for and the questions it answers.
+00:03:01,791 --> 00:03:06,728
+With the Search Optimization part, editors add the phrase the page should be
 
 37
-00:03:07,224 --> 00:03:09,129
-The audit then checks them.
+00:03:06,728 --> 00:03:09,437
+found for and the questions it answers.
 
 38
-00:03:09,129 --> 00:03:13,804
-The video on search optimization and audits covers the part, when pages are
+00:03:09,888 --> 00:03:11,793
+The audit then checks them.
 
 39
-00:03:13,804 --> 00:03:16,054
-audited, and who sees the scores.
+00:03:11,793 --> 00:03:16,467
+The video on search optimization and audits covers the part, when pages are
 
 40
-00:03:20,248 --> 00:03:27,141
-On the llms.txt tab, tick Serve llms.txt, choose the Guide content type, and save.
+00:03:16,467 --> 00:03:18,718
+audited, and who sees the scores.
 
 41
-00:03:27,141 --> 00:03:32,388
-AI agents get a short Markdown index of the site's key pages.
+00:03:22,914 --> 00:03:29,807
+On the llms.txt tab, tick Serve llms.txt, choose the Guide content type, and save.
 
 42
-00:03:32,839 --> 00:03:35,963
-The Preview shows the file the site serves.
+00:03:29,807 --> 00:03:35,054
+AI agents get a short Markdown index of the site's key pages.
 
 43
-00:03:35,963 --> 00:03:41,127
-Pages can also be served as plain Markdown, which agents read more reliably
+00:03:35,505 --> 00:03:38,629
+The Preview shows the file the site serves.
 
 44
-00:03:41,127 --> 00:03:42,849
-than a designed page.
+00:03:38,629 --> 00:03:43,794
+Pages can also be served as plain Markdown, which agents read more reliably
 
 45
-00:03:43,299 --> 00:03:48,708
-On AI crawlers, a preset such as Allow AI search, block training writes
+00:03:43,794 --> 00:03:45,515
+than a designed page.
 
 46
-00:03:48,708 --> 00:03:51,939
-the rules into robots.txt when you save.
+00:03:45,966 --> 00:03:50,228
+On the Robots page, the AI crawlers card takes a preset such as
 
 47
-00:03:51,939 --> 00:03:54,959
-The Robots.txt card shows the result.
+00:03:50,228 --> 00:03:55,786
+Allow AI search, block training, and writes the rules into robots.txt when you save.
 
 48
-00:03:55,412 --> 00:04:00,035
-IndexNow tells several search engines at once when a page changes.
+00:03:55,786 --> 00:03:58,256
+The Preview card shows the result.
 
 49
-00:04:00,035 --> 00:04:04,272
-On a site without a public address, it says nothing is sent.
+00:03:59,353 --> 00:04:03,975
+IndexNow tells several search engines at once when a page changes.
 
 50
-00:04:04,272 --> 00:04:06,712
-Each of these has its own video.
+00:04:03,975 --> 00:04:08,213
+On a site without a public address, it says nothing is sent.
 
 51
-00:04:10,912 --> 00:04:15,713
-With the AI modules enabled, the SEO Expert profile template gives editors a
+00:04:08,213 --> 00:04:10,653
+Each of these has its own video.
 
 52
-00:04:15,713 --> 00:04:20,573
-chat assistant that reads the audits, explains the scores and finds the pages
+00:04:14,853 --> 00:04:19,654
+With the AI modules enabled, the SEO Expert profile template gives editors a
 
 53
-00:04:20,573 --> 00:04:22,212
-with the most to gain.
+00:04:19,654 --> 00:04:24,513
+chat assistant that reads the audits, explains the scores and finds the pages
 
 54
-00:04:22,962 --> 00:04:26,821
-It suggests better titles, descriptions and content.
+00:04:24,513 --> 00:04:26,153
+with the most to gain.
 
 55
-00:04:26,821 --> 00:04:32,542
-Changes you accept are saved as drafts, so an editor reviews and publishes them.
+00:04:26,903 --> 00:04:30,761
+It suggests better titles, descriptions and content.
 
 56
-00:04:34,542 --> 00:04:38,893
-Score your pages, tell the audit what they target, and open the site
+00:04:30,761 --> 00:04:36,483
+Changes you accept are saved as drafts, so an editor reviews and publishes them.
 
 57
-00:04:38,893 --> 00:04:40,833
-to AI agents on your terms.
+00:04:38,483 --> 00:04:42,834
+Score your pages, tell the audit what they target, and open the site
 
 58
-00:04:40,833 --> 00:04:42,362
+00:04:42,834 --> 00:04:44,774
+to AI agents on your terms.
+
+59
+00:04:44,774 --> 00:04:46,303
 Thanks for watching.
 
